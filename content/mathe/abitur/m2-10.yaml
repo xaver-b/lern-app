@@ -1,0 +1,20 @@
+id: m2-10
+satz: 2
+bereich: Geometrie
+gruppe: A2
+titel: Besondere Ebene
+einleitung: |
+  Gegeben ist die Ebene $E: 3x_1 + 4x_3 - 12 = 0$.
+teile:
+- nr: a
+  text: |
+    Beschreibe die besondere Lage von $E$ und gib die Schnittpunkte mit den Koordinatenachsen an.
+  be: 3
+  loesung: |
+    Parallel zur $x_2$-Achse (1 BE), Schnittpunkte $(4 \mid 0 \mid 0)$ (1 BE) und $(0 \mid 0 \mid 3)$ (1 BE).
+- nr: b
+  text: |
+    Eine Kugel mit Radius 1 liegt oberhalb der $x_1x_2$-Ebene und berührt diese sowie $E$. Ihr Mittelpunkt liegt in der $x_1x_3$-Ebene. Bestimme alle möglichen Mittelpunkte.
+  be: 2
+  loesung: |
+    $M(m \mid 0 \mid 1)$ und $\frac{|3m + 4 - 12|}{5} = 1$ (1 BE). $3m - 8 = \pm 5$, also $M_1(\frac{13}{3} \mid 0 \mid 1)$ und $M_2(1 \mid 0 \mid 1)$ (1 BE).

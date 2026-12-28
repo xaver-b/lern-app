@@ -1,0 +1,158 @@
+id: a2
+bereich: II
+satz: 1
+titel: Parkhaus
+einleitung: Die Technik eines Parkhauses wird von einem kleinen Rechner gesteuert.
+teile:
+  - nr: 1a
+    text: Beschreibe den Aufbau eines Rechners nach dem Von-Neumann-Modell. Gehe auf vier Bestandteile und ihre Aufgaben ein.
+    be: 4
+    loesung: |
+      **Prozessor** mit Steuerwerk (holt, decodiert und steuert Befehle) und Rechenwerk (rechnet und vergleicht). **Speicher:** enthält Programm und Daten gemeinsam. **Ein- und Ausgabe:** verbindet mit der Außenwelt, hier zum Beispiel Kartenleser und Schranke. **Bussystem:** überträgt Daten, Adressen und Steuersignale zwischen den Teilen.
+
+      Je Bestandteil mit Aufgabe 1 BE.
+  - nr: 1b
+    text: Der Rechner speichert ganze Zahlen mit 8 Bit im Zweierkomplement. Stelle 77 und −60 dar. Berechne binär 77 + (−60) sowie 77 + 60 und beurteile jeweils, ob das Ergebnis richtig ist.
+    be: 6
+    loesung: |
+      77 = 0100 1101. 60 = 0011 1100, umgekehrt 1100 0011, plus 1: −60 = 1100 0100.
+
+      ```text
+          0100 1101          0100 1101
+        + 1100 0100        + 0011 1100
+        -----------        -----------
+       (1)0001 0001          1000 1001
+      ```
+
+      Links: 0001 0001 = 17, richtig. Der Übertrag über die vorderste Stelle fällt weg. Rechts: 1000 1001 = −128 + 9 = −119. Das ist falsch, denn 137 liegt über dem größten Wert 127 (Überlauf). Man erkennt es daran, dass zwei positive Zahlen ein negatives Ergebnis liefern.
+
+      Darstellungen 2 BE, Rechnungen 2 BE, Beurteilung 2 BE.
+  - nr: 1c
+    vor: 'Mit einer erkannten Dauerkarte ($d = 1$) öffnet die Schranke immer ($s = 1$), auch wenn das Parkhaus voll ist. Ohne Dauerkarte öffnet sie nur, wenn ein Ticket gezogen wurde ($t = 1$) und das Parkhaus nicht voll ist ($v = 0$).'
+    text: Stelle die Schaltbelegungstabelle auf und gib die disjunktive Normalform an.
+    be: 5
+    loesung: |
+      | d | t | v | s |
+      |---|---|---|---|
+      | 0 | 0 | 0 | 0 |
+      | 0 | 0 | 1 | 0 |
+      | 0 | 1 | 0 | 1 |
+      | 0 | 1 | 1 | 0 |
+      | 1 | 0 | 0 | 1 |
+      | 1 | 0 | 1 | 1 |
+      | 1 | 1 | 0 | 1 |
+      | 1 | 1 | 1 | 1 |
+
+      $s = (\lnot d \land t \land \lnot v) \lor (d \land \lnot t \land \lnot v) \lor (d \land \lnot t \land v) \lor (d \land t \land \lnot v) \lor (d \land t \land v)$
+
+      Tabelle 3 BE, Normalform 2 BE.
+  - nr: 1d
+    text: Gib einen einfacheren gleichwertigen Term an und baue daraus eine Schaltung, die nur NAND-Gatter verwendet. Nenne einen Vorteil davon, nur eine Gatterart einzusetzen.
+    be: 4
+    loesung: |
+      $s = d \lor (t \land \lnot v)$
+
+      Mit $x \lor y = \lnot x \text{ NAND } \lnot y$ folgt $s = (d \text{ NAND } d) \text{ NAND } (t \text{ NAND } (v \text{ NAND } v))$, also vier NAND-Gatter. Vorteil: Viele gleiche Bausteine lassen sich einfacher und billiger herstellen und testen.
+
+      Einfacher Term 1 BE, NAND-Schaltung 2 BE, Vorteil 1 BE.
+  - nr: 2a
+    vor: |
+      Die Parkgebühr wird mit einer Registermaschine berechnet. Je angefangene 30 Minuten kosten 2 €. Die Speicherzelle `minuten` enthält zu Beginn die Parkdauer.
+
+      | Befehl | Wirkung |
+      |---|---|
+      | `load x`, `loadi n` | Wert der Zelle x oder die Zahl n in den Akkumulator laden |
+      | `store x` | Akkumulator in Zelle x speichern |
+      | `add x`, `sub x`, `addi n`, `subi n` | mit dem Wert der Zelle x oder der Zahl n rechnen |
+      | `jmp x` | immer nach x springen |
+      | `jgt x`, `jle x` | nach x springen, wenn der Akkumulator > 0 oder ≤ 0 ist |
+      | `halt` | Programm beenden |
+
+      ```pseudo
+      kosten = 0
+      wiederhole solange minuten > 0
+        kosten = kosten + 2
+        minuten = minuten - 30
+      endeWiederhole
+      wenn kosten > 20 dann
+        kosten = 20
+      endeWenn
+      ```
+    text: Übertrage den Algorithmus in ein Programm für die Registermaschine.
+    be: 7
+    loesung: |
+      ```asm
+              loadi 0
+              store kosten
+      start:  load minuten
+              jle grenze        ; minuten > 0 nicht erfüllt
+              load kosten
+              addi 2
+              store kosten
+              load minuten
+              subi 30
+              store minuten
+              jmp start
+      grenze: load kosten
+              subi 20
+              jle ende          ; kosten <= 20
+              loadi 20
+              store kosten
+      ende:   halt
+      minuten: word 75
+      kosten:  word 0
+      ```
+
+      Anfangswert 1 BE, Schleife mit Bedingung und Rücksprung 3 BE, Rumpf 1 BE, bedingte Anweisung 2 BE.
+  - nr: 3a
+    vor: |
+      Auf dem Rechner laufen vier Prozesse:
+
+      | Prozess | Ankunft | Rechenzeit |
+      |---|---|---|
+      | A | 0 | 4 |
+      | B | 1 | 6 |
+      | C | 2 | 2 |
+      | D | 5 | 1 |
+
+      Kommt ein Prozess genau dann an, wenn ein anderer verdrängt wird, stellt sich der neue zuerst an.
+    text: Bestimme die Belegung des Prozessors für Shortest-Job-First ohne Verdrängung und für Round-Robin mit Zeitscheibe 2. Berechne jeweils die mittlere Verweilzeit und beurteile, welches Verfahren sich eignet, wenn D das Öffnen der Schranke ist und die Rechenzeiten nicht im Voraus bekannt sind.
+    be: 7
+    loesung: |
+      ```text
+      Zeit         0 1 2 3 4 5 6 7 8 9 10 11 12
+      SJF          A A A A C C D B B B B  B  B
+      Round-Robin  A A B B C C A A B B D  B  B
+      ```
+
+      | Verweilzeit | A | B | C | D | Mittel |
+      |---|---|---|---|---|---|
+      | SJF | 4 | 12 | 4 | 2 | 5,5 |
+      | Round-Robin | 8 | 12 | 4 | 6 | 7,5 |
+
+      SJF ist im Mittel und für D besser, setzt aber bekannte Rechenzeiten voraus. Die sind hier nicht gegeben, deshalb eignet sich Round-Robin eher: Kein Prozess blockiert die anderen lange. Noch besser für die Schranke wäre Prioritätsscheduling.
+
+      Je Belegung 2 BE, Mittelwerte 1 BE, Beurteilung 2 BE.
+  - nr: 3b
+    vor: Das Parkhaus hat 80 Plätze. Ein- und ausfahrende Autos benutzen dieselbe schmale Rampe, auf die immer nur ein Auto passt. Autos werden als nebenläufige Prozesse modelliert. Zu Beginn ist das Parkhaus leer.
+    text: Synchronisiere das Ein- und Ausfahren mit zwei Semaphoren. Gib die Startwerte an.
+    be: 4
+    loesung: |
+      `plaetze` mit Startwert 80, `rampe` mit Startwert 1.
+
+      ```pseudo
+      Einfahren                 Ausfahren
+        P(plaetze)                P(rampe)
+        P(rampe)                  über die Rampe fahren
+        über die Rampe fahren     V(rampe)
+        V(rampe)                  V(plaetze)
+      ```
+
+      Startwerte 1 BE, Einfahren 2 BE, Ausfahren 1 BE.
+  - nr: 3c
+    text: Jemand vertauscht beim Einfahren die Zeilen `P(plaetze)` und `P(rampe)`. Beschreibe eine Situation, in der es dadurch zu einer Verklemmung kommt, und nenne die Coffman-Bedingung „zyklisches Warten“ in diesem Beispiel konkret.
+    be: 3
+    loesung: |
+      Das Parkhaus ist voll. Ein Auto belegt die Rampe und wartet auf einen Platz. Ein parkendes Auto möchte hinaus und wartet auf die Rampe. Keines kommt weiter. Zyklisches Warten: Das einfahrende Auto wartet auf den Platz des ausfahrenden, das ausfahrende auf die Rampe, die das einfahrende hält.
+
+      Situation 2 BE, Kreis 1 BE.

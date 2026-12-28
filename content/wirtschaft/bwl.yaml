@@ -1,0 +1,280 @@
+titel: Unternehmen entscheiden
+kurz: Ziele, Stakeholder, Break-even, Investition, Finanzierung, Kennzahlen
+lernbereich: '12.1'
+vis:
+- id: breakeven
+  titel: Gewinnschwelle und Gewinn
+  lp: [12.1.K3, 12.1.I5]
+- id: investition
+  titel: Zwei Investitionen vergleichen
+  lp: [12.1.K4, 12.1.I6]
+- id: rentabilitaet
+  titel: Rentabilität und Fremdkapital
+  lp: [12.1.K5, 12.1.I7, 12.1.I8]
+glossar:
+- [Stakeholder, 'Interessengruppe, die von einem Unternehmen betroffen ist oder es beeinflusst, zum Beispiel Beschäftigte, Kunden, Lieferanten, Eigentümer, Staat, Anwohner.']
+- [Shareholder, 'Anteilseigner eines Unternehmens, zum Beispiel Aktionäre.']
+- [Fixe Kosten, 'Kosten, die unabhängig von der produzierten Menge anfallen, zum Beispiel Miete.']
+- [Variable Kosten, 'Kosten, die mit der Menge steigen, zum Beispiel Material.']
+- [Deckungsbeitrag, Preis minus variable Stückkosten. So viel trägt jedes Stück zur Deckung der Fixkosten bei.]
+- [Gewinnschwelle, 'Break-even-Menge, bei der Erlöse und Gesamtkosten gleich groß sind.']
+- [Amortisationsdauer, 'Zeit, bis eine Investition ihre Anschaffungsausgabe wieder eingebracht hat.']
+- [Eigenfinanzierung, 'Finanzierung mit Kapital, das den Eigentümern gehört, zum Beispiel Einlagen, neue Aktien, einbehaltene Gewinne.']
+- [Fremdfinanzierung, 'Finanzierung mit Kapital von Gläubigern, das verzinst und zurückgezahlt werden muss, zum Beispiel Kredit oder Anleihe.']
+- [Eigenkapitalrentabilität, Gewinn im Verhältnis zum eingesetzten Eigenkapital in Prozent.]
+- [Umsatzrentabilität, Gewinn im Verhältnis zum Umsatz in Prozent.]
+karten:
+- - Vier Zielbereiche eines Unternehmens?
+  - Ökonomisch, ökologisch, sozial, ethisch
+- - Unterschied Shareholder und Stakeholder?
+  - Shareholder sind nur die Anteilseigner. Stakeholder sind alle Interessengruppen, also auch Beschäftigte, Kunden, Lieferanten, Staat und Öffentlichkeit.
+- - Formel der Gewinnschwelle?
+  - $x_{BE} = \frac{K_f}{p - k_v}$
+- - Gewinn bei linearem Verlauf?
+  - $G(x) = p \cdot x - (K_f + k_v \cdot x)$
+- - Wo liegt der maximale Gewinn bei linearen Kosten und Erlösen?
+  - An der Kapazitätsgrenze, falls der Preis über den variablen Stückkosten liegt.
+- - Was bewirken höhere Fixkosten?
+  - Die Kostengerade verschiebt sich parallel nach oben, die Gewinnschwelle liegt bei einer größeren Menge.
+- - Was bewirken höhere variable Stückkosten?
+  - Die Kostengerade wird steiler, der Deckungsbeitrag sinkt, die Gewinnschwelle steigt.
+- - Amortisationsdauer bei gleichbleibenden Rückflüssen?
+  - $\frac{\text{Anschaffungsausgabe} - \text{Restwert}}{\text{Gewinn} + \text{Abschreibung pro Jahr}}$
+- - Schwäche statischer Verfahren?
+  - Sie berücksichtigen nicht, wann Zahlungen anfallen. 1000 € in fünf Jahren zählen so viel wie 1000 € heute.
+- - Vorteil und Nachteil von Eigenkapital?
+  - Keine Zins- und Tilgungspflicht, größere Kreditwürdigkeit. Dafür Mitsprache und Gewinnanteil neuer Eigentümer.
+- - Vorteil und Nachteil von Fremdkapital?
+  - Eigentümer behalten die Kontrolle, Zinsen mindern den steuerpflichtigen Gewinn. Dafür feste Belastung auch in schlechten Jahren.
+- - Formel der Eigenkapitalrentabilität?
+  - $\frac{\text{Gewinn}}{\text{Eigenkapital}} \cdot 100\ \%$
+- - Warum sagt eine einzelne Kennzahl wenig aus?
+  - Man braucht Vergleiche mit Vorjahren und der Branche. Außerdem sind einmalige Effekte und Bilanzierungsspielräume möglich.
+quiz:
+- t: mc
+  f: Ein Unternehmen ersetzt billige durch zertifizierte Rohstoffe. Welche Zielbeziehung besteht kurzfristig am ehesten zum Gewinnziel?
+  o:
+  - Zielkonflikt, weil die Kosten steigen
+  - Zielharmonie, weil die Kosten sinken
+  - Zielneutralität
+  - keine, weil Rohstoffe keine Rolle spielen
+  r: 0
+  e: Langfristig kann daraus Harmonie werden, etwa durch neue Kundengruppen und ein besseres Ansehen.
+- t: eingabe
+  f: Fixkosten 12 000 €, Preis 50 €, variable Stückkosten 30 €. Wie viele Stück beträgt die Gewinnschwelle?
+  antwort:
+  - '600'
+  - 600 Stück
+  e: $\frac{12\,000}{50 - 30}$
+- t: mc
+  f: Die Miete steigt. Wie ändert sich das Break-even-Diagramm?
+  o:
+  - Kostengerade verschiebt sich parallel nach oben
+  - Kostengerade wird steiler
+  - Erlösgerade wird flacher
+  - nichts ändert sich
+  r: 0
+  e: Miete ist fix und hängt nicht von der Menge ab.
+- t: mc
+  f: Der Preis liegt unter den variablen Stückkosten. Was gilt?
+  o:
+  - Jedes verkaufte Stück vergrößert den Verlust.
+  - Die Gewinnschwelle liegt bei sehr großer Menge.
+  - Der Gewinn ist an der Kapazitätsgrenze am größten.
+  - Der Verlust ist immer null.
+  r: 0
+  e: Der Deckungsbeitrag ist negativ, eine Gewinnschwelle gibt es nicht.
+- t: mc
+  f: Was gehört zur Fremdfinanzierung?
+  o:
+  - Bankkredit
+  - Anleihe
+  - Ausgabe neuer Aktien
+  - einbehaltener Gewinn
+  r: [0, 1]
+  e: Aktien und einbehaltene Gewinne sind Eigenkapital.
+- t: luecke
+  f: Ergänze.
+  text: Eigentümer wünschen vor allem {0}, Beschäftigte {1}, Kunden {2}.
+  luecken:
+  - o:
+    - Rendite
+    - hohe Löhne
+    r: 0
+  - o:
+    - sichere Arbeitsplätze
+    - niedrige Preise
+    r: 0
+  - o:
+    - gute Qualität zu fairem Preis
+    - hohe Dividenden
+    r: 0
+  e: Aus den unterschiedlichen Interessen entstehen Zielkonflikte.
+- t: eingabe
+  f: Gewinn 60 000 €, Eigenkapital 500 000 €. Wie groß ist die Eigenkapitalrentabilität in Prozent?
+  antwort:
+  - '12'
+  - 12 %
+  e: $\frac{60\,000}{500\,000}$
+- t: fehler
+  f: Break-even mit $K_f = 8000$, $p = 25$, $k_v = 15$. Wo ist der Fehler?
+  schritte:
+  - $E(x) = 25x$
+  - $K(x) = 8000 + 15x$
+  - $x_{BE} = \frac{8000}{25} = 320$
+  - Gewinn entsteht oberhalb der Gewinnschwelle.
+  r: 2
+  e: 'Geteilt wird durch den Deckungsbeitrag: $\frac{8000}{10} = 800$.'
+- t: sortieren
+  f: Ordne die Schritte einer Investitionsentscheidung.
+  schritte:
+  - Bedarf feststellen und Alternativen sammeln
+  - Kosten und Erlöse pro Jahr schätzen
+  - Gewinn und Amortisationsdauer berechnen
+  - nicht messbare Faktoren wie Umwelt und Qualität abwägen
+  - Finanzierung klären und entscheiden
+  e: Zahlen sind eine Grundlage, ersetzen aber keine Abwägung.
+- t: mc
+  f: Eine Maschine kostet 90 000 €, der Gewinn beträgt 12 000 € und die Abschreibung 18 000 € pro Jahr, Restwert 0. Wie lange dauert die Amortisation?
+  o:
+  - 3 Jahre
+  - 5 Jahre
+  - 7,5 Jahre
+  - 9 Jahre
+  r: 0
+  e: $\frac{90\,000}{12\,000 + 18\,000}$. Die Abschreibung ist keine Auszahlung und wird deshalb zum Gewinn addiert.
+aufgaben:
+- n: leicht
+  titel: Gewinnschwelle eines Fahrradladens
+  lp: [12.1.K3, 12.1.I5]
+  text: |
+    Eine Werkstatt baut Lastenräder. Die Fixkosten betragen $90\,000\ €$ im Jahr, die variablen Kosten $1800\ €$ pro Rad, der Preis $3300\ €$. Höchstens 150 Räder pro Jahr sind möglich.
+
+    a) Berechne die Gewinnschwelle.
+
+    b) Berechne den maximalen Gewinn.
+
+    c) Zeichne Kosten- und Erlösgerade in ein Diagramm.
+  tipps:
+  - $x_{BE} = \frac{K_f}{p - k_v}$
+  - Maximaler Gewinn an der Kapazitätsgrenze.
+  loesung: |
+    a) $\frac{90\,000}{3300 - 1800} = 60$ Räder.
+
+    b) $G(150) = 150 \cdot 1500\ € - 90\,000\ € = 135\,000\ €$.
+
+    c)
+
+    ```graph
+    x 0 160 20
+    y 0 550 100
+    achse Menge ; Tausend €
+    f 3.3x ; 0 150 | Erlös
+    f.2 90+1.8x ; 0 150 | Kosten
+    punkt.3 60 198 Gewinnschwelle
+    strich.4 150 0 150 495
+    ```
+- n: leicht
+  titel: Wer will was?
+  lp: [12.1.K1, 12.1.I1, 12.1.I3]
+  text: |
+    Ein Molkereibetrieb will seine Produktion automatisieren. Nenne für Eigentümer, Beschäftigte, Milchbauern, Kunden und die Gemeinde je ein Interesse und beschreibe eine Zielharmonie und einen Zielkonflikt.
+  tipps:
+  - Überlege, wer durch die Automatisierung gewinnt oder verliert.
+  loesung: |
+    Eigentümer: niedrigere Kosten, höherer Gewinn. Beschäftigte: sichere Arbeitsplätze, gute Bedingungen. Milchbauern: verlässliche Abnahme zu fairem Preis. Kunden: gute Qualität, stabile Preise. Gemeinde: Steuern, Arbeitsplätze, wenig Verkehr und Lärm.
+
+    Zielharmonie zum Beispiel: Sinkende Kosten sichern den Betrieb und damit auch die Abnahme der Milch. Zielkonflikt: Weniger Personal senkt die Kosten, kostet aber Arbeitsplätze.
+- n: mittel
+  titel: Kosten und Preis ändern sich
+  lp: [12.1.K3, 12.1.I5]
+  text: |
+    Ein Startup verkauft Trinkflaschen: $K_f = 24\,000\ €$ pro Jahr, $k_v = 7\ €$, $p = 19\ €$, Kapazität 5000 Stück.
+
+    a) Berechne Gewinnschwelle und maximalen Gewinn.
+
+    b) Die Flaschen sollen künftig aus Recyclingstahl sein. Das erhöht $k_v$ auf $9\ €$. Berechne die Folgen, wenn der Preis gleich bleibt.
+
+    c) Wie hoch müsste der Preis sein, damit die Gewinnschwelle wieder bei der alten Menge liegt? Beurteile, ob das realistisch ist.
+  tipps:
+  - Erst den Deckungsbeitrag berechnen.
+  - 'Für c): Der Deckungsbeitrag muss gleich bleiben.'
+  loesung: |
+    a) $\frac{24\,000}{12} = 2000$ Stück. $G_{max} = 5000 \cdot 12\ € - 24\,000\ € = 36\,000\ €$.
+
+    b) Deckungsbeitrag $10\ €$, Gewinnschwelle 2400 Stück, maximaler Gewinn $26\,000\ €$. Die Kostengerade wird steiler.
+
+    c) $p = 21\ €$. Ob das gelingt, hängt davon ab, wie die Kunden reagieren. Zielgruppen, denen Umweltschutz wichtig ist, zahlen eher mehr. Sinkt der Absatz aber stark, kann der Gewinn trotz höherem Preis zurückgehen.
+- n: mittel
+  titel: Maschine A oder B
+  lp: [12.1.K4, 12.1.I6, 12.1.I7]
+  text: |
+    | | A | B |
+    |---|---|---|
+    | Anschaffung | 80 000 € | 120 000 € |
+    | Nutzungsdauer | 5 Jahre | 6 Jahre |
+    | Restwert | 0 € | 0 € |
+    | Erlöse pro Jahr | 70 000 € | 85 000 € |
+    | Kosten pro Jahr ohne Abschreibung | 44 000 € | 52 000 € |
+
+    a) Berechne für beide den jährlichen Gewinn (lineare Abschreibung, Zinsen vernachlässigt) und die Amortisationsdauer.
+
+    b) Welche Empfehlung ergibt sich jeweils? Nenne zwei weitere Faktoren.
+
+    c) Der Betrieb hat nur $40\,000\ €$ flüssige Mittel. Vergleiche einen Bankkredit mit der Aufnahme einer neuen Gesellschafterin.
+  tipps:
+  - 'Abschreibung = Anschaffung : Nutzungsdauer'
+  - 'Amortisation = Anschaffung : (Gewinn + Abschreibung)'
+  loesung: |
+    a) A: Abschreibung $16\,000\ €$, Gewinn $10\,000\ €$, Amortisation $\frac{80\,000}{26\,000} = 3{,}1$ Jahre. B: Abschreibung $20\,000\ €$, Gewinn $13\,000\ €$, Amortisation $\frac{120\,000}{33\,000} = 3{,}6$ Jahre.
+
+    b) Nach dem Gewinn ist B besser, nach der Amortisationsdauer (Risiko) ist es A. Weitere Faktoren: Energieverbrauch und Emissionen, Zuverlässigkeit, Bedienbarkeit und Arbeitssicherheit, erwartete Nachfrage. B bindet außerdem 40 000 € mehr Kapital und läuft länger, der Gewinnvergleich allein ist deshalb nur eingeschränkt aussagekräftig.
+
+    c) Kredit: Die bisherigen Eigentümer behalten die Kontrolle, müssen aber Zinsen und Tilgung auch in schlechten Jahren zahlen, die Bank verlangt Sicherheiten. Neue Gesellschafterin: keine festen Zahlungen, mehr Eigenkapital und Kreditwürdigkeit, dafür Mitsprache und Anteil am Gewinn.
+- n: abitur
+  titel: Kennzahlen vergleichen
+  lp: [12.1.K5, 12.1.I8, 12.1.I7]
+  text: |
+    | | Firma X | Firma Y |
+    |---|---|---|
+    | Umsatz | 4,0 Mio. € | 10,0 Mio. € |
+    | Gewinn | 0,32 Mio. € | 0,40 Mio. € |
+    | Eigenkapital | 2,0 Mio. € | 1,6 Mio. € |
+    | Fremdkapital | 0,5 Mio. € | 6,4 Mio. € |
+
+    a) Berechne Umsatz- und Eigenkapitalrentabilität beider Firmen. **(4 BE)**
+
+    b) Interpretiere die Ergebnisse und erkläre, warum Y bei der einen Kennzahl besser und bei der anderen schlechter abschneidet. **(4 BE)**
+
+    c) Eine Anlegerin will nur in das Unternehmen mit der höheren Eigenkapitalrentabilität investieren. Beurteile diese Strategie. **(4 BE)**
+  tipps:
+  - $\frac{\text{Gewinn}}{\text{Umsatz}}$, $\frac{\text{Gewinn}}{\text{Eigenkapital}}$
+  - Wie groß ist der Anteil des Fremdkapitals?
+  loesung: |
+    a) X: Umsatzrentabilität 8 %, Eigenkapitalrentabilität 16 %. Y: 4 % und 25 %.
+
+    b) X verdient an jedem Euro Umsatz doppelt so viel wie Y, etwa durch höhere Preise oder niedrigere Kosten. Y arbeitet aber mit wenig Eigenkapital (20 % des Gesamtkapitals, X hat 80 %). Der Gewinn verteilt sich auf weniger eigenes Kapital, deshalb ist die Eigenkapitalrentabilität höher.
+
+    c) Die Kennzahl allein führt in die Irre. Y ist stark verschuldet. Steigen die Zinsen oder bricht der Umsatz ein, ist Y schneller in Gefahr. Die Anlegerin sollte mehrere Jahre, die Branche, die Eigenkapitalquote und die Zukunftsaussichten vergleichen und prüfen, ob einmalige Effekte enthalten sind. Auch ökologische und soziale Kriterien stehen nicht in der Kennzahl.
+- n: abitur
+  titel: Kaffee aus fairem Handel
+  lp: [12.1.K2, 12.1.K1, 12.1.I2, 12.1.I4]
+  text: |
+    ```quelle
+    Aus dem Geschäftsbericht einer (erfundenen) Rösterei: „Ab nächstem Jahr beziehen wir ein Drittel unseres Rohkaffees direkt von Genossenschaften und zahlen dafür 30 Prozent über dem Marktpreis. Im Gegenzug verzichten die Genossenschaften auf bestimmte Pflanzenschutzmittel. Die neue Sorte bieten wir zunächst nur online und in Bioläden an.“
+    ```
+
+    a) Ordne die Entscheidungen den Bereichen Beschaffung und Absatz zu und erläutere die möglichen Motive. **(4 BE)**
+
+    b) Stelle an zwei Zielen dar, wie sich die Zielbeziehung zwischen kurzer und langer Frist verändern kann. **(4 BE)**
+
+    c) „Das ist nur Werbung.“ Beurteile den Vorwurf aus Sicht einer Verbraucherschützerin und der Unternehmensleitung. **(5 BE)**
+  tipps:
+  - Was wird eingekauft, wie wird verkauft?
+  - Gewinnziel und ökologisches oder soziales Ziel
+  loesung: |
+    a) Beschaffung: direkter Bezug von Genossenschaften, höherer Preis, ökologische Bedingungen. Motive: verlässliche Lieferanten, bessere Qualität, Verantwortung in der Lieferkette, Einhaltung gesetzlicher Sorgfaltspflichten. Absatz: neue Sorte über Onlineshop und Bioläden. Motive: Zielgruppe mit höherer Zahlungsbereitschaft erreichen, geringeres Risiko als bei einem Start im ganzen Sortiment.
+
+    b) Gewinn und soziale Verantwortung: Kurzfristig ein Konflikt, weil die Einkaufskosten steigen. Langfristig kann Harmonie entstehen, wenn treue Kunden höhere Preise zahlen und Lieferanten nicht abspringen. Umweltschutz und Gewinn: Kurzfristig sinken die Erträge der Genossenschaften oder es wird teurer. Langfristig bleiben Böden fruchtbar und die Rohstoffbasis gesichert.
+
+    c) Verbraucherschützerin: Zwei Drittel des Kaffees bleiben unverändert, das Unternehmen kann mit einem kleinen Teil sein Image verbessern (Greenwashing). Sie fordert unabhängige Siegel und nachprüfbare Zahlen. Unternehmensleitung: Eine schrittweise Umstellung ist wirtschaftlich vernünftig, der höhere Preis kommt real bei den Genossenschaften an, und Werbung damit ist legitim. Fazit zum Beispiel: Werbung und Verantwortung schließen sich nicht aus. Entscheidend ist, ob die Angaben belegt sind und der Anteil wächst.

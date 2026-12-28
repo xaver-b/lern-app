@@ -1,0 +1,311 @@
+titel: Wenn beim Kauf etwas schiefgeht
+kurz: Nebenpflicht, Verzug, Mangel, Gewährleistung, Widerruf
+lernbereich: 13.1-1
+vis:
+- id: gewaehrleistung
+  titel: Welches Recht habe ich?
+  lp: [13.1-1.K5, 13.1-1.I6, 13.1-1.I7, 13.1-1.I2]
+- id: widerruf
+  titel: Widerrufsfrist im Fernabsatz
+  lp: [13.1-1.K6, 13.1-1.I7]
+glossar:
+- [Leistungsstörung, 'Eine Pflicht aus dem Schuldverhältnis wird nicht, zu spät oder schlecht erfüllt oder eine Nebenpflicht wird verletzt.']
+- [Nebenpflicht, Pflicht zur Rücksicht auf Rechte und Interessen des anderen (§ 241 II BGB).]
+- [Schuldnerverzug, Schuldhafte Nichtleistung trotz Fälligkeit und Mahnung (§ 286 BGB).]
+- [Vertretenmüssen, 'Einstehen für Vorsatz und Fahrlässigkeit (§ 276 BGB), auch für Helfer (§ 278 BGB).']
+- [Sachmangel, 'Die Sache erfüllt bei Gefahrübergang nicht die subjektiven, objektiven oder Montageanforderungen (§ 434 BGB).']
+- [Aliud, Lieferung einer anderen als der geschuldeten Sache. Sie steht einem Sachmangel gleich (§ 434 V BGB).]
+- [Nacherfüllung, Nach Wahl des Käufers Beseitigung des Mangels oder Lieferung einer mangelfreien Sache (§ 439 I BGB).]
+- [Minderung, Herabsetzung des Kaufpreises im Verhältnis des Minderwerts (§ 441 BGB).]
+- [Verbrauchsgüterkauf, Ein Verbraucher kauft von einem Unternehmer eine Ware (§ 474 BGB).]
+- [Beweislastumkehr, 'Zeigt sich ein Mangel innerhalb eines Jahres, wird vermutet, dass er schon bei Übergabe vorlag (§ 477 BGB).']
+- [Fernabsatzvertrag, Vertrag zwischen Unternehmer und Verbraucher ausschließlich über Fernkommunikationsmittel wie Internet oder Telefon (§ 312c BGB).]
+karten:
+- - Vier Arten der Leistungsstörung?
+  - Unmöglichkeit, verspätete Leistung, mangelhafte Leistung, Verletzung einer Nebenpflicht
+- - Grundnorm für Schadensersatz bei Pflichtverletzung?
+  - '§ 280 I BGB: Schuldverhältnis, Pflichtverletzung, Vertretenmüssen (vermutet), Schaden'
+- - Schadensersatz neben oder statt der Leistung?
+  - 'Neben: Der Käufer behält die Leistung und bekommt zusätzlich Ersatz. Statt: Der Ersatz tritt an die Stelle der Leistung.'
+- - Voraussetzungen für den Verzögerungsschaden?
+  - '§§ 280 I, II, 286: Schuldverhältnis, Nichtleistung trotz Fälligkeit und Mahnung, Vertretenmüssen, Schaden'
+- - Wann ist eine Mahnung entbehrlich?
+  - Bei einem Termin nach dem Kalender, bei ernsthafter und endgültiger Verweigerung oder aus besonderen Gründen (§ 286 II BGB)
+- - Voraussetzungen des Rücktritts wegen Verspätung?
+  - '§ 323 I: gegenseitiger Vertrag, Nichtleistung trotz Fälligkeit, erfolglose angemessene Frist. Kein Vertretenmüssen nötig.'
+- - Drei Gruppen von Anforderungen in § 434 BGB?
+  - Subjektive, objektive und Montageanforderungen
+- - Was kommt bei Waren mit digitalen Elementen dazu?
+  - Aktualisierungspflicht und Installationsanforderungen (§ 475b BGB)
+- - Reihenfolge der Käuferrechte bei einem Mangel?
+  - Erst Nacherfüllung, danach Rücktritt oder Minderung und gegebenenfalls Schadensersatz (§ 437 BGB)
+- - Wann ist Rücktritt wegen eines Mangels ausgeschlossen?
+  - Bei einem unerheblichen Mangel (§ 323 V 2 BGB). Minderung bleibt möglich.
+- - Braucht man beim Verbrauchsgüterkauf eine Fristsetzung?
+  - Nein, nach § 475d BGB genügt es zum Beispiel, dass seit der Meldung des Mangels eine angemessene Zeit ohne Nacherfüllung verstrichen ist.
+- - Wer trägt beim Versendungskauf eines Verbrauchers das Transportrisiko?
+  - Der Unternehmer, bis die Ware beim Verbraucher ankommt (§ 475 II BGB)
+- - Verjährung der Mängelrechte bei beweglichen Sachen?
+  - Zwei Jahre ab Ablieferung (§ 438 BGB). Bei Verbrauchsgüterkäufen ab 31.7.2026 verlängert eine Nachbesserung die Frist einmalig um zwölf Monate.
+- - Widerrufsfrist im Fernabsatz?
+  - 14 Tage ab Erhalt der Ware und ordentlicher Belehrung (§§ 355, 356 BGB)
+- - Was passiert bei fehlender Widerrufsbelehrung?
+  - Das Widerrufsrecht erlischt spätestens zwölf Monate und 14 Tage nach Erhalt der Ware.
+quiz:
+- t: mc
+  f: Beim Liefern eines Sofas zerkratzt der Fahrer das Parkett. Welche Störung liegt vor?
+  o:
+  - Verletzung einer Nebenpflicht
+  - Verzug
+  - Sachmangel
+  - Unmöglichkeit
+  r: 0
+  e: Das Sofa ist in Ordnung und pünktlich. Verletzt ist die Rücksichtnahmepflicht aus § 241 II BGB.
+- t: mc
+  f: Was braucht man für den Rücktritt nach § 323 I BGB nicht?
+  o:
+  - Vertretenmüssen des Schuldners
+  - Fälligkeit
+  - gegenseitigen Vertrag
+  - grundsätzlich eine Fristsetzung
+  r: 0
+  e: Rücktritt ist auch möglich, wenn der Schuldner nichts dafür kann.
+- t: mc
+  f: Geliefert werden statt der bestellten blauen Vase drei Teller. Was gilt?
+  o:
+  - Sachmangel nach § 434 V BGB
+  - kein Fall des Gewährleistungsrechts
+  - Verzug
+  - der Kaufvertrag ist nichtig
+  r: 0
+  e: Die Aliud-Lieferung steht dem Sachmangel gleich.
+- t: mc
+  f: Welche Anforderungen sind objektiv?
+  o:
+  - übliche Beschaffenheit
+  - Eignung zur gewöhnlichen Verwendung
+  - ausdrücklich vereinbarte Farbe
+  - Übereinstimmung mit der Werbung
+  r: [0, 1, 3]
+  e: Eine vereinbarte Farbe ist eine subjektive Anforderung.
+- t: luecke
+  f: Ergänze zum Verbrauchsgüterkauf.
+  text: Zeigt sich ein Mangel innerhalb von {0}, muss {1} beweisen, dass die Sache bei Übergabe {2} war.
+  luecken:
+  - o:
+    - einem Jahr
+    - sechs Wochen
+    r: 0
+  - o:
+    - der Unternehmer
+    - der Verbraucher
+    r: 0
+  - o:
+    - mangelfrei
+    - mangelhaft
+    r: 0
+  e: § 477 I BGB. Für lebende Tiere gelten sechs Monate.
+- t: eingabe
+  f: Ein Mixer kostet 80 €, mangelfrei wäre er 100 € wert, mit Mangel nur 75 €. Auf wie viel Euro mindert sich der Preis?
+  antwort:
+  - '60'
+  - 60 €
+  e: $80 \cdot \frac{75}{100}$, § 441 III BGB
+- t: sortieren
+  f: Ordne die Prüfung des Verzögerungsschadens.
+  schritte:
+  - Schuldverhältnis
+  - Nichtleistung trotz Fälligkeit und Mahnung
+  - Vertretenmüssen
+  - Schaden durch die Verspätung
+  e: §§ 280 I, II, 286 BGB
+- t: mc
+  f: 'Ein Mangel am Fernseher ist klein, aber ärgerlich: Ein Kratzer an der Rückseite. Was geht nach gescheiterter Nacherfüllung?'
+  o:
+  - Minderung, aber kein Rücktritt
+  - nur Rücktritt
+  - gar nichts
+  - nur Widerruf
+  r: 0
+  e: Bei unerheblichen Mängeln ist der Rücktritt ausgeschlossen (§ 323 V 2), die Minderung nicht (§ 441 I 2).
+- t: fehler
+  f: Welche Aussage zum Widerruf ist falsch?
+  schritte:
+  - Er braucht keine Begründung.
+  - Die Frist beträgt 14 Tage.
+  - Er gilt für jeden Kauf, auch im Laden.
+  - Er muss gegenüber dem Unternehmer erklärt werden.
+  r: 2
+  e: Im Laden gibt es kein gesetzliches Widerrufsrecht. Umtausch dort ist Kulanz.
+- t: mc
+  f: Eine Smartwatch bekommt nach acht Monaten keine Sicherheitsupdates mehr, obwohl solche erwartet werden dürfen. Was liegt vor?
+  o:
+  - ein Sachmangel wegen verletzter Aktualisierungspflicht
+  - kein Mangel, weil die Hardware funktioniert
+  - nur ein Datenschutzproblem
+  - Unmöglichkeit
+  r: 0
+  e: § 475b BGB verlangt Aktualisierungen für den Zeitraum, den der Verbraucher erwarten kann.
+- t: mc
+  f: Welche Ware kann man online meist nicht widerrufen?
+  o:
+  - einen nach Maß gefertigten Schrank
+  - einen Pullover
+  - einen Kopfhörer im Karton
+  - ein Buch
+  r: 0
+  e: § 312g II BGB nimmt unter anderem individuell angefertigte und schnell verderbliche Waren aus.
+aufgaben:
+- n: leicht
+  titel: Störung erkennen
+  lp: [13.1-1.I1, 13.1-1.I2, 13.1-1.K1]
+  text: |
+    Ordne die Art der Leistungsstörung zu und nenne die passende Norm.
+
+    a) Das gekaufte Unikat, eine antike Uhr, verbrennt vor der Übergabe.
+
+    b) Die für Montag versprochene Waschmaschine kommt nicht.
+
+    c) Der Akku des neuen E-Bikes hält nur halb so lange wie angegeben.
+
+    d) Bei der Lieferung fährt der Verkäufer den Zaun um.
+  tipps:
+  - Nicht, zu spät, schlecht oder daneben?
+  loesung: |
+    a) Unmöglichkeit, § 275 I BGB. b) Verspätete Leistung, § 286 (Verzug), § 323 I. c) Mangelhafte Leistung, §§ 434, 437. d) Nebenpflichtverletzung, §§ 280 I, 241 II.
+- n: leicht
+  titel: Mangel oder nicht?
+  lp: [13.1-1.K4, 13.1-1.I5]
+  text: |
+    Prüfe mit § 434 BGB, ob ein Sachmangel vorliegt, und nenne die Art der Anforderung.
+
+    a) Vereinbart ist ein Zelt für vier Personen, geliefert wird eines für drei.
+
+    b) Neue Wanderschuhe verlieren nach drei Tagen die Sohle.
+
+    c) Ein Regal zum Selbstaufbau fällt zusammen, weil in der Anleitung ein Schritt fehlt.
+
+    d) Statt der Gitarre kommt eine Geige.
+
+    e) Ein Käufer ärgert sich, weil das gelbe T-Shirt ihm doch nicht steht.
+  tipps:
+  - Subjektiv, objektiv, Montage, Aliud
+  loesung: |
+    a) Ja, subjektive Anforderung: vereinbarte Beschaffenheit (§ 434 II). b) Ja, objektive Anforderung: gewöhnliche Verwendung und übliche Haltbarkeit (§ 434 III). c) Ja, Montageanforderung: fehlerhafte Anleitung (§ 434 IV Nr. 2). d) Ja, Aliud (§ 434 V). e) Nein. Geschmack ist kein Mangel. Beim Onlinekauf hilft der Widerruf.
+- n: mittel
+  titel: Kratzer im Parkett
+  lp: [13.1-1.K2, 13.1-1.I3]
+  text: |
+    Frau Demir kauft bei „Möbel Hartl“ einen Schrank mit Lieferung. Der Auszubildende von Hartl stößt beim Hereintragen aus Unachtsamkeit eine Vase von Frau Demir um (Wert 120 €). Kann Frau Demir von Möbel Hartl 120 € verlangen? Gutachtenstil.
+  tipps:
+  - §§ 280 I, 241 II BGB
+  - Wessen Verschulden zählt? § 278 BGB
+  loesung: |
+    Frau Demir könnte gegen Möbel Hartl einen Anspruch auf Schadensersatz neben der Leistung aus §§ 280 I, 241 II BGB haben.
+
+    **Schuldverhältnis:** Zwischen beiden besteht ein Kaufvertrag (§ 433).
+
+    **Pflichtverletzung:** Nach § 241 II muss jede Partei auf Rechte und Rechtsgüter der anderen Rücksicht nehmen. Bei der Lieferung wurde das Eigentum von Frau Demir beschädigt. Die Nebenpflicht ist verletzt.
+
+    **Vertretenmüssen:** Es wird vermutet (§ 280 I 2). Hartl hat selbst nichts falsch gemacht, muss aber für seinen Erfüllungsgehilfen einstehen (§ 278). Der Auszubildende wird mit Willen von Hartl bei der Erfüllung der Lieferpflicht tätig. Er war unachtsam, also fahrlässig (§ 276 II). Hartl hat die Pflichtverletzung zu vertreten.
+
+    **Schaden:** 120 €, verursacht durch die Pflichtverletzung (§ 249).
+
+    Eine Fristsetzung ist nicht nötig, weil der Schaden durch Nachholen nicht verschwinden würde. Frau Demir kann 120 € verlangen und behält den Anspruch auf den Schrank.
+- n: mittel
+  titel: Die verspätete Küche
+  lp: [13.1-1.K3, 13.1-1.I4, 13.1-1.I2]
+  text: |
+    Herr Lang kauft eine Küche, Liefertermin laut Vertrag „15. April“. Das Küchenstudio hat den Termin schlicht vergessen. Herr Lang isst bis zur Lieferung am 25. April auswärts, notwendige Mehrkosten 180 €.
+
+    a) Prüfe einen Anspruch auf 180 €.
+
+    b) Angenommen, die Küche ist auch am 25. April nicht da. Was muss Herr Lang tun, um vom Vertrag zurückzutreten, und was sind die Folgen?
+
+    c) Formuliere für den Fall aus b) das Schreiben, mit dem Herr Lang am 25. April eine Frist setzt.
+  tipps:
+  - Braucht es eine Mahnung?
+  - § 323 I, § 346 BGB
+  loesung: |
+    a) Herr Lang könnte gegen das Küchenstudio einen Anspruch auf Ersatz des Verzögerungsschadens aus §§ 280 I, II, 286 BGB haben. Ein Kaufvertrag besteht. Das Studio hat am 15. April trotz Fälligkeit nicht geleistet. Eine Mahnung fehlt, sie ist aber entbehrlich, weil für die Leistung eine Zeit nach dem Kalender bestimmt ist (§ 286 II Nr. 1). Das Studio hat den Termin vergessen, handelte also fahrlässig (§§ 276, 286 IV). Die Mehrkosten von 180 € entstanden wegen der Verspätung. Anspruch besteht, neben der weiter geschuldeten Lieferung.
+
+    b) Er muss eine angemessene Frist zur Lieferung setzen, zum Beispiel zehn Tage. Verstreicht sie erfolglos, kann er den Rücktritt erklären (§§ 323 I, 349). Dann müssen beide die empfangenen Leistungen zurückgeben (§ 346 I), er bekommt also eine Anzahlung zurück und die Lieferpflicht entfällt. Schadensersatz bleibt daneben möglich (§ 325).
+
+    c) Zum Beispiel: „Sehr geehrte Damen und Herren, laut Kaufvertrag war die Küche am 15. April zu liefern. Das ist bis heute nicht geschehen. Ich setze Ihnen eine Frist zur Lieferung bis zum 5. Mai. Nach erfolglosem Ablauf behalte ich mir vor, vom Vertrag zurückzutreten (§ 323 I BGB) und Schadensersatz statt der Leistung zu verlangen (§§ 280 I, III, 281 BGB). Mit freundlichen Grüßen“. Wichtig sind: Vertrag und Fälligkeit nennen, ein festes Datum, die Folgen. Kein Ton, der einen Kompromiss verbaut.
+- n: mittel
+  titel: Ersatzkauf und Lern-App
+  lp: [13.1-1.K3, 13.1-1.I2, 13.1-1.I4, 13.1-1.I5, 13.1-1.I6]
+  text: |
+    a) Frau Kaya kauft beim Händler Bertl ein gebrauchtes Lastenrad für 1 500 €, zu liefern bis 2. Juni. Bertl liefert nicht, weil er das Rad verwechselt und anderweitig verliehen hat. Eine Frist bis 14. Juni verstreicht. Ein gleichwertiges Rad kostet woanders 1 750 €. Prüfe einen Anspruch auf die Mehrkosten von 250 €.
+
+    b) Herr Yıldız abonniert für seine Tochter eine Lern-App. Die App lässt sich auf dem im Vertrag genannten Tablet nicht installieren, weil die mitgelieferte Anleitung einen falschen Schritt enthält. Der Anbieter behebt das trotz Mitteilung nicht. Erkläre, welche Anforderung verletzt ist und was Herr Yıldız verlangen kann.
+  tipps:
+  - Will Frau Kaya das Rad noch haben? Dann Schadensersatz neben, sonst statt der Leistung.
+  - § 327e BGB nennt mehrere Arten von Anforderungen, § 327m die letzte Stufe.
+  loesung: |
+    a) Anspruch aus §§ 280 I, III, 281 I BGB: Ein Kaufvertrag besteht (§ 433). Bertl hat die fällige und noch mögliche Lieferung nicht erbracht, das ist die Pflichtverletzung. Frau Kaya hat eine angemessene Frist gesetzt, sie ist erfolglos abgelaufen. Bertl hat das Rad verwechselt und verliehen, er handelte fahrlässig (§ 276) und kann sich nicht entlasten (§ 280 I 2). Der Schaden: Sie ist so zu stellen, als hätte Bertl ordentlich geliefert. Dann hätte sie für 1 500 € ein Rad, jetzt zahlt sie 1 750 €. Anspruch auf 250 € besteht. Verlangt sie Schadensersatz statt der Leistung, kann sie das Rad nicht mehr fordern (§ 281 IV).
+
+    b) Eine App ist ein digitales Produkt (§ 327). Verletzt ist die **Integrationsanforderung**: Das Produkt muss sich in die vereinbarte digitale Umgebung einbinden lassen, eine fehlerhafte Anleitung des Anbieters geht zu seinen Lasten (§ 327e IV). Zuerst besteht ein Anspruch auf Nacherfüllung (§ 327l). Weil der Anbieter trotz Mitteilung nicht handelt, kann Herr Yıldız den Vertrag beenden (§ 327m) und bekommt sein Geld zurück, oder er mindert den Preis (§ 327n).
+- n: abitur
+  titel: Der E-Scooter
+  lp: [13.1-1.K4, 13.1-1.K5, 13.1-1.I5, 13.1-1.I6, 13.1-1.I7]
+  text: |
+    Frau Weiß kauft am 1. September 2026 beim Händler „RollMobil“ für private Zwecke einen neuen E-Scooter für 600 €. Laut Vertrag beträgt die Reichweite 40 km. Im Februar 2027 stellt sie fest, dass sie von Anfang an nie mehr als 22 km weit kam. RollMobil sagt: „Beweisen Sie erst, dass der Akku schon im September defekt war.“
+
+    a) Prüfe, ob Frau Weiß Nacherfüllung verlangen kann. **(8 BE)**
+
+    b) Sie wählt die Reparatur. RollMobil reagiert acht Wochen lang nicht. Erkläre, welche Rechte sie nun hat, und gib eine begründete Empfehlung. **(6 BE)**
+
+    c) Erläutere die Absicht des Gesetzgebers hinter der Beweislastumkehr. **(3 BE)**
+  tipps:
+  - §§ 437 Nr. 1, 439 I, 434 II, 477 BGB
+  - § 475d I Nr. 1 BGB
+  - Wer kann leichter etwas beweisen?
+  loesung: |
+    a) Frau Weiß könnte gegen RollMobil einen Anspruch auf Nacherfüllung aus §§ 437 Nr. 1, 439 I BGB haben.
+
+    Kaufvertrag: liegt vor. Es ist ein Verbrauchsgüterkauf, da Frau Weiß als Verbraucherin (§ 13) bei einem Unternehmer (§ 14) eine Ware kauft (§ 474 I).
+
+    Sachmangel: Vereinbart waren 40 km Reichweite, tatsächlich sind es 22 km. Die subjektiven Anforderungen sind nicht erfüllt (§ 434 I, II Nr. 1).
+
+    Bei Gefahrübergang: Der Mangel müsste schon bei der Übergabe (§ 446) vorgelegen haben. Beim Verbrauchsgüterkauf wird das vermutet, wenn sich ein abweichender Zustand innerhalb eines Jahres zeigt (§ 477 I 1). Seit September sind fünf Monate vergangen. RollMobil muss also das Gegenteil beweisen. Dazu hat es nichts vorgetragen, sondern nur einen Beweis von Frau Weiß verlangt. Der Einwand hilft nicht.
+
+    Verjährung: zwei Jahre ab Ablieferung (§ 438 I Nr. 3, II), also nicht eingetreten.
+
+    Frau Weiß kann nach ihrer Wahl Nachbesserung oder Ersatzlieferung verlangen. Die Kosten trägt RollMobil (§ 439 II).
+
+    b) RollMobil hat trotz Mitteilung des Mangels in angemessener Zeit nicht nacherfüllt. Eine Fristsetzung ist deshalb nicht nötig (§ 475d I Nr. 1). Sie kann zurücktreten (§§ 437 Nr. 2, 323): Geld zurück gegen den Scooter. Der Mangel ist erheblich, die Reichweite ist fast halbiert. Oder sie mindert den Preis (§ 441). Zusätzlich ist Schadensersatz möglich, wenn RollMobil die Pflichtverletzung zu vertreten hat (§§ 437 Nr. 3, 280 I, III, 281). Empfehlung: Rücktritt, wenn sie die Reichweite braucht. Minderung, wenn ihr 22 km genügen und sie den Scooter behalten will. Begründung mit ihren Interessen genügt.
+
+    Zusatz: Bei einer durchgeführten Reparatur verlängert sich für Käufe ab dem 31. Juli 2026 die Verjährungsfrist einmalig um zwölf Monate (§ 475e V). Darauf muss der Händler hinweisen (§ 475 IV).
+
+    c) Der Käufer hat keinen Einblick in Technik und Herstellung und könnte den Zustand bei Übergabe nach Monaten kaum beweisen. Der Unternehmer hat mehr Fachwissen und Unterlagen. Die Vermutung gleicht dieses Ungleichgewicht aus und schafft einen Anreiz, gute Ware zu verkaufen.
+- n: abitur
+  titel: Kopfhörer aus dem Netz
+  lp: [13.1-1.K6, 13.1-1.I7]
+  text: |
+    Der volljährige Schüler Amir bestellt am 1. Oktober im Onlineshop „Klangwerk“ einen Kopfhörer für 150 € und zahlt sofort. Er wird ordnungsgemäß über sein Widerrufsrecht belehrt.
+
+    **Variante 1:** Das Paket kommt am 5. Oktober an. Amir gefällt der Klang nicht. Er widerruft am 18. Oktober per E-Mail.
+
+    **Variante 2:** Das Paket geht beim Transport verloren. Klangwerk verlangt, dass Amir sich mit dem Paketdienst auseinandersetzt.
+
+    a) Prüfe für Variante 1, ob Amir sein Geld zurückbekommt. **(7 BE)**
+
+    b) Beurteile für Variante 2 die Rechtslage. **(4 BE)**
+
+    c) „Das Widerrufsrecht belohnt gedankenlose Käufer und schadet Händlern und Umwelt.“ Nimm Stellung. **(5 BE)**
+  tipps:
+  - §§ 312g I, 312c, 355, 356, 357 BGB
+  - § 475 II BGB
+  loesung: |
+    a) Amir könnte gegen Klangwerk einen Anspruch auf Rückzahlung aus §§ 355 III 1, 357 I BGB haben. Dazu müsste ein Widerrufsrecht bestehen und fristgerecht ausgeübt worden sein.
+
+    Amir ist Verbraucher, Klangwerk Unternehmer. Der Vertrag kam nur über das Internet zustande, also Fernabsatz (§ 312c). Damit besteht ein Widerrufsrecht (§ 312g I). Eine Ausnahme aus § 312g II ist nicht ersichtlich.
+
+    Der Widerruf wurde per E-Mail erklärt. Eine besondere Form oder Begründung ist nicht nötig (§ 355 I), Klangwerk muss seit dem 19. Juni 2026 zusätzlich eine Widerrufsfunktion auf der Website anbieten. Die Frist beträgt 14 Tage und beginnt mit Erhalt der Ware (§§ 355 II, 356 II). Der Tag der Lieferung zählt nicht mit (§ 187 I). Sie läuft vom 6. bis zum 19. Oktober. Der Widerruf am 18. Oktober ist rechtzeitig, die Absendung genügt.
+
+    Amir bekommt den Kaufpreis binnen 14 Tagen zurück und muss den Kopfhörer zurücksenden. Die Rücksendekosten trägt er, wenn er darüber informiert wurde (§ 357 V). Klangwerk darf warten, bis die Ware zurück oder abgeschickt ist.
+
+    b) Beim Verbrauchsgüterkauf trägt der Unternehmer das Transportrisiko, bis die Ware dem Verbraucher übergeben ist (§§ 446, 475 II). Die Regel des § 447 I, nach der die Gefahr mit Übergabe an den Transporteur übergeht, gilt nur, wenn der Verbraucher diesen selbst beauftragt hat. Amir kann weiter Lieferung verlangen oder nach erfolgloser Frist zurücktreten. Um den Paketdienst muss sich Klangwerk kümmern.
+
+    c) Dafür: Viele Rücksendungen verursachen Verkehr, Verpackung und Kosten, die über höhere Preise alle tragen. Manche bestellen bewusst zu viel. Dagegen: Im Netz kann man Ware nicht anfassen und prüfen, der Widerruf gleicht diesen Nachteil aus. Händler profitieren selbst vom Vertrauen der Kunden. Der Gesetzgeber beschränkt das Recht auf 14 Tage, erlaubt Rücksendekosten für Käufer und nimmt manche Waren aus. Bei Schäden durch übermäßiges Nutzen ist Wertersatz fällig (§ 357a). Fazit zum Beispiel: Das Recht ist sachlich begründet. Gegen Missbrauch helfen Rücksendegebühren besser als seine Abschaffung.

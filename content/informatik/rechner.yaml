@@ -1,0 +1,344 @@
+titel: Funktionsweise eines Rechners
+kurz: Von-Neumann-Modell, Zweierkomplement, Logikgatter und Registermaschine mit Assembler.
+lernbereich: '12.4'
+vis:
+  - { id: gatter, titel: Logikgatter und Addierer, lp: [12.4.K4, 12.4.K5, 12.4.I3, 12.4.I4] }
+  - { id: komplement, titel: Zweierkomplement, lp: [12.4.K2, 12.4.I2] }
+  - { id: maschine, titel: Registermaschine, lp: [12.4.K7, 12.4.K8, 12.4.K9, 12.4.I5, 12.4.I6] }
+glossar:
+  - [Von-Neumann-Modell, 'Rechnermodell mit Prozessor, Speicher, Ein- und Ausgabe und Bussystem, bei dem Programme und Daten im selben Speicher liegen.']
+  - [Steuerwerk, 'Teil des Prozessors, der Befehle holt, decodiert und ihre Ausführung steuert.']
+  - [Rechenwerk, 'Teil des Prozessors, der rechnet und logische Verknüpfungen ausführt. Englisch: ALU.']
+  - [Bussystem, 'Gemeinsame Leitungen zwischen den Teilen des Rechners: Datenbus, Adressbus und Steuerbus.']
+  - [Zweierkomplement, 'Darstellung ganzer Zahlen, bei der das vorderste Bit ein negatives Gewicht hat.']
+  - [Übertrag, 'Wert, der beim Addieren in die nächsthöhere Stelle weitergegeben wird.']
+  - [Überlauf, 'Das Ergebnis einer Rechnung liegt außerhalb des darstellbaren Zahlenbereichs.']
+  - [Logikgatter, 'Schaltung, die eine logische Grundfunktion wie AND, OR, NOT oder NAND umsetzt.']
+  - [NAND, 'Logische Funktion, die nur dann 0 liefert, wenn beide Eingänge 1 sind. Aus ihr lassen sich alle anderen bauen.']
+  - [Halbaddierer, Schaltung zum Addieren von zwei Bits.]
+  - [Volladdierer, 'Schaltung zum Addieren von zwei Bits und einem Übertrag aus der vorigen Stelle.']
+  - [Schaltbelegungstabelle, 'Tabelle mit den Ausgangswerten einer logischen Funktion für alle Eingangsbelegungen. Auch Wahrheitstabelle.']
+  - [Disjunktive Normalform, 'OR-Verknüpfung von AND-Termen, die jeweils alle Eingänge enthalten. Kurz DNF.']
+  - [Registermaschine, 'Einfaches Rechnermodell mit Akkumulator, Befehlszähler, Befehlsregister, Statusregister und Speicher.']
+  - [Akkumulator, 'Register, in dem gerechnet wird.']
+  - [Befehlszähler, 'Register mit der Adresse des nächsten Befehls.']
+  - [Befehlsregister, 'Register mit dem Befehl, der gerade ausgeführt wird.']
+  - [Statusregister, 'Register, das festhält, ob das letzte Ergebnis null oder negativ war oder ein Überlauf auftrat.']
+  - [Befehlszyklus, 'Holen, Befehlszähler erhöhen, decodieren, ausführen.']
+  - [Indirekte Adressierung, 'Die angegebene Speicherzelle enthält nicht den Wert, sondern die Adresse des Werts.']
+karten:
+  - [Was ist die entscheidende Idee des Von-Neumann-Modells?, Programm und Daten liegen im selben Speicher.]
+  - [Welche drei Busse gibt es und was übertragen sie?, 'Datenbus: Werte und Befehle. Adressbus: Speicheradressen. Steuerbus: Steuersignale wie lesen und schreiben.']
+  - ['Welchen Bereich hat das Zweierkomplement mit $n$ Bit?', 'Von $-2^{n-1}$ bis $2^{n-1} - 1$.']
+  - [Wie bildest du das Zweierkomplement einer negativen Zahl?, 'Betrag binär mit allen Stellen schreiben, alle Bits umkehren, 1 addieren.']
+  - [Woran erkennst du einen Überlauf bei der Addition?, 'Beide Summanden haben dasselbe Vorzeichen, das Ergebnis hat das andere.']
+  - [Unterschied zwischen Übertrag und Überlauf?, 'Der Übertrag wandert in die nächste Stelle. Beim Überlauf passt das Ergebnis nicht in den Zahlenbereich.']
+  - [Wann liefert NAND den Wert 0?, Nur wenn beide Eingänge 1 sind.]
+  - [Wie baust du NOT aus NAND?, '`a NAND a`']
+  - [Wie liest du eine DNF aus der Tabelle ab?, 'Für jede Zeile mit Ergebnis 1 einen AND-Term mit allen Eingängen bilden (0 wird negiert) und alle Terme mit OR verbinden.']
+  - [Unterschied zwischen Halb- und Volladdierer?, 'Der Volladdierer verarbeitet zusätzlich den Übertrag aus der vorigen Stelle.']
+  - [Nenne die vier Schritte des Befehlszyklus., 'Holen, Befehlszähler erhöhen, decodieren, ausführen.']
+  - [Was steht in Befehlszähler und Befehlsregister?, 'Befehlszähler: Adresse des nächsten Befehls. Befehlsregister: der aktuelle Befehl.']
+  - [Was ist indirekte Adressierung und wozu braucht man sie?, 'In der angegebenen Zelle steht die Adresse des Werts. So kann man Felder durchlaufen.']
+  - [Wie sieht eine Wiederholung in Assembler aus?, 'Marke am Anfang, Bedingung prüfen und bei Nichterfüllung hinausspringen, Rumpf, `jmp` zurück zur Marke.']
+quiz:
+  - { t: eingabe, f: 'Welche Dezimalzahl steht im Zweierkomplement hinter 1011 0100 (8 Bit)?', antwort: ['-76', '−76'], e: '$-128 + 32 + 16 + 4 = -76$.' }
+  - { t: eingabe, f: 'Stelle −45 im Zweierkomplement mit 8 Bit dar.', antwort: ['11010011', '1101 0011'], e: '45 = 0010 1101, umgekehrt 1101 0010, plus 1 ergibt 1101 0011.' }
+  - { t: mc, f: 'Bei welcher 4-Bit-Addition im Zweierkomplement entsteht ein Überlauf?', o: ['0011 + 0010', '1110 + 1101', '0101 + 0100', '0111 + 1001'], r: 2, e: '5 + 4 = 9 liegt über 7. Die anderen Ergebnisse 5, −5 und 0 passen in den Bereich.' }
+  - { t: mc, f: 'Welcher Term gehört zur Zeile a = 1, b = 0, c = 1 einer DNF?', o: ['$a \land \lnot b \land c$', '$\lnot a \land b \land \lnot c$', '$a \lor \lnot b \lor c$', '$a \land c$'], r: 0, e: 'Alle Eingänge werden mit AND verbunden, der Eingang mit Wert 0 wird negiert.' }
+  - { t: eingabe, f: 'Wie viele Zeilen hat die Schaltbelegungstabelle einer Funktion mit 5 Eingängen?', antwort: ['32'], e: '$2^5 = 32$.' }
+  - t: sortieren
+    f: Bringe den Befehlszyklus in die richtige Reihenfolge.
+    schritte: [Befehl aus dem Speicher ins Befehlsregister holen, Befehlszähler um 1 erhöhen, Befehl decodieren, Befehl ausführen]
+    e: 'Der Befehlszähler wird vor dem Ausführen erhöht, damit ein Sprungbefehl ihn danach überschreiben kann.'
+  - t: fehler
+    f: 'Das Programm soll `s = a + b` berechnen. Welche Zeile ist falsch?'
+    schritte: ['`load a`', '`addi b`', '`store s`', '`halt`']
+    r: 1
+    e: '`addi` erwartet eine feste Zahl. Für den Wert aus der Speicherzelle b braucht man `add b`.'
+  - t: luecke
+    f: Ergänze den Text.
+    text: 'Das {0} entschlüsselt Befehle, das {1} rechnet. Die Adresse einer Speicherzelle läuft über den {2}.'
+    luecken: [{ o: [Steuerwerk, Rechenwerk, Befehlsregister], r: 0 }, { o: [Rechenwerk, Steuerwerk, Statusregister], r: 0 }, { o: [Adressbus, Datenbus, Steuerbus], r: 0 }]
+    e: 'Steuerwerk und Rechenwerk bilden zusammen mit den Registern den Prozessor.'
+  - { t: mc, f: 'Was berechnet `(a NAND a) NAND (b NAND b)`?', o: ['a AND b', 'a OR b', 'NOT a', 'a NAND b'], r: 1, e: 'Es ist $\lnot(\lnot a \land \lnot b) = a \lor b$.' }
+  - { t: mc, f: 'In Zelle 20 steht 30, in Zelle 30 steht 7. Was steht nach `load (20)` im Akkumulator?', o: ['20', '30', '7', '37'], r: 2, e: 'Indirekt: Zelle 20 enthält die Adresse 30, dort steht der Wert 7.' }
+  - { t: mc, f: 'Welche Aussagen stimmen?', o: ['Aus NAND-Gattern kann man jede logische Funktion bauen.', 'Die DNF ist immer die Schaltung mit den wenigsten Gattern.', 'Ein Übertrag über die vorderste Stelle bedeutet immer einen Überlauf.', 'Zwei Zahlen mit verschiedenen Vorzeichen können beim Addieren nicht überlaufen.'], r: [0, 3], e: 'Die DNF lässt sich meist vereinfachen. Bei −1 + 1 gibt es einen Übertrag, aber keinen Überlauf.' }
+  - { t: mc, f: 'Was gibt Java bei `int x = 2147483647; x = x + 1;` als neuen Wert von `x` aus?', o: ['2147483648', '0', '−2147483648', 'Eine Fehlermeldung'], r: 2, e: 'Überlauf: Die Bits werden zu 1000…0, das ist im Zweierkomplement die kleinste Zahl.' }
+aufgaben:
+  - n: leicht
+    titel: Zweierkomplement üben
+    lp: [12.4.K2, 12.4.I2]
+    text: |
+      Alle Zahlen haben 8 Bit im Zweierkomplement.
+
+      a) Stelle 90 und −90 dar. b) Berechne 90 + 45 und −90 + 45 binär. c) Entscheide jeweils, ob ein Überlauf auftritt, und gib den angezeigten Wert an.
+    tipps: ['90 = 64 + 16 + 8 + 2', 'Umkehren und 1 addieren.', 'Vergleiche die Vorzeichen der Summanden mit dem des Ergebnisses.']
+    loesung: |
+      a) 90 = 0101 1010, −90 = 1010 0110. 45 = 0010 1101.
+
+      b)
+
+      ```text
+        0101 1010        1010 0110
+      + 0010 1101      + 0010 1101
+      -----------      -----------
+        1000 0111        1101 0011
+      ```
+
+      c) Links: Beide Summanden sind positiv, das Ergebnis ist negativ, also **Überlauf**. Angezeigt wird $-128 + 7 = -121$ statt 135. Rechts: verschiedene Vorzeichen, kein Überlauf, Ergebnis −45.
+  - n: leicht
+    titel: DNF aus einer Tabelle
+    lp: [12.4.K4, 12.4.I4]
+    text: |
+      Eine Funktion $f(a, b, c)$ ist genau dann 1, wenn **genau zwei** Eingänge 1 sind. Stelle die Schaltbelegungstabelle auf und gib die DNF an.
+    tipps: ['Es gibt drei passende Zeilen: 011, 101, 110.']
+    loesung: |
+      | a | b | c | f |
+      |---|---|---|---|
+      | 0 | 0 | 0 | 0 |
+      | 0 | 0 | 1 | 0 |
+      | 0 | 1 | 0 | 0 |
+      | 0 | 1 | 1 | 1 |
+      | 1 | 0 | 0 | 0 |
+      | 1 | 0 | 1 | 1 |
+      | 1 | 1 | 0 | 1 |
+      | 1 | 1 | 1 | 0 |
+
+      $f = (\lnot a \land b \land c) \lor (a \land \lnot b \land c) \lor (a \land b \land \lnot c)$
+  - n: mittel
+    titel: Alarmanlage
+    lp: [12.4.K5, 12.4.K6]
+    text: |
+      Eine Alarmanlage hat drei Eingänge: scharf ($s$), Fenster offen ($f$), Bewegung ($b$). Der Alarm $x$ geht nur los, wenn die Anlage scharf ist. Zusätzlich muss ein Fenster offen sein oder sich etwas bewegen (oder beides).
+
+      a) Gib die DNF an. b) Gib einen möglichst einfachen Term an und begründe, dass er gleichwertig ist. c) Baue die einfache Schaltung nur aus NAND-Gattern.
+    tipps: ['In allen Zeilen mit Ergebnis 1 gilt s = 1.', '$x = s \land (f \lor b)$', 'Multipliziere aus: $x = (s \land f) \lor (s \land b)$. Ein OR aus zwei ANDs wird zu drei NANDs.']
+    loesung: |
+      a) $x = (s \land \lnot f \land b) \lor (s \land f \land \lnot b) \lor (s \land f \land b)$
+
+      b) $x = s \land (f \lor b)$. In der DNF kommt $s$ in jedem Term vor. Der Rest ist $(\lnot f \land b) \lor (f \land \lnot b) \lor (f \land b)$, und das ist genau dann 1, wenn mindestens einer der beiden Eingänge 1 ist, also $f \lor b$.
+
+      c) $x = (s \land f) \lor (s \land b) = (s \text{ NAND } f) \text{ NAND } (s \text{ NAND } b)$. Drei NAND-Gatter genügen.
+  - n: mittel
+    titel: Maximum in Assembler
+    lp: [12.4.K9, 12.4.I6]
+    text: Schreibe ein Programm für die Registermaschine, das die größere der beiden Zahlen in `a` und `b` nach `max` schreibt. Verwende den Befehlssatz aus dem Heft.
+    tipps: ['Vergleichen heißt subtrahieren und das Vorzeichen prüfen.', 'Ist `a - b` größer oder gleich 0, dann ist a das Maximum.', 'Denk an den Sprung über den anderen Teil.']
+    loesung: |
+      ```asm
+              load a
+              sub b
+              jge agross
+              load b        ; b ist größer
+              store max
+              jmp ende
+      agross: load a
+              store max
+      ende:   halt
+      a: word 12
+      b: word 31
+      max: word 0
+      ```
+
+      Mit $a = 12$ und $b = 31$ steht am Ende 31 in `max`.
+  - n: abitur
+    titel: Primzahltest in Assembler
+    lp: [12.4.K8, 12.4.K9, 12.4.I5, 12.4.I6]
+    text: |
+      Der Algorithmus prüft, ob $z \ge 2$ eine Primzahl ist. Am Ende gilt `prim = 1` oder `prim = 0`.
+
+      ```pseudo
+      prim = 1
+      t = 2
+      wiederhole solange t * t <= z
+        wenn z mod t = 0 dann
+          prim = 0
+        endeWenn
+        t = t + 1
+      endeWiederhole
+      ```
+
+      a) Gib in einer Tabelle die Werte von `t` und `prim` nach jedem Durchlauf für $z = 25$ an. **(2 BE)**
+
+      b) Übertrage den Algorithmus in ein Programm für die Registermaschine mit dem Befehlssatz aus dem Heft. **(6 BE)**
+
+      c) Erläutere anhand des Befehls `jmp start`, welche Register sich im Befehlszyklus wie ändern. **(3 BE)**
+
+      d) Schlage eine Änderung vor, durch die das Programm bei geraden Zahlen sofort fertig ist. **(1 BE)**
+    tipps: ['Die Schleife endet, sobald t * t größer als z ist, bei 25 also bei t = 6.', 'Rechne `t * t - z` im Akkumulator und springe mit `jgt` hinaus.', '`load z`, `mod t`, `jne weiter`', 'Bei c): Der Befehlszähler wird zweimal verändert.']
+    loesung: |
+      a)
+
+      | | t | prim |
+      |---|---|---|
+      | Start | 2 | 1 |
+      | nach 1 | 3 | 1 |
+      | nach 2 | 4 | 1 |
+      | nach 3 | 5 | 1 |
+      | nach 4 | 6 | 0 |
+
+      b)
+
+      ```asm
+              loadi 1
+              store prim
+              loadi 2
+              store t
+      start:  load t
+              mul t
+              sub z
+              jgt ende      ; t * t > z
+              load z
+              mod t
+              jne weiter
+              loadi 0
+              store prim
+      weiter: load t
+              addi 1
+              store t
+              jmp start
+      ende:   halt
+      z: word 25
+      t: word 0
+      prim: word 0
+      ```
+
+      c) Holen: `jmp start` kommt ins Befehlsregister. Der Befehlszähler wird um 1 erhöht und zeigt auf `halt`. Decodieren: Das Steuerwerk erkennt einen Sprung mit der Adresse von `start`. Ausführen: Diese Adresse wird in den Befehlszähler geschrieben. Akkumulator und Statusregister bleiben unverändert.
+
+      d) Nach `store prim` innerhalb der Verzweigung mit `jmp ende` die Schleife verlassen. Bei geraden Zahlen (außer 2) steht das Ergebnis dann schon nach dem ersten Durchlauf fest.
+  - n: mittel
+    titel: Rechner und Modell vergleichen
+    lp: [12.4.K1, 12.4.K4, 12.4.I1]
+    text: |
+      a) Ordne diese Bauteile den Teilen des Von-Neumann-Modells zu: Arbeitsspeicher, Netzwerkkarte, CPU-Kern, Leitungen auf der Hauptplatine, SSD.
+
+      b) Nenne zwei Eigenschaften eines heutigen Computers, die das Modell nicht enthält, und erläutere, welches Problem der Cache mildert.
+
+      c) Baue in der Animation unter „Eigener Term“ die DNF des Übertrags beim Volladdierer und den kürzeren Term. Vergleiche die Zahl der Gatter mit zwei Eingängen.
+    tipps: ['Die SSD ist nicht der Speicher des Modells: Programme müssen erst in den Arbeitsspeicher geladen werden.', 'Prozessor und Speicher teilen sich einen Bus.', 'Eigener Term: `(a und b) oder (a und c) oder (b und c)`. Die Animation zählt die Gatter mit.']
+    loesung: |
+      a) Arbeitsspeicher: Speicher. Netzwerkkarte und SSD: Ein- und Ausgabe. CPU-Kern: Steuerwerk, Rechenwerk und Register. Leitungen: Bussystem.
+
+      b) Zum Beispiel mehrere Prozessorkerne, Cache, Grafikprozessor. Befehle und Daten müssen nacheinander über denselben Bus (Von-Neumann-Flaschenhals). Der Cache hält oft gebrauchte Werte direkt beim Prozessor, dadurch sind weniger Zugriffe über den Bus nötig.
+
+      c) DNF: Vier Terme mit je zwei AND wären 8 AND. Weil $a \land b$ in zwei Termen vorkommt, baut die Animation es nur einmal, es bleiben 7 AND. Dazu kommen 3 OR und 3 NOT, zusammen 13 Gatter. Kurzer Term: 3 AND und 2 OR, also 5 Gatter. Beide Tabellen sind gleich.
+  - n: abitur
+    titel: Fremdes Assemblerprogramm untersuchen
+    lp: [12.4.K8, 12.4.K7, 12.4.I5, 12.4.I6]
+    text: |
+      Gegeben ist dieses Programm für die Registermaschine. In `zeiger` steht zu Beginn die Adresse der ersten Zelle von `feld`.
+
+      ```asm
+              load (zeiger)
+              store m
+      start:  load anzahl
+              subi 1
+              store anzahl
+              jle ende
+              load zeiger
+              addi 1
+              store zeiger
+              load (zeiger)
+              sub m
+              jle start
+              load (zeiger)
+              store m
+              jmp start
+      ende:   halt
+      m:      word 0
+      anzahl: word 4
+      zeiger: word feld
+      feld:   word 8
+              word 3
+              word 12
+              word 9
+      ```
+
+      a) Gib die Werte von `m`, `anzahl` und des Feldelements, auf das `zeiger` zeigt, jeweils dann an, wenn der Befehl an der Marke `start` ausgeführt wird. **(4 BE)**
+
+      b) Stelle den Algorithmus als Pseudocode oder Struktogramm dar und gib an, was er berechnet. **(4 BE)**
+
+      c) Erläutere an `load (zeiger)` den Unterschied zwischen indirekter und direkter Adressierung und begründe, warum das Programm sie braucht. **(3 BE)**
+
+      d) Beschreibe, wie `jle start` das Statusregister nutzt. **(2 BE)**
+    tipps: ['Die ersten beiden Befehle merken sich das erste Element.', '`sub m` und `jle start`: Gesprungen wird, wenn das neue Element nicht größer als m ist.', 'Was müsstest du ohne indirekte Adressierung für jedes Element schreiben?']
+    loesung: |
+      a)
+
+      | `m` | `anzahl` | Element bei `zeiger` |
+      |---|---|---|
+      | 8 | 4 | 8 |
+      | 8 | 3 | 3 |
+      | 12 | 2 | 12 |
+      | 12 | 1 | 9 |
+
+      Danach wird `anzahl` 0 und das Programm endet mit `m = 12`.
+
+      b)
+
+      ```pseudo
+      m = erstes Element
+      anzahl = anzahl - 1
+      wiederhole solange anzahl > 0
+        gehe zum nächsten Element e
+        wenn e > m dann
+          m = e
+        endeWenn
+        anzahl = anzahl - 1
+      endeWiederhole
+      ```
+
+      Berechnet wird das **Maximum** des Feldes.
+
+      c) `load zeiger` (direkt) lädt den Inhalt der Zelle `zeiger`, also eine Adresse. `load (zeiger)` (indirekt) benutzt diesen Inhalt als Adresse und lädt den Wert, der dort steht. So kann derselbe Befehl in jedem Durchlauf ein anderes Element laden, weil nur der Wert in `zeiger` erhöht wird. Mit direkter Adressierung bräuchte man für jedes Element eigene Befehle.
+
+      d) Nach `sub m` hält das Statusregister fest, ob das Ergebnis null oder negativ ist. `jle` springt, wenn eines von beiden zutrifft. Dann ist das neue Element nicht größer als `m`.
+  - n: abitur
+    titel: Vom Transistor zum Rechner
+    lp: [12.4.K1, 12.4.K3, 12.4.K6, 12.4.I1]
+    text: |
+      ```bild
+      titel Vereinfachte Transistorschaltung
+      text v 0 -0.3 Spannung (1)
+      kasten r 0 0.4 Widerstand
+      kreis p 0 1.2 •
+      kreis.neu x 1.4 1.2 x
+      kasten t1 0 1.9 Transistor a
+      kasten t2 0 2.8 Transistor b
+      text m 0 3.5 Masse (0)
+      linie v r
+      linie r p
+      linie p t1
+      linie p x
+      linie t1 t2
+      linie t2 m
+      ```
+
+      Der Ausgang $x$ ist zwischen Widerstand und Transistor a, also oberhalb von Transistor a abgegriffen. Ein Transistor leitet, wenn sein Eingang 1 ist.
+
+      a) Bestimme die Tabelle und benenne das Gatter. **(3 BE)**
+
+      b) Erläutere, wie man aus diesem Gatter ein OR baut, und gib die Zahl der Gatter an. **(3 BE)**
+
+      c) Beschreibe, welche Rolle Rechenwerk, Steuerwerk und Bussystem spielen, wenn zwei Zahlen aus dem Speicher addiert werden. **(4 BE)**
+    tipps: ['Wann besteht eine leitende Verbindung vom Ausgang zur Masse?', '$a \lor b = \lnot(\lnot a \land \lnot b)$', 'Gehe für c) den Weg der Daten vom Speicher bis zum Ergebnis.']
+    loesung: |
+      a) Nur wenn beide Transistoren leiten, ist der Ausgang mit der Masse verbunden und damit 0. Sonst liegt er über den Widerstand an der Spannung.
+
+      | a | b | x |
+      |---|---|---|
+      | 0 | 0 | 1 |
+      | 0 | 1 | 1 |
+      | 1 | 0 | 1 |
+      | 1 | 1 | 0 |
+
+      Es ist ein **NAND**.
+
+      b) Zwei NAND mit verbundenen Eingängen liefern $\lnot a$ und $\lnot b$. Das dritte liefert $\lnot(\lnot a \land \lnot b)$, und das ist $a \lor b$. Zusammen: $a \lor b = (a \text{ NAND } a) \text{ NAND } (b \text{ NAND } b)$, also 3 Gatter.
+
+      c) Das Steuerwerk holt und decodiert die Befehle. Es legt über den Adressbus die Adresse des ersten Summanden an und fordert über den Steuerbus „lesen“. Der Wert kommt über den Datenbus in den Akkumulator. Beim Additionsbefehl läuft der zweite Wert denselben Weg, das Rechenwerk addiert ihn mit einer Kette von Volladdierern zum Akkumulator. Beim Speichern gehen Adresse, Wert und das Signal „schreiben“ über die drei Busse zum Speicher.
+programme:
+  - { id: zweierkomplement, n: leicht, lp: [12.4.K2], datei: Komplement, titel: Zweierkomplement, text: 'Wandle Bitfolgen in Zahlen um und umgekehrt.', tipps: ['Ist das Zeichen eine `1`, wird das Gewicht addiert, beim Index 0 aber subtrahiert.', 'Bei negativen Zahlen zuerst `zahl = zahl + (1 << n);`', 'Danach n-mal: `zahl % 2` vorne an den Text hängen, `zahl` halbieren.'] }
+  - { id: volladdierer, n: mittel, lp: [12.4.K6, 12.4.K4], datei: Addierer, titel: Volladdierer nur aus NAND, text: 'Baue Schritt für Schritt alle Gatter und den Volladdierer. Verwende dabei nur `nand` und deine eigenen Methoden.', tipps: ['`nicht(a)` ist `nand(a, a)`.', '`oder(a, b)` ist `nand(nicht(a), nicht(b))`.', 'Die Summe ist `xoder(xoder(a, b), uebertrag)`. Ein Übertrag entsteht aus `a` und `b` oder aus dem alten Übertrag und `xoder(a, b)`.'] }
+  - { id: maschine, n: mittel, lp: [12.4.K8, 12.4.I5], datei: Registermaschine, titel: Eigene Registermaschine, text: 'Der Befehlszyklus ist vorbereitet. Ergänze die Befehle `load`, `store`, `add`, `subi`, `jmp` und `jeq`. Zurückgegeben wird am Ende der Akkumulator.', tipps: ['`load x`: `akku = speicher[x];`', 'Ein Sprung setzt `zaehler = x`. Der Zähler ist zu diesem Zeitpunkt schon erhöht, das stört nicht.', '`jeq` springt nur, wenn `akku == 0` ist.'] }

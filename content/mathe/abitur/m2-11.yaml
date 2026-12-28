@@ -1,0 +1,67 @@
+id: m2-11
+satz: 2
+bereich: Analysis
+gruppe: B
+titel: Schar mit Logarithmus und Tageslänge
+einleitung: |
+  Gegeben ist die Schar $f_a(x) = x - a \cdot \ln x$ mit $D = \mathbb{R}^+$ und $a > 0$. Der Graph von $f_a$ heißt $G_a$.
+teile:
+- nr: 1a
+  text: |
+    Untersuche das Verhalten von $f_a$ an den Rändern der Definitionsmenge.
+  be: 4
+  loesung: |
+    $x \to 0^+$: $\ln x \to -\infty$, also $-a\ln x \to +\infty$ und $f_a(x) \to +\infty$ (2 BE). $x \to +\infty$: $f_a(x) = x \cdot (1 - a\frac{\ln x}{x})$, die Klammer geht gegen 1, also $f_a(x) \to +\infty$ (2 BE).
+- nr: 1b
+  text: |
+    Zeige, dass $G_a$ genau einen Extrempunkt hat, und bestimme seine Lage und Art.
+  be: 4
+  loesung: |
+    $f_a'(x) = 1 - \frac{a}{x} = \frac{x - a}{x}$ (1 BE). Einzige Nullstelle $x = a$, Wechsel von − nach + (2 BE). Tiefpunkt $(a \mid a - a\ln a)$ (1 BE).
+- nr: 1c
+  text: |
+    Zeige, dass alle Graphen der Schar genau einen gemeinsamen Punkt haben.
+  be: 3
+  loesung: |
+    $x - a\ln x = x - b\ln x$ mit $a \ne b$ (1 BE) führt auf $(a - b)\ln x = 0$, also $x = 1$ (1 BE). Punkt $(1 \mid 1)$ (1 BE).
+- nr: 1d
+  text: |
+    Untersuche, wie viele Nullstellen $f_a$ in Abhängigkeit von $a$ hat.
+  be: 5
+  loesung: |
+    Entscheidend ist die y-Koordinate des Tiefpunkts $a(1 - \ln a)$ (1 BE). Sie ist positiv für $a < e$: keine Nullstelle (1 BE). Null für $a = e$: genau eine (1 BE). Negativ für $a > e$: Weil $f_a$ an beiden Rändern gegen $+\infty$ geht und auf beiden Seiten des Tiefpunkts streng monoton ist, gibt es genau zwei (2 BE).
+- nr: 1e
+  text: |
+    Zeige, dass $G(x) = x\ln x - x$ eine Stammfunktion von $\ln x$ ist. Berechne damit den Inhalt der Fläche, die $G_2$, die Gerade $y = x$ und die Gerade $x = e$ einschließen.
+  be: 4
+  loesung: |
+    $G'(x) = \ln x + 1 - 1 = \ln x$ (1 BE). $G_2$ und $y = x$ schneiden sich bei $x = 1$ (1 BE). $\int_1^e (x - f_2(x))\,dx = 2\int_1^e \ln x\,dx$ (1 BE) $= 2 \cdot (0 - (-1)) = 2$ (1 BE).
+
+    ```graph
+    x -0.3 4
+    y -0.5 4
+    f x-2ln(x) ; 0.02 4
+    f.2 x
+    flaeche.3 x ; x-2ln(x) ; 1 2.71828
+    punkt 2 0.6137 T
+    ```
+- nr: 2a
+  vor: |
+    Die Zeit zwischen Sonnenaufgang und Sonnenuntergang in einer süddeutschen Stadt wird näherungsweise durch $L(t) = 12{,}2 + 3{,}9 \cdot \sin\left(\frac{2\pi}{365}(t - 80)\right)$ beschrieben ($t$: Tag des Jahres, $L$ in Stunden).
+  text: |
+    Gib die größte und die kleinste Tageslänge nach diesem Modell an.
+  be: 2
+  loesung: |
+    $12{,}2 + 3{,}9 = 16{,}1$ Stunden (1 BE), $12{,}2 - 3{,}9 = 8{,}3$ Stunden (1 BE).
+- nr: 2b
+  text: |
+    Bestimme einen Tag, an dem die Tageslänge am schnellsten zunimmt, und berechne, um wie viele Minuten pro Tag sie dann wächst.
+  be: 4
+  loesung: |
+    $L'(t) = 3{,}9 \cdot \frac{2\pi}{365} \cdot \cos\left(\frac{2\pi}{365}(t - 80)\right)$ (1 BE), am größten, wenn der Kosinus 1 ist: $t = 80$ (1 BE). $L'(80) = \frac{7{,}8\pi}{365} \approx 0{,}0671$ Stunden pro Tag (1 BE), rund 4 Minuten pro Tag (1 BE).
+- nr: 2c
+  text: |
+    Berechne die mittlere Tageslänge im Zeitraum von $t = 80$ bis $t = 262{,}5$ mithilfe eines Integrals.
+  be: 4
+  loesung: |
+    Der Zeitraum ist eine halbe Periode von 182,5 Tagen. $\frac{1}{182{,}5}\int_{80}^{262{,}5} L(t)\,dt$ (1 BE) $= 12{,}2 + \frac{3{,}9}{182{,}5} \cdot \left[-\frac{365}{2\pi}\cos\left(\frac{2\pi}{365}(t-80)\right)\right]_{80}^{262{,}5}$ (1 BE) $= 12{,}2 + \frac{3{,}9}{182{,}5} \cdot \frac{365}{\pi} = 12{,}2 + \frac{7{,}8}{\pi}$ (1 BE) $\approx 14{,}7$ Stunden (1 BE).

@@ -1,0 +1,151 @@
+# Hier steht, welches Thema in welchem Halbjahr liegt.
+# Zum Verschieben einfach die Zeile (z. B. "- baeume") in ein anderes Halbjahr setzen und neu bauen.
+# Der Lehrplan trennt nur nach Jahrgangsstufen (12 und 13), die Halbjahre sind ein Vorschlag.
+faecher:
+  - id: informatik
+    titel: Informatik
+    niveau: erhöhtes Anforderungsniveau, Leistungsfach
+    pruefung:
+      minuten: 300
+      be: 120
+      intro: 'Wie im echten Leistungsfach-Abitur: vier Aufgaben, du bearbeitest drei. Jede zählt 40 BE, insgesamt hast du 300 Minuten einschließlich Auswahlzeit.'
+      punkte:
+        - Schreib auf Papier, auch den Java-Code. Am Computer wird im Abitur nicht gearbeitet.
+        - Erlaubt sind Formelsammlung, wissenschaftlicher Taschenrechner und Rechtschreibwörterbuch.
+      bereiche:
+        - [I, 'Rekursion, Listen, Bäume']
+        - [II, 'Funktionsweise eines Rechners, Betriebssysteme, Prozesse und Nebenläufigkeit']
+        - [III, 'Informationssicherheit, Internet der Dinge, Künstliche Intelligenz']
+        - [IV, 'Formale Sprachen und Automaten, Algorithmen, Komplexität und Berechenbarkeit']
+      fussnote: Praktische Softwareentwicklung kann in jeder Aufgabe vorkommen.
+      gruppen: [{ id: alle, titel: Aufgaben, waehle: 3 }]
+      raster: [0, 24, 32, 40, 48, 54, 60, 66, 72, 78, 84, 90, 96, 102, 108, 114]
+    halbjahre:
+      - id: '12/1'
+        themen:
+          - rekursion
+          - listen
+          - baeume
+          - sicherheit
+      - id: '12/2'
+        themen:
+          - rechner
+          - prozesse
+          - software
+      - id: '13/1'
+        themen:
+          - automaten
+          - algorithmen
+      - id: '13/2'
+        themen:
+          - ki
+          - iot
+  - id: mathe
+    titel: Mathematik
+    niveau: erhöhtes Anforderungsniveau
+    pruefung:
+      minuten: 300
+      be: 100
+      intro: 'Wie im echten Abitur: Teil A ohne Hilfsmittel (höchstens 110 der 300 Minuten), Teil B mit Hilfsmitteln. In Teil A wählst du aus der zweiten Gruppe zwei Aufgaben aus.'
+      punkte:
+        - Leg den Taschenrechner und die Formelsammlung für Teil A weg. Im echten Abitur gibst du Teil A ab, bevor du die Hilfsmittel bekommst.
+        - In Teil B sind das „Dokument mit mathematischen Formeln“ (es ersetzt die frühere Merkhilfe) und der Taschenrechner erlaubt. Gedruckte Tafelwerke gehen nur noch bis zum Prüfungsjahr 2027, dein Taschenrechner sollte also Werte der Binomial- und Normalverteilung können.
+        - Gib Ergebnisse exakt an, wenn nichts anderes verlangt ist, und schreib den Lösungsweg auf.
+      bereiche:
+        - [Analysis, 'Funktionen, Ableitung, Integral']
+        - [Stochastik, 'Binomial- und Normalverteilung, Signifikanztest']
+        - [Geometrie, 'Vektoren, Geraden, Ebenen, Kugeln']
+      gruppen:
+        - { id: A1, titel: 'Teil A, Pflichtaufgaben (ohne Hilfsmittel)', waehle: 4 }
+        - { id: A2, titel: 'Teil A, Wahlaufgaben (ohne Hilfsmittel)', waehle: 2, hinweis: 'Wähle zwei der sechs Aufgaben.' }
+        - { id: B, titel: 'Teil B (mit Hilfsmitteln)', waehle: 3 }
+      raster: [0, 20, 27, 33, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95]
+    halbjahre:
+      - id: '12/1'
+        themen: [ganzrational, efunktion, sinuskosinus, binomial]
+      - id: '12/2'
+        themen: [signifikanztest, gebrochen, wurzel, logarithmus, vektoren]
+      - id: '13/1'
+        themen: [integral, normalverteilung]
+      - id: '13/2'
+        themen: [ebenen, analysisanwenden]
+  - id: physik
+    titel: Physik
+    niveau: grundlegendes Anforderungsniveau
+    pruefung:
+      minuten: 255
+      be: 90
+      intro: 'Wie im echten Abitur: Du bekommst vier Aufgaben zu je 30 BE und bearbeitest drei davon.'
+      punkte:
+        - Schreib jeden Ansatz als Formel auf, setz dann Zahlen mit Einheiten ein und runde sinnvoll.
+        - Erlaubt sind die mathematisch-naturwissenschaftliche Formelsammlung (sie ersetzt die frühere Merkhilfe) und ein wissenschaftlicher Taschenrechner.
+        - Begründe in ganzen Sätzen, wenn „erkläre“ oder „erläutere“ dasteht.
+      bereiche:
+        - [Felder, 'Elektrische und magnetische Felder, Teilchen in Feldern, Induktion']
+        - [Schwingungen und Wellen, 'Schwingkreis, Interferenz, Röntgenstrahlung']
+        - [Quanten und Atome, 'Quantenobjekte, Potentialtopf, Spektren, Franck-Hertz-Versuch']
+        - [Kerne und Teilchen, 'Standardmodell, Bindungsenergie, Radioaktivität, Kernenergie']
+      gruppen: [{ id: alle, titel: Aufgaben, waehle: 3, hinweis: 'Wähle drei der vier Aufgaben.' }]
+      raster: [0, 18, 24, 30, 36, 40.5, 45, 49.5, 54, 58.5, 63, 67.5, 72, 76.5, 81, 85.5]
+    halbjahre:
+      - id: '12/1'
+        themen: [efeld, kondensator, teilchen, induktion]
+      - id: '12/2'
+        themen: [schwingkreis, wellen]
+      - id: '13/1'
+        themen: [quanten, atom]
+      - id: '13/2'
+        themen: [struktur, kern, radioaktiv]
+  - id: wirtschaft
+    titel: Wirtschaft und Recht
+    niveau: grundlegendes Anforderungsniveau
+    pruefung:
+      minuten: 210
+      be: 100
+      intro: 'Wie im echten Abitur: Du bekommst zwei Aufgaben zu je 100 BE und bearbeitest eine davon. Jede verbindet Betriebswirtschaft, Volkswirtschaft und Recht.'
+      punkte:
+        - Lies zuerst beide Aufgaben ganz durch und entscheide dich dann.
+        - Belege Aussagen mit den Materialien und verknüpfe sie mit deinem Fachwissen.
+        - Erlaubt sind Taschenrechner, BGB, Grundgesetz und Bayerische Verfassung.
+      bereiche:
+        - [Betriebswirtschaft, 'Ziele, Break-even, Investition, Finanzierung, Kennzahlen']
+        - [Volkswirtschaft, 'Konjunktur, Beschäftigung, Soziales, Geldpolitik, Außenhandel']
+        - [Recht, 'Kaufhandlung, gesetzliche Schuldverhältnisse, Leistungsstörungen, Strafrecht']
+      gruppen: [{ id: alle, titel: Aufgaben, waehle: 1, hinweis: 'Wähle eine der beiden Aufgaben.' }]
+      raster: [0, 20, 27, 33, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95]
+    halbjahre:
+      - id: '12/1'
+        themen: [bwl, konjunktur, wachstum]
+      - id: '12/2'
+        themen: [sozial, rechtstechnik, gesetzlich]
+      - id: '13/1'
+        themen: [leistungsstoerung, strafrecht]
+      - id: '13/2'
+        themen: [geld, aussenhandel]
+  - id: deutsch
+    titel: Deutsch
+    niveau: erhöhtes Anforderungsniveau
+    pruefung:
+      minuten: 315
+      be: 100
+      intro: 'Wie im echten Abitur: Du bekommst vier Aufgaben und bearbeitest eine davon. Zwei verlangen eine Interpretation, die anderen materialgestütztes Schreiben und das Erörtern eines Sachtextes.'
+      punkte:
+        - 'Lies alle vier Aufgaben, bevor du wählst. Plane etwa 75 bis 110 Minuten für Auswahl, Lesen und Gliedern ein (materialgestützt eher mehr), 40 zum Überarbeiten.'
+        - 'Die BE sind hier als Prozent der Gesamtleistung gedacht. Der Erwartungshorizont ist ein Beispiel, andere gut belegte Deutungen zählen genauso.'
+        - 'Ländergemeinsame Lektüren: 2026 bis 2028 Kleist, „Der zerbrochne Krug“, und Erpenbeck, „Heimsuchung“, 2029 bis 2031 Brecht, „Der gute Mensch von Sezuan“, und Gneuß, „Gittersee“. In der schriftlichen Prüfung sind sie als Hilfsmittel erlaubt.'
+        - 'Themenfelder laut ISB-Kontaktbrief 2025: 2026 „Umbrüche um 1900“ und „Sprache in Politik und Gesellschaft“, 2027 „Literatur um 1800“ und „Sprache in Politik und Gesellschaft“, 2028 und 2029 „Literatur um 1800“ und analoge und digitale Medien.'
+      bereiche:
+        - [Interpretieren, 'Lyrik, Prosa oder Drama, meist mit Vergleich']
+        - [Materialgestützt schreiben, 'Informierender oder argumentierender Text für bestimmte Leser']
+        - [Erörtern, 'Sachtext analysieren und seine Position prüfen']
+      gruppen: [{ id: alle, titel: Aufgaben, waehle: 1, hinweis: 'Wähle eine der vier Aufgaben.' }]
+      raster: [0, 20, 27, 33, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95]
+    halbjahre:
+      - id: '12/1'
+        themen: [interpretieren, klassikromantik, krug]
+      - id: '12/2'
+        themen: [realismus, pragmatisch, materialien]
+      - id: '13/1'
+        themen: [moderne, nachkrieg, sprache]
+      - id: '13/2'
+        themen: [heimsuchung, gegenwart, reden]

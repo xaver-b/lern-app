@@ -1,0 +1,56 @@
+id: m2-12
+satz: 2
+bereich: Stochastik
+gruppe: B
+titel: Akkufabrik
+einleitung: |
+  Eine Firma stellt Akkus für Elektrofahrräder her.
+teile:
+- nr: 1a
+  vor: |
+    Die Anzahl der Ladezyklen, die ein Akku übersteht, wird näherungsweise durch eine normalverteilte Zufallsgröße $Z$ mit $\mu = 500$ und $\sigma = 40$ beschrieben.
+  text: |
+    Bestimme mit einer Sigma-Regel die Wahrscheinlichkeit dafür, dass ein Akku weniger als 420 Zyklen übersteht.
+  be: 2
+  loesung: |
+    $420 = \mu - 2\sigma$ (1 BE), $\frac{1 - 0{,}954}{2} = 2{,}3\ \%$ (1 BE).
+- nr: 1b
+  text: |
+    Berechne $P(480 \le Z \le 560)$ und deute den Wert im Sachzusammenhang.
+  be: 2
+  loesung: |
+    $P(480 \le Z \le 560) = P(Z \le 560) - P(Z \le 480) \approx 0{,}933 - 0{,}309 \approx 0{,}625$ mit dem Taschenrechner (1 BE). Etwa 62,5 % der Akkus überstehen zwischen 480 und 560 Ladezyklen (1 BE).
+- nr: 1c
+  text: |
+    Die Firma möchte eine Zyklenzahl garantieren, die 95 % aller Akkus erreichen. Bestimme diese Zahl.
+  be: 3
+  loesung: |
+    Links der gesuchten Zahl liegen 5 %, sie ist also die untere Grenze des symmetrischen 90-%-Intervalls (1 BE): $500 - 1{,}64 \cdot 40$ (1 BE) $\approx 434$ Zyklen (1 BE).
+- nr: 2a
+  vor: |
+    Erfahrungsgemäß sind 4 % der Akkus defekt. Sie werden in Kisten zu je 25 Stück ausgeliefert. Die Anzahl der defekten Akkus in einer Kiste wird als binomialverteilt angenommen.
+  text: |
+    Berechne die Wahrscheinlichkeit dafür, dass in einer Kiste kein Akku defekt ist, und die dafür, dass höchstens einer defekt ist.
+  be: 4
+  loesung: |
+    $0{,}96^{25} \approx 0{,}360$ (2 BE). $0{,}96^{25} + 25 \cdot 0{,}04 \cdot 0{,}96^{24} \approx 0{,}360 + 0{,}375 = 0{,}736$ (gerundet) (2 BE).
+- nr: 2b
+  text: |
+    Ein Händler bekommt zehn Kisten. Berechne die Wahrscheinlichkeit dafür, dass genau drei davon keinen defekten Akku enthalten.
+  be: 3
+  loesung: |
+    Neue Bernoulli-Kette mit $n = 10$ und $p \approx 0{,}360$ (1 BE): $\binom{10}{3} \cdot 0{,}360^3 \cdot 0{,}640^7$ (1 BE) $\approx 24{,}6\ \%$ (1 BE).
+- nr: 2c
+  text: |
+    Eine Kiste kostet 9000 €. Für jeden defekten Akku erstattet die Firma 400 €. Berechne die erwarteten Einnahmen je Kiste nach Abzug der Erstattungen.
+  be: 2
+  loesung: |
+    Erwartungswert $25 \cdot 0{,}04 = 1$ defekter Akku (1 BE), also $9000 - 400 = 8600$ € (1 BE).
+- nr: '3'
+  vor: |
+    Durch ein neues Verfahren soll der Anteil der defekten Akkus gesunken sein. 400 Akkus werden geprüft. Die Nullhypothese $H_0: p \ge 0{,}04$ wird abgelehnt, wenn höchstens 9 defekte dabei sind.
+  text: |
+    Berechne die größtmögliche Wahrscheinlichkeit für den Fehler erster Art und entscheide, ob der Test zum Signifikanzniveau 5 % passt. Beurteile die Aussage: „Bei 9 defekten Akkus ist bewiesen, dass das Verfahren besser ist.“
+  be: 4
+  loesung: |
+    $P_{0{,}04}(X \le 9) \approx 4{,}0\ \%$ (2 BE), das ist höchstens 5 % (1 BE). Die Aussage ist falsch: Das Ergebnis ist signifikant, ein Irrtum ist aber möglich, der Test beweist nichts (1 BE).

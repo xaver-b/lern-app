@@ -1,0 +1,20 @@
+id: m1-04
+satz: 1
+bereich: Geometrie
+gruppe: A1
+titel: Vom Dreieck zur Kugel
+einleitung: |
+  Gegeben sind $A(1 \mid 2 \mid 0)$, $B(3 \mid 0 \mid 1)$ und $C(2 \mid 4 \mid 2)$.
+teile:
+- nr: a
+  text: |
+    Weise nach, dass das Dreieck $ABC$ gleichschenklig und rechtwinklig ist.
+  be: 2
+  loesung: |
+    $\overrightarrow{AB} = \begin{pmatrix}2\\-2\\1\end{pmatrix}$, $\overrightarrow{AC} = \begin{pmatrix}1\\2\\2\end{pmatrix}$, beide haben die Länge 3 (1 BE). $\overrightarrow{AB} \circ \overrightarrow{AC} = 2 - 4 + 2 = 0$ (1 BE).
+- nr: b
+  text: |
+    Das Dreieck wird durch einen Punkt $D$ zum Quadrat $ABDC$ ergänzt. Bestimme $D$ sowie Mittelpunkt und Radius der kleinsten Kugel, auf der alle vier Ecken liegen.
+  be: 3
+  loesung: |
+    $\vec{D} = \vec{B} + \overrightarrow{AC}$, also $D(4 \mid 2 \mid 3)$ (1 BE). Die kleinste Kugel hat die Diagonale als Durchmesser: $M(2{,}5 \mid 2 \mid 1{,}5)$ (1 BE), $r = \frac{1}{2} \cdot 3\sqrt{2} = \frac{3\sqrt{2}}{2}$ (1 BE).

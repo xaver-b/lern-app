@@ -1,0 +1,347 @@
+titel: Klassik und Romantik
+kurz: Humanität, Harmonie und Form, Sehnsucht, Universalpoesie, Gefährdung des Ichs
+lernbereich: D.2-2
+vis:
+- id: epochen
+  titel: Epochen auf dem Zeitstrahl
+  lp: [D.2-2.K4, D.2-2.K5, D.2-2.K12, D.2-1.K1]
+- id: klassikromantikv
+  titel: Klassisch oder romantisch?
+  lp: [D.2-2.K5, D.2-2.K10]
+glossar:
+- [Weimarer Klassik, 'Epoche um Goethe und Schiller, etwa 1786 bis 1805 oder 1832. Leitbild ist die harmonische Bildung des Menschen nach dem Vorbild der Antike.']
+- [Humanität, 'Ideal des edlen, hilfsbereiten und gebildeten Menschen, der Vernunft und Gefühl verbindet.']
+- [Bildungsidee, 'Der Mensch entfaltet seine Anlagen zu einer ganzen, ausgeglichenen Persönlichkeit.']
+- [Ästhetische Erziehung, 'Schillers Gedanke, dass Kunst den Menschen frei macht, weil sie Sinnlichkeit und Vernunft versöhnt.']
+- [Romantik, 'Epoche etwa von 1795 bis 1835, die Gefühl, Fantasie, Unendlichkeit und das Geheimnisvolle aufwertet.']
+- [Universalpoesie, 'Programm Friedrich Schlegels: Poesie soll alle Gattungen, Kunst und Leben, Wissenschaft und Philosophie verbinden und immer im Werden sein.']
+- [Blaue Blume, 'Symbol der romantischen Sehnsucht nach dem Unendlichen, aus Novalis’ Roman „Heinrich von Ofterdingen“.']
+- [Romantische Ironie, 'Der Text macht bewusst, dass er Kunst ist, und bricht die eigene Illusion.']
+- [Philister, 'Spottwort der Romantik für den engen, nur auf Nutzen bedachten Bürger.']
+- [Schwarze Romantik, 'Strömung, die Wahnsinn, Doppelgänger und das Unheimliche gestaltet, etwa bei E. T. A. Hoffmann.']
+karten:
+- - Vorbild der Klassik?
+  - Die griechische Antike, gedeutet als „edle Einfalt und stille Größe“ (Winckelmann)
+- - Drei Leitwerte der Klassik?
+  - Humanität, Harmonie, Maß
+- - Welcher historische Hintergrund prägt die Klassik?
+  - Die Französische Revolution und ihr Umschlag in Terror. Statt Umsturz setzt man auf Bildung.
+- - Wichtige Werke der Klassik?
+  - Goethes „Iphigenie auf Tauris“, „Wilhelm Meisters Lehrjahre“, Schillers „Maria Stuart“, „Wallenstein“
+- - Zentrale Motive der Romantik?
+  - Nacht, Mond, Wandern, Sehnsucht, Fenster, Traum, Wald, Musik
+- - Phasen der Romantik?
+  - Frühromantik (Jena), Hochromantik (Heidelberg), Spätromantik (Berlin)
+- - Warum sammelten Romantiker Märchen und Volkslieder?
+  - Sie suchten ursprüngliche Poesie und eine gemeinsame kulturelle Herkunft.
+- - Wie zeigt sich Formstrenge in der Klassik?
+  - Durch Blankvers, geschlossene Dramenform, ausgewogenen Satzbau und allgemeingültige Sentenzen
+- - Wie zeigt sich Offenheit der Form in der Romantik?
+  - Durch Fragmente, Gattungsmischung, Lieder im Roman, wechselnde Erzähler
+- - Warum ist das romantische Subjekt gefährdet?
+  - Setzt sich das Ich absolut und verliert den Halt in der Wirklichkeit, drohen Wahn, Einsamkeit und Tod.
+- - Was ist der Blankvers?
+  - Reimloser fünfhebiger Jambus
+- - Warum ist Kleist schwer einzuordnen?
+  - 'Er steht zwischen Klassik und Romantik: strenge Form, aber eine Welt ohne sichere Ordnung und Erkenntnis.'
+quiz:
+- t: mc
+  f: „Natur und Kunst, sie scheinen sich zu fliehen, / Und haben sich, eh man es denkt, gefunden“. Welche Idee der Klassik zeigt sich hier?
+  o:
+  - Harmonie von Gegensätzen
+  - Flucht ins Unendliche
+  - Verherrlichung des Wahns
+  - Kampf der Klassen
+  r: 0
+  e: Goethes Sonett endet mit dem Gedanken, dass erst das Gesetz Freiheit geben kann.
+- t: mc
+  f: Welches Motiv ist typisch romantisch?
+  o:
+  - das Fenster, an dem jemand sehnsüchtig hinausblickt
+  - die Fabrik bei Tag
+  - der Gerichtssaal
+  - der Schützengraben
+  r: 0
+  e: Das Fenster trennt den begrenzten Innenraum von der ersehnten Ferne.
+- t: mc
+  f: Was gehört zur Klassik?
+  o:
+  - Maß und Ausgleich
+  - Vorbild der Antike
+  - Verklärung des Mittelalters
+  - Humanitätsideal
+  r: [0, 1, 3]
+  e: Das Mittelalter ist ein Sehnsuchtsort der Romantik.
+- t: luecke
+  f: Ergänze.
+  text: 'Schlegel nannte die romantische Poesie eine „progressive {0}“. „Progressiv“ heißt: Sie ist {1}. Deshalb schätzten Romantiker das {2}.'
+  luecken:
+  - o:
+    - Universalpoesie
+    - Nationalpoesie
+    r: 0
+  - o:
+    - nie abgeschlossen
+    - politisch fortschrittlich
+    r: 0
+  - o:
+    - Fragment
+    - Lehrbuch
+    r: 0
+  e: Das Unfertige verweist auf das Unendliche.
+- t: sortieren
+  f: Ordne zeitlich.
+  schritte:
+  - Sturm und Drang
+  - Weimarer Klassik beginnt mit Goethes Italienreise
+  - Athenäum-Fragmente der Frühromantik
+  - Schillers Tod
+  - Eichendorffs „Mondnacht“ erscheint
+  e: Etwa 1770er Jahre, 1786, 1798, 1805, 1837. Klassik und Romantik überschneiden sich.
+- t: fehler
+  f: Eine Schülerin fasst zusammen. Welcher Satz stimmt nicht?
+  schritte:
+  - Die Klassik strebt nach Ausgleich von Pflicht und Neigung.
+  - Die Romantik wertet Traum und Fantasie auf.
+  - Klassik und Romantik folgten sauber getrennt aufeinander.
+  - Beide reagieren auf die Umbrüche um 1800.
+  r: 2
+  e: Um 1800 bestanden sie nebeneinander, Goethe erlebte die ganze Romantik mit.
+- t: mc
+  f: In E. T. A. Hoffmanns „Der Sandmann“ verliebt sich Nathanael in eine Automatenpuppe. Was wird daran sichtbar?
+  o:
+  - die Gefahr einer Fantasie, die den Bezug zur Wirklichkeit verliert
+  - das Ideal der Humanität
+  - die Freude an der Technik
+  - der Ausgleich von Gefühl und Vernunft
+  r: 0
+  e: Das Subjekt spiegelt sich nur noch selbst.
+- t: mc
+  f: Iphigenie verzichtet auf List und sagt König Thoas die Wahrheit. Welchem Ideal folgt sie?
+  o:
+  - Humanität durch Wahrhaftigkeit
+  - romantische Ironie
+  - Kampf ums Dasein
+  - Willen zur Macht
+  r: 0
+  e: Sie vertraut darauf, dass auch der andere menschlich handelt.
+- t: mc
+  f: 'Was kritisiert Heine, wenn er zum Sonnenuntergang schreibt: „Hier vorne geht sie unter / Und kehrt von hinten zurück“?'
+  o:
+  - die abgenutzte romantische Naturschwärmerei
+  - die Naturwissenschaft
+  - den Adel
+  - die Klassik
+  r: 0
+  e: Die nüchterne Erklärung zerstört die Stimmung, das ist ironischer Bruch.
+- t: mc
+  f: Warum ist eine Epocheneinteilung nur ein Hilfsmittel?
+  o:
+  - Sie wurde meist nachträglich festgelegt und glättet Widersprüche.
+  - Alle Texte einer Zeit sind gleich.
+  - Autoren mussten sich anmelden.
+  - Epochen gibt es nur in Deutschland.
+  r: 0
+  e: Ein einzelner Text darf von seiner Epoche abweichen.
+aufgaben:
+- n: leicht
+  titel: Merkmale zuordnen
+  lp: [D.2-2.K5, D.2-2.K4]
+  text: |
+    Ordne zu und begründe kurz: Klassik oder Romantik?
+
+    a) Ein Roman bricht ab, dazwischen stehen Lieder und Märchen.
+
+    b) Ein Drama in fünf Akten und Blankversen endet mit Verzicht und Versöhnung.
+
+    c) Ein junger Mann verlässt die Mühle seines Vaters, um zu wandern und Geige zu spielen.
+
+    d) „Edel sei der Mensch, / Hilfreich und gut!“
+  tipps:
+  - Form, Menschenbild, Motiv
+  loesung: |
+    a) Romantik: Mischung der Gattungen, Fragment, Universalpoesie. b) Klassik: geschlossene Form, Maß, Humanität. c) Romantik: Wandern, Kunst gegen die Welt der Philister (Eichendorffs „Aus dem Leben eines Taugenichts“). d) Klassik: Humanitätsideal in Form einer allgemeingültigen Forderung (Goethe, „Das Göttliche“).
+- n: leicht
+  titel: Sehnsucht entdecken
+  lp: [D.2-2.K3, D.2-2.K5]
+  text: |
+    ```gedicht
+    # Sehnsucht | Joseph von Eichendorff, 1834
+    Es schienen so golden die Sterne,
+    Am Fenster ich einsam stand
+    Und hörte aus weiter Ferne
+    Ein Posthorn im stillen Land.
+    Das Herz mir im Leib entbrennte,
+    Da hab ich mir heimlich gedacht:
+    Ach, wer da mitreisen könnte
+    In der prächtigen Sommernacht!
+    ```
+
+    Dies ist die erste Strophe. Nenne vier romantische Motive und erkläre, was das Fenster bedeutet.
+  tipps:
+  - Was sieht, was hört das Ich, und wo steht es?
+  loesung: |
+    Motive: Nacht mit Sternen, Fenster, Posthorn (Ferne, Reise), Einsamkeit, Musik als Auslöser des Gefühls, Reisewunsch. Das Fenster ist eine Grenze: Das Ich steht drinnen, in einem begrenzten Raum, und blickt in eine grenzenlose Welt. Es nimmt nur wahr und reist nicht. Der Konjunktiv „könnte“ zeigt, dass die Sehnsucht unerfüllt bleibt, und gerade das hält sie lebendig.
+- n: mittel
+  titel: Grenzen des Menschen
+  lp: [D.2-2.K3, D.2-2.K5, D.2-2.K2]
+  text: |
+    ```gedicht
+    # Grenzen der Menschheit (Strophe 2 und Schluss) | Johann Wolfgang Goethe, um 1780
+    Denn mit Göttern
+    Soll sich nicht messen
+    Irgendein Mensch.
+    Hebt er sich aufwärts
+    Und berührt
+    Mit dem Scheitel die Sterne,
+    Nirgends haften dann
+    Die unsichern Sohlen,
+    Und mit ihm spielen
+    Wolken und Winde.
+
+    Ein kleiner Ring
+    Begrenzt unser Leben,
+    Und viele Geschlechter
+    Reihen sich dauernd
+    An ihres Daseins
+    Unendliche Kette.
+    ```
+
+    a) Erläutere das Menschenbild.
+
+    b) Ordne es der Klassik zu und grenze es vom Sturm und Drang ab, etwa von Goethes „Prometheus“.
+  tipps:
+  - Was geschieht, wenn der Mensch zu hoch hinauswill?
+  - Prometheus lehnt sich gegen Zeus auf.
+  loesung: |
+    a) Der Mensch soll sich nicht mit Göttern messen. Wer die Sterne berührt, verliert den Boden, das Bild der „unsichern Sohlen“ zeigt die Selbstüberschätzung als Verlust von Halt. Der einzelne Mensch ist begrenzt („kleiner Ring“), gehört aber als Glied zu einer „unendlichen Kette“ der Generationen. Würde entsteht durch die Einordnung in ein Ganzes, nicht durch Auflehnung.
+
+    b) Klassisch sind Maß, Anerkennung des Gesetzes und der allgemeingültige Ton: „irgendein Mensch“, „unser Leben“. Im Sturm und Drang feiert „Prometheus“ dagegen das schöpferische Genie, das die Götter verachtet und Menschen nach seinem Bild formt. Goethe nimmt den Anspruch des Einzelnen hier zurück. Die freien Verse beider Gedichte sind gleich, der Geist ist entgegengesetzt.
+- n: mittel
+  titel: Heine und die Romantik
+  lp: [D.2-2.K10, D.2-2.K3, D.2-2.K12]
+  text: |
+    ```gedicht
+    # Das Fräulein stand am Meere | Heinrich Heine, 1832
+    Das Fräulein stand am Meere
+    Und seufzte lang und bang,
+    Es rührte sie so sehre
+    Der Sonnenuntergang.
+
+    »Mein Fräulein! sein Sie munter,
+    Das ist ein altes Stück;
+    Hier vorne geht sie unter
+    Und kehrt von hinten zurück.«
+    ```
+
+    a) Zeige, wie die beiden Strophen gegeneinander gebaut sind.
+
+    b) Erläutere, inwiefern Heine die romantische Haltung zugleich benutzt und zerstört.
+  tipps:
+  - Achte auf „sehre“ und auf „Stück“.
+  loesung: |
+    a) Strophe 1 baut eine romantische Stimmung auf: Meer, Sonnenuntergang, Seufzen. Schon hier übertreiben der Binnenreim „lang und bang“ und die altertümliche Form „sehre“. Strophe 2 antwortet als direkte Rede mit nüchterner Astronomie: Die Sonne „kehrt von hinten zurück“. „Stück“ macht das Naturereignis zu einer Theatervorstellung, die immer wieder läuft.
+
+    b) Heine nutzt Liedform, Kreuzreim und Motive der Romantik. Dadurch erkennt man das Muster sofort. Der plötzliche Ton des Alltags entlarvt das Gefühl als eingeübte Pose. Er bricht die Illusion, wie es auch die romantische Ironie tut, aber nicht um auf das Unendliche zu verweisen, sondern um zu ernüchtern. Er steht damit am Übergang zum Vormärz. Zugleich bleibt offen, ob nicht auch der Spötter etwas verloren hat.
+- n: mittel
+  titel: Iphigenie sagt die Wahrheit
+  lp: [D.2-2.K3, D.2-2.K5, D.2-2.K2, D.2-2.K1]
+  text: |
+    Iphigenie, Priesterin auf Tauris, soll König Thoas belügen, damit ihr Bruder Orest und dessen Freund Pylades fliehen können. Sie entscheidet sich anders:
+
+    ```quelle
+    IPHIGENIE. Allein euch leg' ich's auf die Kniee! Wenn / Ihr wahrhaft seid, wie ihr gepriesen werdet, / So zeigt's durch euern Beistand und verherrlicht / Durch mich die Wahrheit! – Ja, vernimm, o König, / Es wird ein heimlicher Betrug geschmiedet: / […] / Und beide hab' ich nun, die Überbliebnen / Von Tantals Haus, in deine Hand gelegt: / Verdirb uns – wenn du darfst.
+
+    THOAS. Du glaubst, es höre / Der rohe Skythe, der Barbar, die Stimme / Der Wahrheit und der Menschlichkeit, die Atreus, / Der Grieche, nicht vernahm?
+
+    IPHIGENIE. Es hört sie jeder, / Geboren unter jedem Himmel, dem / Des Lebens Quelle durch den Busen rein / Und ungehindert fließt.
+    ```
+
+    *Johann Wolfgang Goethe, „Iphigenie auf Tauris“ (1787), 5. Aufzug, 3. Auftritt. „euch“ meint die Götter, Schrägstriche zeigen Versenden.*
+
+    a) Bestimme das Versmaß an „So zeigt's durch euern Beistand und verherrlicht“. b) Zeige zwei Leitideen der Klassik am Text. c) Erkläre die Wirkung von „Verdirb uns – wenn du darfst.“ d) Der Stoff ist antik. Beurteile, was Goethe damit gewinnt.
+  tipps:
+  - Zähle die Hebungen. Reimt sich etwas?
+  - „jeder, / Geboren unter jedem Himmel“
+  - Sie sagt „darfst“, nicht „kannst“.
+  loesung: |
+    a) Fünf Hebungen, regelmäßiger Wechsel von unbetont und betont, hier mit einer unbetonten Silbe am Ende, kein Reim: **Blankvers**. Die Enjambements halten ihn beweglich.
+
+    b) **Humanität:** Iphigenie setzt auf Wahrheit statt auf List und traut dem König Menschlichkeit zu. **Allgemeingültigkeit:** „Es hört sie jeder, / Geboren unter jedem Himmel“, die Stimme der Menschlichkeit hängt nicht an Herkunft. Thoas spielt selbst mit dem Wort „Barbar“: Gerade der angebliche Barbar kann edler handeln als der Grieche Atreus. Möglich ist auch die Autonomie: Sie handelt nach eigenem Gewissen, nicht nach dem Plan der Männer.
+
+    c) Der Imperativ liefert sie völlig aus, der Gedankenstrich lässt ihn kurz stehen. Dann bindet „wenn du darfst“ die Macht des Königs an ein Gesetz: Er **kann** sie töten, aber er **darf** es nicht. Die Wehrlose appelliert an seine sittliche Freiheit. Das ist stark, weil sie wirklich alles riskiert.
+
+    d) Der ferne Stoff macht den Konflikt allgemein: Es geht nicht um Weimar 1787, sondern um die Frage, ob Wahrheit Gewalt beenden kann. Die Antike ist zugleich Vorbild für die geschlossene Form. Goethe ändert den Stoff: Bei Euripides gelingt die Flucht durch List und das Eingreifen einer Göttin. Ein Einwand: Das Ideal kann lebensfern wirken, denn es hängt daran, dass der Mächtige zuhört.
+- n: mittel
+  titel: Ein Bild und ein Gedicht
+  lp: [D.2-2.K11, D.2-2.K10, D.2-2.K5]
+  text: |
+    **Bildbeschreibung:** Caspar David Friedrich, „Der Mönch am Meer“ (1808 bis 1810). Ein schmaler heller Streifen Strand, darüber ein schmaler Streifen fast schwarzes Meer. Ungefähr vier Fünftel des Bildes sind Himmel, unten dunkel, oben heller. Am Strand steht klein und allein eine Gestalt in dunklem Gewand. Kein Schiff, kein Baum, kein Rahmen aus Felsen.
+
+    Sieh dir das Bild wenn möglich im Netz oder im Buch an. Vergleiche es mit Eichendorffs „Mondnacht“: Verhältnis von Mensch und Natur, Gestaltung, Wirkung.
+  tipps:
+  - Aufteilung der Fläche entspricht im Gedicht dem Aufbau der Strophen.
+  - Kommt der Mensch zur Ruhe?
+  loesung: |
+    **Gemeinsam:** Ein einzelner Mensch steht vor einer grenzenlosen Natur, die auf etwas Höheres verweist. Beide sparen alles Nebensächliche aus. Der Himmel ist wichtiger als die Erde. Beides ist typisch romantisch.
+
+    **Unterschied:** Im Gedicht berühren sich Himmel und Erde („geküßt“), die Seele „spannte / Weit ihre Flügel aus“: Bewegung, Vertrauen, Heimkehr. Im Bild trennt das dunkle Meer beide Bereiche, die Gestalt steht fest und winzig da, es gibt keine Brücke. Das Gedicht gibt dem Menschen eine Stimme, der Maler zeigt ihn so klein, dass man sein Gesicht nicht kennt.
+
+    **Mittel:** Eichendorff arbeitet mit Klang, Rhythmus und Konjunktiv, Friedrich mit leerer Fläche, Horizont und Größenverhältnis. Zeit kann das Gedicht zeigen (vom Himmel über die Felder zur Seele), das Bild hält einen Augenblick an.
+
+    **Ergebnis:** Dieselbe Sehnsucht kann tröstlich oder verloren wirken. Romantik ist nicht nur Harmonie.
+- n: abitur
+  titel: Mondnacht im Kontext
+  lp: [D.2-2.K3, D.2-2.K5, D.2-2.K11, D.3-2.K5]
+  text: |
+    ```gedicht
+    # Mondnacht | Joseph von Eichendorff, 1837
+    Es war, als hätt der Himmel
+    Die Erde still geküßt,
+    Daß sie im Blütenschimmer
+    Von ihm nun träumen müßt.
+
+    Die Luft ging durch die Felder,
+    Die Ähren wogten sacht,
+    Es rauschten leis die Wälder,
+    So sternklar war die Nacht.
+
+    Und meine Seele spannte
+    Weit ihre Flügel aus,
+    Flog durch die stillen Lande,
+    Als flöge sie nach Haus.
+    ```
+
+    a) Interpretieren Sie das Gedicht. **(etwa 70 %)**
+
+    b) Erörtern Sie, ob das Gedicht eine Flucht vor der Wirklichkeit darstellt. Beziehen Sie Ihr Wissen über die Romantik ein. **(etwa 30 %)**
+  tipps:
+  - Achte auf die Konjunktive in Vers 1, 4 und 12.
+  - 'Himmel, Erde, Seele: drei Strophen, drei Schritte'
+  - Zeit der Restauration und beginnende Industrialisierung
+  loesung: |
+    **a)** Hypothese: Das Gedicht gestaltet einen Augenblick, in dem Natur und Seele an einer göttlichen Einheit teilzuhaben scheinen, und bewahrt diese Einheit durch den Konjunktiv als Ahnung.
+
+    Aufbau: Strophe 1 vereint Himmel und Erde im Bild des Kusses. Strophe 2 zeigt die Wirkung in der Landschaft. Strophe 3 öffnet sich zur Seele, ein kosmischer Vorgang wird zur inneren Bewegung.
+
+    Sprache: Himmel und Erde sind Liebende, das erinnert an antike Mythen von Uranos und Gaia. Der Irrealis „als hätt“ hält das in der Schwebe. Strophe 2 steht im Indikativ, kurze Hauptsätze im Zeilenstil reihen Sinneseindrücke: „ging“, „wogten sacht“, „rauschten leis“. Die sanften Verben und die Endsilben erzeugen Ruhe. „So sternklar“ verbindet die Landschaft wieder mit dem Himmel. In Strophe 3 löst das Enjambement „spannte / Weit“ die Ordnung auf und ahmt das Ausbreiten der Flügel nach. Die Seele als Vogel ist ein altes religiöses Bild. „Nach Haus“ meint bei dem gläubigen Eichendorff die ewige Heimat. Der Konjunktiv im letzten Vers, „Als flöge“, hält auch diese Heimkehr offen: Sie ist Sehnsucht, nicht Besitz.
+
+    Form: drei Volksliedstrophen, dreihebiger Jambus, Kreuzreim mit wechselnden Kadenzen. Die unreinen Reime „Himmel / Schimmer“ und „spannte / Lande“ deuten vorsichtig an, dass die Einheit nicht vollkommen ist.
+
+    **b)** Für die These der Flucht: Die gesellschaftliche Wirklichkeit fehlt ganz: Zensur und politische Enge nach 1819, erste Fabriken und Eisenbahnen. Das Ich verlässt die Welt nach oben. Dagegen: Das Gedicht behauptet keine heile Welt, die Konjunktive machen den Traum als Traum kenntlich. Die Erinnerung an Einheit kann ein Maßstab sein, an dem sich eine auf Nutzen gerichtete Zeit messen lassen muss. Romantik ist auch Kritik an Zweckdenken. Ergebnis zum Beispiel: weniger Flucht als Gegenentwurf, der allerdings nicht sagt, wie er zu verwirklichen wäre.
+- n: abitur
+  titel: 'Klassik und Romantik: zwei Antworten'
+  lp: [D.2-2.K4, D.2-2.K5, D.2-2.K12, D.3-2.K6]
+  text: |
+    „Die Klassik erzieht, die Romantik träumt.“ Erörtern Sie diese Aussage anhand von mindestens zwei Werken oder Gedichten. Beziehen Sie den geschichtlichen Hintergrund ein und beurteilen Sie zum Schluss, wie sinnvoll solche Epochenformeln sind.
+  tipps:
+  - Was stimmt, wo wird es zu einfach?
+  - Schwarze Romantik, romantische Sammlungen, Schlegels Programm
+  loesung: |
+    **Zustimmung:** Die Klassik antwortet auf den Terror der Französischen Revolution mit der Idee, dass erst der gebildete Mensch frei sein kann (Schillers Briefe zur ästhetischen Erziehung). In Goethes „Iphigenie auf Tauris“ siegt Wahrhaftigkeit über Gewalt, die Figur wird zum Vorbild. Romantische Texte zeigen dagegen Sehnsucht, Nacht und Wandern. In Eichendorffs „Sehnsucht“ bleibt das Ich träumend am Fenster.
+
+    **Einschränkung:** Auch die Klassik entwirft ein Ideal, das so nie Wirklichkeit war, sie träumt von einer harmonischen Antike. Die Romantik denkt und arbeitet: Schlegel entwirft eine Theorie der Universalpoesie, die Brüder Grimm sammeln Märchen und begründen die Sprachwissenschaft mit. Hoffmanns „Der Sandmann“ warnt vor der Fantasie ohne Halt. Hier wird nicht geträumt, sondern der Traum untersucht.
+
+    **Gemeinsamkeit:** Beide leiden an der Zerrissenheit der Moderne. Die Klassik sucht die Einheit im geformten Kunstwerk und im gebildeten Menschen, die Romantik im Unendlichen und Unfertigen.
+
+    **Urteil über die Formel:** Sie hilft beim Merken und zeigt einen wirklichen Unterschied im Menschenbild. Sie verdeckt aber Überschneidungen, Außenseiter wie Kleist, Hölderlin oder Jean Paul und die Werke von Frauen, die lange kaum im Kanon standen, etwa Karoline von Günderrode. Epochenbegriffe sollten Fragen an den Text eröffnen, nicht die Antwort vorwegnehmen.

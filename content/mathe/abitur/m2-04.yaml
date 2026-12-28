@@ -1,0 +1,20 @@
+id: m2-04
+satz: 2
+bereich: Geometrie
+gruppe: A1
+titel: Parallele Gerade
+einleitung: |
+  Gegeben sind $E: x_1 + x_2 - 2x_3 + 9 = 0$ und $g: \vec{X} = \begin{pmatrix}1\\0\\2\end{pmatrix} + \lambda\begin{pmatrix}1\\1\\1\end{pmatrix}$.
+teile:
+- nr: a
+  text: |
+    Zeige, dass $g$ echt parallel zu $E$ ist, und berechne den Abstand.
+  be: 3
+  loesung: |
+    $\vec{u} \circ \vec{n} = 1 + 1 - 2 = 0$ (1 BE). $1 + 0 - 4 + 9 = 6 \ne 0$, also echt parallel (1 BE). $d = \frac{6}{\sqrt{6}} = \sqrt{6}$ (1 BE).
+- nr: b
+  text: |
+    Gib eine Gleichung der Ebene an, die parallel zu $E$ ist und $g$ enthält.
+  be: 2
+  loesung: |
+    Gleicher Normalenvektor (1 BE), Punkt $(1 \mid 0 \mid 2)$ einsetzen: $x_1 + x_2 - 2x_3 + 3 = 0$ (1 BE).

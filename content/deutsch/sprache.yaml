@@ -1,0 +1,276 @@
+titel: Sprache, Denken, Kommunikation
+kurz: Varietäten, Wandel, Spracherwerb, Zeichen, Modelle, Macht
+lernbereich: D.4-1
+vis:
+- id: vierohren
+  titel: Vier Seiten einer Nachricht
+  lp: [D.4-1.K3, D.1-3.K1]
+- id: varietaeten
+  titel: Eine Aussage, viele Varietäten
+  lp: [D.4-1.K1, D.4-2.K1]
+glossar:
+- [Varietät, 'Ausprägung einer Sprache, etwa Dialekt, Jugendsprache oder Fachsprache.']
+- [Standardsprache, 'Überregionale, in Schule, Medien und Verwaltung verwendete Form mit festgelegten Normen.']
+- [Dialekt, 'Regionale Varietät mit eigener Lautung, eigenem Wortschatz und eigener Grammatik.']
+- [Soziolekt, Varietät einer sozialen Gruppe.]
+- [Ethnolekt, 'Sprechweise, die in mehrsprachigen Gruppen entstanden ist und auch von anderen genutzt wird.']
+- [Register, 'Sprachform, die man passend zur Situation wählt.']
+- [Konzeptionelle Mündlichkeit, 'Ein Text klingt nach Gespräch, auch wenn er geschrieben ist, zum Beispiel ein Chat (Koch/Oesterreicher).']
+- [Code-Switching, Wechsel zwischen Sprachen oder Varietäten innerhalb eines Gesprächs.]
+- [Innere Mehrsprachigkeit, Beherrschung mehrerer Varietäten derselben Sprache.]
+- [Sprachliches Zeichen, Verbindung aus Ausdruck (Lautbild) und Inhalt (Vorstellung) nach Saussure.]
+- [Arbitrarität, 'Willkürlichkeit des Zeichens: Zwischen Lautbild und Inhalt besteht kein natürlicher Zusammenhang.']
+- [Denotation, Grundbedeutung eines Wortes.]
+- [Konnotation, 'Mitschwingende Bedeutung, etwa Gefühl, Wertung oder Zugehörigkeit.']
+- [Sprachliche Relativität, 'Annahme, dass die Sprache das Denken beeinflusst (Sapir und Whorf).']
+- [Sprechakt, 'Handlung durch Sprechen, etwa versprechen, drohen, taufen (Austin, Searle).']
+- [Metakommunikation, Gespräch über das Gespräch.]
+karten:
+- - Vier Seiten einer Nachricht nach Schulz von Thun?
+  - Sachinhalt, Selbstkundgabe, Beziehungshinweis, Appell
+- - Bühlers Organon-Modell?
+  - Das Zeichen ist Ausdruck des Senders, Appell an den Empfänger, Darstellung von Gegenständen.
+- - Watzlawicks bekanntestes Axiom?
+  - Man kann nicht nicht kommunizieren.
+- - Symmetrisch und komplementär?
+  - Gespräch auf gleicher Ebene oder mit unterschiedlicher Stellung, etwa Arzt und Patient
+- - Vier Maximen von Grice?
+  - Quantität, Qualität, Relevanz, Modalität
+- - Starke und schwache Form der Whorf-Hypothese?
+  - 'Stark: Sprache bestimmt das Denken. Schwach: Sprache beeinflusst Aufmerksamkeit und Gewohnheiten. Belegt ist nur die schwache.'
+- - Drei Theorien des Spracherwerbs?
+  - Nachahmung und Verstärkung (Skinner), angeborene Fähigkeit (Chomsky), Interaktion (Bruner)
+- - Was zeigt die Form „gegeht“ bei Kindern?
+  - Sie haben eine Regel gebildet und übertragen sie. Bloße Nachahmung kann das nicht erklären.
+- - Ursachen des Sprachwandels?
+  - Bequemlichkeit, Kontakt, neue Dinge, Gruppenzugehörigkeit, politische Veränderungen
+- - Was ist Sprachwandel „von unsichtbarer Hand“ (Keller)?
+  - Viele Einzelne verfolgen eigene Ziele, niemand plant das Ergebnis.
+- - Signale von Dominanz im Gespräch?
+  - Unterbrechen, Themen setzen, lange Redezeit, Anrede, Lautstärke, Raum einnehmen
+- - Paraverbal und nonverbal?
+  - Stimme, Tempo, Pause, Betonung. Mimik, Gestik, Haltung, Abstand.
+quiz:
+- t: mc
+  f: „Der Müll ist noch da.“ Was sagt der Satz auf der Appellebene?
+  o:
+  - Bring ihn raus!
+  - Müll ist vorhanden.
+  - Ich sehe gut.
+  - Du bist mein Freund.
+  r: 0
+  e: 'Der Hörer kann auch den Beziehungshinweis hören: „Du bist unzuverlässig.“'
+- t: mc
+  f: Warum widerspricht „ich hab gegeht“ der reinen Nachahmungstheorie?
+  o:
+  - Das Kind hat die Form nie gehört und selbst nach einer Regel gebildet.
+  - Das Kind hört schlecht.
+  - Eltern sagen es oft so.
+  - Kinder lernen nur Wörter.
+  r: 0
+  e: Übergeneralisierung ist ein Zeichen von Regelwissen.
+- t: luecke
+  f: Ordne zu.
+  text: „Hund“ und „Köter“ haben ungefähr dieselbe {0}, aber unterschiedliche {1}. Dass das Tier auf Englisch „dog“ heißt, zeigt die {2} des Zeichens.
+  luecken:
+  - o:
+    - Denotation
+    - Konnotation
+    r: 0
+  - o:
+    - Konnotationen
+    - Denotationen
+    r: 0
+  - o:
+    - Arbitrarität
+    - Modalität
+    r: 0
+  e: „Köter“ wertet ab.
+- t: mc
+  f: Was sind Varietäten des Deutschen?
+  o:
+  - Bairisch
+  - Jugendsprache
+  - Juristendeutsch
+  - Niederländisch
+  r: [0, 1, 2]
+  e: Niederländisch ist eine eigene Sprache. Die Grenze ist auch politisch und geschichtlich begründet.
+- t: mc
+  f: „Hiermit eröffne ich die Sitzung.“ Was ist das Besondere?
+  o:
+  - Der Satz vollzieht, was er sagt.
+  - Er ist eine Lüge.
+  - Er ist Dialekt.
+  - Er beschreibt die Vergangenheit.
+  r: 0
+  e: Ein performativer Sprechakt. Er gelingt nur, wenn die Person dazu berechtigt ist.
+- t: sortieren
+  f: Ordne vom kindlichen Spracherwerb her.
+  schritte:
+  - Lallen
+  - erste Wörter
+  - Zweiwortsätze
+  - Übergeneralisierung von Regeln
+  - Nebensätze
+  e: Das Tempo ist verschieden, die Reihenfolge ähnlich.
+- t: fehler
+  f: Welcher Satz zum Sprachwandel ist nicht haltbar?
+  schritte:
+  - „Weil“ mit Hauptsatzstellung ist im Mündlichen verbreitet.
+  - Viele frühere Fehler sind heute Norm.
+  - Früher war das Deutsche fehlerfrei und einheitlich.
+  - Entlehnungen gibt es seit Jahrhunderten.
+  r: 2
+  e: Eine einheitliche Rechtschreibung gibt es erst seit 1901.
+- t: mc
+  f: 'Eine Chefin sagt zu ihrem Mitarbeiter: „Sie sollten vielleicht einmal über Pünktlichkeit nachdenken.“ Welche Beziehung zeigt sich?'
+  o:
+  - 'komplementär: höfliche Form, klare Anweisung'
+  - symmetrisch wie unter Freunden
+  - keine Beziehung
+  - umgekehrte Rangordnung
+  r: 0
+  e: Dass man es als Befehl versteht, liegt an den Rollen.
+- t: mc
+  f: Was lässt sich aus Untersuchungen zu Farbwörtern vorsichtig folgern?
+  o:
+  - Sprache kann beeinflussen, wie schnell man Farben unterscheidet.
+  - Ohne Wort sieht man die Farbe nicht.
+  - Alle Sprachen haben gleich viele Farbwörter.
+  - Sprache hat keinerlei Einfluss.
+  r: 0
+  e: Das stützt die schwache, nicht die starke Form.
+- t: mc
+  f: „Ja, tolle Idee“, sagt jemand mit verdrehten Augen. Was siegt meist in der Wahrnehmung?
+  o:
+  - das nonverbale Signal
+  - der Wortlaut
+  - die Grammatik
+  - der Dialekt
+  r: 0
+  e: Widersprechen sich die Kanäle, glaubt man eher dem Körper. So entsteht Ironie.
+aufgaben:
+- n: leicht
+  titel: Missverständnis erklären
+  lp: [D.4-1.K3, D.1-3.K1]
+  text: |
+    Lina: „Bist du immer noch am Handy?“ – Ben: „Immer dieses Kontrollieren!“ – Lina: „Ich wollte fragen, ob du mitessen willst.“
+
+    a) Beschreibe Linas ersten Satz auf allen vier Seiten.
+
+    b) Auf welchem Ohr hat Ben gehört?
+
+    c) Formuliere Linas Satz so um, dass er besser gelingt.
+  tipps:
+  - „immer noch“
+  loesung: |
+    a) Sache: Ben ist seit einiger Zeit am Handy. Selbstkundgabe: Ich warte, ich habe etwas vor. Beziehung: Ich darf dich darauf ansprechen, oder: Du bist unaufmerksam. Appell: Hör auf, komm essen.
+
+    b) Auf dem Beziehungsohr. „Immer noch“ klingt nach Vorwurf, Ben hört Kontrolle.
+
+    c) „Ich mache gerade Nudeln. Magst du mitessen?“ Sache und Appell sind klar, das Reizwort fehlt. Hilfreich ist auch Metakommunikation: „Das sollte kein Vorwurf sein.“
+- n: leicht
+  titel: Konnotationen
+  lp: [D.4-2.K2, D.4-2.K4]
+  text: |
+    Ordne die Wörter nach Wertung und erkläre den Unterschied: *sparsam, geizig, knauserig, kostenbewusst, bescheiden.* Schreibe dann zwei Sätze über dieselbe Person, einen freundlichen und einen abwertenden.
+  tipps:
+  - Wer würde welches Wort über sich selbst sagen?
+  loesung: |
+    Positiv: *bescheiden* (Haltung), *sparsam* (kluger Umgang), *kostenbewusst* (geschäftlich, sachlich). Negativ: *geizig* (gibt anderen nichts), *knauserig* (kleinlich, umgangssprachlich). Alle meinen, dass jemand wenig ausgibt, die Wertung liegt in der Konnotation.
+
+    „Herr Adler lebt sparsam und wirft nichts weg.“ / „Herr Adler ist so knauserig, dass er Teebeutel trocknet.“
+- n: mittel
+  titel: Bestimmt Sprache das Denken?
+  lp: [D.4-1.K2, D.2-3.K1]
+  text: |
+    ```quelle
+    „Wir zerlegen die Welt nicht so, wie sie von sich aus zerfällt. Wir zerlegen sie entlang der Linien, die unsere Sprache gezogen hat. Wer für den Schnee nur ein Wort hat, sieht Schnee. Wer zehn hat, sieht Pulver, Harsch, Matsch. Aber auch wer nur ein Wort hat, kann Skifahren lernen und wird dann bald ein zweites brauchen.“
+
+    *(für diese App geschrieben, zweiter Satz in Anlehnung an Benjamin Lee Whorf, 1940)*
+    ```
+
+    a) Gib die Position in eigenen Worten wieder.
+
+    b) Ordne sie der starken oder schwachen Relativitätshypothese zu.
+
+    c) Nenne ein Argument gegen die starke Form.
+  tipps:
+  - Der letzte Satz ist entscheidend.
+  loesung: |
+    a) Sprache gibt Unterscheidungen vor, mit denen wir Wirklichkeit gliedern. Mehr Wörter lenken den Blick auf mehr Unterschiede. Umgekehrt entstehen durch Erfahrung und Bedarf neue Wörter.
+
+    b) Schwache Form: Sprache lenkt Aufmerksamkeit, bestimmt aber nicht unüberwindlich. Der letzte Satz zeigt die Gegenrichtung vom Denken zur Sprache.
+
+    c) Übersetzungen sind möglich, wenn auch mit Umwegen. Menschen erfinden Wörter für Neues. Babys und Tiere unterscheiden Dinge ohne Wörter. Künstler und Musiker denken in Bildern und Klängen.
+- n: mittel
+  titel: Macht im Gespräch
+  lp: [D.4-1.K3, D.2-2.K3]
+  text: |
+    ```gedicht
+    # Der zerbrochne Krug, Eilfter Auftritt | Heinrich von Kleist, 1811
+    *Eve.* Den Hals ins Eisen stecken? Seid Ihr auch Richter?
+    Er dort, der Unverschämte, der dort sitzt,
+    Er selber war's –
+    *Walter.* Du hörst's, zum Teufel! Schweig!
+    Ihm bis dahin krümmt sich kein Haar –
+    *Eve.* Auf, Ruprecht!
+    Der Richter Adam hat den Krug zerbrochen!
+    ```
+
+    Untersuche die Signale von Macht und wie sie durchbrochen werden.
+  tipps:
+  - Anrede „Du“ und „Ihr“, Unterbrechung, Imperative
+  loesung: |
+    Walter hat die Macht der Institution: Er duzt Eve, sie muss „Ihr“ sagen. Er unterbricht sie genau in dem Moment, in dem sie den Täter nennt (Gedankenstrich), und befiehlt „Schweig!“ mit einem Fluch. Seine Beruhigung („krümmt sich kein Haar“) bleibt inhaltlich unklar.
+
+    Eve durchbricht die Ordnung dreifach: Sie stellt seine Rolle infrage („Seid Ihr auch Richter?“), sie wechselt den Adressaten von den Mächtigen zu Ruprecht, und sie gibt selbst Befehle („Auf, Ruprecht!“). Der vollständige Satz „Der Richter Adam hat den Krug zerbrochen!“ füllt einen ganzen Vers: Nach allen Andeutungen ist er schlicht und unumkehrbar. Als Sprechakt ist er eine Anklage, obwohl ihr niemand das Wort erteilt hat.
+- n: abitur
+  titel: Dialekt und Identität
+  lp: [D.4-1.K1, D.4-1.K2, D.3-2.K6]
+  text: |
+    ```quelle
+    **Reden, wie einem der Schnabel gewachsen ist**
+
+    Neulich im Seminar meldete sich ein Student aus dem Bayerischen Wald. Er hatte recht, und niemand merkte es, weil alle auf sein rollendes R lächelten. Man nennt so etwas charmant. Charmant ist ein freundliches Wort dafür, dass man nicht zuhört.
+
+    Dialekte gelten als bedroht, also werden sie gepflegt: auf Kaffeetassen, im Heimatfilm, einmal im Jahr auf dem Volksfest. Eine Sprache, die nur noch auf Tassen steht, ist aber keine Sprache mehr, sondern Porzellan.
+
+    Natürlich braucht ein Land eine gemeinsame Sprache. Niemand will einen Beipackzettel auf Niederbairisch. Doch die Standardsprache ist ein Werkzeug und kein Charakterzeugnis. Wer zwei Formen des Deutschen beherrscht, hat keinen Fehler, er hat eine Auswahl. Wir sollten aufhören, Kindern das eine abzugewöhnen, um ihnen das andere beizubringen.
+
+    *(erfundener Zeitungstext, für diese App geschrieben)*
+    ```
+
+    a) Analysieren Sie Argumentation und Sprache des Textes. **(etwa 50 %)**
+
+    b) Erörtern Sie, welche Rolle Dialekt in der Schule spielen sollte. Beziehen Sie sprachwissenschaftliche Begriffe ein. **(etwa 50 %)**
+  tipps:
+  - Was leistet das Beispiel am Anfang?
+  - 'Porzellan, Werkzeug, Auswahl: drei Metaphern'
+  - Innere Mehrsprachigkeit, Register, Prestige
+  loesung: |
+    **a)** *Position:* Dialekt soll als vollwertige Sprachform gelten und Kindern nicht abgewöhnt werden. *Aufbau:* szenischer Einstieg, Kritik an folkloristischer Pflege, Einräumung, These, Appell. *Argumente:* Beispiel des Studenten (soziale Benachteiligung trotz richtigen Inhalts), indirektes Argument (Pflege ohne Gebrauch ist wertlos), Konzession (gemeinsame Sprache nötig), Kernargument der doppelten Kompetenz. Belege fehlen, ein Einzelfall steht für viele. *Sprache:* Pointierte Umdefinition („Charmant ist ein freundliches Wort dafür, dass man nicht zuhört“) entlarvt Herablassung. „Porzellan“ steht für schön, zerbrechlich und unbenutzt. Der Gegensatz „Werkzeug“ und „Charakterzeugnis“ trennt Funktion und Bewertung. Antithese „keinen Fehler, … eine Auswahl“ wertet um. Das „Wir“ bindet die Leser ein. Humor (Beipackzettel) nimmt der Einräumung die Schärfe. *Intention:* Vorurteile bewusst machen.
+
+    **b)** *Für mehr Raum:* Innere Mehrsprachigkeit schult das Sprachbewusstsein, wer Formen vergleicht, versteht Grammatik besser. Dialekt gehört zur Identität und Nähe, Abwertung trifft die Person. *Für den Vorrang des Standards:* Er ermöglicht überregionale Verständigung, Teilhabe an Prüfungen und Beruf. Auch Kinder mit anderen Erstsprachen sind auf ihn angewiesen, sie dürfen durch Dialekt nicht ausgeschlossen werden. *Abwägung:* Entscheidend ist die Fähigkeit, das Register zu wechseln. Schule muss den Standard sicher vermitteln und zugleich Dialekte und Herkunftssprachen als Gegenstand und Ausdrucksform zulassen, etwa in Gesprächen, Literatur und Theater. *Schluss:* Nicht Dialekt oder Standard ist die Frage, sondern ob jemand frei wählen kann.
+- n: abitur
+  titel: Verdirbt das Netz die Sprache?
+  lp: [D.4-1.K1, D.4-2.K1, D.4-2.K3, D.3-2.K6]
+  text: |
+    Erörtern Sie, ob digitale Kommunikation zum Verfall der deutschen Sprache führt. Klären Sie zuerst, was „Verfall“ bedeuten könnte, und nutzen Sie diese Beobachtungen als Material:
+
+    ```quelle
+    **M 1** (Chat, erfunden) „kommst heut?“ – „kp, glaub schon“ – „ok 19 uhr. nimm jacke mit :)“
+
+    **M 2** (derselbe Verfasser, Bewerbung, erfunden) „Sehr geehrte Frau Peters, mit großem Interesse habe ich Ihre Ausschreibung gelesen.“
+    ```
+  tipps:
+  - 'Mündlich und schriftlich sind zwei Achsen: Medium und Stil.'
+  - Was leisten Abkürzung und Smiley?
+  loesung: |
+    **Begriff:** „Verfall“ setzt einen früheren besseren Zustand voraus. Sprachwissenschaftler sprechen neutral von Wandel. Prüfen lässt sich, ob Verständigung, Ausdrucksvielfalt oder Normkenntnis abnehmen.
+
+    **M 1:** getippt, aber dem Gespräch nachgebildet: Subjekt entfällt, Kleinschreibung, „kp“ (kein Plan). Das spart Zeit und ist für die Beteiligten eindeutig. Der Smiley ersetzt Tonfall und Mimik. Der Text ist **medial schriftlich, konzeptionell mündlich** (Koch/Oesterreicher). **M 2:** Derselbe Schreiber beherrscht die Norm und wechselt das Register.
+
+    **Für die Verfallsthese:** Wer nur kurze Nachrichten liest und schreibt, übt lange Satzgefüge und Argumentation weniger. Formen aus dem Chat rutschen in formelle Texte. Rechtschreibhilfen können eigenes Wissen verkümmern lassen. **Dagegen:** Noch nie wurde privat so viel geschrieben. Es entstehen neue Mittel der Verdichtung und Ironie. Klagen über Sprachverfall gab es in jeder Generation, auch über Zeitung, Telegramm und Fernsehen. Schwächen in der Norm haben mehrere Ursachen, etwa weniger Lesen.
+
+    **Ergebnis:** Das Netz verdirbt die Sprache nicht, es fügt eine Varietät hinzu. Problematisch wird es, wenn sie die einzige bleibt. Deshalb kommt es auf Übung im Registerwechsel an.

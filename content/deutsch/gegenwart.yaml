@@ -1,0 +1,268 @@
+titel: Literatur seit 1989, Kanon und Wertung
+kurz: Wende, Migration, Popliteratur, Autofiktion, Kanondebatte, literarische Qualität
+lernbereich: D.2-2
+vis:
+- id: kanonwaage
+  titel: Was macht einen Text gut?
+  lp: [D.2-2.K13, D.2-2.K12]
+- id: verfremden
+  titel: Gedicht umschreiben
+  lp: [D.2-2.K14, D.2-2.K3]
+glossar:
+- [Wendeliteratur, 'Literatur über Mauerfall, Vereinigung und ihre Folgen.']
+- [Popliteratur, 'Texte der 1990er Jahre mit Marken, Musik und Alltag, oft ironisch, etwa Krachts „Faserland“.']
+- [Postmoderne, 'Denk- und Schreibweise, die mit Zitaten, Gattungen und Erzählebenen spielt und an großen Erzählungen zweifelt.']
+- [Intertextualität, 'Bezug eines Textes auf andere Texte durch Zitat, Anspielung oder Umformung.']
+- [Autofiktion, 'Erzählen, das eigenes Leben und Erfindung bewusst vermischt.']
+- [Interkulturelle Literatur, 'Literatur, die Erfahrungen zwischen Sprachen und Kulturen gestaltet.']
+- [Kanon, 'Auswahl von Werken, die eine Gemeinschaft für besonders wichtig hält.']
+- [Triviale Literatur, Wertender Begriff für Texte mit einfachen Mustern und vorhersehbarer Handlung.]
+- [Rezeption, 'Aufnahme eines Werks durch Leser, Kritik und spätere Zeiten.']
+- [Poetik, 'Lehre oder Auffassung davon, was Dichtung ist und wie sie entsteht.']
+- [Produktive Rezeption, 'Kreativer Umgang mit einem Text, der zugleich eine Deutung ist.']
+karten:
+- - Drei Themen der Literatur seit 1989?
+  - Deutsche Vereinigung, Erinnerung an NS-Zeit und DDR, Migration und Identität, auch Klima und Digitalisierung
+- - Beispiele für Wendeliteratur?
+  - Brussig, „Helden wie wir“ (1995); Schulze, „Simple Storys“ (1998); Tellkamp, „Der Turm“ (2008); Seiler, „Kruso“ (2014)
+- - Beispiele für Literatur über Migration?
+  - Özdamar, „Das Leben ist eine Karawanserei“ (1992); Stanišić, „Herkunft“ (2019); Khider, „Ohrfeige“ (2016)
+- - Beispiele für die Erinnerung an die NS-Zeit seit den 1990ern?
+  - Schlink, „Der Vorleser“ (1995); Sebald, „Austerlitz“ (2001); Timm, „Am Beispiel meines Bruders“ (2003)
+- - Was ist ein Generationenroman?
+  - Er erzählt Geschichte über mehrere Generationen einer Familie, etwa Ruges „In Zeiten des abnehmenden Lichts“ (2011).
+- - Wozu dient ein Kanon?
+  - Gemeinsame Bezugspunkte, Orientierung, Weitergabe von Kultur
+- - Kritik am Kanon?
+  - Er schließt aus, spiegelt Machtverhältnisse, übersieht lange Autorinnen und Minderheiten und wirkt wie ein Naturgesetz.
+- - Fünf Kriterien für literarische Qualität?
+  - Stimmigkeit von Inhalt und Form, sprachliche Genauigkeit, Originalität, Vielschichtigkeit, Erkenntniswert
+- - Geschmacksurteil und Werturteil?
+  - „Gefällt mir“ beschreibt mich. Ein Werturteil nennt Kriterien und Belege, sodass andere widersprechen können.
+- - Was hat sich an Produktion und Rezeption geändert?
+  - Selbstverlag, Hörbuch, Buchblogs und Videos, Preise und Festivals, Texte aus KI
+- - Was ist ein Parallelgedicht?
+  - Ein eigenes Gedicht, das Bau und Muster der Vorlage übernimmt und den Inhalt verändert
+- - Warum ist Umschreiben auch Interpretieren?
+  - Man muss entscheiden, was am Original wesentlich ist, und merkt an der Änderung seine Wirkung.
+quiz:
+- t: mc
+  f: Welches Urteil ist ein begründetes Werturteil?
+  o:
+  - „Die Figur bleibt blass, weil jede ihrer Handlungen vorher erklärt wird.“
+  - „Voll langweilig.“
+  - „Ein Klassiker, also gut.“
+  - „Es wurde oft verkauft.“
+  r: 0
+  e: Kriterium und Beleg sind genannt, man kann es prüfen.
+- t: mc
+  f: Saša Stanišić mischt in „Herkunft“ Erinnerung, Erfindung und am Ende sogar ein Spiel mit Wahlmöglichkeiten. Was wird dadurch deutlich?
+  o:
+  - Herkunft ist auch eine Erzählung, die man gestaltet.
+  - Herkunft ist amtlich festgelegt.
+  - Der Autor vergaß das Ende.
+  - Es ist ein Kinderbuch.
+  r: 0
+  e: 'Die Form trägt die Aussage: Identität ist nicht eindeutig.'
+- t: mc
+  f: Was sind mögliche Gründe, einen Kanon zu verändern?
+  o:
+  - neue Entdeckungen vergessener Autorinnen
+  - veränderte Fragen einer Zeit
+  - Kritik an einseitiger Auswahl
+  - die Dicke der Bücher
+  r: [0, 1, 2]
+  e: Kanones waren nie fest, Büchner und Kleist wurden erst spät anerkannt.
+- t: luecke
+  f: Ergänze.
+  text: Wenn ein Roman andere Werke zitiert, nennt man das {0}. Mischt er eigenes Leben mit Erfundenem, spricht man von {1}. Beides ist beliebt in der {2} und danach.
+  luecken:
+  - o:
+    - Intertextualität
+    - Autofiktion
+    r: 0
+  - o:
+    - Autofiktion
+    - Popliteratur
+    r: 0
+  - o:
+    - Postmoderne
+    - Klassik
+    r: 0
+  e: Plenzdorfs „Neue Leiden“ zeigen, dass es Intertextualität auch früher gab.
+- t: sortieren
+  f: Ordne nach Erscheinungsjahr.
+  schritte:
+  - Christa Wolf, „Was bleibt“
+  - Schlink, „Der Vorleser“
+  - Kehlmann, „Die Vermessung der Welt“
+  - Erpenbeck, „Heimsuchung“
+  - Stanišić, „Herkunft“
+  e: 1990, 1995, 2005, 2008, 2019
+- t: fehler
+  f: Welcher Satz ist problematisch?
+  schritte:
+  - Bestseller können literarisch gut sein.
+  - Ein Text kann wichtig und trotzdem schwach erzählt sein.
+  - Was im Kanon steht, ist objektiv besser als alles andere.
+  - Kriterien helfen, über Geschmack zu sprechen.
+  r: 2
+  e: Der Kanon ist Ergebnis von Auswahlprozessen, nicht von Messung.
+- t: mc
+  f: Was meint „Migrationsliteratur“ und warum ist der Begriff umstritten?
+  o:
+  - Er bündelt ein Thema, legt Autoren aber auf ihre Herkunft fest.
+  - Er bezeichnet Reiseführer.
+  - Er ist ein Lob ohne Nachteil.
+  - Er gilt nur für Übersetzungen.
+  r: 0
+  e: Viele Autorinnen und Autoren wollen als deutschsprachige Schriftsteller gelesen werden.
+- t: mc
+  f: Der „deutsch-deutsche Literaturstreit“ 1990 begann mit Christa Wolfs „Was bleibt“. Worum ging es?
+  o:
+  - um das Verhältnis der Autorin zum DDR-Staat und die moralische Bewertung von Literatur
+  - um Rechtschreibung
+  - um Honorare
+  - um Reime
+  r: 0
+  e: Dahinter stand die Frage, wie weit Werk und politische Haltung zu trennen sind.
+- t: mc
+  f: Welche Aufgabe ist produktive Rezeption?
+  o:
+  - Schreibe Eves Tagebucheintrag nach dem Prozess.
+  - Zähle die Verse.
+  - Nenne das Erscheinungsjahr.
+  - Lerne den Klappentext.
+  r: 0
+  e: Der Eintrag muss zum Text passen und ist dadurch eine Deutung.
+- t: mc
+  f: Ein Roman aus der Sicht einer künstlichen Intelligenz verwendet nur Listen. Wann ist das gelungen?
+  o:
+  - wenn die Form etwas zeigt, was normale Erzählung nicht zeigen könnte
+  - immer, weil es neu ist
+  - nie, weil Listen keine Literatur sind
+  - wenn er kurz ist
+  r: 0
+  e: Neuheit allein ist noch keine Qualität, Stimmigkeit zählt.
+aufgaben:
+- n: leicht
+  titel: Themen zuordnen
+  lp: [D.2-2.K9]
+  text: |
+    Welches Thema der Gegenwartsliteratur steckt dahinter?
+
+    a) Eine Enkelin findet Briefe und erfährt, dass ihr Großvater Aufseher war.
+
+    b) Ein Mann in Leipzig verliert 1991 Arbeit und Nachbarn und erzählt davon komisch.
+
+    c) Eine Tochter übersetzt für ihre Mutter beim Amt.
+
+    d) Ein Erzähler trägt den Namen des Autors, erlebt aber Unmögliches.
+  tipps:
+  - Erinnerung, Wende, Migration, Autofiktion
+  loesung: |
+    a) Aufarbeitung der NS-Zeit durch die dritte Generation, Familiengedächtnis. b) Wendeliteratur, Verlust und Neuanfang, Komik als Abstand. c) Migration, Rollentausch in der Familie, Sprache und Macht. d) Autofiktion, Frage nach Wahrheit und Identität.
+- n: leicht
+  titel: Vom Geschmack zum Urteil
+  lp: [D.2-2.K13]
+  text: |
+    Mach aus den Sätzen begründete Werturteile. Erfinde dazu, wenn nötig, einen passenden Beleg und kennzeichne ihn: a) „Das Buch ist kitschig.“ b) „Der Film war besser.“
+  tipps:
+  - Kriterium, Beleg, Gegenprobe
+  loesung: |
+    a) „Der Schluss wirkt kitschig, weil das Gefühl nicht aus der Handlung entsteht, sondern behauptet wird: *(erfundener Beleg)* Die Sonne bricht genau in dem Moment durch die Wolken, in dem sich beide verzeihen.“ Kriterium: Stimmigkeit, Verzicht auf Klischee.
+
+    b) „Der Film überzeugt mich mehr, weil er die Angst der Figur mit langen stillen Einstellungen zeigt, während der Roman sie erklärt. Dafür fehlt ihm die Vorgeschichte, die im Buch die Tat verständlich macht.“ Kriterium: Nutzung der eigenen Mittel. Die Gegenprobe macht das Urteil fair.
+- n: mittel
+  titel: Parallelgedicht
+  lp: [D.2-2.K14, D.2-2.K10, D.4-2.K4]
+  text: |
+    Schreibe zu Eichendorffs „Mondnacht“ (siehe Thema Klassik und Romantik) eine Strophe oder ein ganzes Gedicht aus der Gegenwart. Behalte Strophenform und mindestens einen Konjunktiv. Erkläre anschließend in etwa 120 Wörtern, was du beibehalten und verändert hast.
+  tipps:
+  - Was wäre heute „nach Haus“?
+  loesung: |
+    **Beispiel:**
+
+    *Es war, als hätt das Fenster / die Stadt kurz angehaucht, / dass sie im Schein der Schirme / kein andres Licht mehr braucht.*
+
+    *Und meine Nachricht spannte / weit ihre Haken aus, / flog durch die stillen Netze, / als käm sie wo nach Haus.*
+
+    **Erläuterung:** Beibehalten sind der dreihebige Jambus, der Reim von Vers 2 und 4 (statt des vollen Kreuzreims), der Konjunktiv am Anfang und Ende und die Bewegung vom Außen zum eigenen Inneren. An die Stelle von Himmel und Erde treten Fenster und Stadt, an die Stelle der Seele eine Nachricht. „Haken“ meint die Empfangszeichen und ersetzt die „Flügel“: Aus dem Aufschwung wird Festhängen. Der Konjunktiv „als käm“ zeigt dieselbe Ungewissheit wie bei Eichendorff, aber ohne religiöse Heimat: „wo“ bleibt unbestimmt. Beim Umschreiben fiel mir auf, wie sehr das Original davon lebt, dass niemand sonst anwesend ist. Im neuen Text sind viele erreichbar, und trotzdem bleibt das Ich allein. Darin sehe ich den eigentlichen Unterschied der Zeiten.
+- n: mittel
+  titel: Wer kommt in den Kanon?
+  lp: [D.2-2.K12, D.2-2.K13, D.2-2.K1]
+  text: |
+    Deine Schule darf für die Oberstufe fünf Werke festlegen. Entwirf eine Liste, begründe die Auswahlkriterien und nenne ein Werk, auf das du bewusst verzichtest.
+  tipps:
+  - Epochen, Gattungen, Perspektiven, Schwierigkeit
+  loesung: |
+    **Beispielkriterien:** Verteilung über Epochen und Gattungen, Autorinnen und Autoren, unterschiedliche Erfahrungen, sprachliche Qualität, Gesprächsstoff.
+
+    **Beispielliste:** Kleist, „Der zerbrochne Krug“ (Komödie, um 1800); Droste-Hülshoff, „Die Judenbuche“ (Novelle, 1842, Schuld und Vorurteil); Kafka, „Die Verwandlung“ (Moderne); Seghers, „Transit“ (Exil); Stanišić, „Herkunft“ (Gegenwart).
+
+    **Verzicht:** „Faust I“ als Ganzschrift, stattdessen Auszüge. Begründung: Bedeutend, aber der Zeitbedarf verdrängt zwei andere Werke. **Einwand gegen die eigene Liste:** kein Lyrikband, kaum Weltliteratur. Eine gute Lösung zeigt, dass jede Auswahl Verluste hat und deshalb überprüfbar begründet werden muss.
+- n: abitur
+  titel: Gegenwartsprosa interpretieren
+  lp: [D.2-2.K3, D.2-2.K9, D.3-2.K5]
+  text: |
+    ```quelle
+    **Formular 7**
+
+    Im Amt sagt meine Mutter nichts. Zu Hause sagt sie viel, sie sagt es laut und in einer Sprache, in der es für Schnee vier Wörter gibt und für Formular keines.
+
+    Ich bin elf. Ich übersetze.
+
+    Was macht Ihr Mann, fragt die Frau hinter dem Glas. Was macht Papa, frage ich. Er wartet, sagt meine Mutter. Er sucht Arbeit, sage ich.
+
+    Seit wann sind Sie hier. Seit dem Winter, sagt meine Mutter, als die Birne in der Küche kaputtging und wir dachten, das ganze Land ist dunkel. Seit Januar, sage ich.
+
+    Die Frau tippt. Sie hat ein Bild von einem Hund. Gesundheitlich alles in Ordnung?
+
+    Meine Mutter sieht mich an. Dann sieht sie den Hund an. Sag ihr, sagt sie, dass ich nachts das Meer höre. Hier ist kein Meer.
+
+    Ja, sage ich. Alles in Ordnung.
+
+    Die Frau lächelt mich an. Du sprichst aber schön Deutsch, sagt sie.
+
+    Auf dem Heimweg fragt meine Mutter, was die Frau zuletzt gesagt hat. Sie mag deinen Mantel, sage ich.
+
+    Meine Mutter streicht über den Ärmel. Er ist blau, sagt sie, wie –. Und dann sagt sie das Wort, das ich nicht kenne.
+
+    *(für diese App geschrieben)*
+    ```
+
+    a) Interpretieren Sie den Text. **(etwa 75 %)**
+
+    b) Erörtern Sie knapp, ob die Bezeichnung „Migrationsliteratur“ dem Text gerecht wird. **(etwa 25 %)**
+  tipps:
+  - Vergleiche jeweils, was gesagt und was übersetzt wird.
+  - Wer schützt wen?
+  - Was bedeutet das unbekannte Wort am Schluss?
+  loesung: |
+    **a)** *Hypothese:* Der Text zeigt ein Kind, das zwischen zwei Sprachen vermittelt und dabei das Leid der Mutter unhörbar macht. Aus Liebe und Anpassung entsteht eine neue Fremdheit zwischen beiden.
+
+    *Situation und Aufbau:* Gespräch im Amt in drei Fragen, Lob, Heimweg. Das Muster ist ähnlich: Frage des Amts, Antwort der Mutter, verkürzte Wiedergabe. Die Abweichung wächst: von „wartet“ zu „sucht Arbeit“ (Beschönigung), vom Bild der dunklen Küche zu „Seit Januar“ (Verlust der Erfahrung), vom Meer zu „Alles in Ordnung“ (Verschweigen einer seelischen Not).
+
+    *Erzählweise:* Ich-Form aus der Sicht des elfjährigen Kindes, Präsens, unmittelbare Wirkung. Rede steht ohne Anführungszeichen, die Stimmen gehen ineinander über und das Kind ist der Ort, an dem sie sich treffen. Kurze Sätze: „Ich bin elf. Ich übersetze.“ Der Parallelismus zeigt die Last einer Erwachsenenrolle.
+
+    *Bilder:* Glas und Formular stehen für Trennung und Verwaltung. „Für Schnee vier Wörter … und für Formular keines“ stellt zwei Welten gegenüber. Die Sprache der Mutter ist bildhaft, die des Amts fragt nur Daten. Das nächtliche **Meer** ist Heimweh, vielleicht auch die Erinnerung an eine Flucht. Der Hund auf dem Foto bekommt mehr Blick als der Mensch.
+
+    *Ironie:* Das Lob „Du sprichst aber schön Deutsch“ ist freundlich und herablassend. Das Kind übersetzt auch dies falsch, um die Mutter nicht zu verletzen.
+
+    *Schluss:* Die Lüge vom Mantel schenkt der Mutter einen Augenblick Freude. Dann fehlt dem Kind selbst ein Wort ihrer Sprache. Wer das Deutsche gewinnt, verliert etwas von der Herkunft. Der Gedankenstrich lässt eine Lücke, die auch die Leser nicht füllen können. Thematisch: Identität, Sprache und Macht.
+
+    **b)** *Dafür:* Ankunft, Amt, Sprachwechsel sind typische Erfahrungen, der Begriff macht sie sichtbar. *Dagegen:* Er ordnet nach Stoff oder Herkunft der Verfasser und übersieht das Allgemeine: Kinder schützen Eltern, Sprache reicht nie ganz. Auch die Gestaltung (Leerstellen, Wiederholung) verlangt literarische Maßstäbe. *Ergebnis:* als Themenangabe brauchbar, als Schublade zu eng.
+- n: abitur
+  titel: Was bleibt?
+  lp: [D.2-2.K12, D.2-2.K13, D.2-2.K11, D.3-2.K6]
+  text: |
+    „In hundert Jahren wird man von der Literatur unserer Zeit nur noch die Serien kennen.“ Verfassen Sie einen Essay (etwa 800 Wörter) zur Frage, was Literatur dauerhaft macht. Beziehen Sie Werke aus mehreren Epochen ein.
+  tipps:
+  - Ein Leitbild suchen, z. B. Flaschenpost, Dachboden, Museum
+  - Wechsel von Beispiel, Gedanke, Zweifel
+  loesung: |
+    **Leitbild (Beispiel):** ein Dachboden, auf den jede Zeit etwas stellt, und niemand weiß, was die Enkel herunterholen.
+
+    **Gedankengang:** 1. Einstieg: Uraufführung des „Zerbrochnen Krugs“ 1808, ein Misserfolg. Heute ist er Prüfungsstoff. Dauer ist also nicht vorhersehbar. 2. Büchners „Woyzeck“ lag als kaum lesbares Manuskript herum und wurde erst 1913 aufgeführt. Es braucht jemanden, der wiederfindet. 3. Umgekehrt: Vielgelesene Erfolgsautoren des 19. Jahrhunderts sind vergessen. 4. Was hilft beim Überdauern? Offene Stellen, die jede Zeit neu füllt (Kafkas Tür), eine Sprache, die man im Ohr behält (Goethes fünf Silben „Warte nur, balde“), Fragen ohne Verfallsdatum. 5. Zweifel: Vielleicht ist es auch Macht, denn wer nicht gedruckt wurde, kann nicht wiederkehren. 6. Serien erzählen tatsächlich mit großen Bögen, manche werden bleiben. Der Gegensatz ist falsch: Auch „Der zerbrochne Krug“ lebt durch Aufführungen. 7. Schluss: zurück zum Dachboden: *„Räumen wir ihn also nicht zu gründlich auf.“*
+
+    **Bewertung:** eigenständige Gedankenführung, tragendes Bild, passende Beispiele, Abwägung, stilistische Beweglichkeit, kein bloßes Pro und Contra.

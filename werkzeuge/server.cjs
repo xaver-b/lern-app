@@ -1,0 +1,4 @@
+// Kleiner Server für dist/, nur für Tests.
+const http = require('http'), fs = require('fs'), p = require('path');
+const W = p.join(__dirname, '..', 'dist'), T = { '.js': 'text/javascript', '.html': 'text/html', '.css': 'text/css', '.wasm': 'application/wasm', '.bin': 'application/octet-stream', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml' };
+module.exports = () => new Promise((ok) => { const s = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]), f = p.join(W, p.normalize(u === '/' ? '/index.html' : u)); if (!f.startsWith(W) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': T[p.extname(f)] || 'text/plain' }); fs.createReadStream(f).pipe(r); }).listen(0, () => ok({ url: 'http://localhost:' + s.address().port + '/', zu: () => { s.closeAllConnections(); s.close(); } })); });

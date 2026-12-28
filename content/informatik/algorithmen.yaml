@@ -1,0 +1,232 @@
+titel: Algorithmen, Komplexität und Berechenbarkeit
+kurz: Laufzeit, Landau-Notation, Sortieren, Rucksack, P und NP, Halteproblem.
+lernbereich: '13.4'
+vis:
+  - { id: sortieren, titel: Bubblesort und Mergesort, lp: [13.4.I3, 13.4.K2, 13.4.K6] }
+  - { id: landau, titel: Landau-Notation, lp: [13.4.K3, 13.4.I4, 13.4.I2] }
+  - { id: rucksack, titel: Rucksackproblem, lp: [13.4.K5, 13.4.I5, 13.4.I6] }
+  - { id: rundreise, titel: Rundreise, lp: [13.4.K5, 13.4.I6] }
+visCode: [heft/sortieren/Sortierer.java#bubble, heft/sortieren/Sortierer.java#merge, heft/rucksack/Rucksack.java#brute]
+glossar:
+  - [Algorithmus, 'Endliche, eindeutige und ausführbare Vorschrift zur Lösung eines Problems.']
+  - [Turing-berechenbar, 'Funktion, die eine Turingmaschine für jede Eingabe aus dem Definitionsbereich berechnet.']
+  - [Church-Turing-These, 'Vermutung, dass alles intuitiv Berechenbare auch von einer Turingmaschine berechnet werden kann.']
+  - [Landau-Notation, 'Schreibweise $O(g(n))$ für das Wachstum einer Funktion für große $n$ ohne konstante Faktoren.']
+  - [Worst Case, 'Aufwand bei der ungünstigsten Eingabe einer Größe.']
+  - [Best Case, 'Aufwand bei der günstigsten Eingabe einer Größe.']
+  - [Average Case, 'Durchschnittlicher Aufwand über alle Eingaben einer Größe.']
+  - [Bubblesort, 'Sortierverfahren, das benachbarte Elemente vergleicht und tauscht. Quadratische Laufzeit.']
+  - [Mergesort, 'Sortierverfahren, das teilt, rekursiv sortiert und mischt. Laufzeit in $O(n \log n)$.']
+  - [Greedy, 'Strategie, in jedem Schritt die im Moment beste Möglichkeit zu wählen.']
+  - [Divide and Conquer, 'Strategie: Problem teilen, Teile lösen, Lösungen zusammensetzen.']
+  - [Reduktion, 'Zurückführen eines Problems auf ein anderes, für das es schon ein Verfahren gibt.']
+  - [Rucksackproblem, 'Auswahl von Gegenständen mit größtem Gesamtwert bei begrenztem Gewicht.']
+  - [Problem des Handlungsreisenden, 'Suche nach der kürzesten Rundreise durch alle Städte.']
+  - [SAT-Problem, 'Frage, ob eine logische Formel durch eine Belegung der Variablen wahr werden kann.']
+  - [Clique, 'Gruppe von Knoten eines Graphen, die alle direkt miteinander verbunden sind.']
+  - [P, 'Menge der Entscheidungsprobleme, die in polynomieller Zeit lösbar sind.']
+  - [NP, 'Menge der Entscheidungsprobleme, deren Lösungen in polynomieller Zeit überprüfbar sind.']
+  - [Halteproblem, 'Frage, ob ein beliebiges Programm mit einer beliebigen Eingabe anhält. Nicht berechenbar.']
+karten:
+  - [Nenne die Eigenschaften eines Algorithmus., 'Endlich beschrieben, eindeutige und ausführbare Schritte, liefert nach endlich vielen Schritten ein Ergebnis.']
+  - [Wann heißt eine Funktion Turing-berechenbar?, 'Wenn es eine Turingmaschine gibt, die für jede Eingabe aus dem Definitionsbereich hält und den Funktionswert auf dem Band hinterlässt.']
+  - [Was besagt die Church-Turing-These?, 'Alles, was intuitiv berechenbar ist, kann auch eine Turingmaschine berechnen.']
+  - ['Was bedeutet $f(n) \in O(g(n))$?', '$f$ wächst höchstens so schnell wie $g$, bis auf einen konstanten Faktor und für große $n$.']
+  - ['Ordne nach Wachstum: $n^2$, $\log n$, $2^n$, $n$, $n \log n$', '$\log n$, $n$, $n \log n$, $n^2$, $2^n$']
+  - [Wie viele Vergleiche braucht Bubblesort im Worst Case?, '$\frac{n(n-1)}{2}$, also $O(n^2)$.']
+  - ['Warum liegt Mergesort in $O(n \log n)$?', 'Etwa $\log_2 n$ Ebenen durch das Halbieren, in jeder Ebene höchstens $n$ Vergleiche beim Mischen.']
+  - [Was ist Greedy und welchen Nachteil hat es?, 'In jedem Schritt das im Moment Beste wählen. Das Ergebnis ist nicht immer optimal.']
+  - ['Was bedeutet es, SAT auf Clique zurückzuführen?', 'Man übersetzt die Formel in einen Graphen und löst SAT mit einem Verfahren für das Cliquenproblem.']
+  - [Unterschied zwischen P und NP?, 'P: in polynomieller Zeit lösbar. NP: Lösung in polynomieller Zeit überprüfbar.']
+  - ['Warum ist P ≟ NP wichtig für Verschlüsselung?', 'Viele Verfahren beruhen darauf, dass Überprüfen leicht, Finden aber schwer ist. Bei P = NP könnte Letzteres schnell gehen.']
+  - [Was ist das Halteproblem und was weiß man darüber?, 'Entscheiden, ob ein beliebiges Programm mit beliebiger Eingabe anhält. Es ist nicht berechenbar.']
+  - [Unterschied zwischen Komplexität eines Algorithmus und eines Problems?, 'Algorithmus: Aufwand dieses Verfahrens. Problem: Aufwand des besten möglichen Verfahrens.']
+  - [Wie viele Rundreisen gibt es bei $n$ Städten (Hin- und Rückrichtung gleich)?, '$\frac{(n-1)!}{2}$']
+quiz:
+  - { t: mc, f: 'Zu welcher Klasse gehört $4n^2 + 300n + 7$?', o: ['$O(n)$', '$O(n^2)$, und nicht in $O(n)$', '$O(1)$', '$O(\log n)$'], r: 1, e: 'Die höchste Potenz bestimmt das Wachstum.' }
+  - { t: eingabe, f: 'Wie viele Vergleiche macht Bubblesort (ohne vorzeitigen Abbruch) bei 20 Elementen?', antwort: ['190'], e: '$\frac{20 \cdot 19}{2} = 190$.' }
+  - { t: eingabe, f: 'Das Feld 5, 2, 8, 1 wird mit Bubblesort sortiert. Wie sieht es nach dem ersten Durchgang aus? (mit Leerzeichen)', antwort: ['2 5 1 8'], e: '5 und 2 tauschen, 5 und 8 bleiben, 8 und 1 tauschen.' }
+  - { t: mc, f: 'Die Laufzeit eines Programms wächst quadratisch. Für $n = 1000$ braucht es eine Sekunde. Was erwartest du ungefähr für $n = 10\,000$?', o: ['10 s', '20 s', '100 s', '1000 s'], r: 2, e: 'Zehnfaches $n$ bedeutet hundertfacher Aufwand.' }
+  - t: sortieren
+    f: Ordne die Laufzeiten von langsam wachsend zu schnell wachsend.
+    schritte: ['$O(\log n)$', '$O(n)$', '$O(n \log n)$', '$O(n^2)$', '$O(2^n)$']
+    e: Exponentielles Wachstum überholt jedes Polynom.
+  - { t: mc, f: 'Welche Aussagen stimmen sicher?', o: ['Jedes Problem in P liegt auch in NP.', 'P ≠ NP ist bewiesen.', 'NP bedeutet „nicht polynomiell“.', 'SAT liegt in NP.'], r: [0, 3], e: 'Wer schnell lösen kann, kann auch schnell überprüfen. Eine Belegung für SAT einzusetzen geht schnell.' }
+  - t: fehler
+    f: 'Mergesort: Welche Zeile ist falsch?'
+    schritte: ['`if (feld.length <= 1) return feld;`', '`int mitte = feld.length / 2;`', '`int[] links = mergesort(copyOfRange(feld, 0, mitte));`', '`int[] rechts = mergesort(copyOfRange(feld, mitte + 1, feld.length));`', '`return mischen(links, rechts);`']
+    r: 3
+    e: 'Bei `copyOfRange` zählt das Ende nicht mit. Die rechte Hälfte beginnt also bei `mitte`, sonst fehlt ein Element.'
+  - { t: mc, f: 'Städte A, B, C, D mit AB 1, AC 4, AD 10, BC 2, BD 5, CD 3. Welche Länge findet „nächster Nachbar“ ab A?', o: ['13', '14', '16', '18'], r: 2, e: 'A, B (1), C (2), D (3), zurück (10): 16. Optimal wäre A, B, D, C, A mit 1 + 5 + 3 + 4 = 13.' }
+  - t: luecke
+    f: Ergänze den Beweis zum Halteproblem.
+    text: 'Man nimmt an, dass ein Programm `haelt` existiert. Daraus baut man `seltsam`. Hält `seltsam(seltsam)` an, dann {0}. Läuft es endlos, dann {1}. Das ist ein {2}.'
+    luecken: [{ o: [läuft es endlos, hält es an], r: 0 }, { o: [hält es an, läuft es endlos], r: 0 }, { o: [Widerspruch, Algorithmus, Best Case], r: 0 }]
+    e: Weil beide Fälle unmöglich sind, kann es das Programm `haelt` nicht geben.
+  - { t: mc, f: 'Welche Strategie steckt in Mergesort?', o: ['Greedy', 'Brute-Force', 'Divide and Conquer', 'Reduktion'], r: 2, e: 'Teilen, Hälften sortieren, mischen.' }
+  - { t: eingabe, f: 'Eine Methode ruft sich für $n$ zweimal mit $n - 1$ auf, bei $n = 0$ endet sie. Wie viele Aufrufe gibt es insgesamt für $n = 4$, den ersten mitgezählt?', antwort: ['31'], e: '$1 + 2 + 4 + 8 + 16 = 31 = 2^5 - 1$.' }
+  - { t: mc, f: 'Was spricht für die Church-Turing-These?', o: ['Sie wurde mathematisch bewiesen.', 'Alle bisher bekannten Rechenmodelle können nicht mehr als die Turingmaschine.', 'Turingmaschinen sind besonders schnell.', 'Jede Funktion ist berechenbar.'], r: 1, e: 'Beweisen kann man sie nicht, aber jedes bekannte Modell ist gleich stark oder schwächer.' }
+aufgaben:
+  - n: leicht
+    titel: Sortieren von Hand
+    lp: [13.4.I3, 13.4.K2]
+    text: |
+      Sortiere 7, 3, 6, 2 einmal mit Bubblesort und einmal mit Mergesort.
+
+      a) Gib bei Bubblesort das Feld nach jedem Durchgang an. b) Zeichne das Teilen und Mischen bei Mergesort. c) Zähle jeweils die Vergleiche.
+    tipps: ['Bubblesort hat bei vier Zahlen drei Durchgänge.', 'Mischen von [3, 7] und [2, 6]: Vergleiche immer die vordersten Zahlen.']
+    loesung: |
+      a) 3 6 2 7, dann 3 2 6 7, dann 2 3 6 7.
+
+      b)
+
+      ```text
+      7 3 6 2
+      7 3 | 6 2
+      7 | 3 | 6 | 2
+      3 7 | 2 6
+      2 3 6 7
+      ```
+
+      c) Bubblesort: 3 + 2 + 1 = 6 Vergleiche. Mergesort: 1 + 1 für die Paare, beim letzten Mischen 3 (3 mit 2, 3 mit 6, 7 mit 6), zusammen 5.
+  - n: leicht
+    titel: Laufzeitklassen bestimmen
+    lp: [13.4.K3, 13.4.I4, 13.4.K2]
+    text: |
+      Bestimme für jedes Codestück, wie oft `x++` in Abhängigkeit von $n$ ausgeführt wird, und gib die Klasse in O-Notation an. Bei c) sei $n$ eine Zweierpotenz.
+
+      ```pseudo
+      a) für i von 1 bis n: für j von 1 bis 5: x++
+      b) für i von 1 bis n: für j von i bis n: x++
+      c) i = n; solange i > 1: x++; i = i / 2
+      ```
+    tipps: ['Bei b): Für i = 1 sind es n Durchläufe, für i = 2 sind es n − 1.', 'Bei c): Wie oft kann man n halbieren, bis 1 übrig ist?']
+    loesung: |
+      a) $5n$, also $O(n)$.
+
+      b) $n + (n-1) + … + 1 = \frac{n(n+1)}{2}$, also $O(n^2)$.
+
+      c) $\log_2 n$, also $O(\log n)$.
+  - n: mittel
+    titel: Messreihe und Problemkomplexität
+    lp: [13.4.K2, 13.4.K6, 13.4.I2, 13.4.I7]
+    text: |
+      Zwei Programme A und B lösen dasselbe Problem. Gemessen wurde:
+
+      | $n$ | 1000 | 2000 | 4000 | 8000 |
+      |---|---|---|---|---|
+      | A in ms | 20 | 81 | 322 | 1290 |
+      | B in ms | 60 | 121 | 239 | 481 |
+
+      a) Bestimme für beide Programme ein plausibles Laufzeitverhalten.
+
+      b) Schätze die Zeiten für $n = 16\,000$ ab und beurteile, welches Programm sich wann eignet.
+
+      c) Nenne zwei Gründe, warum Messungen allein kein Beweis sind.
+
+      d) Der Algorithmus von A liegt in $O(n^2)$. Erläutere, was daraus für die Komplexität des **Problems** folgt und was nicht.
+    tipps: ['Vergleiche jeweils die Zeit bei doppeltem $n$.', 'Bis wohin ist A schneller?', 'Die Komplexität eines Problems richtet sich nach dem besten möglichen Algorithmus.']
+    loesung: |
+      a) A: Bei doppeltem $n$ etwa vierfache Zeit, also quadratisch. B: etwa doppelte Zeit, also linear.
+
+      b) A: rund $4 \cdot 1290 \approx 5200$ ms, B: rund $2 \cdot 481 \approx 960$ ms. Bis etwa $n = 2000$ ist A schneller, darüber B. Für große Datenmengen eignet sich nur B.
+
+      c) Die Zeiten hängen vom Computer und von anderen laufenden Programmen ab. Außerdem wurden nur einzelne Eingaben gemessen, der Worst Case kann fehlen.
+
+      d) Es folgt eine obere Schranke: Das Problem lässt sich mit höchstens quadratischem Aufwand lösen. Es folgt nicht, dass es nicht besser geht. Programm B legt hier sogar nahe, dass linearer Aufwand reicht.
+  - n: mittel
+    titel: Greedy scheitert
+    lp: [13.4.K5, 13.4.K6, 13.4.I5, 13.4.I6]
+    text: |
+      Eine Drohne trägt höchstens 8 kg. Pakete: P (4 kg, 24 €), Q (3 kg, 15 €), R (3 kg, 14 €), S (5 kg, 26 €).
+
+      a) Führe Greedy nach dem Wert pro Kilogramm durch. b) Bestimme die optimale Auswahl. c) Vergleiche den Aufwand beider Verfahren für $n$ Pakete und gib eine Situation an, in der Greedy trotzdem sinnvoll ist.
+    tipps: ['Wert pro kg: P 6, Q 5, S 5,2, R 4,67.', 'Welche Auswahl nutzt die 8 kg voll aus?', 'Wie viele Teilmengen hat eine Menge mit n Elementen?']
+    loesung: |
+      a) P (6 €/kg) passt, Rest 4 kg. S (5,2) passt nicht. Q (5) passt, Rest 1 kg. Gesamtwert 24 + 15 = 39 €.
+
+      b) Q und S wiegen genau 8 kg und bringen 41 €. Alle anderen zulässigen Auswahlen bringen weniger, zum Beispiel P und Q 39 €, R und S 40 €.
+
+      c) Brute-Force prüft bis zu $2^n$ Teilmengen, also exponentiell. Greedy muss sortieren und einmal durchlaufen, das geht in $O(n \log n)$. Bei vielen Paketen und wenig Zeit, zum Beispiel beim Beladen im laufenden Betrieb, reicht eine gute Näherung.
+  - n: mittel
+    titel: Turingmaschine verdoppelt
+    lp: [13.4.K1, 13.4.I1]
+    text: |
+      Eine natürliche Zahl $n \ge 1$ wird als $n$ Striche geschrieben: 3 ist `111`. Zeige, dass $f(n) = 2n$ Turing-berechenbar ist: Beschreibe eine Idee und gib die Übergänge an.
+    tipps: ['Markiere einen Strich mit X und schreibe dafür ein Y ans Ende.', 'Ist kein Strich mehr übrig, ersetze X und Y durch 1.']
+    loesung: |
+      Idee: Für jede 1 wird X geschrieben und rechts ein Y angehängt. Danach gibt es gleich viele X und Y. Zum Schluss werden alle durch 1 ersetzt.
+
+      ```tm
+      start q0
+      ende qe
+      q0 1 -> q1 X R
+      q1 1 -> q1 1 R
+      q1 Y -> q1 Y R
+      q1 □ -> q2 Y L
+      q2 Y -> q2 Y L
+      q2 1 -> q2 1 L
+      q2 X -> q0 X R
+      q0 Y -> q3 Y L
+      q3 X -> q3 X L
+      q3 □ -> q4 □ R
+      q4 X -> q4 1 R
+      q4 Y -> q4 1 R
+      q4 □ -> qe □ N
+      ```
+
+      Für `11`: X1 → X1Y → XXY → XXYY → 1111. Da die Maschine für jedes $n \ge 1$ hält und $2n$ Striche hinterlässt, ist $f$ Turing-berechenbar.
+  - n: abitur
+    titel: Rekursive Aufrufe zählen
+    lp: [13.4.K2, 13.4.K3, 13.4.K6, 13.4.K4]
+    text: |
+      ```pseudo
+      Methode f(n)
+        wenn n = 0 dann
+          gib 1 zurück
+        endeWenn
+        gib f(n - 1) + f(n - 1) zurück
+      ```
+
+      a) Bestimme $f(3)$ und die Anzahl aller Aufrufe von f dabei. **(3 BE)**
+
+      b) Gib die Zahl der Aufrufe $A(n)$ als Term an, begründe ihn und nenne die Klasse in O-Notation. **(4 BE)**
+
+      c) Ändere eine Zeile so, dass dasselbe Ergebnis in $O(n)$ berechnet wird. **(2 BE)**
+
+      d) Ein Angreifer probiert Schlüssel aus $n$ Bit durch, 1 Milliarde pro Sekunde. Vergleiche $n = 30$ und $n = 60$ und erläutere, warum exponentieller Aufwand hier erwünscht ist. **(4 BE)**
+    tipps: ['Zeichne den Aufrufbaum. In jeder Ebene verdoppelt sich die Zahl der Aufrufe.', '$1 + 2 + 4 + … + 2^n$ ist eine geometrische Summe.', 'Warum zweimal dasselbe berechnen?', '$2^{30} \approx 1{,}07 \cdot 10^9$, $2^{60} \approx 1{,}15 \cdot 10^{18}$']
+    loesung: |
+      a) $f(3) = 8$. Aufrufe: $1 + 2 + 4 + 8 = 15$.
+
+      b) $A(n) = 2^{n+1} - 1$. Der Aufrufbaum hat die Ebenen 0 bis $n$, in Ebene $i$ stehen $2^i$ Aufrufe. Die Summe $1 + 2 + … + 2^n$ ist $2^{n+1} - 1$. Das liegt in $O(2^n)$.
+
+      c) `gib 2 * f(n - 1) zurück`. Jetzt gibt es nur noch $n + 1$ Aufrufe.
+
+      d) $n = 30$: rund 1 Sekunde. $n = 60$: rund $1{,}15 \cdot 10^9$ Sekunden, das sind etwa 36,6 Jahre. Doppelte Schlüssellänge bedeutet hier das Milliardenfache an Zeit. Für die Berechtigten steigt der Aufwand beim Ver- und Entschlüsseln dagegen nur wenig. Der exponentielle Aufwand des Durchprobierens ist also genau der Schutz.
+  - n: abitur
+    titel: SAT, Clique und Halteproblem
+    lp: [13.4.K5, 13.4.K7, 13.4.K8, 13.4.I6, 13.4.I8, 13.4.I9]
+    text: |
+      a) Wandle die Formel $f = (a \lor \lnot b) \land (b \lor c) \land (\lnot a \lor \lnot c)$ in einen Graphen um, sodass sich die Erfüllbarkeit als Cliquenproblem untersuchen lässt. Gib eine Clique und die zugehörige Belegung an. **(6 BE)**
+
+      b) Begründe, dass das Cliquenproblem („Gibt es eine Clique mit $k$ Knoten?“) in NP liegt. **(3 BE)**
+
+      c) Beurteile: „Wer das Cliquenproblem in polynomieller Zeit löst, löst auch SAT in polynomieller Zeit.“ **(3 BE)**
+
+      d) Eine Firma verspricht ein Programm, das für jedes Java-Programm vorhersagt, ob es in eine Endlosschleife gerät. Nimm Stellung. **(3 BE)**
+    tipps: ['Sechs Knoten, je zwei pro Klammer. Verbinde nur zwischen verschiedenen Klammern und nie Gegenteile.', 'Wie viele Paare muss man prüfen, wenn dir jemand k Knoten nennt?', 'Wie aufwendig ist die Umwandlung der Formel in den Graphen?']
+    loesung: |
+      a) Knoten: $a_1, \lnot b_1$ (erste Klammer), $b_2, c_2$ (zweite), $\lnot a_3, \lnot c_3$ (dritte). Alle Knoten verschiedener Klammern sind verbunden, außer den Gegenteilen $\lnot b_1$ und $b_2$, $a_1$ und $\lnot a_3$, $c_2$ und $\lnot c_3$.
+
+      Clique mit 3 Knoten: $a_1, b_2, \lnot c_3$. Belegung: $a$ = wahr, $b$ = wahr, $c$ = falsch. Probe: (wahr) ∧ (wahr) ∧ (wahr). Eine andere Möglichkeit ist $\lnot b_1, c_2, \lnot a_3$ mit $a$ = falsch, $b$ = falsch, $c$ = wahr.
+
+      b) Eine vorgeschlagene Lösung besteht aus $k$ Knoten. Zu prüfen sind $\frac{k(k-1)}{2}$ Paare auf eine Verbindung. Hat der Graph $n$ Knoten, gilt $k \le n$. Also sind es höchstens $\frac{n(n-1)}{2}$ Paare, das ist polynomiell.
+
+      c) Die Aussage stimmt. Hat die Formel $m$ Ausdrücke, entstehen $m$ Knoten und höchstens $\frac{m(m-1)}{2}$ Kanten. Die Umwandlung ist also polynomiell. Danach löst man das Cliquenproblem in polynomieller Zeit. Beides zusammen bleibt polynomiell.
+
+      d) Das Versprechen ist nicht haltbar. Ein solches Programm würde das Halteproblem lösen, und das ist nicht berechenbar. Möglich ist nur ein Werkzeug, das viele typische Fälle erkennt und in anderen „weiß nicht“ antwortet.
+programme:
+  - { id: bubblesort, n: leicht, lp: [13.4.I3, 13.4.K2], datei: Bubblesort, titel: Bubblesort mit Zähler, text: 'Sortiere das Feld mit Bubblesort, zähle die Vergleiche und höre auf, sobald ein Durchgang ohne Tausch bleibt.', tipps: ['Zwei geschachtelte Schleifen. Die innere läuft bis `feld.length - 1 - i`.', 'Zum Tauschen brauchst du eine Hilfsvariable.', 'Eine Variable `getauscht` merkt sich, ob im Durchgang etwas passiert ist.'] }
+  - { id: mergesort, n: mittel, lp: [13.4.I3, 13.4.K5], datei: Mergesort, titel: Mergesort, text: 'Implementiere zuerst `mischen` und danach die rekursive Methode `sortieren`.', tipps: ['Fülle `ergebnis` von vorne. Nimm immer das kleinere der beiden vordersten Elemente.', 'Achte darauf, ob eine Seite schon leer ist.', 'Felder mit höchstens einem Element sind schon sortiert.'] }
+  - { id: rucksack, n: abitur, lp: [13.4.K5, 13.4.I5, 13.4.I6], datei: Rucksack, titel: Rucksack, text: 'Löse das Rucksackproblem einmal mit Brute-Force und einmal mit Greedy und vergleiche die Ergebnisse.', tipps: ['Ohne Gegenstand i: `besterWert(gewicht, wert, i + 1, platz)`', 'Mit Gegenstand i: Wert addieren, Platz verringern. Nur erlaubt, wenn er hineinpasst.', 'Bei Greedy: Suche wiederholt den besten unbenutzten Gegenstand, der noch passt. Rechne den Quotienten als `double`.'] }

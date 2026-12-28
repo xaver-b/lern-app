@@ -1,0 +1,272 @@
+titel: Materialgestützt schreiben und überarbeiten
+kurz: Informieren und Argumentieren aus Quellen, zitieren, gliedern, verbessern
+lernbereich: D.3-2
+vis:
+- id: zitieren
+  titel: Zitat oder Fehler?
+  lp: [D.3-1.K4, D.4-3.K1]
+- id: kohaesion
+  titel: 'Roter Faden: Verknüpfungen wählen'
+  lp: [D.3-1.K2, D.4-1.K5]
+glossar:
+- [Materialgestütztes Informieren, 'Aufgabe, aus mehreren Materialien und eigenem Wissen einen eigenständigen erklärenden Text für bestimmte Adressaten zu schreiben.']
+- [Materialgestütztes Argumentieren, 'Aufgabe, aus Materialien eine begründete eigene Position zu entwickeln, im Abitur ab 2026 als argumentierender Beitrag, nicht mehr als Kommentar oder Essay.']
+- [Kohärenz, Inhaltlicher und gedanklicher Zusammenhang eines Textes.]
+- [Kohäsion, 'Sprachliche Verknüpfung an der Oberfläche: Konjunktionen, Pronomen, Wiederaufnahme.']
+- [Paraphrase, 'Wiedergabe eines Gedankens in eigenen Worten, mit Quellenangabe.']
+- [Konzession, 'Einräumung: Ein Gegenargument wird anerkannt und dann eingeordnet.']
+- [Synthese, 'Abwägende Lösung, die über Pro und Contra hinausführt.']
+- [Operator, 'Verb der Aufgabenstellung, das die verlangte Leistung festlegt.']
+- [Plagiat, Übernahme fremder Gedanken oder Texte ohne Kennzeichnung.]
+- [Nominalstil, 'Stil mit vielen Hauptwörtern: dicht, aber oft schwer verständlich.']
+karten:
+- - Was unterscheidet materialgestütztes Schreiben von einer Zusammenfassung?
+  - Du schreibst einen eigenen Text mit eigener Gliederung. Die Materialien liefern nur Bausteine.
+- - Fünf Schritte vor dem Schreiben?
+  - Aufgabe klären, Materialien auswerten, Aspekte bilden, eigenes Wissen ergänzen, gliedern
+- - Drei Anforderungsbereiche?
+  - I wiedergeben, II anwenden und erklären, III beurteilen und gestalten
+- - Was verlangt „erörtern“?
+  - Eine Frage von mehreren Seiten prüfen und zu einem begründeten Urteil kommen
+- - Was verlangt „erläutern“?
+  - Einen Sachverhalt mit zusätzlichen Informationen und Beispielen verständlich machen
+- - Wie kürzt du ein Zitat?
+  - 'Mit eckigen Klammern und Punkten: […]. Auch Änderungen stehen in eckigen Klammern.'
+- - Zitat im Zitat?
+  - 'Einfache Anführungszeichen: „Er sagte: ‚Nein.‘“'
+- - Wie verweist du im Aufsatz auf Material?
+  - Zum Beispiel (M 3) oder „wie die Autorin in M 3 zeigt“. In journalistischen Texten nur Name und Medium im Satz.
+- - Numerische und alphanumerische Gliederung?
+  - 1, 1.1, 1.2 und A, I, 1, a
+- - Woran erkennst du gute Gliederungspunkte?
+  - Einheitliche Form, gleiche Ebene für Gleiches, kein Punkt 1.1 ohne 1.2
+- - Drei Durchgänge beim Überarbeiten?
+  - Inhalt und Aufbau, dann Sprache und Stil, dann Rechtschreibung und Zeichensetzung
+- - „das“ oder „dass“?
+  - „das“, wenn „dieses“ oder „welches“ passt, sonst „dass“
+quiz:
+- t: mc
+  f: In M 1 steht eine Umfrage von 2009 zu sozialen Medien. Wie gehst du damit um?
+  o:
+  - Alter nennen und nur mit Einschränkung nutzen
+  - als aktuellen Stand darstellen
+  - weglassen und verschweigen, dass es sie gibt
+  - das Jahr ändern
+  r: 0
+  e: Aktualität gehört zur Prüfung von Material.
+- t: mc
+  f: Welche Einbettung ist korrekt?
+  o:
+  - Kleists Richter behauptet, er könne „Recht so jetzt, jetzo so erteilen“.
+  - Kleists Richter behauptet, er könne Recht „so jetzt, jetzo so erteile“.
+  - 'Kleists Richter sagt: Ich kann Recht so jetzt, jetzo so erteilen.'
+  - „Recht“ sagt Kleist, Zitat Ende.
+  r: 0
+  e: Das Zitat ist wörtlich, der Satz bleibt grammatisch.
+- t: luecke
+  f: Setze ein.
+  text: Ich hoffe, {0} du kommst. Das Buch, {1} ich lese, ist gut. {2} es regnet, stört mich nicht.
+  luecken:
+  - o:
+    - dass
+    - das
+    r: 0
+  - o:
+    - das
+    - dass
+    r: 0
+  - o:
+    - Dass
+    - Das
+    r: 0
+  e: Im dritten Satz leitet das Wort einen Nebensatz ein, daher „Dass“.
+- t: mc
+  f: Was gehört in einen materialgestützten argumentierenden Beitrag?
+  o:
+  - klare eigene Position
+  - Bezug auf Materialien
+  - Aufzählung M 1, M 2, M 3 der Reihe nach
+  - Auseinandersetzung mit Gegenargumenten
+  r: [0, 1, 3]
+  e: Gegliedert wird nach Gedanken, nicht nach Materialnummern.
+- t: sortieren
+  f: Ordne den Ablauf bei 315 Minuten.
+  schritte:
+  - Aufgaben sichten und eine wählen
+  - Materialien lesen und auswerten
+  - Schreibplan und Gliederung
+  - Ausformulieren
+  - Überarbeiten in drei Durchgängen
+  e: 'Richtwerte: 20, 60, 30, 165, 40 Minuten.'
+- t: fehler
+  f: In welchem Satz steckt ein Kommafehler?
+  schritte:
+  - Obwohl es spät war, las sie weiter.
+  - Er kam, sah und staunte.
+  - Nach dem langen Unterricht, ging sie nach Hause.
+  - Sie hofft, ihn zu sehen.
+  r: 2
+  e: Nach einer Umstandsangabe am Satzanfang steht kein Komma, wenn kein Nebensatz folgt.
+- t: mc
+  f: '„Aufgrund der Durchführung einer Überprüfung der Texte“ lässt sich verbessern zu:'
+  o:
+  - „Weil die Texte überprüft wurden“
+  - „Wegen der Durchführung der Überprüfungsmaßnahme“
+  - „Zwecks Textüberprüfungsdurchführung“
+  - „Die Überprüfung, sie wurde durchgeführt“
+  r: 0
+  e: Verben statt gestapelter Nomen machen Sätze klar.
+- t: mc
+  f: Welche Verknüpfung drückt eine Einräumung aus?
+  o:
+  - zwar …, aber
+  - weil
+  - sodass
+  - nachdem
+  r: 0
+  e: Damit gibst du dem Gegner in einem Punkt recht und hältst deine Position.
+- t: mc
+  f: Ein Freund lässt seinen Text von einer KI schreiben und gibt ihn als eigenen ab. Was ist das?
+  o:
+  - eine Täuschung
+  - eine Paraphrase
+  - Kohäsion
+  - eine Konzession
+  r: 0
+  e: Werkzeuge können beim Prüfen helfen, wenn ihre Nutzung erlaubt und offengelegt ist.
+- t: mc
+  f: 'Schreibauftrag: Beitrag für die Homepage deiner Schule, Leser ab Klasse 8. Was passt?'
+  o:
+  - Fachbegriffe kurz erklären
+  - Fußnoten in Latein
+  - Anrede „Eure Exzellenz“
+  - Verzicht auf jede Gliederung
+  r: 0
+  e: Adressatenbezug zeigt sich in Wortwahl, Beispielen und Vorwissen.
+aufgaben:
+- n: leicht
+  titel: Zitieren üben
+  lp: [D.3-1.K4, D.4-3.K1]
+  text: |
+    Baue das Zitat jeweils korrekt ein. Quelle: Eve: „O Himmel! Wie belog der Böswicht mich!“ (Kleist, Der zerbrochne Krug, 12. Auftritt)
+
+    a) als vollständiger Satz mit Doppelpunkt
+
+    b) gekürzt in deinen Satz eingebaut
+
+    c) als indirekte Rede
+  tipps:
+  - Konjunktiv I in c
+  loesung: |
+    a) Eve erkennt den Betrug: „O Himmel! Wie belog der Böswicht mich!“ (12. Auftritt).
+
+    b) Eve nennt Adam nun offen einen „Böswicht“ (12. Auftritt), der sie belogen habe.
+
+    c) Eve ruft aus, der Bösewicht habe sie belogen (vgl. 12. Auftritt). *(Konjunktiv I „habe“, keine Anführungszeichen, „vgl.“ bei sinngemäßer Wiedergabe.)*
+- n: leicht
+  titel: Rechtschreibung und Kommas
+  lp: [D.4-3.K1, D.4-3.K2, D.3-3.K2]
+  text: |
+    Finde und verbessere die Fehler an acht Stellen:
+
+    „Das der Text überzeugt liegt am Aufbau. Zu erst nennt er ein Beispiel, dass jeder kennt. Im Folgenden zeigt er das Lesen wichtig ist. Wieder erwarten, bleibt er sachlich. Er schreibt so, wie man es, seit dem es das Internet gibt, selten ließt.“
+  tipps:
+  - „das“ und „dass“ dreimal prüfen
+  - „seitdem“, „zuerst“, „wider“
+  loesung: |
+    „**Dass** der Text **überzeugt,** liegt am Aufbau. **Zuerst** nennt er ein Beispiel, **das** jeder kennt. Im Folgenden zeigt **er, dass** Lesen wichtig ist. **Wider Erwarten** bleibt er sachlich. Er schreibt so, wie man es, **seitdem** es das Internet gibt, selten **liest**.“
+
+    Die Fehler: 1 „Dass“ als Konjunktion, 2 Komma nach dem Nebensatz, 3 „Zuerst“ zusammen, 4 „das“ als Relativpronomen, 5 „, dass“ mit Komma, 6 „Wider Erwarten“ (gegen) groß und ohne Komma danach, 7 „seitdem“ als Konjunktion zusammen, 8 „liest“ von lesen.
+
+    *Warum zählt das?* Fehler stören das Verstehen und kosten im Abitur Punkte. Im Studium und Beruf gelten sie als Zeichen für Sorgfalt. Normen sind aber Vereinbarungen, die sich ändern.
+- n: mittel
+  titel: Einen Absatz überarbeiten
+  lp: [D.3-3.K1, D.3-1.K2, D.4-2.K4]
+  text: |
+    Überarbeite inhaltlich und sprachlich:
+
+    „In M 2 steht was über Podcasts. In M 3 steht auch was. Podcasts sind voll beliebt und das ist auch gut so, weil sie beliebt sind. Man kann sagen, dass Podcasts Vorteile haben. Es gibt aber auch Nachteile. Das ist ein Problem.“
+  tipps:
+  - Zirkelschluss finden
+  - Ein Gedanke, eine Verknüpfung, ein Beispiel
+  loesung: |
+    **Schwächen:** keine Ordnung nach Gedanken, Umgangssprache („was“, „voll“), Zirkelschluss (gut, weil beliebt), leere Sätze ohne Inhalt, fehlende Belege.
+
+    **Verbesserung (Beispiel):** „Podcasts erreichen auch Menschen, die selten Zeitung lesen, denn man kann sie auf dem Schulweg oder beim Kochen hören. Diese Beiläufigkeit ist aber zugleich ihre Schwäche: Wer nebenher hört, überprüft keine Quellen und hält eine sympathische Stimme leicht für eine verlässliche. Deshalb sollten seriöse Anbieter ihre Belege in den Begleittexten nennen.“
+
+    *In einem Aufsatz käme zu jeder Tatsachenaussage der Verweis auf das passende Material.*
+- n: mittel
+  titel: Gliederung bauen
+  lp: [D.3-2.K1, D.3-2.K2, D.3-2.K6]
+  text: |
+    Thema: Sollen Schulen bei Hausaufgaben den Einsatz von KI erlauben? Notiere eine Gliederung mit Gegenargument, Einräumung und Synthese, einmal numerisch und einmal alphanumerisch (nur die Oberpunkte).
+  tipps:
+  - Argumente nach Stärke ordnen
+  loesung: |
+    **Numerisch:**
+
+    1 Einleitung: Hausaufgaben mit einem Klick
+    2 Argumentation
+    2.1 Gegen eine Erlaubnis
+    2.1.1 Übung entfällt, wenn der Text fertig geliefert wird
+    2.1.2 Ergebnisse können falsch oder ausgedacht sein
+    2.1.3 Ungleicher Zugang zu bezahlten Diensten
+    2.2 Für eine Erlaubnis
+    2.2.1 Verbote lassen sich zu Hause kaum prüfen
+    2.2.2 Rückmeldung hilft gerade denen, die keine Nachhilfe haben
+    2.2.3 Kritischer Umgang muss gelernt werden
+    2.3 Synthese: erlaubt als Ratgeber, nicht als Verfasser, mit Offenlegung und mündlicher Nachfrage
+    3 Schluss: Was Hausaufgaben eigentlich zeigen sollen
+
+    **Alphanumerisch:** A Einleitung, B Argumentation (I Contra, II Pro, III Synthese), C Schluss.
+
+    **Einräumung im Text:** „Zwar nimmt eine KI Denkarbeit ab, wenn man sie lässt. Doch gerade deshalb muss Schule zeigen, wie man es nicht zulässt.“
+- n: abitur
+  titel: Materialgestützt informieren
+  lp: [D.3-2.K3, D.3-1.K1, D.2-2.K5, D.3-1.K4]
+  text: |
+    Ihre Schule bereitet eine Ausstellung „1800: Zeit der Sehnsucht“ vor. Verfassen Sie für das Begleitheft (Leser: Schülerinnen und Schüler ab Klasse 9, Eltern) einen informierenden Beitrag zur Frage, was die Romantik ausmacht und wo ihre Motive heute weiterleben. Nutzen Sie die Materialien und Ihr Wissen. Umfang etwa 900 Wörter.
+
+    ```quelle
+    **M 1** (Lexikontext, für diese App geschrieben) „Romantik, Epoche der europäischen Kultur um 1800. Gegen Nützlichkeitsdenken und kühle Vernunft setzte sie Fantasie, Gefühl, das Wunderbare. Zentren in Deutschland: Jena, Heidelberg, Berlin.“
+
+    **M 2** Eichendorff, „Sehnsucht“, Strophe 1 (siehe Thema Klassik und Romantik)
+
+    **M 3** (Interview, erfunden) „Unsere Hörer schicken uns Bilder von Nachtfahrten“, sagt eine Musikproduzentin. „Straßenlicht, Regen am Fenster, Fernweh. Niemand nennt das Romantik. Es ist aber welche.“
+
+    **M 4** (Kommentar, erfunden) „Wer heute ‚romantisch‘ sagt, meint Rosen und Kerzen. Damit hat die Werbung aus einer unbequemen Bewegung ein Preisschild gemacht.“
+    ```
+  tipps:
+  - 'Zuerst: Welche Fragen haben die Leser?'
+  - 'Aspekte statt Materialien: Begriff, Hintergrund, Motive, Schattenseite, heute'
+  - Keine Wertung als Hauptziel, aber ein lebendiger Einstieg
+  loesung: |
+    **Mögliche Gliederung:** 1 Einstieg: Nachtfahrt am Zugfenster (M 3). 2 Begriff heute und damals (M 4, M 1). 3 Hintergrund: Revolution, Napoleon, Nützlichkeitsdenken. 4 Motive am Beispiel von Eichendorffs Fenster (M 2). 5 Die dunkle Seite (Hoffmann, eigenes Wissen). 6 Fortleben: Musik, Reisebilder, Fantasy, Naturschutz. 7 Schluss: Einladung in die Ausstellung.
+
+    **Beispielhafter Anfang:** *„Regen läuft am Zugfenster hinunter, draußen ziehen Lichter vorbei, im Ohr läuft das passende Lied. Wer das kennt, kennt ein Gefühl, das vor gut 200 Jahren eine ganze Epoche geprägt hat: die Sehnsucht. Die Rede ist von der Romantik. Mit Kerzen und Rosen hatte sie wenig zu tun. Ihre Dichterinnen und Dichter wollten nichts Geringeres, als die Welt noch einmal neu zu sehen.“*
+
+    **Abschnitt zum Motiv:** *„In Joseph von Eichendorffs Gedicht ‚Sehnsucht‘ steht jemand nachts ‚am Fenster‘ und hört aus der Ferne ein Posthorn, das Signal der Postkutsche. Er reist nicht mit. Er denkt nur: ‚Ach, wer da mitreisen könnte‘. Das Fenster ist typisch: Drinnen ist das enge Leben, draußen das Unendliche. Romantische Sehnsucht will gar nicht ankommen.“*
+
+    **Bewertung:** Verständliche Erklärung von Fachbegriffen, sinnvolle Auswahl und Verknüpfung der Materialien, eigenes Wissen, Leserführung, journalistische Quellenangaben im Satz. Reine Materialwiedergabe oder eine Gedichtinterpretation verfehlen die Aufgabe.
+- n: abitur
+  titel: Materialgestützt argumentieren
+  lp: [D.3-2.K6, D.3-2.K2, D.4-1.K1, D.2-4.K2]
+  text: |
+    Verfassen Sie für das Begleitheft eines Projekttags „Sprache im Netz“ einen argumentierenden Beitrag zur Frage: **Soll man einander im Netz Rechtschreibfehler verbessern?** Nutzen Sie die Materialien und Ihr Wissen über Sprache. Umfang etwa 800 Wörter.
+
+    ```quelle
+    **M 1** (Forenbeitrag, erfunden) „Ich hab gefragt, ob jemand meinen Hund gesehen hat. 14 Antworten. 9 davon über das Komma.“
+
+    **M 2** (Sprachwissenschaftlicher Text, erfunden) „Normen erleichtern das Lesen, weil Wortbilder schnell erkannt werden. Zugleich dienen sie der Abgrenzung: Wer verbessert, zeigt auch, wer dazugehört.“
+
+    **M 3** (Leserbrief, erfunden) „Wenn wir alles durchgehen lassen, versteht am Ende keiner mehr den anderen. Höflich ist, wer sich Mühe gibt.“
+    ```
+  tipps:
+  - 'Unterscheide nach Situation: Bewerbung, Chat, öffentliche Behauptung'
+  - Beziehungs- und Sachebene
+  loesung: |
+    **Position (Beispiel):** Man soll fragen, wem die Verbesserung nützt. Ungefragt und öffentlich dient sie meist dem, der verbessert.
+
+    **Argumentation:** 1. Einstieg mit M 1: Der Hund bleibt verschwunden, das Komma ist gefunden. 2. Einräumung mit M 2 und M 3: Normen helfen wirklich, Rechtschreibung ist Rücksicht auf Lesende. 3. Aber: Auf der Beziehungsebene sagt die Korrektur „Du gehörst nicht dazu“ und lenkt von der Sache ab. Sie trifft oft Menschen mit Legasthenie oder anderer Erstsprache. 4. Fehlschluss von M 3: Ein fehlendes Komma führt nicht zum Zusammenbruch der Verständigung, Chats haben eigene Regeln. 5. Unterscheidung: Bei Bewerbung, Zeitung, Schulbuch ist ein Hinweis nützlich, am besten privat. Bei Missverständnissen darf man nachfragen. 6. Schluss: *„Wer den Fehler findet, darf ihn behalten. Wer den Hund findet, möge sich bitte melden.“*
+
+    **Bewertung:** klare Position, Differenzierung nach Situation, Sprachwissen (Norm, Register, Kommunikationsmodell), Bezug auf die Leser, Materialien verarbeitet statt abgeschrieben.

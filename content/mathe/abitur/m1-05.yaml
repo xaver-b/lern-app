@@ -1,0 +1,20 @@
+id: m1-05
+satz: 1
+bereich: Analysis
+gruppe: A2
+titel: Sinusfunktion bestimmen
+einleitung: |
+  Die Funktion $f(x) = a \cdot \sin(bx) + c$ mit $a, b > 0$ hat die Wertemenge $[-1; 5]$ und die Periode $4\pi$.
+teile:
+- nr: a
+  text: |
+    Bestimme $a$, $b$ und $c$.
+  be: 3
+  loesung: |
+    $a = \frac{5 - (-1)}{2} = 3$ (1 BE), $c = \frac{5 + (-1)}{2} = 2$ (1 BE), $b = \frac{2\pi}{4\pi} = \frac{1}{2}$ (1 BE).
+- nr: b
+  text: |
+    Begründe ohne Stammfunktion, dass $\int_0^{4\pi} f(x)\,dx = 8\pi$ gilt.
+  be: 2
+  loesung: |
+    Über eine ganze Periode heben sich die Flächen von $3\sin(\frac{1}{2}x)$ über und unter der x-Achse auf (1 BE). Es bleibt das Rechteck mit Höhe 2 und Breite $4\pi$: $8\pi$ (1 BE).

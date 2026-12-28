@@ -1,0 +1,269 @@
+titel: Eigentum und Schadensersatz
+kurz: § 985, gutgläubiger Erwerb, § 816, § 823 I BGB
+lernbereich: 12.3-2
+vis:
+- id: gutglaeubig
+  titel: Wem gehört die Sache?
+  lp: [12.3-2.K1, 12.3-2.I1, 12.3-2.I2, 12.3-2.K2]
+- id: pruefung823
+  titel: Schadensersatz prüfen
+  lp: [12.3-2.K1, 12.3-2.I3]
+glossar:
+- [Gesetzliches Schuldverhältnis, 'Schuldverhältnis, das ohne Vertrag entsteht, weil ein Gesetz es anordnet, zum Beispiel durch unerlaubte Handlung.']
+- [Gutgläubiger Erwerb, 'Eigentumserwerb vom Nichtberechtigten, wenn der Erwerber ohne grobe Fahrlässigkeit an dessen Eigentum glaubt (§§ 929 S. 1, 932 BGB).']
+- [Nichtberechtigter, 'Wer über eine Sache verfügt, ohne Eigentümer oder vom Eigentümer ermächtigt zu sein.']
+- [Abhandenkommen, 'Unfreiwilliger Verlust des unmittelbaren Besitzes, zum Beispiel durch Diebstahl oder Verlieren (§ 935 I BGB).']
+- [Vorsatz, Wissen und Wollen des Erfolgs.]
+- [Fahrlässigkeit, Außerachtlassen der im Verkehr erforderlichen Sorgfalt (§ 276 II BGB).]
+- [Kausalität, Ursächlicher Zusammenhang. Ohne die Handlung wäre der Erfolg nicht eingetreten.]
+- [Naturalrestitution, 'Der Schädiger muss den Zustand herstellen, der ohne das Ereignis bestünde (§ 249 I BGB).']
+- [Schmerzensgeld, 'Geldersatz für immaterielle Schäden, etwa bei Körperverletzung (§ 253 II BGB).']
+- [Mitverschulden, 'Eigener Anteil des Geschädigten am Schaden, mindert den Anspruch (§ 254 BGB).']
+karten:
+- - Voraussetzungen von § 985 BGB?
+  - Anspruchsteller ist Eigentümer, Anspruchsgegner ist Besitzer, kein Recht zum Besitz (§ 986 BGB)
+- - Voraussetzungen des gutgläubigen Erwerbs?
+  - Einigung und Übergabe (§ 929 S. 1), Veräußerer nicht berechtigt, Gutgläubigkeit (§ 932), kein Abhandenkommen (§ 935)
+- - Wann ist man nicht gutgläubig?
+  - Wenn man weiß oder grob fahrlässig nicht weiß, dass die Sache dem Veräußerer nicht gehört (§ 932 II)
+- - Wobei ist gutgläubiger Erwerb trotz Diebstahls möglich?
+  - Bei Geld, Inhaberpapieren und bei öffentlicher Versteigerung (§ 935 II)
+- - 'Geliehene Sache wird vom Entleiher verkauft: abhandengekommen?'
+  - Nein, der Eigentümer hat den Besitz freiwillig aufgegeben.
+- - Was gibt § 816 I 1 BGB?
+  - Der frühere Eigentümer kann vom Nichtberechtigten das durch die Verfügung Erlangte verlangen, also den Erlös.
+- - Was gilt bei Schenkung durch einen Nichtberechtigten?
+  - Nach § 816 I 2 BGB muss der Beschenkte die Sache herausgeben.
+- - Geschützte Rechtsgüter in § 823 I BGB?
+  - Leben, Körper, Gesundheit, Freiheit, Eigentum, sonstiges Recht
+- - Prüfungsschema § 823 I BGB?
+  - Rechtsgutsverletzung, Handlung, Ursächlichkeit, Rechtswidrigkeit, Verschulden, Schaden, Ursächlichkeit für den Schaden
+- - Ab wann haften Kinder für Schäden?
+  - Unter 7 Jahren nie, bei Unfällen mit Kraftfahrzeugen erst ab 10 (außer bei Vorsatz), sonst bis 18 nur bei ausreichender Einsichtsfähigkeit (§ 828 BGB)
+- - Warum reicht ein reiner Vermögensschaden für § 823 I nicht?
+  - Das Vermögen als solches ist kein geschütztes Rechtsgut der Norm.
+- - Warum schützt das Gesetz den gutgläubigen Käufer?
+  - Damit der Handel funktioniert. Niemand könnte sonst sicher kaufen (Verkehrsschutz).
+quiz:
+- t: mc
+  f: Ein Dieb verkauft ein gestohlenes Rad an die ahnungslose Zoe. Wer ist Eigentümer?
+  o:
+  - der Bestohlene
+  - Zoe
+  - der Dieb
+  - niemand
+  r: 0
+  e: § 935 I BGB schließt gutgläubigen Erwerb aus.
+- t: mc
+  f: Max leiht Nico seine Drohne, Nico verkauft sie an die ahnungslose Pia. Wer ist Eigentümer?
+  o:
+  - Pia
+  - Max
+  - Nico
+  - Max und Pia gemeinsam
+  r: 0
+  e: Max hat den Besitz freiwillig aufgegeben, deshalb greift § 935 nicht.
+- t: luecke
+  f: Ergänze.
+  text: Der frühere Eigentümer Max kann von Pia {0} verlangen, von Nico aber den {1} nach {2} BGB.
+  luecken:
+  - o:
+    - nichts
+    - die Drohne
+    r: 0
+  - o:
+    - Verkaufserlös
+    - Neupreis
+    r: 0
+  - o:
+    - § 816 I 1
+    - § 985
+    r: 0
+  e: Zusätzlich kommt Schadensersatz gegen Nico infrage.
+- t: mc
+  f: Was verletzt ein Rechtsgut aus § 823 I BGB?
+  o:
+  - Ein Radfahrer bricht sich nach einem Zusammenstoß den Arm.
+  - Ein Ball zerstört eine Brille.
+  - Ein falscher Tipp führt zu Verlusten an der Börse.
+  - Jemand sperrt eine Person im Keller ein.
+  r: [0, 1, 3]
+  e: Der Börsenverlust ist ein reiner Vermögensschaden.
+- t: mc
+  f: Ein sechsjähriges Kind zerkratzt ein Auto. Haftet das Kind?
+  o:
+  - nein, nach § 828 I BGB nicht
+  - ja, immer
+  - ja, mit seinem Sparbuch
+  - nur zur Hälfte
+  r: 0
+  e: Möglich ist ein Anspruch gegen Aufsichtspflichtige nach § 832 BGB, wenn sie ihre Pflicht verletzt haben.
+- t: sortieren
+  f: Bring die Prüfung von § 823 I BGB in die richtige Reihenfolge.
+  schritte:
+  - Rechtsgutsverletzung
+  - Verletzungshandlung und Ursächlichkeit
+  - Rechtswidrigkeit
+  - Verschulden
+  - Schaden und seine Ursächlichkeit
+  e: Danach folgt der Umfang des Ersatzes, §§ 249 ff.
+- t: eingabe
+  f: Der Schaden beträgt 1200 €, das Mitverschulden des Geschädigten 25 %. Wie viel Euro bekommt er?
+  antwort:
+  - '900'
+  - 900 €
+  e: § 254 BGB kürzt um 300 €.
+- t: fehler
+  f: Prüfung von § 985 BGB. Wo ist der Fehler?
+  schritte:
+  - Anna ist Eigentümerin des Laptops.
+  - Bernd hat ihn in seiner Wohnung und ist Besitzer.
+  - Bernd muss den Laptop verschuldet behalten haben.
+  - Bernd hat kein Recht zum Besitz.
+  r: 2
+  e: Auf ein Verschulden kommt es bei § 985 nicht an.
+- t: mc
+  f: Ein Unbekannter verkauft nachts am Bahnhof ein neues Smartphone für 80 €. Warum scheitert gutgläubiger Erwerb hier in jedem Fall, auch wenn es nicht gestohlen, sondern unterschlagen ist?
+  o:
+  - Der Käufer ist grob fahrlässig.
+  - Smartphones sind ausgenommen.
+  - Der Preis muss über 100 € liegen.
+  - Nachts sind Verträge ungültig.
+  r: 0
+  e: Ort, Zeit und Preis wecken so starke Zweifel, dass man nachfragen muss.
+- t: mc
+  f: Was kann bei einer Körperverletzung zusätzlich zu Behandlungskosten verlangt werden?
+  o:
+  - Schmerzensgeld nach § 253 II BGB
+  - immer das doppelte Gehalt
+  - Strafe nach StGB
+  - nichts
+  r: 0
+  e: Strafe verhängt der Staat, nicht der Geschädigte.
+aufgaben:
+- n: leicht
+  titel: Eigentümer oder Besitzer?
+  lp: [12.3-2.I1, 12.3-2.K1]
+  text: |
+    Luis hat Karla vor den Ferien seine Gitarre bis 15. September geliehen. Am 1. September verlangt er sie zurück, weil er spontan auftreten will. Am 20. September hat Karla sie noch immer.
+
+    Prüfe kurz für beide Zeitpunkte einen Anspruch aus § 985 BGB.
+  tipps:
+  - Hat Karla ein Recht zum Besitz (§ 986 I 1)?
+  loesung: |
+    Luis ist Eigentümer, Karla Besitzerin.
+
+    1. September: Karla hat aus dem Leihvertrag bis zum 15. September ein Recht zum Besitz (§ 986 I 1). Kein Anspruch.
+
+    20. September: Die Leihzeit ist abgelaufen, das Recht zum Besitz ist weggefallen. Luis kann Herausgabe nach § 985 BGB verlangen. Daneben besteht der vertragliche Rückgabeanspruch aus § 604 I BGB.
+- n: leicht
+  titel: Gutgläubig oder nicht?
+  lp: [12.3-2.I2]
+  text: |
+    Entscheide mit kurzer Begründung, ob der Käufer Eigentümer wird. In allen Fällen gehört die Sache nicht dem Verkäufer.
+
+    a) Eine Kundin kauft in einem Juweliergeschäft einen Ring, den ein Kunde nur zur Reparatur abgegeben hatte.
+
+    b) Ein Käufer erwirbt auf einem Flohmarkt ein Rad, das vor einem Jahr gestohlen wurde.
+
+    c) Ein Käufer erwirbt privat ein gebrauchtes Auto, ohne sich die Zulassungsbescheinigung Teil II zeigen zu lassen. Der Verkäufer hatte es nur gemietet.
+  tipps:
+  - §§ 932, 935 BGB
+  loesung: |
+    a) Ja. Der Ring wurde freiwillig abgegeben, ist also nicht abhandengekommen. In einem Fachgeschäft darf die Kundin davon ausgehen, dass die Ware dem Händler gehört.
+
+    b) Nein, § 935 I BGB: Das Rad ist abhandengekommen. Guter Glaube hilft nicht.
+
+    c) Nein. Das Auto ist zwar nicht abhandengekommen, aber wer auf die Zulassungsbescheinigung Teil II verzichtet, handelt grob fahrlässig (§ 932 II BGB).
+- n: mittel
+  titel: Der verkaufte Beamer
+  lp: [12.3-2.K1, 12.3-2.I1, 12.3-2.I2]
+  text: |
+    Ella leiht ihrem Bekannten Finn ihren Beamer (Wert 400 €). Finn verkauft und übergibt ihn für 450 € an Gül, die ihn für den Eigentümer hält und keinen Grund zum Zweifel hat.
+
+    Prüfe im Gutachtenstil,
+
+    a) ob Ella von Gül Herausgabe verlangen kann,
+
+    b) ob Ella von Finn 450 € verlangen kann.
+  tipps:
+  - 'Bei a) chronologisch prüfen: Ella war Eigentümerin. Hat sie das Eigentum verloren?'
+  - 'Bei b): § 816 I 1 BGB'
+  loesung: |
+    a) Ella könnte gegen Gül einen Anspruch auf Herausgabe aus § 985 BGB haben. Dazu müsste Ella Eigentümerin und Gül Besitzerin ohne Recht zum Besitz sein.
+
+    Gül hat den Beamer bei sich und ist Besitzerin. Ursprünglich war Ella Eigentümerin. Durch die Leihe hat sie das Eigentum nicht verloren. Sie könnte es durch die Übereignung von Finn an Gül verloren haben (§§ 929 S. 1, 932 BGB). Finn und Gül waren sich über den Eigentumsübergang einig, der Beamer wurde übergeben. Finn war nicht Eigentümer und nicht berechtigt. Das kann durch guten Glauben überwunden werden. Gül wusste nicht, dass Finn nicht Eigentümer war, und es gab keine Hinweise, die sie hätten misstrauisch machen müssen. Sie war gutgläubig (§ 932 II).
+
+    Der Beamer dürfte nicht abhandengekommen sein (§ 935 I). Abhandenkommen ist der unfreiwillige Verlust des unmittelbaren Besitzes. Ella hat ihn freiwillig verliehen. Er ist nicht abhandengekommen.
+
+    Gül ist Eigentümerin. Ella hat gegen sie keinen Anspruch aus § 985 BGB.
+
+    b) Ella könnte gegen Finn einen Anspruch auf Herausgabe des Erlangten aus § 816 I 1 BGB haben. Finn müsste als Nichtberechtigter über den Beamer verfügt haben, und die Verfügung müsste gegenüber Ella wirksam sein. Finn war nicht berechtigt und hat den Beamer übereignet. Die Verfügung ist wegen des gutgläubigen Erwerbs wirksam. Finn hat dafür 450 € erlangt. Nach herrschender Meinung ist der ganze Erlös herauszugeben, auch wenn er über dem Wert liegt. Ella kann 450 € verlangen.
+- n: mittel
+  titel: Kaffee über dem Laptop
+  lp: [12.3-2.K1, 12.3-2.I3]
+  text: |
+    Im Zug telefoniert Herr Voss (40) und gestikuliert mit einem vollen Becher. Der Kaffee schwappt auf den Laptop von Frau Ito. Die Reparatur kostet 350 €. Prüfe einen Anspruch auf Schadensersatz.
+  tipps:
+  - § 823 I BGB, Merkmal für Merkmal
+  - 'Fahrlässigkeit: § 276 II BGB'
+  loesung: |
+    Frau Ito könnte gegen Herrn Voss einen Anspruch auf Schadensersatz von 350 € aus § 823 I BGB haben.
+
+    **Rechtsgutsverletzung:** Der Laptop gehört Frau Ito und wurde beschädigt. Ihr Eigentum ist verletzt.
+
+    **Handlung und Kausalität:** Herr Voss hat mit dem Becher gestikuliert. Ohne diese Bewegung wäre der Kaffee nicht auf den Laptop gelaufen.
+
+    **Rechtswidrigkeit:** Sie wird durch die Verletzung vermutet. Rechtfertigungsgründe sind nicht erkennbar.
+
+    **Verschulden:** Vorsatz scheidet aus. Fahrlässig handelt, wer die im Verkehr erforderliche Sorgfalt außer Acht lässt (§ 276 II). In einem engen Zug muss man mit einem vollen Becher vorsichtig umgehen. Herr Voss tat das nicht und handelte fahrlässig.
+
+    **Schaden:** Die Reparaturkosten von 350 € beruhen auf der Beschädigung. Sie sind nach § 249 II BGB in Geld zu ersetzen.
+
+    Frau Ito kann 350 € verlangen.
+- n: abitur
+  titel: Fahrradunfall
+  lp: [12.3-2.K1, 12.3-2.K2, 12.3-2.I3]
+  text: |
+    Die 16-jährige Nele fährt mit dem Rad bei Dunkelheit ohne Licht auf dem Gehweg und stößt mit dem Rentner Herrn Adler zusammen, der gerade aufs Smartphone schaut. Er bricht sich das Handgelenk. Der von der Krankenkasse nicht gedeckte Eigenanteil beträgt 300 €, seine Brille für 500 € ist zerstört.
+
+    a) Prüfe Ansprüche von Herrn Adler gegen Nele im Gutachtenstil. **(9 BE)**
+
+    b) Diskutiere, ob das Ergebnis einen gerechten Interessenausgleich darstellt. Beziehe das Alter von Nele und das Verhalten von Herrn Adler ein. **(5 BE)**
+  tipps:
+  - § 828 III BGB
+  - § 254 I BGB, § 253 II BGB
+  loesung: |
+    a) Herr Adler könnte gegen Nele einen Anspruch auf Schadensersatz und Schmerzensgeld aus §§ 823 I, 249, 253 II BGB haben.
+
+    Rechtsgutsverletzung: Der Bruch verletzt Körper und Gesundheit, die Zerstörung der Brille das Eigentum. Handlung und Kausalität: Der Zusammenstoß durch Neles Fahrt hat beides verursacht. Rechtswidrigkeit: Rechtfertigungsgründe fehlen.
+
+    Verschulden: Nele müsste verantwortlich sein. Mit 16 haftet sie nur dann nicht, wenn ihr die nötige Einsicht fehlte (§ 828 III). Eine 16-Jährige weiß, dass Fahren ohne Licht auf dem Gehweg gefährlich ist. Sie ist verantwortlich. Sie hat die im Verkehr erforderliche Sorgfalt missachtet (§ 276 II), also fahrlässig gehandelt.
+
+    Schaden: 300 € Behandlungskosten und die Brille für 500 €, zusammen 800 € (§ 249 II; bei einer gebrauchten Brille kann ein Abzug „neu für alt“ in Betracht kommen). Wegen der Körperverletzung kommt ein angemessenes Schmerzensgeld hinzu (§ 253 II).
+
+    Mitverschulden (§ 254 I): Herr Adler schaute aufs Smartphone. Auf dem Gehweg muss er allerdings nicht mit Fahrrädern rechnen. Ein Mitverschulden ist gering oder abzulehnen. Bei guter Begründung sind beide Ergebnisse vertretbar.
+
+    Ergebnis: Herr Adler kann 800 € und Schmerzensgeld verlangen, gegebenenfalls leicht gekürzt.
+
+    b) Für Gerechtigkeit spricht: Der Schaden trifft den, der ihn verschuldet hat. Herr Adler durfte auf dem Gehweg grundsätzlich darauf vertrauen, dass keine Fahrräder kommen. Dass er aufs Smartphone schaute, kann über § 254 berücksichtigt werden. Das Gesetz berücksichtigt das Alter über die Einsichtsfähigkeit und eigenes Fehlverhalten über § 254. Kritisch: Eine Schülerin hat kaum Einkommen, die Schuld kann sie lange belasten. Bei schweren Verletzungen kann das existenzbedrohend sein. In der Praxis mildert das eine private Haftpflichtversicherung der Familie. Der Gesetzgeber entscheidet sich im Zweifel für den Schutz des Opfers, sonst bliebe dieses auf dem Schaden sitzen. Eigenes Urteil mit Begründung.
+- n: abitur
+  titel: Gestohlen, verkauft, verschenkt
+  lp: [12.3-2.K1, 12.3-2.K2, 12.3-2.I1, 12.3-2.I2]
+  text: |
+    Einem Musiker wird sein Cello gestohlen. Der Dieb verkauft es über eine Kette von Händlern, bis die Schülerin Rosa es in einem seriösen Geschäft für 4000 € kauft.
+
+    a) Prüfe, ob der Musiker von Rosa Herausgabe verlangen kann. **(6 BE)**
+
+    b) Wie wäre es, wenn der Musiker das Cello einem Freund geliehen und dieser es Rosa **geschenkt** hätte? **(4 BE)**
+
+    c) Diskutiere, ob die unterschiedliche Behandlung von gestohlenen und verliehenen Sachen gerecht ist. **(4 BE)**
+  tipps:
+  - § 935 I gilt für alle folgenden Erwerber.
+  - § 816 I 2 BGB
+  loesung: |
+    a) Anspruch aus § 985 BGB: Der Musiker müsste noch Eigentümer sein. Er war es ursprünglich. Rosa könnte nach §§ 929 S. 1, 932 BGB Eigentum erworben haben. Einigung und Übergabe liegen vor, sie war gutgläubig. Das Cello ist dem Musiker aber gestohlen worden, also abhandengekommen. Nach § 935 I 1 BGB ist gutgläubiger Erwerb ausgeschlossen, und das gilt auch für alle späteren Käufer. Der Musiker ist Eigentümer geblieben, Rosa ist Besitzerin. Ein Recht zum Besitz gegenüber dem Musiker hat sie nicht, ihr Kaufvertrag wirkt nur gegenüber dem Händler. Der Anspruch besteht. Rosa kann sich an den Händler halten.
+
+    b) Rosa wird nach §§ 929 S. 1, 932 BGB Eigentümerin, weil der Musiker den Besitz freiwillig aufgab. § 985 scheidet aus. Weil Rosa aber nichts bezahlt hat, muss sie das Cello nach § 816 I 2 BGB herausgeben, also zurückübereignen. Der Gesetzgeber hält sie für weniger schutzwürdig.
+
+    c) Dafür: Wer etwas verleiht, wählt selbst, wem er vertraut, und trägt das Risiko. Wer bestohlen wird, kann nichts dafür. Der Käufer soll sich grundsätzlich auf den Besitz des Verkäufers verlassen können. Dagegen: Für Rosa ist nicht erkennbar, ob ein Cello gestohlen oder unterschlagen wurde, trotzdem steht sie völlig unterschiedlich da. Urteil: Die Regel verteilt das Risiko nach dem Maß, in dem man es beherrschen konnte. Das ist nachvollziehbar, auch wenn im Einzelfall ein Unschuldiger den Schaden trägt.

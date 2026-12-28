@@ -1,0 +1,34 @@
+public class Stapel {
+  private Element oben;
+
+  public void ablegen(char zeichen) {
+  }
+
+  public char abheben() {
+    return ' ';
+  }
+
+  public boolean istLeer() {
+    return true;
+  }
+
+  /** Prüft, ob jede Klammer (, [ oder { richtig geschlossen wird. */
+  public static boolean klammernOk(String text) {
+    Stapel s = new Stapel();
+    for (int i = 0; i < text.length(); i++) {
+      char c = text.charAt(i);
+      // Öffnende Klammern ablegen, bei schließenden vergleichen
+    }
+    return false;
+  }
+}
+
+class Element {
+  char zeichen;
+  Element darunter;
+
+  Element(char zeichen, Element darunter) {
+    this.zeichen = zeichen;
+    this.darunter = darunter;
+  }
+}

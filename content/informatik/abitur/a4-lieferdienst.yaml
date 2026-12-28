@@ -1,0 +1,120 @@
+id: a4
+bereich: IV
+satz: 1
+titel: Lieferdienst
+einleitung: Ein Lieferdienst verarbeitet Bestellcodes und plant seine Fahrten mit einer selbst entwickelten Software.
+teile:
+  - nr: 1a
+    vor: Ein Bestellcode beginnt mit `L`. Danach folgt mindestens eine Ziffer, wobei nur 1 (klein) und 2 (groß) erlaubt sind. Am Ende darf ein `X` für Express stehen. Gültig sind zum Beispiel `L1` und `L212X`.
+    text: Gib eine Grammatik in EBNF an und zeichne das Syntaxdiagramm der Startregel.
+    be: 5
+    loesung: |
+      ```ebnf
+      Code = 'L' Groesse {Groesse} ['X']
+      Groesse = '1' | '2'
+      ```
+
+      ```syntax
+      Code = 'L' Groesse {Groesse} ['X']
+      ```
+
+      Grammatik 3 BE, Diagramm 2 BE.
+  - nr: 1b
+    text: Zeichne einen deterministischen endlichen Automaten, der genau die gültigen Codes akzeptiert. Beschreibe, was mit allen Übergängen passiert, die du nicht eingezeichnet hast.
+    be: 4
+    loesung: |
+      ```bild
+      titel Automat für Bestellcodes
+      text s -1 0 Start
+      kreis q0 0 0 q0
+      kreis q1 1.7 0 q1
+      doppelkreis q2 3.4 0 q2
+      doppelkreis q3 5.1 0 q3
+      pfeil s q0
+      pfeil q0 q1 L
+      pfeil q1 q2 1, 2
+      pfeil q2 q2 1, 2
+      pfeil q2 q3 X
+      ```
+
+      Alle fehlenden Übergänge führen in einen Fangzustand, der kein Endzustand ist und nicht mehr verlassen wird.
+
+      Automat 3 BE, Fangzustand 1 BE.
+  - nr: 1c
+    text: Implementiere den Automaten in einer Java-Klasse mit einer Methode `pruefen(String wort)`.
+    be: 6
+    loesung: |
+      ```java
+      heft/abi1/Bestellcode.java#code
+      ```
+
+      Zustand als Attribut und Startwert 1 BE, Übergänge 3 BE, Durchlaufen des Worts 1 BE, Prüfung der Endzustände 1 BE.
+  - nr: 1d
+    text: In einer neuen Version bestehen die Codes aus `L`, dann $n$ Ziffern 1 und danach genau $n$ Ziffern 2 ($n \ge 1$, ohne `X`), zum Beispiel `L111222`. Begründe, dass kein endlicher Automat diese Sprache erkennt.
+    be: 4
+    loesung: |
+      Angenommen, es gibt einen Automaten mit $k$ Zuständen. Nach den $k + 1$ Anfängen L$1^1$, L$1^2$, …, L$1^{k+1}$ ist er in nur $k$ möglichen Zuständen. Also gibt es $i \neq j$, sodass er nach L$1^i$ und L$1^j$ im selben Zustand ist. Liest er danach $2^i$, endet er beide Male im selben Zustand. Er akzeptiert also entweder auch L$1^j 2^i$, was nicht zur Sprache gehört, oder er lehnt L$1^i 2^i$ ab. Beides ist ein Widerspruch.
+
+      Endliche Zustandszahl 1 BE, zwei Anfänge im selben Zustand 2 BE, Widerspruch 1 BE.
+  - nr: 2
+    vor: Zur Fehlererkennung wird an eine Bitfolge über $\{0, 1\}$ ein Prüfbit angehängt. Es ist 1, wenn die Anzahl der Einsen ungerade ist, sonst 0. Aus `1011` wird `10111`, aus `11` wird `110`.
+    text: Zeige, dass diese Funktion Turing-berechenbar ist, indem du die Übergänge einer Turingmaschine angibst. Erläutere die Aufgabe der Zustände. Gib die Folge der Konfigurationen für das Wort `10` an.
+    be: 6
+    loesung: |
+      ```tm
+      start g
+      ende e
+      g 0 -> g 0 R
+      g 1 -> u 1 R
+      g □ -> e 0 N
+      u 0 -> u 0 R
+      u 1 -> g 1 R
+      u □ -> e 1 N
+      ```
+
+      Zustand g: bisher gerade viele Einsen. Zustand u: bisher ungerade viele. Der Kopf geht bei jedem Zeichen nach rechts und erreicht nach endlich vielen Schritten das leere Feld. Dort wird das Prüfbit geschrieben. Die Maschine hält also immer, und das Prüfbit steht hinter dem Wort.
+
+      Konfigurationen: `g 10`, `1 u 0`, `10 u □`, `10 e 1`. Auf dem Band steht `101`.
+
+      Übergänge 3 BE, Erläuterung 1 BE, Konfigurationen 2 BE.
+  - nr: 3a
+    vor: |
+      ```pseudo
+      Methode g(n)
+        wenn n <= 1 dann
+          gib 1 zurück
+        endeWenn
+        gib g(n / 2) + g(n / 2) + 1 zurück
+      ```
+    text: Bestimme für $n = 8$ den Rückgabewert und die Anzahl aller Aufrufe von g. Gib für Zweierpotenzen $n$ einen Term für die Zahl der Aufrufe an und ordne ihn einer Klasse in O-Notation zu.
+    be: 5
+    loesung: |
+      $g(1) = 1$, $g(2) = 3$, $g(4) = 7$, $g(8) = 15$. Zahl der Aufrufe bei $n = 8$: $1 + 2 + 4 + 8 = 15$.
+
+      Allgemein $1 + 2 + 4 + … + n = 2n - 1$ Aufrufe, also $O(n)$. Zwar verdoppelt sich die Zahl der Aufrufe in jeder Ebene, es gibt aber nur $\log_2 n + 1$ Ebenen.
+
+      Rückgabewert 1 BE, Aufrufe 1 BE, Term 2 BE, Klasse 1 BE.
+  - nr: 3b
+    vor: Ein Fahrrad trägt höchstens 10 kg. Zur Auswahl stehen Lieferungen mit Gewicht und Trinkgeld-Erwartung in Cent, P (6 kg, 360), Q (5 kg, 250), R (5 kg, 240) und S (3 kg, 90).
+    text: Führe ein Greedy-Verfahren durch, das nach dem Wert pro Kilogramm auswählt, und zeige, dass das Ergebnis nicht optimal ist. Begründe, warum man bei 60 Lieferungen trotzdem nicht einfach alle Möglichkeiten durchprobiert.
+    be: 5
+    loesung: |
+      Wert pro kg: P 60, Q 50, R 48, S 30. Greedy nimmt P (Rest 4 kg), Q und R passen nicht, dann S (Rest 1 kg). Zusammen 450. Q und R wiegen genau 10 kg und bringen 490. Greedy ist also nicht optimal.
+
+      Bei 60 Lieferungen gibt es $2^{60} \approx 1{,}15 \cdot 10^{18}$ Auswahlen. Selbst mit einer Milliarde Prüfungen pro Sekunde dauert das rund 37 Jahre.
+
+      Greedy 2 BE, bessere Auswahl 1 BE, Begründung 2 BE.
+  - nr: 3c
+    text: Definiere die Mengen P und NP. Erläutere, welche Folgen P = NP für heutige Verschlüsselungsverfahren haben könnte.
+    be: 3
+    loesung: |
+      P: Entscheidungsprobleme, die in polynomieller Zeit lösbar sind. NP: Entscheidungsprobleme, bei denen eine vorgeschlagene Lösung in polynomieller Zeit überprüfbar ist. Viele Verfahren sind sicher, weil man einen Schlüssel zwar schnell prüfen, aber nicht schnell finden kann. Bei P = NP gäbe es auch zum Finden ein polynomielles Verfahren. Wäre es praktisch schnell genug, wären sie unsicher.
+
+      Je Definition 1 BE, Folge 1 BE.
+  - nr: 3d
+    text: Der Lieferdienst wünscht sich ein Werkzeug, das jedes Programm vor dem Einsatz sicher auf Endlosschleifen prüft. Beurteile den Wunsch.
+    be: 2
+    loesung: |
+      Ein solches Werkzeug müsste für jedes Programm und jede Eingabe entscheiden, ob es anhält. Das ist das Halteproblem, und es ist nicht berechenbar. Möglich sind nur Werkzeuge, die einen Teil der Fälle erkennen.
+
+      Bezug zum Halteproblem 1 BE, Beurteilung mit Folgerung 1 BE.

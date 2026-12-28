@@ -1,0 +1,300 @@
+titel: Integralrechnung
+kurz: Flächenbilanz, Hauptsatz, Stammfunktionen, Flächen und Rotationskörper
+lernbereich: '13.1'
+vis:
+- id: streifen
+  titel: Ober- und Untersumme
+  lp: [13.1.K1]
+- id: integralfunktion
+  titel: Integralfunktion
+  lp: [13.1.K2, 13.1.K4]
+- id: rotation
+  titel: Rotationskörper
+  lp: [13.1.K8]
+glossar:
+- [Bestimmtes Integral, '$\int_a^b f(x)\,dx$, Grenzwert von Rechteckssummen. Flächenbilanz zwischen Graph und x-Achse.']
+- [Flächenbilanz, 'Flächen oberhalb der x-Achse zählen positiv, unterhalb negativ.']
+- [Integralfunktion, '$I_a(x) = \int_a^x f(t)\,dt$. Sie hat bei $x = a$ immer eine Nullstelle.']
+- [Hauptsatz der Differential- und Integralrechnung, Jede Integralfunktion einer stetigen Funktion $f$ ist eine Stammfunktion von $f$.]
+- [Uneigentliches Integral, 'Grenzwert eines Integrals, bei dem eine Grenze gegen unendlich oder gegen eine Definitionslücke geht.']
+- [Rotationskörper, 'Körper, der entsteht, wenn ein Funktionsgraph um die x-Achse rotiert.']
+karten:
+- - Was gibt $\int_a^b f(x)\,dx$ anschaulich an?
+  - 'Die Flächenbilanz: Flächen über der x-Achse minus Flächen darunter.'
+- - Wie berechnet man ein bestimmtes Integral?
+  - $\int_a^b f(x)\,dx = F(b) - F(a)$ mit einer Stammfunktion $F$.
+- - Unterschied Integralfunktion und Stammfunktion?
+  - Jede Integralfunktion ist eine Stammfunktion. Aber nicht jede Stammfunktion ist eine Integralfunktion, denn eine Integralfunktion hat mindestens eine Nullstelle.
+- - Stammfunktion von $\frac{f'(x)}{f(x)}$?
+  - $\ln|f(x)|$
+- - Stammfunktion von $f'(x) \cdot e^{f(x)}$?
+  - $e^{f(x)}$
+- - Stammfunktion von $f(ax + b)$?
+  - $\frac{1}{a}F(ax + b)$ für $a \ne 0$
+- - Fläche zwischen $G_f$ und $G_g$?
+  - '$\int |f(x) - g(x)|\,dx$: Schnittstellen bestimmen, von Schnittstelle zu Schnittstelle „oben minus unten“ integrieren.'
+- - Volumen des Rotationskörpers?
+  - $V = \pi \int_a^b (f(x))^2\,dx$
+- - Was ist $\int_{t_1}^{t_2} v(t)\,dt$?
+  - Die Änderung des Orts. Bei $v \ge 0$ die zurückgelegte Strecke.
+- - $\int_a^b f + \int_b^c f$?
+  - $\int_a^c f(x)\,dx$
+- - $\int_b^a f(x)\,dx$?
+  - $-\int_a^b f(x)\,dx$
+- - $\int_{-a}^{a} f(x)\,dx$ für einen zum Ursprung punktsymmetrischen Graphen?
+  - '0'
+- - Mittelwert von $f$ auf $[a; b]$?
+  - $\frac{1}{b-a}\int_a^b f(x)\,dx$
+quiz:
+- t: eingabe
+  f: Berechne $\int_0^3 x^2\,dx$.
+  antwort:
+  - '9'
+  e: $\left[\frac{1}{3}x^3\right]_0^3 = 9$
+- t: mc
+  f: Welche Stammfunktion hat $f(x) = \frac{2x}{x^2 + 5}$?
+  o:
+  - $\ln(x^2 + 5)$
+  - $\frac{x^2}{x^2 + 5}$
+  - $2\ln(x^2 + 5)$
+  - $\ln(2x)$
+  r: 0
+  e: Zähler ist die Ableitung des Nenners.
+- t: mc
+  f: Welche Stammfunktion hat $f(x) = e^{3x - 1}$?
+  o:
+  - $\frac{1}{3}e^{3x-1}$
+  - $3e^{3x-1}$
+  - $e^{3x-1}$
+  - $\frac{1}{3x}e^{3x-1}$
+  r: 0
+  e: 'Lineare Verkettung: durch 3 teilen.'
+- t: eingabe
+  f: Berechne $\int_{-2}^{2} (x^3 - 5x)\,dx$.
+  antwort:
+  - '0'
+  e: Der Graph ist punktsymmetrisch zum Ursprung, die Flächen heben sich auf.
+- t: mc
+  f: Welche Aussagen über $I(x) = \int_1^x f(t)\,dt$ stimmen (f stetig)?
+  o:
+  - $I(1) = 0$
+  - $I'(x) = f(x)$
+  - $I(0) = 0$
+  - Wo $f$ von + nach − wechselt, hat $I$ ein Maximum.
+  r: [0, 1, 3]
+  e: Die Nullstelle liegt an der unteren Grenze.
+- t: fehler
+  f: Gesucht ist der Flächeninhalt zwischen $f(x) = x^2 - 1$ und der x-Achse. Wo ist der Fehler?
+  schritte:
+  - 'Nullstellen: $-1$ und $1$'
+  - Stammfunktion $\frac{1}{3}x^3 - x$
+  - $\int_{-1}^{1}(x^2 - 1)\,dx = -\frac{4}{3}$
+  - 'Flächeninhalt: $-\frac{4}{3}$'
+  r: 3
+  e: 'Ein Flächeninhalt ist nicht negativ: $A = \frac{4}{3}$.'
+- t: mc
+  f: $\int_1^{\infty} \frac{1}{x^2}\,dx$ hat welchen Wert?
+  o:
+  - '1'
+  - $\infty$
+  - '0'
+  - $\frac{1}{2}$
+  r: 0
+  e: $\left[-\frac{1}{x}\right]_1^z = 1 - \frac{1}{z} \to 1$
+- t: luecke
+  f: Ergänze.
+  text: $v(t)$ in m/s wird über die Zeit integriert. Das Ergebnis hat die Einheit {0} und bedeutet {1}.
+  luecken:
+  - o:
+    - m
+    - m/s²
+    - m/s
+    r: 0
+  - o:
+    - Ortsänderung
+    - Beschleunigung
+    - mittlere Geschwindigkeit
+    r: 0
+  e: 'Einheit des Integrals: Einheit von $f$ mal Einheit der Variablen.'
+- t: sortieren
+  f: Ordne die Schritte zur Berechnung der Fläche zwischen zwei Graphen.
+  schritte:
+  - $f(x) = g(x)$ lösen
+  - prüfen, welcher Graph oben liegt
+  - Stammfunktion der Differenz bestimmen
+  - Grenzen einsetzen
+  - Teilflächen addieren
+  e: Ohne Schnittstellen kennt man die Grenzen nicht.
+- t: mc
+  f: Welches Integral gehört zum Volumen, wenn $f(x) = \sqrt{x}$ auf $[0; 4]$ um die x-Achse rotiert?
+  o:
+  - $\pi\int_0^4 x\,dx$
+  - $\pi\int_0^4 \sqrt{x}\,dx$
+  - $\int_0^4 x\,dx$
+  - $2\pi\int_0^4 \sqrt{x}\,dx$
+  r: 0
+  e: $(\sqrt{x})^2 = x$. Das Volumen ist $8\pi$.
+- t: eingabe
+  f: $\int_0^5 f(x)\,dx = 7$ und $\int_0^2 f(x)\,dx = 3$. Berechne $\int_2^5 f(x)\,dx$.
+  antwort:
+  - '4'
+  e: $7 - 3 = 4$
+aufgaben:
+- n: leicht
+  titel: Integrale berechnen
+  lp: [13.1.K3, 13.1.K5]
+  text: |
+    Berechne exakt.
+
+    a) $\int_1^2 (3x^2 - 2x)\,dx$ b) $\int_0^{\ln 2} e^{2x}\,dx$ c) $\int_0^{\pi} \sin x\,dx$ d) $\int_0^1 \frac{4x}{2x^2 + 1}\,dx$ e) $\int_0^4 \sqrt{2x + 1}\,dx$
+  tipps:
+  - b) und e) mit linearer Verkettung.
+  - Bei d) steht im Zähler die Ableitung des Nenners.
+  - $\sqrt{u}$ hat die Stammfunktion $\frac{2}{3}u^{\frac{3}{2}}$.
+  loesung: |
+    a) $[x^3 - x^2]_1^2 = 4 - 0 = 4$
+
+    b) $\left[\frac{1}{2}e^{2x}\right]_0^{\ln 2} = 2 - \frac{1}{2} = \frac{3}{2}$
+
+    c) $[-\cos x]_0^{\pi} = 1 + 1 = 2$
+
+    d) $[\ln(2x^2 + 1)]_0^1 = \ln 3$
+
+    e) $\left[\frac{1}{3}(2x+1)^{\frac{3}{2}}\right]_0^4 = \frac{1}{3}(27 - 1) = \frac{26}{3}$
+- n: leicht
+  titel: Vom Graphen zur Integralfunktion
+  lp: [13.1.K1, 13.1.K2, 13.1.K4]
+  text: |
+    Die Abbildung zeigt den Graphen von $f$. Er besteht aus zwei Strecken. $I(x) = \int_0^x f(t)\,dt$ für $0 \le x \le 6$.
+
+    ```graph
+    x -0.5 7 1
+    y -2.5 3
+    strecke 0 2 4 -2
+    strecke 4 -2 6 0
+    punkt 0 2
+    punkt 4 -2
+    punkt 6 0
+    ```
+
+    a) Bestimme $I(2)$, $I(4)$ und $I(6)$ mit Flächenüberlegungen.
+
+    b) Gib an, wo $I$ sein Maximum und sein Minimum auf $[0; 6]$ annimmt.
+
+    c) An welcher Stelle hat $I$ einen Wendepunkt?
+  tipps:
+  - Zähle Dreiecke. Unter der x-Achse zählen sie negativ.
+  - $I' = f$
+  loesung: |
+    a) Dreieck von 0 bis 2: $\frac{1}{2} \cdot 2 \cdot 2 = 2$, also $I(2) = 2$. Von 2 bis 4: $-2$, also $I(4) = 0$. Von 4 bis 6: $-2$, also $I(6) = -2$.
+
+    b) Maximum bei $x = 2$ (Wechsel von $f$ von + nach −) mit Wert 2. Danach fällt $I$, also Minimum am Rand $x = 6$ mit Wert $-2$.
+
+    c) Bei $x = 4$: Dort hat $f = I'$ ein Minimum, die Krümmung wechselt.
+- n: mittel
+  titel: 'Rückwärts: vom Graphen von I zu f'
+  lp: [13.1.K4, 13.1.K2]
+  text: |
+    Der Graph einer Integralfunktion $I$ dritten Grades hat den Hochpunkt $(-1 \mid 2)$, den Wendepunkt $(1 \mid 0)$ und den Tiefpunkt $(3 \mid -2)$.
+
+    a) Beschreibe den Graphen der Integrandenfunktion $f$: Vorzeichen, Nullstellen, Extrempunkt.
+
+    b) Gib eine mögliche untere Grenze der Integralfunktion an und begründe.
+
+    c) Bestimme $\int_{-1}^{3} f(x)\,dx$.
+  tipps:
+  - Es gilt $I' = f$. Wo $I$ fällt, ist $f$ negativ.
+  - Eine Integralfunktion hat an ihrer unteren Grenze den Wert 0.
+  - Integral gleich Differenz der Werte von $I$.
+  loesung: |
+    a) $I$ steigt bis $-1$, fällt bis 3 und steigt dann wieder: $f$ ist positiv für $x < -1$ und $x > 3$, dazwischen negativ. Nullstellen sind $-1$ und 3. An der Wendestelle $x = 1$ fällt $I$ am stärksten, dort hat $f$ einen Tiefpunkt. $f$ ist quadratisch, der Graph eine nach oben offene Parabel.
+
+    b) 1, denn $I(1) = 0$.
+
+    c) $I(3) - I(-1) = -2 - 2 = -4$.
+- n: mittel
+  titel: Fläche zwischen zwei Graphen
+  lp: [13.1.K6]
+  text: |
+    Gegeben sind $f(x) = x^3 - 4x$, $g(x) = -x^2 + 2x$ und $h(x) = 5x$.
+
+    a) Bestimme die Schnittstellen von $G_f$ und $G_h$.
+
+    b) Berechne den Inhalt der gesamten Fläche, die $G_f$ und $G_h$ einschließen, und erkläre, warum $\int_{-3}^{3}(f(x) - h(x))\,dx$ nicht genügt.
+
+    c) Berechne den Inhalt des Flächenstücks, das $G_g$ mit der x-Achse einschließt.
+  tipps:
+  - $x^3 - 9x = 0$
+  - Nutze die Symmetrie.
+  loesung: |
+    a) $x^3 - 9x = x(x-3)(x+3) = 0$: $x = -3, 0, 3$.
+
+    b) $\int_{-3}^{0}(x^3 - 9x)\,dx = \left[\frac{1}{4}x^4 - \frac{9}{2}x^2\right]_{-3}^0 = 0 - \left(\frac{81}{4} - \frac{81}{2}\right) = \frac{81}{4}$. Wegen der Punktsymmetrie ist die zweite Fläche gleich groß: $A = \frac{81}{2} = 40{,}5$. Das Integral über das ganze Intervall ist 0, weil sich die Teilflächen in der Bilanz aufheben.
+
+    c) Nullstellen 0 und 2. $\int_0^2(-x^2 + 2x)\,dx = \left[-\frac{1}{3}x^3 + x^2\right]_0^2 = \frac{4}{3}$.
+- n: mittel
+  titel: Fläche bis ins Unendliche
+  lp: [13.1.K6, 13.1.K5]
+  text: |
+    Gegeben ist $f(x) = 2x \cdot e^{-x^2}$.
+
+    a) Gib eine Stammfunktion an.
+
+    b) Zeige, dass die Fläche zwischen $G_f$ und der x-Achse im ersten Quadranten einen endlichen Inhalt hat, und gib ihn an.
+
+    c) Bestimme $k > 0$ so, dass die Gerade $x = k$ diese Fläche halbiert.
+  tipps:
+  - $(-x^2)' = -2x$
+  - $\lim_{z \to \infty} \int_0^z f(x)\,dx$
+  loesung: |
+    a) $F(x) = -e^{-x^2}$, denn $F'(x) = 2xe^{-x^2}$.
+
+    b) $\int_0^z f(x)\,dx = -e^{-z^2} + 1 \to 1$ für $z \to +\infty$. Der Flächeninhalt ist 1.
+
+    c) $1 - e^{-k^2} = \frac{1}{2}$, $k^2 = \ln 2$, $k = \sqrt{\ln 2} \approx 0{,}83$.
+- n: abitur
+  titel: Wasserbecken
+  lp: [13.1.K7, 13.1.K2]
+  text: |
+    Ein Becken enthält zu Beginn 50 m³ Wasser. Die Zuflussrate wird für $0 \le t \le 10$ durch $r(t) = \frac{1}{2}t^2 - 5t + 8$ beschrieben ($t$ in Stunden, $r$ in m³ pro Stunde). Negative Werte bedeuten Abfluss.
+
+    a) Bestimme, in welchem Zeitraum Wasser abfließt. **(3 BE)**
+
+    b) Berechne die Wassermenge nach 10 Stunden. **(4 BE)**
+
+    c) Bestimme den Zeitpunkt mit der geringsten Wassermenge und die Menge zu diesem Zeitpunkt. **(4 BE)**
+
+    d) Deute $\frac{1}{10}\int_0^{10} r(t)\,dt$ im Sachzusammenhang. **(2 BE)**
+  tipps:
+  - $t^2 - 10t + 16 = 0$
+  - $V(t) = 50 + \int_0^t r(s)\,ds$
+  - 'Randwerte beachten: $V(0) = 50$.'
+  loesung: |
+    a) $\frac{1}{2}(t - 2)(t - 8) < 0$ für $2 < t < 8$. In diesen 6 Stunden fließt Wasser ab.
+
+    b) $R(t) = \frac{1}{6}t^3 - \frac{5}{2}t^2 + 8t$. $R(10) = \frac{500}{3} - 250 + 80 = -\frac{10}{3}$. $V(10) = 50 - \frac{10}{3} \approx 46{,}7$ m³.
+
+    c) $V' = r$ wechselt bei $t = 8$ von − nach +. $R(8) = \frac{256}{3} - 160 + 64 = -\frac{32}{3}$, $V(8) = \frac{118}{3} \approx 39{,}3$ m³. Das ist kleiner als $V(0) = 50$, also die geringste Menge.
+
+    d) Es ist die mittlere Zuflussrate in den ersten 10 Stunden: $-\frac{1}{3}$ m³ pro Stunde. Im Durchschnitt nahm die Wassermenge pro Stunde um $\frac{1}{3}$ m³ ab.
+- n: abitur
+  titel: Vase und Stammfunktion
+  lp: [13.1.K8, 13.1.K3, 13.1.K5]
+  text: |
+    Der Graph von $f(x) = 2 + \sin x$ rotiert für $0 \le x \le 2\pi$ um die x-Achse und beschreibt die Innenform einer liegenden Vase (Einheit: 5 cm).
+
+    a) Zeige, dass $G(x) = \frac{1}{2}x - \frac{1}{2}\sin x \cos x$ eine Stammfunktion von $g(x) = (\sin x)^2$ ist. **(3 BE)**
+
+    b) Berechne das Volumen in Litern. **(6 BE)**
+
+    c) Gibt es eine Stammfunktion von $f$, die **keine** Integralfunktion ist? Begründe. **(3 BE)**
+  tipps:
+  - $(\sin x)^2 + (\cos x)^2 = 1$
+  - $(2 + \sin x)^2 = 4 + 4\sin x + (\sin x)^2$
+  - Welche Werte nimmt $F(x) = 2x - \cos x$ an?
+  loesung: |
+    a) $G'(x) = \frac{1}{2} - \frac{1}{2}((\cos x)^2 - (\sin x)^2) = \frac{1}{2} - \frac{1}{2}(1 - 2(\sin x)^2) = (\sin x)^2$.
+
+    b) $V = \pi\int_0^{2\pi}(4 + 4\sin x + (\sin x)^2)\,dx = \pi\left[4x - 4\cos x + \frac{1}{2}x - \frac{1}{2}\sin x\cos x\right]_0^{2\pi} = \pi \cdot 9\pi = 9\pi^2 \approx 88{,}8$ Raumeinheiten. Eine Raumeinheit ist $5^3 = 125$ cm³, also rund $11\,100$ cm³, das sind 11,1 Liter.
+
+    c) Nein. Jede Stammfunktion hat die Form $F(x) = 2x - \cos x + C$. Sie ist stetig und geht für $x \to \pm\infty$ gegen $\pm\infty$, hat also immer eine Nullstelle $a$. Dann ist $F(x) = F(x) - F(a) = \int_a^x f(t)\,dt$ eine Integralfunktion.

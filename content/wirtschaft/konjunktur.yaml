@@ -1,0 +1,271 @@
+titel: Magisches Viereck und Konjunktur
+kurz: Ziele der Wirtschaftspolitik, Konjunkturzyklus, Indikatoren, Zielbeziehungen
+lernbereich: 12.2-1
+vis:
+- id: konjunkturzyklus
+  titel: Konjunkturzyklus
+  lp: [12.2-1.I2, 12.2-1.I3, 12.2-1.K1]
+glossar:
+- [Magisches Viereck, 'Vier Ziele der Wirtschaftspolitik: stetiges und angemessenes Wachstum, hoher Beschäftigungsstand, Preisniveaustabilität, außenwirtschaftliches Gleichgewicht.']
+- [Bruttoinlandsprodukt, 'Wert aller Waren und Dienstleistungen, die in einem Jahr im Inland für die Endverwendung hergestellt werden.']
+- [Konjunktur, Mittelfristige Schwankungen der wirtschaftlichen Aktivität um den langfristigen Trend.]
+- [Trend, 'Langfristige Entwicklung des Bruttoinlandsprodukts, um die die Konjunktur schwankt.']
+- [Rezession, 'Abschwungphase. Als Faustregel gilt: zwei Quartale nacheinander sinkendes reales BIP.']
+- [Frühindikator, 'Größe, die der Konjunktur vorausläuft, zum Beispiel Auftragseingänge oder das ifo-Geschäftsklima.']
+- [Spätindikator, 'Größe, die der Konjunktur nachläuft, zum Beispiel die Arbeitslosenquote.']
+karten:
+- - Welche Ziele nennt das magische Viereck?
+  - Stetiges und angemessenes Wirtschaftswachstum, hoher Beschäftigungsstand, Preisniveaustabilität, außenwirtschaftliches Gleichgewicht
+- - In welchem Gesetz stehen die Ziele?
+  - In § 1 des Stabilitäts- und Wachstumsgesetzes von 1967
+- - Warum „magisch“?
+  - Weil sich nicht alle Ziele gleichzeitig vollständig erreichen lassen. Dafür müsste man zaubern können.
+- - Die vier Konjunkturphasen?
+  - Aufschwung (Expansion), Hochkonjunktur (Boom), Abschwung (Rezession), Tiefphase (Depression)
+- - Was misst das reale BIP im Unterschied zum nominalen?
+  - Beim realen sind Preisänderungen herausgerechnet. Es zeigt die mengenmäßige Entwicklung.
+- - Beispiele für Frühindikatoren?
+  - Auftragseingänge, Geschäftsklima, Baugenehmigungen, Aktienkurse
+- - Beispiele für Gegenwartsindikatoren?
+  - Industrieproduktion, Kapazitätsauslastung, BIP, Einzelhandelsumsätze
+- - Beispiele für Spätindikatoren?
+  - Arbeitslosigkeit, Preisniveau, Insolvenzen, Steuereinnahmen
+- - Warum steigt die Arbeitslosigkeit erst verzögert?
+  - Unternehmen bauen zuerst Überstunden ab und nutzen Kurzarbeit. Kündigungen brauchen Zeit, und gute Fachkräfte will man halten.
+- - Typische Zielharmonie im Viereck?
+  - Wachstum und Beschäftigung
+- - Typischer Zielkonflikt im Viereck?
+  - Hohe Beschäftigung und Preisniveaustabilität
+- - Welche Ziele ergänzen das Viereck zum Vieleck?
+  - Vor allem lebenswerte Umwelt und gerechte Einkommens- und Vermögensverteilung
+quiz:
+- t: mc
+  f: Welcher Wert ist ein Frühindikator?
+  o:
+  - Auftragseingang der Industrie
+  - Arbeitslosenquote
+  - Zahl der Insolvenzen
+  - Verbraucherpreise
+  r: 0
+  e: Aus Aufträgen von heute wird die Produktion von morgen.
+- t: mc
+  f: Das nominale BIP steigt um 3 %, das Preisniveau um 4 %. Was gilt?
+  o:
+  - Das reale BIP ist gesunken.
+  - Das reale BIP ist um 7 % gestiegen.
+  - Das reale BIP ist gleich geblieben.
+  - Die Wirtschaft boomt.
+  r: 0
+  e: Näherungsweise $3\ \% - 4\ \% = -1\ \%$.
+- t: luecke
+  f: Ordne zu.
+  text: Volle Auftragsbücher, knappe Arbeitskräfte und steigende Preise passen zur {0}. Sinkende Aufträge und abnehmende Investitionen passen zum {1}.
+  luecken:
+  - o:
+    - Hochkonjunktur
+    - Rezession
+    - Depression
+    r: 0
+  - o:
+    - Abschwung
+    - Aufschwung
+    r: 0
+  e: Im Boom sind die Kapazitäten ausgelastet.
+- t: mc
+  f: Welche Ziele gehören zum magischen Viereck?
+  o:
+  - Preisniveaustabilität
+  - hoher Beschäftigungsstand
+  - gerechte Einkommensverteilung
+  - ausgeglichener Staatshaushalt
+  r: [0, 1]
+  e: Gerechte Verteilung ist eine mögliche Erweiterung. Der Haushalt gehört nicht zum Viereck.
+- t: mc
+  f: Warum gilt Vollbeschäftigung nicht erst bei 0 % Arbeitslosigkeit als erreicht?
+  o:
+  - Weil es immer kurze Sucharbeitslosigkeit gibt
+  - Weil Arbeitslose nicht gezählt werden
+  - Weil das Gesetz es verbietet
+  - Weil Rentner mitzählen
+  r: 0
+  e: Beim Wechsel zwischen zwei Stellen sind Menschen kurz arbeitslos.
+- t: sortieren
+  f: Ordne die Phasen ab dem Tiefpunkt.
+  schritte:
+  - Aufschwung
+  - Hochkonjunktur
+  - Abschwung
+  - Tiefphase
+  e: Danach beginnt ein neuer Zyklus. Dauer und Stärke sind jedes Mal anders.
+- t: fehler
+  f: Eine Schülerin analysiert die Lage. Welche Aussage ist falsch?
+  schritte:
+  - Das reale BIP wächst, also spricht das für einen Aufschwung.
+  - Die Arbeitslosigkeit ist noch hoch, das passt trotzdem, weil sie nachläuft.
+  - Ein großer Exportüberschuss zeigt, dass alle Ziele erreicht sind.
+  - Die Inflationsrate von 2 % passt zur Preisniveaustabilität.
+  r: 2
+  e: Ein dauerhaft großer Überschuss verletzt das außenwirtschaftliche Gleichgewicht.
+- t: eingabe
+  f: Das reale BIP steigt von 4000 auf 4060 Mrd. €. Wie hoch ist die Wachstumsrate in Prozent?
+  antwort:
+  - 1,5
+  - 1,5 %
+  e: $\frac{60}{4000}$
+- t: mc
+  f: In der Hochkonjunktur steigen Löhne und Preise. Welche Beziehung besteht zwischen Beschäftigung und Preisniveaustabilität?
+  o:
+  - Zielkonflikt
+  - Zielharmonie
+  - Zielneutralität
+  - gar keine
+  r: 0
+  e: Knappe Arbeitskräfte und hohe Nachfrage treiben die Preise.
+- t: mc
+  f: Was ist eine Schwäche des BIP als Wohlstandsmaß?
+  o:
+  - Umweltschäden und unbezahlte Arbeit werden nicht richtig erfasst.
+  - Es enthält nur Exporte.
+  - Es wird nur alle zehn Jahre gemessen.
+  - Es zählt nur Industrieprodukte.
+  r: 0
+  e: Auch über die Verteilung sagt es nichts.
+aufgaben:
+- n: leicht
+  titel: Ziele zuordnen
+  lp: [12.2-1.I1, 12.2-1.K1]
+  text: |
+    Ordne jede Meldung einem Ziel des magischen Vierecks zu und beurteile, ob es eher erreicht oder verfehlt ist.
+
+    a) Verbraucherpreise steigen um 7 % gegenüber dem Vorjahr.
+
+    b) Das reale BIP wächst um 1,5 %.
+
+    c) Die Arbeitslosenquote sinkt auf 3 %.
+
+    d) Der Leistungsbilanzüberschuss beträgt 8 % des BIP.
+  tipps:
+  - Die EZB strebt mittelfristig 2 % Inflation an.
+  loesung: |
+    a) Preisniveaustabilität, klar verfehlt.
+
+    b) Wachstum, für ein entwickeltes Land angemessen, eher erreicht. Für „stetig“ bräuchte man mehrere Jahre.
+
+    c) Hoher Beschäftigungsstand, erreicht.
+
+    d) Außenwirtschaftliches Gleichgewicht, eher verfehlt. Die EU sieht Überschüsse über 6 % als Warnzeichen.
+- n: leicht
+  titel: Reales Wachstum
+  lp: [12.2-1.I3]
+  text: |
+    Das nominale BIP eines Landes steigt von 500 auf 520 Mrd. €, das Preisniveau im selben Jahr um 2,5 %.
+
+    a) Berechne die nominale Wachstumsrate.
+
+    b) Berechne die reale Wachstumsrate genau und mit der Näherung.
+  tipps:
+  - 'Genau: $\frac{1{,}04}{1{,}025} - 1$'
+  loesung: |
+    a) $\frac{20}{500} = 4\ \%$
+
+    b) Genau: $\frac{1{,}04}{1{,}025} - 1 = 1{,}46\ \%$. Näherung: $4\ \% - 2{,}5\ \% = 1{,}5\ \%$.
+- n: mittel
+  titel: Zyklus zeichnen
+  lp: [12.2-1.I2, 12.2-1.I3]
+  text: |
+    a) Zeichne das Modell des Konjunkturzyklus mit Trend und beschrifte die Phasen und Achsen.
+
+    b) Ordne jeder Phase typische Entwicklungen von Kapazitätsauslastung, Investitionen und Preisen zu.
+
+    c) Erkläre zwei Grenzen des Modells.
+  tipps:
+  - 'Waagrechte Achse: Zeit, senkrechte Achse: reales BIP'
+  loesung: |
+    a)
+
+    ```graph
+    x 0 13 2
+    y 0 7 1
+    ohne
+    achse Zeit ; reales BIP
+    f 2+0.25x+sin(x) ; 0 12.5
+    f.4 2+0.25x ; 0 12.5 | Trend
+    text.2 1.9 4.1 Boom
+    text.2 2.2 2.0 Abschwung
+    text.2 4.5 1.4 Tief
+    text.2 5.2 4.3 Aufschwung
+    text.2 11 2.6 Tief
+    ```
+
+    b) Aufschwung: Auslastung und Investitionen steigen, Preise steigen langsam. Boom: Kapazitäten voll ausgelastet, viele Investitionen, stark steigende Preise. Abschwung: Auslastung und Investitionen sinken, Preisauftrieb lässt nach. Tief: geringe Auslastung, kaum Investitionen, geringer Preisanstieg.
+
+    c) Wirkliche Zyklen sind unregelmäßig in Dauer und Stärke. Das Modell erklärt nicht, warum Umschwünge kommen (zum Beispiel durch Krisen von außen), und taugt nicht zur genauen Vorhersage.
+- n: mittel
+  titel: Zielbeziehungen erklären
+  lp: [12.2-1.I4, 12.2-1.K1]
+  text: |
+    Erläutere jeweils mit einer Kausalkette, welche Beziehung zwischen den Zielen besteht.
+
+    a) Wachstum und Beschäftigung
+
+    b) hohe Beschäftigung und Preisniveaustabilität
+
+    c) Exportwachstum und außenwirtschaftliches Gleichgewicht
+  tipps:
+  - „Wenn …, dann …, dadurch …“
+  loesung: |
+    a) Harmonie: Die Nachfrage steigt, Unternehmen produzieren mehr, dafür brauchen sie mehr Personal, die Beschäftigung steigt. Ausnahme: Beruht Wachstum allein auf höherer Produktivität, entstehen kaum Stellen.
+
+    b) Meist Konflikt: Bei hoher Beschäftigung sind Arbeitskräfte knapp, Löhne steigen, die Kosten und die Konsumnachfrage nehmen zu, Unternehmen erhöhen die Preise.
+
+    c) Konflikt, wenn die Exporte dauerhaft stärker wachsen als die Importe: Der Überschuss wächst. Kurzfristig fördern Exporte aber Wachstum und Beschäftigung.
+- n: abitur
+  titel: Gesamtwirtschaftliche Lage analysieren
+  lp: [12.2-1.K1, 12.2-1.I1, 12.2-1.I2, 12.2-1.I3]
+  text: |
+    Daten für ein Modellland:
+
+    | | Jahr 1 | Jahr 2 | Jahr 3 |
+    |---|---|---|---|
+    | Wachstum des realen BIP | 2,1 % | 0,4 % | −0,6 % |
+    | Arbeitslosenquote | 4,8 % | 4,9 % | 5,6 % |
+    | Inflationsrate | 3,4 % | 2,6 % | 1,1 % |
+    | Leistungsbilanzsaldo in % des BIP | +2,0 | +2,4 | +3,1 |
+    | Auftragseingang (Vorjahresvergleich) | +1 % | −6 % | +3 % |
+
+    a) Analysiere die gesamtwirtschaftliche Lage in Jahr 3 anhand der vier Ziele. **(6 BE)**
+
+    b) Ordne die drei Jahre begründet Konjunkturphasen zu. **(4 BE)**
+
+    c) Leite aus den Daten eine vorsichtige Prognose für Jahr 4 ab. **(3 BE)**
+  tipps:
+  - Erst beschreiben, dann bewerten, mit Zahlen belegen.
+  - Welcher Indikator läuft voraus, welcher nach?
+  loesung: |
+    a) Wachstum: −0,6 %, Ziel verfehlt. Beschäftigung: Die Quote steigt von 4,8 auf 5,6 %, das Ziel entfernt sich. Preise: 1,1 % liegt unter dem Zielwert von 2 %, das deutet auf schwache Nachfrage hin, der Rückgang ist deutlich. Außenwirtschaft: Der Überschuss steigt auf 3,1 %, er ist noch unter der EU-Warnschwelle von 6 %. Er kann auch daher kommen, dass bei schwacher Nachfrage weniger importiert wird. Insgesamt wird keines der drei binnenwirtschaftlichen Ziele gut erreicht.
+
+    b) Jahr 1: Hochkonjunktur oder Ende des Aufschwungs (Wachstum, hohe Inflation, niedrige Arbeitslosigkeit). Jahr 2: Abschwung (Wachstum fast null, Aufträge brechen ein). Jahr 3: Rezession (BIP sinkt, Arbeitslosigkeit reagiert verzögert).
+
+    c) Die Auftragseingänge steigen als Frühindikator wieder (+3 %), eine leichte Erholung ist möglich. Die Arbeitslosigkeit könnte als Spätindikator trotzdem weiter steigen. Ein einzelner Indikator reicht nicht für eine sichere Prognose.
+- n: abitur
+  titel: Ist das Viereck noch zeitgemäß?
+  lp: [12.2-1.K1, 12.2-1.I1, 12.2-1.I4]
+  text: |
+    ```quelle
+    Aus einem (für diese App geschriebenen) Kommentar: „Das Stabilitätsgesetz stammt aus einer Zeit, in der rauchende Schlote als Zeichen des Fortschritts galten. Wer heute Politik nur an vier Zahlen misst, übersieht, worauf es ankommt: ob unsere Kinder noch in einem erträglichen Klima leben und ob vom Wachstum alle etwas haben.“
+    ```
+
+    a) Arbeite die Position und zwei Argumente heraus. **(3 BE)**
+
+    b) Erläutere eine Zielharmonie und einen Zielkonflikt zwischen einer lebenswerten Umwelt und den Zielen des Vierecks. **(4 BE)**
+
+    c) Nimm Stellung, ob das Stabilitätsgesetz erweitert werden sollte. **(5 BE)**
+  tipps:
+  - Trenne Position, Argument und Beispiel.
+  - Denke an Investitionen in erneuerbare Energien und an strengere Auflagen.
+  loesung: |
+    a) Position: Das magische Viereck reicht als Maßstab nicht mehr aus. Argumente: Es stammt aus einer Zeit mit anderem Umweltbewusstsein und lässt das Klima außer Acht. Es sagt nichts darüber, wer vom Wachstum profitiert.
+
+    b) Harmonie: Investitionen in erneuerbare Energien und Gebäudesanierung schaffen Aufträge, Wachstum und Arbeitsplätze und senken Emissionen. Konflikt: Ein höherer CO₂-Preis verteuert Energie, das erhöht kurzfristig das Preisniveau und kann energieintensive Arbeitsplätze gefährden.
+
+    c) Dafür: Umweltschutz ist als Staatsziel in Art. 20a GG verankert, Schäden durch den Klimawandel belasten auch die Wirtschaft, messbare Ziele verpflichten die Politik. Dagegen: Je mehr Ziele, desto mehr Konflikte und desto unschärfer die Kontrolle. Verteilung und Umwelt lassen sich in anderen Gesetzen regeln, etwa im Klimaschutzgesetz. Möglicher Schluss: Eine Ergänzung um eine Umweltgröße ist sinnvoll, wenn sie klar messbar ist. Entscheidend ist die nachvollziehbare Begründung.

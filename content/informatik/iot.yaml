@@ -1,0 +1,167 @@
+titel: Internet der Dinge
+kurz: Sensoren, Aktoren, Client und Server, sichere Zugriffe von außen.
+lernbereich: '13.1'
+vis:
+  - { id: iot, titel: Smarthome Schritt für Schritt, lp: [13.1.K1, 13.1.K3, 13.1.K4, 13.1.K5] }
+  - { id: regler, titel: Heizung regeln, lp: [13.1.K2] }
+glossar:
+  - [Internet der Dinge, 'Netz aus Geräten mit Sensoren und Aktoren, die selbstständig Daten austauschen. Kurz IoT.']
+  - [Sensor, 'Bauteil, das eine Größe wie Temperatur oder Licht misst.']
+  - [Aktor, 'Bauteil, das etwas bewirkt, zum Beispiel Motor oder Lampe.']
+  - [Mikrocontroller, 'Kleiner Computer auf einem Chip mit Anschlüssen für Sensoren und Aktoren.']
+  - [Client, 'Programm oder Gerät, das einen Dienst bei einem Server anfragt.']
+  - [Server, 'Programm oder Gerät, das anderen einen Dienst anbietet.']
+  - [Protokoll, 'Vereinbarung über Aufbau und Ablauf des Nachrichtenaustauschs.']
+  - [HTTP, 'Protokoll, bei dem ein Client anfragt und ein Server antwortet. Mit Verschlüsselung heißt es HTTPS.']
+  - [MQTT, 'Protokoll, bei dem Geräte Nachrichten zu Themen veröffentlichen und ein Broker sie an Abonnenten verteilt.']
+  - [Hysterese, 'Schalten mit zwei verschiedenen Schwellen, damit ein Aktor nicht ständig ein- und ausschaltet.']
+  - [Botnetz, 'Netz aus gekaperten Geräten, die ferngesteuert Angriffe ausführen.']
+  - [VPN, 'Verschlüsselte Verbindung, durch die ein entferntes Gerät wie im lokalen Netz arbeitet.']
+karten:
+  - [Was ist das Internet der Dinge?, 'Netz aus Gegenständen mit Sensoren und Aktoren, die selbstständig Daten austauschen und zusammenarbeiten.']
+  - [Unterschied zwischen Sensor und Aktor?, 'Der Sensor misst, der Aktor bewirkt etwas.']
+  - [Unterschied zwischen Client und Server?, 'Der Client stellt Anfragen, der Server bietet einen Dienst an und antwortet.']
+  - [Was legt ein Protokoll fest?, Aufbau und Ablauf der Nachrichten zwischen Geräten.]
+  - [Wie funktioniert MQTT?, 'Geräte veröffentlichen Nachrichten zu einem Thema, der Broker leitet sie an alle Abonnenten weiter.']
+  - [Wozu dient eine Hysterese bei einer Heizung?, 'Zwei Schwellen verhindern ständiges Ein- und Ausschalten.']
+  - ['Warum spricht die Messstation nicht direkt mit der Datenbank?', 'Der Server dazwischen prüft Eingaben und Rechte.']
+  - [Was ist ein Botnetz?, 'Viele gekaperte Geräte, die ferngesteuert Angriffe wie DDoS ausführen.']
+  - [Was ist ein Replay-Angriff?, 'Eine mitgeschnittene gültige Nachricht wird später noch einmal gesendet.']
+  - [Welcher Weg ist für den eigenen Fernzugriff meist am sichersten?, 'Ein VPN, weil von außen nur der verschlüsselte VPN-Zugang erreichbar ist.']
+  - [Warum sind IoT-Geräte besonders gefährdet?, 'Lange Laufzeit, seltene Updates, Standardpasswörter, wenig Rechenleistung.']
+  - ['Nenne je eine technische, organisatorische und physische Maßnahme für ein IoT-System.', 'Technisch: HTTPS. Organisatorisch: Standardpasswörter ändern. Physisch: abschließbares Gehäuse.']
+  - [Was sagen die Statuscodes 200 und 400 bei HTTP?, '200: in Ordnung. 400: fehlerhafte Anfrage.']
+quiz:
+  - { t: mc, f: 'Was ist ein Aktor?', o: [Bewegungsmelder, Heizungsventil mit Motor, Thermometer, Lichtsensor], r: 1, e: 'Das Ventil bewirkt etwas, die anderen messen.' }
+  - { t: mc, f: 'Eine Kamera im Garten schickt Bilder an einen Rechner im Haus, der sie speichert. Das Handy ruft sie dort ab. Wer ist Server?', o: [Die Kamera, Der Rechner im Haus, Das Handy], r: 1, e: 'Er nimmt Anfragen entgegen. Kamera und Handy sind Clients.' }
+  - t: sortieren
+    f: Bringe den Ablauf einer Messung in die richtige Reihenfolge.
+    schritte: [Sensor misst die Temperatur, Mikrocontroller baut eine Nachricht nach dem Protokoll, Server prüft die Nachricht, Server speichert den Wert in der Datenbank, App fragt den gespeicherten Wert ab]
+    e: Geprüft wird immer vor dem Speichern.
+  - { t: mc, f: 'Eine Heizung schaltet unter 19 °C ein und über 21 °C aus. Sie ist an, die Temperatur steigt von 18 auf 20 °C. Was passiert?', o: ['Sie bleibt an.', 'Sie geht aus.', 'Sie schaltet ständig um.'], r: 0, e: 'Zwischen den Schwellen bleibt der letzte Zustand erhalten.' }
+  - { t: eingabe, f: 'Ein Sensor sendet alle 5 Minuten einen Messwert. Wie viele sind das an einem Tag?', antwort: ['288'], e: '$24 \cdot 60 : 5 = 288$.' }
+  - { t: eingabe, f: 'Ein Analog-Digital-Wandler hat 12 Bit. Wie viele verschiedene Werte kann er liefern?', antwort: ['4096'], e: '$2^{12} = 4096$, also 0 bis 4095.' }
+  - { t: mc, f: 'Welche Maßnahme verhindert, dass ein mitgeschnittener Befehl „Tür öffnen“ später noch einmal funktioniert?', o: ['Längeres WLAN-Passwort', 'Jeder Befehl enthält eine Zeitangabe oder laufende Nummer, geschützt durch eine Signatur', 'Eine zweite Tür', 'Größerer Speicher'], r: 1, e: 'Der Server lehnt alte oder schon benutzte Nummern ab. Ohne Signatur könnte der Angreifer die Nummer einfach ändern.' }
+  - t: fehler
+    f: 'In diesem Ablauf für den Fernzugriff steckt eine Sicherheitslücke. Welcher Schritt ist das Problem?'
+    schritte: ['Server nur über HTTPS erreichbar machen', 'Standardpasswort „admin“ behalten, weil die Adresse geheim ist', 'Fehlversuche begrenzen', 'Updates automatisch installieren']
+    r: 1
+    e: 'Suchprogramme finden offene Server in kurzer Zeit. Eine geheime Adresse ist kein Schutz.'
+  - t: luecke
+    f: Ergänze den Text zu MQTT.
+    text: 'Ein Gerät {0} eine Nachricht zu einem Thema. Der {1} verteilt sie an alle {2}.'
+    luecken: [{ o: [veröffentlicht, löscht, verschlüsselt], r: 0 }, { o: [Broker, Aktor, Compiler], r: 0 }, { o: [Abonnenten, Sensoren, Datenbanken], r: 0 }]
+    e: Sender und Empfänger müssen sich dadurch nicht kennen.
+  - { t: mc, f: 'Welche Aussage zu HTTPS stimmt?', o: ['Es prüft, ob der Benutzer ein starkes Passwort hat.', 'Es verschlüsselt die Übertragung.', 'Es verhindert DDoS-Angriffe.', 'Es speichert Daten dauerhaft.'], r: 1, e: 'Außerdem weist sich der Server mit einem Zertifikat aus. Die Anmeldung des Benutzers ist eine eigene Aufgabe.' }
+  - { t: mc, f: 'Warum steckt man IoT-Geräte in ein eigenes Netz, zum Beispiel das Gast-WLAN?', o: ['Damit sie schneller sind', 'Damit ein gekapertes Gerät nicht auf PCs und Daten im Hauptnetz zugreifen kann', 'Damit sie Strom sparen', 'Weil sie sonst keinen Server finden'], r: 1, e: 'Der Schaden bleibt begrenzt, auch wenn ein Gerät übernommen wird.' }
+aufgaben:
+  - n: leicht
+    titel: Smarter Garten
+    lp: [13.1.K1, 13.1.I1]
+    text: Ein Gewächshaus misst Bodenfeuchte und Temperatur. Ist es zu trocken, öffnet sich ein Wasserventil, ist es zu warm, öffnet ein Motor das Dach. Die Werte landen auf einem kleinen Rechner im Haus und können am Handy angesehen werden. Ordne alle Teile den Begriffen Sensor, Aktor, Client und Server zu.
+    tipps: ['Was misst, was handelt?', 'Wer fragt an, wer antwortet?']
+    loesung: |
+      - **Sensoren:** Bodenfeuchtesensor, Temperatursensor
+      - **Aktoren:** Wasserventil, Dachmotor
+      - **Server:** Rechner im Haus
+      - **Clients:** Mikrocontroller im Gewächshaus (sendet Messwerte), Handy (fragt Werte ab)
+  - n: leicht
+    titel: Protokoll festlegen
+    lp: [13.1.K3]
+    text: |
+      Eine Türklingel soll melden, wann geklingelt wurde, und der Server soll den Türöffner auslösen können.
+
+      a) Lege ein einfaches textbasiertes Protokoll fest: Nachrichten und Antworten. b) Beschreibe, wie der Server auf eine unverständliche Nachricht reagiert.
+    tipps: ['Orientiere dich an `raum=101;temp=21.5`.', 'Auch die Antwort gehört zum Protokoll.']
+    loesung: |
+      a) Klingel → Server: `ereignis=klingel;zeit=2027-02-10T08:15:00`. Antwort `ok`. Server → Klingel: `befehl=oeffnen;dauer=3`. Antwort `ok` oder `fehler=blockiert`.
+
+      b) Er führt nichts aus, antwortet mit `fehler=unbekannt` und schreibt die Nachricht in eine Logdatei, damit man Angriffsversuche erkennt.
+
+      Bei HTTP antwortet der Server nur auf Anfragen. Die Klingel müsste also regelmäßig nach Befehlen fragen. Mit MQTT abonniert sie ein Thema und bekommt den Befehl sofort.
+
+      Andere Festlegungen sind genauso richtig, wenn sie eindeutig sind.
+  - n: mittel
+    titel: Programm für die Messstation
+    lp: [13.1.K2, 13.1.K3]
+    text: |
+      Betrachte das MicroPython-Programm aus dem Heft.
+
+      a) Ordne die Zeilen den Schritten messen, entscheiden, handeln, senden und warten zu. b) Bei Temperaturen um 26 °C flackert die Lampe. Ändere die Entscheidung so, dass das nicht mehr passiert. c) Berechne, wie viele Messwerte in 30 Tagen anfallen und wie viel Speicher das bei 40 Byte je Wert ist. Die Dauer von Messen und Senden darfst du vernachlässigen.
+    tipps: ['Verwende bei b) zwei verschiedene Schwellen.', 'Ein Messwert pro Minute.']
+    loesung: |
+      a) Messen: `sensor.measure()`, `sensor.temperature()`. Entscheiden: `if t > 26`. Handeln: `lampe.on()`, `lampe.off()`. Senden: `urequests.post(…)`. Warten: `time.sleep(60)`.
+
+      b) Zwei Schwellen, dazwischen bleibt der Zustand:
+
+      ```text
+      if t > 26:
+          lampe.on()
+      elif t < 25:
+          lampe.off()
+      ```
+
+      c) $60 \cdot 24 \cdot 30 = 43\,200$ Messwerte, also $43\,200 \cdot 40 = 1\,728\,000$ Byte, rund 1,7 MB.
+  - n: mittel
+    titel: Fernzugriff planen
+    lp: [13.1.K5, 13.1.K4, 13.1.I2]
+    text: Eine Familie möchte ihre selbst gebaute Heizungssteuerung im Urlaub bedienen. Der Server läuft bisher ohne Anmeldung im Heimnetz. Vergleiche Portweiterleitung und VPN und beschreibe vier Maßnahmen, die vor dem ersten Zugriff von außen nötig sind.
+    tipps: ['Wer kann bei einer Portweiterleitung den Server ansprechen?', 'Denk an technische und organisatorische Maßnahmen.']
+    loesung: |
+      **Portweiterleitung:** schnell eingerichtet, aber der Server ist für jeden im Internet sichtbar. Jede Lücke im selbst geschriebenen Programm kann ausgenutzt werden. **VPN:** Nur wer Zugangsdaten für das VPN hat, kommt überhaupt ins Heimnetz. Einrichtung etwas aufwendiger. Für eine Familie ist das VPN die bessere Wahl.
+
+      **Maßnahmen:** (1) Anmeldung mit starkem Passwort oder Schlüssel auch am Server selbst. (2) Verschlüsselte Übertragung. (3) Eingaben prüfen und nur sinnvolle Temperaturen zulassen, zum Beispiel 5 bis 25 °C, damit auch ein Bedienfehler keinen Schaden macht. (4) Router und Server aktualisieren und festlegen, wer sich künftig darum kümmert.
+  - n: abitur
+    titel: Vernetzte Bushaltestellen
+    lp: [13.1.K1, 13.1.K4, 13.1.K5, 13.1.I1, 13.1.I2]
+    text: |
+      Eine Stadt rüstet 300 Haltestellen aus: Kameras zählen wartende Personen, Anzeigen zeigen Verspätungen, Lampen werden bei Bewegung heller. Alle Geräte senden an einen zentralen Server, auf den die Verkehrsbetriebe über das Internet zugreifen.
+
+      a) Stelle den Aufbau des Systems in einem Schaubild dar und ordne die Fachbegriffe zu. **(4 BE)**
+
+      b) Beschreibe zwei verschiedene Angriffsszenarien mit Ablauf und verletztem Schutzziel. **(6 BE)**
+
+      c) Entwickle ein Sicherheitskonzept mit mindestens einer organisatorischen, technischen und physischen Maßnahme. Gib jeweils an, wogegen sie wirkt. **(5 BE)**
+    tipps: ['Kamera und Bewegungsmelder sind Sensoren, Anzeige und Lampe sind Aktoren.', 'Die Haltestellen stehen im Freien.', 'Überlege, was 300 gekaperte Kameras anrichten können.']
+    loesung: |
+      a)
+
+      ```bild
+      titel Vernetzte Haltestellen
+      kasten k 0 0 Kamera, Melder | --- | Sensoren
+      kasten l 0 1.8 Anzeige, Lampe | --- | Aktoren
+      kasten m 2.8 0.9 Mikrocontroller | --- | Client
+      kasten.aktiv s 5.4 0.9 Zentraler Server
+      kasten v 8.2 0.9 Verkehrsbetriebe | --- | Client
+      pfeil k m
+      pfeil m l
+      pfeil m s Zählwerte
+      pfeil s m Verspätungen
+      pfeil v s Internet
+      ```
+
+      b) **Szenario 1:** Alle Kameras haben ab Werk dasselbe Passwort. Ein Angreifer findet eine Kamera im Netz, meldet sich an und übernimmt automatisch alle 300. Er nutzt sie als Botnetz, um einen fremden Dienst zu überlasten (Verfügbarkeit), und kann die Bilder ansehen (Vertraulichkeit). **Szenario 2:** Jemand öffnet nachts das Gehäuse einer Haltestelle, steckt einen eigenen Computer an und sendet falsche Verspätungen an den Server. Verletzt sind Authentizität und Integrität.
+
+      c) **Organisatorisch:** Jedes Gerät bekommt ein eigenes Passwort, Updates haben eine feste Zuständigkeit. Wirkt gegen Szenario 1. **Technisch:** Eigener Schlüssel je Gerät und signierte Nachrichten, damit der Server fremde Geräte ablehnt. Wirkt gegen Szenario 2. Außerdem VPN für den Zugriff der Verkehrsbetriebe. Bilder schon in der Kamera auswerten und nur die Anzahl senden, das schützt die Vertraulichkeit. **Physisch:** Abschließbare Gehäuse mit Meldung beim Öffnen. Wirkt gegen Szenario 2.
+
+      Bewertung: a) Aufbau 2 BE, Begriffe 2 BE. b) Je Szenario Ablauf 2 BE, Schutzziel 1 BE. c) Drei Maßnahmen 3 BE, Wirkung 2 BE.
+  - n: abitur
+    titel: Fitnessuhr und Krankenkasse
+    lp: [13.1.K6]
+    text: Eine Krankenkasse bietet Rabatt an, wenn Versicherte eine vernetzte Uhr tragen, die Puls, Schlaf und Bewegung überträgt. Erläutere Chancen und Risiken aus individueller und gesellschaftlicher Sicht und reflektiere, unter welchen Bedingungen du selbst teilnehmen würdest. **(10 BE)**
+    tipps: ['Bilde vier Felder: Chance und Risiko, einzeln und gesellschaftlich.', 'Wie freiwillig ist ein Angebot, das Geld spart?', 'Nenne bei deiner Position konkrete Bedingungen.']
+    loesung: |
+      | | Einzelne | Gesellschaft |
+      |---|---|---|
+      | **Chancen** | Krankheiten früher erkennen, Anreiz für Bewegung, weniger Beitrag | Vorbeugung senkt Kosten, Daten für die Forschung |
+      | **Risiken** | sehr persönliche Daten, falsche Messwerte, Druck zur Selbstkontrolle | Benachteiligung chronisch Kranker, Aushöhlung der Solidarität, Gewöhnung an Überwachung |
+
+      **Freiwilligkeit:** Wer wenig Geld hat, kann schwerer ablehnen. Machen fast alle mit, wirkt ein fehlender Rabatt wie eine Strafe.
+
+      **Eigene Position (Beispiel):** Ich würde nur teilnehmen, wenn die Rohdaten auf der Uhr bleiben und nur „Ziel erreicht“ übertragen wird, wenn ich jederzeit ohne Nachteil aussteigen und alles löschen kann und wenn es für Kranke gleichwertige Angebote gibt.
+
+      Bewertung: vier Felder je 1,5 BE, Freiwilligkeit oder Fairness 2 BE, eigene Position mit Bedingungen 2 BE.
+programme:
+  - { id: regler, n: leicht, lp: [13.1.K2], datei: Regler, titel: Heizung mit zwei Schwellen, text: 'Der Sensor liefert Temperaturen. Schalte die Heizung unter der ersten Schwelle ein und erst über der zweiten wieder aus.', tipps: ['Drei Fälle: zu kalt, zu warm, dazwischen.', 'Im dritten Fall bleibt `heizt` unverändert.'] }
+  - { id: protokoll, n: mittel, lp: [13.1.K3], datei: Protokoll, titel: Nachrichten lesen und schreiben, text: 'Setze das Protokoll `raum=101;temp=21.5` um. Der Raum besteht aus genau drei Ziffern, die Temperatur aus ein oder zwei Ziffern, wahlweise mit Minus und einer Nachkommastelle. Alles andere wird mit `null` abgelehnt.', tipps: ['`nachricht.matches(muster)` prüft mit einem regulären Ausdruck, ob der ganze Text passt.', 'Drei Ziffern sind `[0-9]{3}`. Ein wahlfreier Teil steht in Klammern mit Fragezeichen: `(\\.[0-9])?`', 'Danach zerlegt `split(";")` die Nachricht, `substring(5)` holt den Wert und `Double.parseDouble` macht daraus eine Zahl.'] }
+  - { id: sicherheit, n: abitur, lp: [13.1.K5, 13.1.I2], datei: Zugang, titel: Zugang absichern, text: 'Jedes Gerät hat einen eigenen Schlüssel und nummeriert seine Nachrichten fortlaufend. Der Server nimmt nur Nachrichten bekannter Geräte mit richtigem Schlüssel an. Nach drei falschen Schlüsseln in Folge ist das Gerät gesperrt. Eine Nachricht mit richtigem Schlüssel, deren Nummer nicht größer ist als die letzte angenommene, wird als Wiederholung (Replay) abgelehnt. Überlege danach: Wie könnte ein Angreifer die dauerhafte Sperre missbrauchen?', tipps: ['Du brauchst für jedes Gerät eine Zahl für die Fehlversuche und eine für die letzte Nummer, zum Beispiel in zwei weiteren `HashMap`s.', 'Prüfe zuerst, ob das Gerät bekannt und nicht gesperrt ist, dann den Schlüssel, zuletzt die Nummer.', 'Zur Frage: Drei absichtlich falsche Schlüssel sperren ein fremdes Gerät. Das verletzt die Verfügbarkeit. Besser ist eine Sperre auf Zeit.'] }

@@ -1,0 +1,19 @@
+import java.util.HashMap;
+
+public class Zugang {
+  private HashMap<String, String> schluessel = new HashMap<>();
+  // Ergänze Datenstrukturen für Fehlversuche und Nummern
+
+  public void registrieren(String geraet, String neuerSchluessel) {
+    schluessel.put(geraet, neuerSchluessel);
+  }
+
+  /** true, wenn die Nachricht angenommen wird. */
+  public boolean pruefen(String geraet, String eingabe, int nummer) {
+    return eingabe.equals(schluessel.get(geraet));
+  }
+
+  public boolean istGesperrt(String geraet) {
+    return false;
+  }
+}

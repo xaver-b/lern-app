@@ -1,0 +1,25 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class Inventar {
+  private List<Geraet> geraete = new ArrayList<>();
+
+  public void hinzufuegen(Geraet g) {
+    geraete.add(g);
+  }
+
+  public double gesamtwert() {
+    return -1;
+  }
+
+  /** Namen aller Geräte in einem Raum in alphabetischer Reihenfolge. */
+  public List<String> imRaum(String raum) {
+    List<String> namen = new ArrayList<>();
+    return namen;
+  }
+
+  /** Das wertvollste Gerät oder null, wenn das Inventar leer ist. */
+  public Geraet wertvollstes() {
+    return null;
+  }
+}

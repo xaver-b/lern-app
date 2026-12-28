@@ -1,0 +1,333 @@
+titel: Literarische Texte interpretieren
+kurz: Deutungshypothese, Lyrik, Epik, Drama, Aufbau des Aufsatzes
+lernbereich: D.2-2
+vis:
+- id: mondnacht
+  titel: Ein Gedicht in Schichten lesen
+  lp: [D.2-2.K3, D.2-1.K2, D.2-1.K3]
+- id: erzaehlen
+  titel: Eine Szene, fünf Erzählweisen
+  lp: [D.2-2.K3, D.4-2.K2]
+glossar:
+- [Deutungshypothese, 'Begründete Vermutung über den Sinn des ganzen Textes, die im Aufsatz überprüft wird.']
+- [Lyrisches Ich, Sprecherinstanz eines Gedichts. Sie ist nicht mit dem Autor gleichzusetzen.]
+- [Metrum, 'Regelmäßige Abfolge betonter und unbetonter Silben: Jambus, Trochäus, Daktylus, Anapäst.']
+- [Kadenz, 'Versende. Männlich: letzte Silbe betont. Weiblich: letzte Silbe unbetont.']
+- [Enjambement, Zeilensprung. Der Satz geht über das Versende hinaus.]
+- [Erzählverhalten, 'Haltung des Erzählers zum Geschehen: auktorial, personal oder neutral.']
+- [Erlebte Rede, 'Gedanken einer Figur in der 3. Person und im Präteritum, ohne Einleitungssatz.']
+- [Innerer Monolog, Gedanken einer Figur in der 1. Person und meist im Präsens.]
+- [Exposition, 'Einführung in Figuren, Ort, Zeit und Konflikt eines Dramas.']
+- [Peripetie, Wendepunkt der Handlung.]
+- [Dramatische Ironie, 'Das Publikum weiß mehr als eine Figur, ihre Worte bekommen dadurch einen zweiten Sinn.']
+karten:
+- - Drei Fragen vor der Deutungshypothese?
+  - Worum geht es? Wie ist es gemacht? Welcher Sinn ergibt sich aus beidem?
+- - Woran erkennst du eine gute Deutungshypothese?
+  - Sie betrifft den ganzen Text, ist strittig genug, um sie zu begründen, und verbindet Inhalt und Gestaltung.
+- - Jambus und Trochäus?
+  - 'Jambus: unbetont, betont („Es wár, als hä́tt der Hímmel“). Trochäus: betont, unbetont.'
+- - Kreuzreim, Paarreim, umarmender Reim?
+  - abab, aabb, abba
+- - Aufbau eines Sonetts?
+  - Zwei Quartette, zwei Terzette. Oft bereiten die Quartette vor, die Terzette deuten oder wenden.
+- - Metapher und Vergleich?
+  - Der Vergleich hat ein Vergleichswort („wie“), die Metapher überträgt ohne.
+- - Unterschied zwischen Er-/Sie-Form und personalem Erzählverhalten?
+  - Die Form sagt, wer als Person genannt wird. Das Verhalten sagt, wie viel und aus welcher Sicht erzählt wird.
+- - Zeitdehnung, Zeitraffung, zeitdeckend?
+  - Erzählzeit länger als, kürzer als, gleich lang wie die erzählte Zeit
+- - Geschlossene und offene Dramenform?
+  - 'Geschlossen: wenige Figuren, Einheit von Handlung, Zeit und Ort, Spannungsbogen. Offen: lose Szenen, viele Orte und Figuren, oft Alltagssprache.'
+- - Was macht ein analytisches Drama aus?
+  - Das Entscheidende ist vor Beginn geschehen und wird Schritt für Schritt aufgedeckt.
+- - Dreischritt der Argumentation im Aufsatz?
+  - Behauptung, Beleg, Erläuterung der Wirkung mit Bezug zur Deutung
+- - Vier Fragen zum Textvergleich?
+  - Welches gemeinsame Thema? Welche Kriterien? Worin gleich, worin verschieden? Woher kommt der Unterschied?
+quiz:
+- t: mc
+  f: Welche Aussage ist eine brauchbare Deutungshypothese zu Eichendorffs „Mondnacht“?
+  o:
+  - Das Gedicht gestaltet die Naturerfahrung als Ahnung einer religiösen Heimkehr der Seele.
+  - Das Gedicht hat drei Strophen und Kreuzreime.
+  - Eichendorff mochte den Mond.
+  - In dem Gedicht geht es um Nacht.
+  r: 0
+  e: Sie deutet den ganzen Text und lässt sich an Inhalt und Form belegen.
+- t: mc
+  f: „Er blieb stehen. Was wollte die denn hier? Heute war doch Dienstag!“ Welche Darstellung der Gedanken liegt vor?
+  o:
+  - erlebte Rede
+  - innerer Monolog
+  - direkte Rede
+  - Erzählerkommentar
+  r: 0
+  e: Dritte Person und Präteritum, aber Wortwahl und Ton der Figur.
+- t: luecke
+  f: Bestimme.
+  text: „Und meine Seele spannte / Weit ihre Flügel aus“ ist {0}. Das Bild der Flügel ist {1}, und die Bewegung der Seele wird {2}.
+  luecken:
+  - o:
+    - ein Enjambement
+    - ein Zeilenstil
+    r: 0
+  - o:
+    - eine Metapher
+    - ein Vergleich
+    r: 0
+  - o:
+    - durch die Form nachgeahmt
+    - durch die Form gestoppt
+    r: 0
+  e: Der Satz schwingt über das Versende hinaus.
+- t: mc
+  f: Welche Mittel gehören zur Analyse der Erzähltechnik?
+  o:
+  - Erzählverhalten
+  - Zeitgestaltung
+  - Kadenz
+  - Darstellung von Gedanken
+  r: [0, 1, 3]
+  e: Kadenzen untersucht man in Versen.
+- t: sortieren
+  f: Ordne die Arbeitsschritte in der Prüfung.
+  schritte:
+  - Aufgabe genau lesen und Operatoren klären
+  - Text mehrmals lesen und Auffälliges markieren
+  - Deutungshypothese formulieren
+  - Gliederung nach Aspekten anlegen
+  - ausformulieren
+  - überarbeiten
+  e: Plane für Lesen und Gliedern etwa ein Viertel der Zeit ein.
+- t: fehler
+  f: Welcher Satz aus einem Schüleraufsatz ist problematisch?
+  schritte:
+  - Der Jambus verleiht den Versen einen ruhig schwingenden Gang.
+  - In Vers 3 ist eine Alliteration, in Vers 5 eine Metapher und in Vers 7 ein Vergleich.
+  - Die Konjunktivform „hätt“ hält das Bild in der Schwebe.
+  - Der Text lässt offen, ob die Heimkehr gelingt.
+  r: 1
+  e: Eine Aufzählung von Mitteln ohne Wirkung ist keine Interpretation.
+- t: mc
+  f: Was ist beim Umgang mit dem Autor richtig?
+  o:
+  - Biografisches kann ein Zusatz sein, ersetzt aber die Textarbeit nicht.
+  - Das lyrische Ich ist immer der Autor.
+  - Biografie ist verboten.
+  - Man beginnt mit dem Lebenslauf.
+  r: 0
+  e: Sonst liest man den Text nur als Beleg für das Leben.
+- t: mc
+  f: In welcher Reihenfolge baust du einen Absatz am besten auf?
+  o:
+  - Teildeutung, Beleg, Erläuterung
+  - Beleg, Beleg, Beleg
+  - Zitat, neues Zitat, Frage
+  - Nacherzählung, Metrum, Reim
+  r: 0
+  e: So dient jede Beobachtung einer Aussage.
+- t: mc
+  f: Ein Drama hat 25 kurze Szenen, viele Orte, Umgangssprache und ein offenes Ende. Welche Form?
+  o:
+  - offene Form
+  - geschlossene Form
+  - analytische Form
+  - Sonettform
+  r: 0
+  e: Büchners „Woyzeck“ ist das bekannteste Beispiel.
+- t: eingabe
+  f: Wie nennt man eine Silbenfolge betont, unbetont, unbetont? (ein Wort)
+  antwort:
+  - Daktylus
+  - daktylus
+  e: 'Beispiel: „Kö́nigin“.'
+- t: mc
+  f: Welche Funktion kann ein Bruch im Metrum haben?
+  o:
+  - Er hebt ein Wort oder einen Umschwung hervor.
+  - Er ist immer ein Fehler.
+  - Er bedeutet stets Trauer.
+  - Er zeigt, dass der Text übersetzt ist.
+  r: 0
+  e: Welche Bedeutung er hat, ergibt sich aus dem Inhalt an dieser Stelle.
+aufgaben:
+- n: leicht
+  titel: Erste Eindrücke ordnen
+  lp: [D.2-1.K2, D.2-1.K3, D.2-2.K3]
+  text: |
+    Lies das Gedicht zweimal, einmal davon laut.
+
+    ```gedicht
+    # Ein gleiches (Wandrers Nachtlied) | Johann Wolfgang Goethe, 1780
+    Über allen Gipfeln
+    Ist Ruh,
+    In allen Wipfeln
+    Spürest du
+    Kaum einen Hauch;
+    Die Vögelein schweigen im Walde.
+    Warte nur, balde
+    Ruhest du auch.
+    ```
+
+    a) Beschreibe die Bewegung, die der Blick im Gedicht macht.
+
+    b) Nenne drei formale Auffälligkeiten.
+
+    c) Formuliere eine Deutungshypothese.
+  tipps:
+  - 'Gipfel, Wipfel, Vögel, du: Was ändert sich?'
+  - Achte auf die Verslängen und die Vokale.
+  loesung: |
+    a) Der Blick geht von oben nach unten und von der unbelebten zur belebten Natur: Gipfel (Gestein), Wipfel (Pflanzen), Vögel (Tiere), Mensch. Zugleich geht er von außen nach innen.
+
+    b) Zum Beispiel: unterschiedlich lange Verse ohne festes Metrum, aber mit Reim, die beruhigen statt zu treiben; dunkle, lange Vokale („Ruh“, „du“, „auch“); Enjambements; Reime verbinden Mensch und Natur („Ruh“ / „du“, „Hauch“ / „auch“); Ansprache an ein „du“.
+
+    c) Zum Beispiel: Das Gedicht stellt den Menschen in eine Ordnung der Natur, in der alles zur Ruhe kommt, und verspricht ihm diese Ruhe, die man als Schlaf, inneren Frieden oder Tod verstehen kann.
+- n: leicht
+  titel: Beobachtung und Wirkung verbinden
+  lp: [D.3-2.K5, D.4-2.K2]
+  text: |
+    Mach aus jeder Beobachtung einen vollständigen Interpretationssatz.
+
+    a) „Es war, als hätt der Himmel / Die Erde still geküßt“: Konjunktiv II, Personifikation
+
+    b) „Über allen Gipfeln / Ist Ruh“: zweiter Vers nur zwei Silben
+
+    c) Erzähltext: „Er rannte. Tür. Treppe. Licht.“: Ellipsen
+  tipps:
+  - 'Muster: Durch … entsteht der Eindruck, dass …, was zeigt, dass …'
+  loesung: |
+    a) Himmel und Erde erscheinen durch die Personifikation als Liebende. Der Konjunktiv „hätt“ hält die Vereinigung aber in der Schwebe: Sie ist eine Empfindung des Sprechers, keine Tatsache.
+
+    b) Der auffällig kurze Vers hat nur zwei Silben und eine Hebung. Sie liegt auf dem dunklen, langen Vokal von „Ruh“. Die Sprache hält inne und lässt die Ruhe, von der sie spricht, hörbar werden.
+
+    c) Die Ellipsen verkürzen die Wahrnehmung auf einzelne Reize. So erleben die Lesenden Hast und Orientierungslosigkeit der Figur unmittelbar mit.
+- n: mittel
+  titel: Erzählweise untersuchen
+  lp: [D.2-2.K3, D.4-2.K2]
+  text: |
+    ```quelle
+    Der Zug fuhr ein, und Hanna trat einen Schritt zurück. Natürlich war er wieder nicht pünktlich gewesen, natürlich stand sie wieder als Einzige ohne Schirm da. Und wenn er nicht drin saß? Lächerlich. Er hatte es doch versprochen. Die Türen öffneten sich. Ein Mann mit einem Cellokasten stieg aus, zwei Kinder, eine Frau, die telefonierte. Dann schlossen sich die Türen, und der Bahnsteig war so leer wie vorher, nur nasser.
+
+    *(für diese App geschrieben)*
+    ```
+
+    a) Bestimme Erzählform und Erzählverhalten und belege sie.
+
+    b) Untersuche, wie Hannas Hoffnung und Enttäuschung vermittelt werden.
+  tipps:
+  - Wer sagt „natürlich“?
+  - Wird die Enttäuschung benannt?
+  loesung: |
+    a) Sie-Erzählform, personales Erzählverhalten: Wahrnehmung und Wertung sind auf Hanna beschränkt. Die Lesenden erfahren nicht, warum der Erwartete fehlt. „Natürlich“ und „Lächerlich“ sind ihre Wertungen.
+
+    b) Hannas Unruhe zeigt sich in erlebter Rede: Die Frage „Und wenn er nicht drin saß?“ und die Abwehr „Lächerlich.“ stehen ohne Einleitung nebeneinander und wirken wie ein Gespräch mit sich selbst. Die Wiederholung von „natürlich … wieder“ deutet an, dass sie Enttäuschungen kennt. Beim Aussteigen wird das Erzählen sachlich: Eine Aufzählung nennt alle, die nicht er sind. Die Enttäuschung wird nicht ausgesprochen, sondern im Bild des Bahnsteigs gezeigt, der „so leer wie vorher, nur nasser“ ist. Der trockene Nachsatz verdeckt das Gefühl und lässt es gerade dadurch spüren.
+- n: mittel
+  titel: Einleitung und Gliederung
+  lp: [D.3-2.K5, D.3-2.K1]
+  text: |
+    Verfasse zu Eichendorffs „Mondnacht“ (Text in der Animation oben) eine Einleitung mit Deutungshypothese und eine numerische Gliederung für den Hauptteil.
+  tipps:
+  - 'Einleitung: Autor, Titel, Gattung, Entstehung, Thema, Hypothese'
+  - Gliedere nach Aspekten, nicht Vers für Vers.
+  loesung: |
+    **Einleitung (Beispiel):** Joseph von Eichendorffs Gedicht „Mondnacht“, 1837 erschienen, gehört zu den bekanntesten Naturgedichten der Romantik. Ein Sprecher erinnert sich an eine stille Nacht, in der Himmel und Erde sich zu berühren scheinen. Im Folgenden soll gezeigt werden, dass diese Naturerfahrung als Ahnung einer Heimkehr gestaltet ist, die über die irdische Welt hinausweist, aber bewusst im Unsicheren bleibt.
+
+    **Gliederung (Beispiel):**
+
+    1 Aufbau: Bewegung vom Himmel über die Landschaft zur Seele
+    2 Naturdarstellung als Vereinigung von Himmel und Erde
+    2.1 Bild des Kusses und Konjunktiv
+    2.2 Stille und Bewegung in Strophe 2
+    3 Aufbruch der Seele
+    3.1 Flugbild und Enjambement
+    3.2 „nach Haus“: religiöse Bedeutung
+    4 Volksliedton als Ausdruck der Harmonie
+    5 Einordnung: romantische Sehnsucht nach Einheit
+- n: abitur
+  titel: 'Gedichtinterpretation: Städter'
+  lp: [D.2-2.K3, D.3-2.K5, D.2-1.K2]
+  text: |
+    ```gedicht
+    # Städter | Alfred Wolfenstein, 1914 (in Schulbüchern oft leicht abweichende Fassungen)
+    Dicht wie die Löcher eines Siebes stehn
+    Fenster beieinander, drängend fassen
+    Häuser sich so dicht an, daß die Straßen
+    Grau geschwollen wie Gewürgte stehn.
+
+    Ineinander dicht hineingehakt
+    Sitzen in den Trams die zwei Fassaden
+    Leute, ihre nahen Blicke baden
+    Ineinander, ohne Scheu befragt.
+
+    Unsre Wände sind so dünn wie Haut,
+    Daß ein jeder teilnimmt, wenn ich weine.
+    Unser Flüstern, Denken ... wird Gegröle ...
+
+    - Und wie still in dick verschlossner Höhle
+    Ganz unangerührt und ungeschaut
+    Steht ein jeder fern und fühlt: alleine
+    ```
+
+    Interpretieren Sie das Gedicht. Berücksichtigen Sie besonders, wie das Verhältnis von Nähe und Einsamkeit gestaltet wird.
+  tipps:
+  - Welche Form liegt vor, und was passiert zwischen Quartetten und Terzetten?
+  - Vergleiche die Personifikation der Häuser mit der Darstellung der Menschen.
+  - Welches Wort steht am Schluss?
+  loesung: |
+    **Deutungshypothese:** Das Sonett zeigt, dass die räumliche Enge der modernen Großstadt keine menschliche Nähe schafft, sondern die Vereinsamung verschärft.
+
+    **Aufbau:** Sonett aus zwei Quartetten und zwei Terzetten. Die Quartette zeigen von außen Häuser, dann Menschen in der Straßenbahn. Im ersten Terzett rückt das „wir“ und „ich“ ins Zentrum. Das letzte Terzett bringt mit dem Gedankenstrich die Wende: von der Enge zur Einsamkeit.
+
+    **Gestaltung:** Das Wortfeld der Dichte („dicht“ in V. 1, 3 und 5, „drängend“, „hineingehakt“) beherrscht die ersten Strophen. Häuser „fassen“ sich an, sie handeln wie Lebewesen, die Straßen wirken „wie Gewürgte“. Umgekehrt werden Menschen zu Dingen: Leute sind „Fassaden“ und ineinander „hineingehakt“ wie Bauteile. Mensch und Stadt tauschen die Rollen, das nennt man Verdinglichung. Enjambements (V. 1/2, 2/3, 3/4) drängen die Verse ineinander und machen die Enge spürbar. Der Trochäus treibt vorwärts, wird in V. 1 mit „Dicht wie die“ aber gestört.
+
+    Im ersten Terzett sind die Wände „dünn wie Haut“: Privates wird öffentlich, das Weinen findet Zuhörer, aber keinen Trost. Aus „Flüstern“ wird „Gegröle“, die Auslassungspunkte lassen den Satz zerfallen. Das zweite Terzett bildet den Gegensatz: „still“, „dick verschlossner Höhle“, „fern“. Dass jeder dies fühlt, macht die Einsamkeit zur gemeinsamen Erfahrung, ohne sie aufzuheben. Das letzte Wort „alleine“ steht nach dem Doppelpunkt für sich.
+
+    Die strenge Form des Sonetts steht in Spannung zum Inhalt. Sie kann als Käfig gelesen werden, der ebenso einengt wie die Stadt.
+
+    **Einordnung:** Großstadt, Ich-Verlust und Verdinglichung sind typische Themen des Expressionismus. Hintergrund ist das rasche Wachstum der Städte um 1900.
+
+    **Schluss:** Hypothese bestätigt, möglicher Ausblick auf heutige Formen von Nähe ohne Begegnung, etwa in sozialen Netzwerken.
+- n: abitur
+  titel: Zwei Gedichte vergleichen
+  lp: [D.3-2.K5, D.2-2.K10, D.2-2.K3]
+  text: |
+    Vergleichen Sie Wolfensteins „Städter“ (vorige Aufgabe) mit diesem Gedicht. Untersuchen Sie das Verhältnis des Sprechers zur Stadt.
+
+    ```gedicht
+    # Die Stadt | Theodor Storm, 1852
+    Am grauen Strand, am grauen Meer
+    Und seitab liegt die Stadt;
+    Der Nebel drückt die Dächer schwer,
+    Und durch die Stille braust das Meer
+    Eintönig um die Stadt.
+
+    Es rauscht kein Wald, es schlägt im Mai
+    Kein Vogel ohn Unterlaß;
+    Die Wandergans mit hartem Schrei
+    Nur fliegt in Herbstesnacht vorbei,
+    Am Strande weht das Gras.
+
+    Doch hängt mein ganzes Herz an dir,
+    Du graue Stadt am Meer;
+    Der Jugend Zauber für und für
+    Ruht lächelnd doch auf dir, auf dir,
+    Du graue Stadt am Meer.
+    ```
+  tipps:
+  - Beide Städte sind grau. Was folgt jeweils daraus?
+  - Welches Wort leitet bei Storm die Wende ein?
+  - 'Vergleichskriterien: Stadtbild, Sprecher, Form, Epoche'
+  loesung: |
+    **Vergleichshypothese:** Beide Texte zeigen eine graue, bedrückende Stadt. Bei Storm überwindet die persönliche Bindung die Trostlosigkeit, bei Wolfenstein gibt es keine Bindung mehr, weder an den Ort noch an die Menschen.
+
+    **Stadtbild:** Storm zeigt eine kleine Stadt am Rand („seitab“), umgeben von Natur, die karg ist: Nebel, Meer, Wandergans, Gras. Er sagt vor allem, was fehlt („kein Wald“, „kein Vogel“). Wolfenstein zeigt eine Großstadt ohne Natur, die Dinge bedrängen einander.
+
+    **Sprecher:** Bei Storm tritt das Ich erst in Strophe 3 auf und wendet mit „Doch“ alles: Es spricht die Stadt mit „dir“ an und verbindet sie mit der Jugend. „Grau“ bleibt, bekommt aber Wärme. Bei Wolfenstein geht das Ich im „wir“ unter und endet „alleine“. Auch er wendet am Schluss, aber in die andere Richtung.
+
+    **Form:** Storm: drei liedhafte Strophen zu fünf Versen, Jambus, Wiederholungen („graue Stadt am Meer“, „auf dir, auf dir“) klingen wie ein Refrain und zeigen Vertrautheit. Wolfenstein: Sonett, harte Enjambements, Auslassungspunkte, kühne Bilder.
+
+    **Epoche:** Storm gehört zum Realismus: eine nüchtern gesehene Heimat, durch Erinnerung verklärt. Wolfenstein zeigt die expressionistische Erfahrung von Masse und Vereinzelung.
+
+    **Ergebnis:** Nicht das Aussehen der Stadt entscheidet, sondern ob der Mensch eine Beziehung zu ihr hat.

@@ -1,0 +1,18 @@
+public class Komplement {
+  /** Wert einer Binärzahl im Zweierkomplement, z. B. "1101" ergibt -3. */
+  public static int wert(String bits) {
+    int wert = 0;
+    for (int i = 0; i < bits.length(); i++) {
+      int stelle = bits.length() - 1 - i;
+      int gewicht = 1 << stelle; // das ist 2 hoch stelle
+      // Das vorderste Bit zählt negativ.
+    }
+    return wert;
+  }
+
+  /** Zweierkomplement-Darstellung von zahl mit n Stellen. */
+  public static String bits(int zahl, int n) {
+    // Tipp: Eine negative Zahl hat dieselben Bits wie zahl + 2 hoch n.
+    return "";
+  }
+}

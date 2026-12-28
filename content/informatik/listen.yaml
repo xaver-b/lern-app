@@ -1,0 +1,216 @@
+titel: Listen
+kurz: Einfach verkettete Listen mit Kompositum, dazu Stapel und Warteschlange.
+lernbereich: '12.2'
+vis:
+  - { id: liste, titel: Liste in vier Stufen, lp: [12.2.K1, 12.2.K2, 12.2.K3, 12.2.I1, 12.2.I2, 12.2.I3, 12.2.I4] }
+  - { id: stapel, titel: Stapel und Warteschlange, lp: [12.2.K5, 12.2.I5] }
+visCode: [heft/liste1/Warteschlange.java#warteschlange, heft/liste1/Patient.java#patient, heft/liste2/Warteschlange.java#warteschlange, heft/liste2/Knoten.java#knoten, heft/liste3/Warteschlange.java#warteschlange, heft/liste3/Knoten.java#knoten, heft/liste4/Liste.java#liste, heft/liste4/Knoten.java#knoten, heft/liste4/Abschluss.java#abschluss]
+glossar:
+  - [Einfach verkettete Liste, 'Dynamische Datenstruktur, in der jedes Element genau eine Referenz auf seinen Nachfolger hat.']
+  - [Knoten, 'Strukturelement einer Liste oder eines Baums. Es verweist auf einen Inhalt und auf seine Nachfolger.']
+  - [Abschluss, 'Objekt am Ende einer Liste oder eines Baumzweigs, das die Rekursion ohne Abfrage auf `null` beendet.']
+  - [Datenelement, 'Interface, das festlegt, welche Methoden ein Inhalt haben muss, damit er in die Liste oder den Baum passt.']
+  - [Trennung von Struktur und Daten, 'Die Verkettung liegt in eigenen Klassen (Knoten), die gespeicherten Daten in anderen.']
+  - [Kompositum, 'Entwurfsmuster: Einzelne und zusammengesetzte Objekte haben eine gemeinsame Oberklasse und werden gleich behandelt.']
+  - [Sequenzdiagramm, 'Diagramm, das Nachrichten zwischen Objekten in ihrer zeitlichen Reihenfolge zeigt.']
+  - [Stapel, 'Datenstruktur nach dem LIFO-Prinzip: Das zuletzt abgelegte Element wird zuerst entnommen.']
+  - [Warteschlange, 'Datenstruktur nach dem FIFO-Prinzip: Das zuerst eingefügte Element wird zuerst entnommen.']
+  - [FIFO, 'First in, first out. Prinzip der Warteschlange.']
+  - [LIFO, 'Last in, first out. Prinzip des Stapels.']
+  - [Interface, 'Schnittstelle: legt Methodenköpfe fest, die eine implementierende Klasse ausprogrammieren muss.']
+karten:
+  - [Was speichert ein Knoten einer einfach verketteten Liste?, Eine Referenz auf den Inhalt und eine Referenz auf den Nachfolger.]
+  - [Warum ist eine Liste eine rekursive Struktur?, 'Eine Liste ist entweder leer oder besteht aus einem Element und einer Restliste, die wieder eine Liste ist.']
+  - [Was bedeutet Trennung von Struktur und Daten?, 'Die Verkettung steckt in der Klasse `Knoten`, die eigentlichen Daten in einer eigenen Klasse.']
+  - [Welchen Vorteil bringt das Interface `Datenelement`?, 'Dieselbe Liste kann Objekte jeder Klasse speichern, die das Interface implementiert.']
+  - [Welche Klassen gehören zum Kompositum der Liste?, 'Abstrakte Oberklasse `Listenelement`, dazu die Unterklassen `Knoten` und `Abschluss`.']
+  - [Welche Aufgabe hat der Abschluss?, 'Er beendet die Rekursion und macht Abfragen auf `null` überflüssig.']
+  - [Was gibt `restlaengeGeben()` im Knoten und im Abschluss zurück?, 'Knoten: `1 + naechster.restlaengeGeben()`. Abschluss: `0`.']
+  - [Was gibt `hintenEinfuegen(neu)` im Abschluss zurück?, '`new Knoten(neu, this)`: einen neuen Knoten, der auf den Abschluss zeigt.']
+  - ['Was gibt ein Knoten beim Entfernen zurück, wenn er selbst gemeint ist?', 'Seinen Nachfolger. Dadurch wird er übersprungen.']
+  - [FIFO oder LIFO? Warteschlange und Stapel, 'Warteschlange: FIFO. Stapel: LIFO.']
+  - [Was bedeuten gestrichelte Pfeile im Sequenzdiagramm?, Rückgaben an den Aufrufer.]
+  - ['Wo fügt man bei Stapel und Warteschlange ein, wo entfernt man?', 'Stapel: beides vorne (oben). Warteschlange: hinten einfügen, vorne entfernen.']
+  - [Nenne einen Nachteil der Liste gegenüber dem Feld., 'Kein direkter Zugriff auf eine Position, man muss sie vom Anfang an durchlaufen.']
+quiz:
+  - { t: mc, f: 'Auf einen leeren Stapel werden 4, 7, 1 abgelegt. Dann wird einmal abgehoben, 9 abgelegt und zweimal abgehoben. Was liegt noch auf dem Stapel?', o: ['4', '7', '4 und 7', 'nichts'], r: 0, e: 'Abgehoben werden 1, dann 9, dann 7. Übrig bleibt 4.' }
+  - { t: mc, f: 'In eine leere Warteschlange kommen A, B, C. Dann wird zweimal entnommen und D eingefügt. Wer wird als Nächster entnommen?', o: ['A', 'B', 'C', 'D'], r: 2, e: 'FIFO: A und B sind weg, C steht vor D.' }
+  - t: fehler
+    f: Diese Methode im Knoten soll hinten einfügen. Wo steckt der Fehler?
+    schritte: ['`public Listenelement hintenEinfuegen(Datenelement neu) {`', '`  naechster.hintenEinfuegen(neu);`', '`  return this;`', '`}`']
+    r: 1
+    e: 'Der Rückgabewert wird nicht zugewiesen. Der Abschluss liefert zwar einen neuen Knoten, aber niemand merkt ihn sich. Richtig ist `naechster = naechster.hintenEinfuegen(neu);`'
+  - t: sortieren
+    f: Bringe die Entwicklungsschritte der Liste in die Reihenfolge aus dem Heft.
+    schritte: ['Patient kennt den nächsten Patienten selbst', 'Knoten übernimmt die Verkettung', 'Interface Datenelement macht den Inhalt austauschbar', 'Abschluss ersetzt null']
+    e: 'Jeder Schritt behebt eine Schwäche: vermischte Aufgaben, Bindung an eine Klasse, Abfragen auf `null`.'
+  - t: luecke
+    f: Ergänze den Code der Klasse Knoten.
+    text: '`return` {0} `+ naechster.`{1}`;`'
+    luecken: [{ o: ['`1`', '`0`', '`this`'], r: 0 }, { o: ['`restlaengeGeben()`', '`inhaltGeben()`', '`laenge`'], r: 0 }]
+    e: Der Knoten zählt sich selbst und addiert die Länge der Restliste.
+  - { t: eingabe, f: 'Eine Liste mit Kompositum enthält 5 Datenelemente. Wie viele Objekte vom Typ Listenelement gibt es insgesamt?', antwort: ['6'], e: 'Fünf Knoten und ein Abschluss.' }
+  - { t: mc, f: 'Welche Aussagen zum Entwurfsmuster Kompositum in der Liste stimmen?', o: ['`Listenelement` ist abstrakt.', '`Abschluss` hat ein Attribut `naechster`.', '`Knoten` und `Abschluss` verstehen dieselben Methoden.', 'Das Muster lässt sich auch für Bäume verwenden.'], r: [0, 2, 3], e: 'Der Abschluss hat gerade keinen Nachfolger, sonst würde die Liste nicht enden.' }
+  - { t: mc, f: 'Warum merkt sich `vorneEntfernen()` zuerst den Inhalt und setzt erst danach `anfang` weiter?', o: ['Weil Java Zuweisungen von unten nach oben ausführt.', 'Weil der alte erste Knoten sonst nicht mehr erreichbar ist.', 'Weil sonst der Abschluss gelöscht wird.', 'Die Reihenfolge ist egal.'], r: 1, e: 'Nach `anfang = anfang.naechsterGeben()` zeigt keine Referenz mehr auf den alten ersten Knoten, sein Inhalt wäre verloren.' }
+  - { t: mc, f: 'Im Sequenzdiagramm von `laengeGeben()` für 3 Knoten: Wie viele Aufrufe von `restlaengeGeben()` gibt es?', o: ['2', '3', '4', '6'], r: 2, e: 'Drei Knoten und ein Abschluss erhalten je einen Aufruf.' }
+  - { t: mc, f: 'Welche Datenstruktur passt zur Rückgängig-Funktion eines Texteditors?', o: [Warteschlange, Stapel, Feld fester Länge, Geordneter Binärbaum], r: 1, e: 'Die letzte Änderung wird zuerst zurückgenommen, also LIFO.' }
+  - { t: mc, f: 'Was passiert, wenn `entfernen("Zoe")` auf eine Liste ohne Zoe angewendet wird (Kompositum aus dem Heft)?', o: ['Ein Absturz mit NullPointerException', 'Der letzte Knoten wird gelöscht', 'Die Liste bleibt unverändert', 'Die Liste ist danach leer'], r: 2, e: 'Jeder Knoten gibt `this` zurück und der Abschluss ebenfalls. Alle Referenzen bleiben gleich.' }
+aufgaben:
+  - n: leicht
+    titel: Objektdiagramm zeichnen
+    lp: [12.2.K1, 12.2.I2, 12.2.I3]
+    text: Eine Playlist speichert mit Kompositum die Lieder „Nordwind“ und „Laterne“ in dieser Reihenfolge. Zeichne das Objektdiagramm mit allen Referenzen. Verwende die Klassen Liste, Knoten, Abschluss und Lied.
+    tipps: ['Es gibt zwei Knoten, einen Abschluss und zwei Lieder.', 'Jeder Knoten hat zwei Referenzen: `inhalt` und `naechster`.']
+    loesung: |
+      ```bild
+      titel Objektdiagramm der Playlist
+      kasten l 0 0 playlist: Liste
+      kasten k1 2 0 k1: Knoten
+      kasten k2 4 0 k2: Knoten
+      kasten e 5.9 0 e: Abschluss
+      kasten a 2 1.4 s1: Lied | --- | titel = "Nordwind"
+      kasten b 4.4 1.4 s2: Lied | --- | titel = "Laterne"
+      pfeil l k1 anfang
+      pfeil k1 k2 naechster
+      pfeil k2 e naechster
+      pfeil k1 a inhalt
+      pfeil k2 b inhalt
+      ```
+  - n: leicht
+    titel: Stapel und Warteschlange verfolgen
+    lp: [12.2.K5, 12.2.I5]
+    text: |
+      Führe die Folge aus: einfügen 5, einfügen 8, entfernen, einfügen 2, einfügen 6, entfernen, entfernen.
+
+      Gib für einen Stapel und für eine Warteschlange jeweils die entfernten Werte und den Restinhalt an.
+    tipps: ['Notiere nach jedem Schritt den Inhalt.', 'Beim Stapel wird immer das zuletzt eingefügte Element entfernt.']
+    loesung: |
+      | | entfernt | Rest |
+      |---|---|---|
+      | Stapel | 8, 6, 2 | 5 |
+      | Warteschlange | 5, 8, 2 | 6 |
+  - n: mittel
+    titel: Sequenzdiagramm zum Suchen
+    lp: [12.2.K3, 12.2.I4]
+    text: |
+      Eine Liste mit Kompositum enthält Anna, Ben und Cem. Beschreibe in Worten oder als Sequenzdiagramm, welche Nachrichten bei `suchen("Ben")` zwischen Liste, Knoten und Patienten ausgetauscht werden. Erläutere auch, was sich bei `suchen("Zoe")` ändert.
+    tipps: ['Jeder Knoten fragt zuerst seinen Inhalt mit `schluesselIstGleich("Ben")`.', 'Wird Ben gefunden, wird der Rest der Liste nicht mehr gefragt.']
+    loesung: |
+      ```sequenz
+      l: Liste, k1: Knoten, anna: Patient, k2: Knoten, ben: Patient
+      1 -> 2 suchen("Ben")
+      2 -> 3 schluesselIstGleich("Ben")
+      3 --> 2 false
+      2 -> 4 suchen("Ben")
+      4 -> 5 schluesselIstGleich("Ben")
+      5 --> 4 true
+      4 --> 2 ben
+      2 --> 1 ben
+      ```
+
+      Bei „Zoe“ antworten alle drei Patienten mit `false`. Der dritte Knoten ruft `suchen("Zoe")` beim Abschluss auf. Dieser gibt `null` zurück, und `null` wandert bis zur Liste zurück.
+  - n: mittel
+    titel: Sequenzdiagramm zum Entfernen erläutern
+    lp: [12.2.K3, 12.2.K2, 12.2.I4]
+    text: |
+      Die Liste mit Kompositum enthält Anna (k1), Ben (k2) und Cem (k3). Das Diagramm zeigt einen Methodenaufruf. Nachrichten an die Patienten sind weggelassen.
+
+      ```sequenz
+      Aufrufer, l: Liste, k1: Knoten, k2: Knoten
+      1 -> 2 entfernen("Ben")
+      2 -> 3 entfernen("Ben")
+      3 -> 4 entfernen("Ben")
+      4 --> 3 k3
+      3 --> 2 k1
+      2 --> 1
+      ```
+
+      a) Erläutere jede Nachricht und jeden Rückgabewert.
+
+      b) Gib an, welche Referenz sich wirklich ändert, und welche nur mit demselben Wert überschrieben wird.
+
+      c) Begründe, warum k3 im Diagramm nicht vorkommt.
+    tipps: ['Der Rückgabewert beantwortet die Frage: Wer soll ab jetzt an deiner Stelle stehen?', 'Der Knoten führt `naechster = naechster.entfernen(schluessel);` aus.']
+    loesung: |
+      a) Der Aufrufer beauftragt die Liste, diese ihren ersten Knoten k1. Er enthält Anna, also gibt er den Auftrag an seinen Nachfolger k2 weiter. k2 enthält Ben und antwortet mit seinem Nachfolger k3. k1 speichert k3 als `naechster` und antwortet mit sich selbst. Die Liste speichert k1 als `anfang`.
+
+      b) Wirklich geändert wird nur `naechster` von k1, vorher k2, jetzt k3. `anfang` war schon k1 und wird mit demselben Wert überschrieben.
+
+      c) k2 gibt nur die Referenz auf k3 zurück und ruft dort keine Methode auf. Nach dem Treffer muss niemand weitersuchen.
+  - n: mittel
+    titel: Spieldauer einer Playlist
+    lp: [12.2.K4, 12.2.I1]
+    text: |
+      Eine Playlist ist als Kompositum gebaut: `Playlist` mit Attribut `anfang`, abstrakte Klasse `Eintrag`, Unterklassen `Titel` (Attribute `inhalt` vom Typ `Lied`, `naechster` vom Typ `Eintrag`) und `Ende`. Ein `Lied` hat die Methode `dauerGeben()` in Sekunden.
+
+      Implementiere für `Titel` und `Ende` die Methoden `restdauer()` (Summe aller Dauern ab hier) und `laengerAls(int sekunden)` (Anzahl der Lieder, die länger dauern).
+    tipps: ['Das Muster ist dasselbe wie bei `restlaengeGeben()`.', 'Bei `laengerAls` wird nur dann 1 addiert, wenn die Bedingung erfüllt ist. Weitergerufen wird immer.']
+    loesung: |
+      ```java
+      heft/playlist/Playlist.java#titel
+      heft/playlist/Playlist.java#ende_klasse
+      ```
+  - n: abitur
+    titel: Druckerwarteschlange mit Eilaufträgen
+    lp: [12.2.K1, 12.2.K2, 12.2.K4, 12.2.K5]
+    text: |
+      Ein Drucker verwaltet Aufträge in einer Liste mit Kompositum (`Druckerliste`, `Listenelement`, `Knoten`, `Abschluss`, `Auftrag`). Ein Auftrag hat `name`, `seiten` und `eilig` (Wahrheitswert) mit den Methoden `nameGeben()`, `seitenGeben()`, `seitenSetzen(int seiten)` und `istEilig()`. Eilige Aufträge stehen vor allen normalen, aber hinter den schon wartenden eiligen.
+
+      a) Zeichne das Klassendiagramm mit Beziehungen und Kardinalitäten. **(5 BE)**
+
+      b) Implementiere in Java die Methode `einfuegen(Auftrag neu)` für alle nötigen Klassen. **(6 BE)**
+
+      c) Implementiere `seitenVorher(String name)` für alle nötigen Klassen: die Zahl der Seiten, die vor dem Auftrag mit diesem Namen gedruckt werden. Du darfst annehmen, dass der Auftrag existiert. **(4 BE)**
+
+      d) Implementiere `seitenAendern(String name, int seiten)` für alle nötigen Klassen. Der Auftrag mit diesem Namen erhält die neue Seitenzahl. Gibt es ihn nicht, passiert nichts. **(3 BE)**
+    tipps: ['Normale Aufträge kommen immer ganz ans Ende.', 'Ein eiliger Auftrag gehört vor den ersten Knoten, dessen Auftrag nicht eilig ist.', 'Der Knoten braucht nur eine einzige Bedingung: `neu.istEilig() && !inhalt.istEilig()`.', 'Bei c) gibt der gesuchte Knoten 0 zurück.', 'Bei d) ändert sich an der Verkettung nichts, die Methode braucht deshalb keinen Rückgabewert.']
+    loesung: |
+      a)
+
+      ```bild
+      titel Klassendiagramm der Druckerwarteschlange
+      kasten l 0 0 Druckerliste | --- | einfuegen(neu) | seitenVorher(name) | seitenAendern(name, seiten)
+      kasten e 3.4 0 «abstract» Listenelement | --- | einfuegen(neu) | seitenVorher(name) | seitenAendern(name, seiten)
+      kasten k 2 2.4 Knoten
+      kasten a 4.8 2.4 Abschluss
+      kasten d 2 4.2 Auftrag | --- | name | seiten | eilig | --- | nameGeben() | seitenGeben() | seitenSetzen(seiten) | istEilig()
+      pfeil l e anfang 1
+      vererbung k e
+      vererbung a e
+      pfeil~-80 k e naechster 1
+      pfeil k d inhalt 1
+      ```
+
+      b), c) und d)
+
+      ```java
+      heft/drucker/Druckerliste.java#liste
+      heft/drucker/Druckerliste.java#knoten
+      heft/drucker/Druckerliste.java#abschluss
+      ```
+  - n: abitur
+    titel: Liste oder nicht?
+    lp: [12.2.K2, 12.2.K5]
+    text: |
+      Eine Firma speichert Messwerte eines Sensors in einer einfach verketteten Liste. Jeder neue Wert wird hinten angefügt, dabei läuft die Methode rekursiv durch alle Knoten.
+
+      a) Erläutere, warum das Anfügen mit wachsender Liste immer langsamer wird. Gib an, wie viele Knoten bei $n$ vorhandenen Werten besucht werden. **(2 BE)**
+
+      b) Schlage eine Änderung an der Listenstruktur vor, mit der das Anfügen ohne Durchlaufen gelingt, und nenne einen Nachteil. **(3 BE)**
+
+      c) Bei 50 000 Werten stürzt das Programm beim Anfügen mit einem `StackOverflowError` ab. Erkläre die Ursache und nenne eine Abhilfe. **(3 BE)**
+
+      d) Beurteile, ob ein Feld besser geeignet wäre, wenn die Zahl der Messwerte vorher nicht bekannt ist und oft auf den i-ten Wert zugegriffen wird. **(3 BE)**
+    tipps: ['Der Aufruf wandert vom ersten bis zum letzten Knoten.', 'Was wäre, wenn die Liste auch das letzte Element kennt?', 'Wie viele Methodenaufrufe sind gleichzeitig offen?']
+    loesung: |
+      a) Der Aufruf durchläuft alle $n$ Knoten und endet beim Abschluss. Der Aufwand wächst linear mit $n$.
+
+      b) Die Liste bekommt zusätzlich eine Referenz `letzter` auf den letzten Knoten. Beim Anfügen wird dort direkt ein neuer Knoten eingehängt. Dafür braucht `Knoten` eine Methode `naechsterSetzen`. Ist die Liste leer, wird der neue Knoten zugleich `anfang` und `letzter`. Nachteil: Alle Methoden, die die Liste verändern, müssen `letzter` mitpflegen, zum Beispiel wenn der letzte Knoten entfernt wird.
+
+      c) Für jeden Knoten liegt ein offener Aufruf auf dem Aufrufstapel. Bei 50 000 geschachtelten Aufrufen kann dessen Speicher nicht mehr reichen. Abhilfe: iterativ mit einer Schleife bis zum letzten Knoten laufen oder die Lösung aus b) verwenden.
+
+      d) Für ein Feld spricht der Zugriff: Der i-te Wert ist sofort da, die Liste muss erst $i$ Schritte laufen. Dagegen spricht die feste Länge: Ist das Feld voll, muss man ein größeres anlegen und alle Werte umkopieren. Verdoppelt man dabei jedes Mal die Länge, geschieht das selten. Bei häufigem Zugriff über die Position ist das Feld dann die bessere Wahl. Wird fast nur angefügt und der Reihe nach gelesen, reicht die Liste.
+programme:
+  - { id: warteschlange, n: leicht, lp: [12.2.K4, 12.2.K5], datei: Warteschlange, titel: Warteschlange, text: 'Implementiere `einfuegen`, `entfernen` und `laengeGeben` der Klasse `Warteschlange`. Die Klassen `Knoten` und `Patient` sind schon fertig.', tipps: ['Ist `anfang == null`, wird ein neuer Knoten zum Anfang.', 'Sonst hilft die Methode `hintenEinfuegen` des ersten Knotens.', 'Beim Entfernen: erst den Inhalt merken, dann `anfang` auf den Nachfolger setzen.'] }
+  - { id: sortiert, n: mittel, lp: [12.2.K2, 12.2.K4], datei: Knoten, titel: Sortiert einfügen und entfernen, text: 'Vervollständige `sortiertEinfuegen` und `entfernen` in der Klasse `Knoten`. Beide geben zurück, wer ab jetzt an dieser Stelle stehen soll.', tipps: ['Ist der neue Inhalt kleiner als der eigene, kommt ein neuer Knoten vor `this`.', 'Sonst gilt `naechster = naechster.sortiertEinfuegen(neu); return this;`', 'Ein Knoten entfernt sich, indem er `naechster` zurückgibt.'] }
+  - { id: stapel, n: abitur, lp: [12.2.K5, 12.2.I5], datei: Stapel, titel: Klammern prüfen mit einem Stapel, text: 'Implementiere den Stapel und damit die Methode `klammernOk`. Sie prüft, ob alle Klammern richtig geöffnet und geschlossen werden.', tipps: ['Beim Ablegen zeigt das neue Element auf das bisher oberste.', 'Öffnende Klammern kommen auf den Stapel. Eine schließende muss zur obersten passen.', 'Zwei Fallen: schließende Klammer bei leerem Stapel, und am Ende übrig gebliebene Klammern.'] }

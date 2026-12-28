@@ -1,0 +1,237 @@
+titel: Anwendungen der Differential- und Integralrechnung
+kurz: Parameter bestimmen, Extremwertprobleme, Sachaufgaben
+lernbereich: '13.4'
+vis:
+- id: extrem
+  titel: Schachtel mit größtem Volumen
+  lp: [13.4.K3]
+glossar:
+- [Zielfunktion, 'Funktion, deren größter oder kleinster Wert gesucht ist und die nur noch von einer Variablen abhängt.']
+- [Nebenbedingung, 'Zusammenhang zwischen den Größen, mit dem man eine Variable ersetzt.']
+- [Randextremum, Größter oder kleinster Wert am Rand der Definitionsmenge.]
+- [Validieren, 'Prüfen, ob ein Modell oder Ergebnis zur Wirklichkeit passt.']
+karten:
+- - Was muss man bei einem Extremwertproblem immer zusätzlich prüfen?
+  - Die Ränder der Definitionsmenge.
+- - Bedingung „$G_f$ hat in $(2 \mid 3)$ einen Hochpunkt“ als Gleichungen?
+  - $f(2) = 3$ und $f'(2) = 0$. Danach Art prüfen.
+- - „$W(1 \mid 0)$ ist Wendepunkt mit Tangentensteigung $-3$“?
+  - $f(1) = 0$, $f''(1) = 0$, $f'(1) = -3$
+- - Ansatz für eine ganzrationale Funktion dritten Grades?
+  - $f(x) = ax^3 + bx^2 + cx + d$, vier Bedingungen nötig
+- - Ansatz bei Achsensymmetrie zur y-Achse, Grad 4?
+  - $f(x) = ax^4 + bx^2 + c$
+- - „$G_f$ berührt $G_g$ bei $x_0$“?
+  - $f(x_0) = g(x_0)$ und $f'(x_0) = g'(x_0)$
+- - Knickfreier Übergang zweier Funktionen bei $x_0$?
+  - Gleicher Funktionswert und gleiche Ableitung
+- - Übergang ohne Krümmungsruck?
+  - Zusätzlich gleiche zweite Ableitung
+- - Schritte bei Extremwertaufgaben?
+  - Größe als Term, Nebenbedingung, Zielfunktion mit Definitionsmenge, Extremum, Ränder, Antwort
+- - Warum reicht $f'(x_0) = 0$ mit Vorzeichenwechsel nicht für ein globales Extremum?
+  - Das zeigt nur ein lokales Extremum. Am Rand oder an einer anderen Stelle kann der Wert größer oder kleiner sein.
+- - Was bedeutet „Der Bestand wächst am schnellsten“?
+  - Die Änderungsrate $f'$ ist maximal, also Wendestelle von $f$.
+quiz:
+- t: mc
+  f: Der Graph einer Funktion soll durch $(0 \mid 4)$ gehen und dort eine waagrechte Tangente haben. Welche Bedingungen passen?
+  o:
+  - $f(0) = 4$, $f'(0) = 0$
+  - $f(4) = 0$, $f'(0) = 0$
+  - $f(0) = 4$, $f''(0) = 0$
+  - $f'(0) = 4$, $f(0) = 0$
+  r: 0
+  e: 'Punkt: Funktionswert. Waagrechte Tangente: Ableitung 0.'
+- t: eingabe
+  f: Wie viele Bedingungen braucht man, um eine ganzrationale Funktion dritten Grades ohne besondere Symmetrie eindeutig zu bestimmen?
+  antwort:
+  - '4'
+  - vier
+  e: Vier unbekannte Koeffizienten $a$, $b$, $c$, $d$.
+- t: mc
+  f: Ein Rechteck hat den Umfang 20. Welche Zielfunktion beschreibt den Flächeninhalt?
+  o:
+  - $A(x) = x(10 - x)$
+  - $A(x) = x(20 - x)$
+  - $A(x) = 20x$
+  - $A(x) = x^2$
+  r: 0
+  e: $2x + 2y = 20$, also $y = 10 - x$.
+- t: eingabe
+  f: Welche Seitenlänge x hat das Rechteck mit Umfang 20 und größtem Flächeninhalt?
+  antwort:
+  - '5'
+  e: $A'(x) = 10 - 2x = 0$, also ein Quadrat mit Seite 5.
+- t: sortieren
+  f: Ordne die Schritte bei einem Extremwertproblem.
+  schritte:
+  - Gesuchte Größe als Term schreiben
+  - Mit der Nebenbedingung eine Variable ersetzen
+  - Definitionsmenge der Zielfunktion angeben
+  - Ableitung null setzen und Art prüfen
+  - Randwerte vergleichen und Antwort geben
+  e: Ohne Definitionsmenge kann man die Ränder nicht prüfen.
+- t: mc
+  f: Zwei Straßenstücke $f$ und $g$ sollen bei $x = 1$ ohne Knick verbunden werden. Was ist nötig?
+  o:
+  - $f(1) = g(1)$ und $f'(1) = g'(1)$
+  - nur $f(1) = g(1)$
+  - nur $f'(1) = g'(1)$
+  - $f''(1) = g''(1)$
+  r: 0
+  e: Nahtlos und gleiche Steigung.
+- t: fehler
+  f: $f(x) = ax^2 + bx + c$ mit Hochpunkt $(1 \mid 5)$ und $f(0) = 3$. Wo ist der Fehler?
+  schritte:
+  - $c = 3$
+  - $a + b + 3 = 5$
+  - $2a + b = 0$
+  - $a = 2$, $b = 0$
+  r: 3
+  e: Aus $a + b = 2$ und $b = -2a$ folgt $-a = 2$, also $a = -2$, $b = 4$.
+- t: mc
+  f: $f$ beschreibt die Höhe einer Pflanze (cm, Zeit in Tagen). Welche Deutungen stimmen?
+  o:
+  - '$f''(10) = 2$: Nach 10 Tagen wächst sie mit 2 cm pro Tag.'
+  - '$\int_0^5 f''(t)\,dt$: Höhenzunahme in den ersten 5 Tagen'
+  - '$f''(10) = 2$: Nach 10 Tagen ist sie 2 cm hoch.'
+  - 'Wendestelle mit maximalem $f''$: Zeitpunkt des schnellsten Wachstums'
+  r: [0, 1, 3]
+  e: Die Höhe selbst gibt $f$ an.
+- t: luecke
+  f: Ergänze.
+  text: Der größte Wert von $f(x) = x^2$ auf $[-1; 3]$ ist {0}. Er liegt {1}.
+  luecken:
+  - o:
+    - '9'
+    - '0'
+    - '1'
+    r: 0
+  - o:
+    - am Rand
+    - an einer Stelle mit waagrechter Tangente
+    r: 0
+  e: $f(3) = 9$ ist ein Randextremum.
+- t: mc
+  f: Ein Kostenmodell liefert für $x = 200$ negative Kosten. Was ist richtig?
+  o:
+  - Das Modell gilt dort nicht.
+  - Man bekommt Geld zurück.
+  - Man nimmt den Betrag.
+  - Die Rechnung muss falsch sein.
+  r: 0
+  e: Modelle haben einen Gültigkeitsbereich. Negative Kosten ergeben im Zusammenhang keinen Sinn.
+aufgaben:
+- n: leicht
+  titel: Funktion aus Bedingungen
+  lp: [13.4.K2]
+  text: |
+    a) Eine ganzrationale Funktion dritten Grades hat einen Graphen, der punktsymmetrisch zum Ursprung ist und den Hochpunkt $(1 \mid 4)$ besitzt. Bestimme den Term.
+
+    b) Bestimme $a$ und $b$ so, dass der Graph von $f(x) = (ax + b)e^{-x}$ durch $(0 \mid 2)$ geht und dort die Steigung 1 hat.
+  tipps:
+  - 'Punktsymmetrie: nur ungerade Potenzen, $f(x) = ax^3 + bx$.'
+  - $f'(x) = (a - ax - b)e^{-x}$
+  loesung: |
+    a) $a + b = 4$, $3a + b = 0$. Subtrahieren: $2a = -4$, $a = -2$, $b = 6$. $f(x) = -2x^3 + 6x$. Probe: $f''(1) = -12 < 0$, Hochpunkt.
+
+    b) $f(0) = b = 2$. $f'(0) = a - b = 1$, $a = 3$. $f(x) = (3x + 2)e^{-x}$.
+- n: leicht
+  titel: Größtes Gehege
+  lp: [13.4.K3]
+  text: |
+    An einer Hauswand wird mit 24 m Zaun ein rechteckiges Gehege abgetrennt. An der Wand ist kein Zaun nötig.
+
+    a) Bestimme die Maße mit dem größten Flächeninhalt.
+
+    b) Die Wand ist nur 10 m lang, und das Gehege darf nicht länger als die Wand sein. Wie ändert sich das Ergebnis?
+  tipps:
+  - '$x$: Tiefe, dann ist die Länge $24 - 2x$.'
+  - 'Bei b): Welche $x$ sind noch erlaubt?'
+  loesung: |
+    a) $A(x) = x(24 - 2x) = 24x - 2x^2$, $0 < x < 12$. $A'(x) = 24 - 4x = 0$, $x = 6$. Nach unten geöffnete Parabel, Maximum. 6 m tief, 12 m lang, 72 m².
+
+    b) $24 - 2x \le 10$ bedeutet $x \ge 7$. Auf $[7; 12[$ ist $A$ streng monoton fallend, also Randmaximum bei $x = 7$: 7 m tief, 10 m lang, 70 m².
+- n: mittel
+  titel: Dose mit wenig Blech
+  lp: [13.4.K3, 13.4.K4]
+  text: |
+    Eine zylinderförmige Dose soll 500 ml fassen.
+
+    a) Zeige, dass die Oberfläche $O(r) = 2\pi r^2 + \frac{1000}{r}$ beträgt ($r$ in cm).
+
+    b) Bestimme den Radius mit der kleinsten Oberfläche und zeige, dass dann Höhe und Durchmesser gleich sind.
+
+    c) Echte Dosen sind meist höher als breit. Nenne einen möglichen Grund und beurteile damit das Modell.
+  tipps:
+  - $\pi r^2 h = 500$
+  - $O'(r) = 4\pi r - \frac{1000}{r^2}$
+  loesung: |
+    a) $h = \frac{500}{\pi r^2}$. $O = 2\pi r^2 + 2\pi r h = 2\pi r^2 + \frac{1000}{r}$.
+
+    b) $4\pi r = \frac{1000}{r^2}$, $r^3 = \frac{250}{\pi}$, $r \approx 4{,}30$ cm. $O'$ wechselt von − nach +, an den Rändern ($r \to 0$, $r \to \infty$) wird $O$ beliebig groß: globales Minimum. $h = \frac{500}{\pi r^2} = \frac{500r}{\pi r^3} = \frac{500r}{250} = 2r$.
+
+    c) Zum Beispiel liegt eine schmale Dose besser in der Hand, oder Deckel und Boden sind dicker und damit teurer als der Mantel. Das Modell berücksichtigt nur die Fläche, nicht Material, Verschnitt und Handhabung.
+- n: mittel
+  titel: Rampe ohne Knick
+  lp: [13.4.K2, 13.4.K1]
+  text: |
+    Eine Skaterampe verbindet den Boden ($y = 0$ für $x \le 0$) mit einem Podest der Höhe 2 ($y = 2$ für $x \ge 4$). Der Übergang $f$ auf $[0; 4]$ soll eine ganzrationale Funktion dritten Grades sein und an beiden Enden ohne Knick anschließen.
+
+    a) Bestimme $f$.
+
+    b) Berechne die größte Steigung der Rampe und den Steigungswinkel an dieser Stelle.
+  tipps:
+  - 'Vier Bedingungen: $f(0) = 0$, $f''(0) = 0$, $f(4) = 2$, $f''(4) = 0$'
+  - Größte Steigung an der Wendestelle.
+  loesung: |
+    a) $c = d = 0$. $64a + 16b = 2$ und $48a + 8b = 0$, also $b = -6a$, $64a - 96a = 2$, $a = -\frac{1}{16}$, $b = \frac{3}{8}$. $f(x) = -\frac{1}{16}x^3 + \frac{3}{8}x^2$.
+
+    b) $f''(x) = -\frac{3}{8}x + \frac{3}{4} = 0$ für $x = 2$. $f'(2) = -\frac{3}{4} + \frac{3}{2} = \frac{3}{4}$. $\tan\alpha = 0{,}75$, $\alpha \approx 36{,}9°$.
+- n: abitur
+  titel: Rechteck unter der Kurve
+  lp: [13.4.K1, 13.4.K3]
+  text: |
+    Gegeben ist die Schar $f_a(x) = 4e^{-ax^2}$ mit $a > 0$. Der Graph ist achsensymmetrisch zur y-Achse. Ein Rechteck hat zwei Ecken auf der x-Achse bei $\pm x$ und zwei Ecken auf $G_{f_a}$.
+
+    a) Bestimme den Hochpunkt und die Wendestellen von $G_{f_a}$. **(5 BE)**
+
+    b) Zeige, dass der Flächeninhalt des Rechtecks genau dann am größten ist, wenn die oberen Ecken in den Wendepunkten liegen. **(5 BE)**
+
+    c) Bestimme $a$ so, dass dieses größte Rechteck den Flächeninhalt 4 hat. **(3 BE)**
+  tipps:
+  - $f_a'(x) = -8ax e^{-ax^2}$
+  - $A(x) = 2x \cdot f_a(x)$ für $x > 0$
+  - $A'(x) = 8(1 - 2ax^2)e^{-ax^2}$
+  loesung: |
+    a) $f_a'(x) = -8axe^{-ax^2}$, Hochpunkt $(0 \mid 4)$. $f_a''(x) = (-8a + 16a^2x^2)e^{-ax^2} = 8a(2ax^2 - 1)e^{-ax^2}$. Nullstellen $x = \pm\frac{1}{\sqrt{2a}}$ mit Vorzeichenwechsel.
+
+    b) $A(x) = 8xe^{-ax^2}$, $A'(x) = 8(1 - 2ax^2)e^{-ax^2} = 0$ für $x = \frac{1}{\sqrt{2a}}$. $A$ steigt davor und fällt danach, also globales Maximum für $x > 0$. Das ist genau die Wendestelle.
+
+    c) $A\left(\frac{1}{\sqrt{2a}}\right) = \frac{8}{\sqrt{2a}}e^{-\frac{1}{2}} = 4$, $\sqrt{2a} = 2e^{-\frac{1}{2}}$, $2a = \frac{4}{e}$, $a = \frac{2}{e}$.
+- n: abitur
+  titel: Besucher im Freibad
+  lp: [13.4.K4, 13.4.K1, 13.4.K2]
+  text: |
+    Die Ankunftsrate in einem Freibad wird für $0 \le t \le 10$ (Stunden nach 9 Uhr) durch $r(t) = 100t \cdot e^{-0{,}5t}$ beschrieben (Personen pro Stunde).
+
+    a) Bestimme die Uhrzeit mit der höchsten Ankunftsrate und diese Rate. **(4 BE)**
+
+    b) Zeige, dass $R(t) = -200(t + 2)e^{-0{,}5t}$ eine Stammfunktion von $r$ ist, und berechne, wie viele Personen bis 19 Uhr kommen. **(5 BE)**
+
+    c) Bis 13 Uhr verlässt niemand das Bad, danach gehen konstant 60 Personen pro Stunde. Stelle einen Term für die Zahl der Anwesenden zur Zeit $t \ge 4$ auf. Jemand behauptet, für $t \ge 4$ seien bei $t \approx 4{,}7$ die meisten Personen im Bad. Prüfe das und bestimme den richtigen Zeitpunkt. **(4 BE)**
+
+    d) Beurteile das Modell für die Zeit kurz vor 19 Uhr. **(2 BE)**
+  tipps:
+  - $r'(t) = (100 - 50t)e^{-0{,}5t}$
+  - Bis $t = 10$ integrieren.
+  - $N'(t) = r(t) - 60$. Untersuche das Vorzeichen für $t \ge 4$ und denke an den Rand.
+  loesung: |
+    a) $r'(t) = 0$ für $t = 2$, Wechsel von + nach −. 11 Uhr, $r(2) = 200e^{-1} \approx 74$ Personen pro Stunde.
+
+    b) $R'(t) = -200e^{-0{,}5t} + 100(t + 2)e^{-0{,}5t} = 100te^{-0{,}5t}$. $\int_0^{10} r(t)\,dt = R(10) - R(0) = -2400e^{-5} + 400 \approx 384$ Personen.
+
+    c) $N(t) = 400 - 200(t + 2)e^{-0{,}5t} - 60(t - 4)$. $N'(t) = r(t) - 60$. Für $t = 4{,}7$: $r(4{,}7) \approx 44{,}8 \ne 60$, dort ist kein Maximum, die Behauptung ist falsch. Schon bei $t = 4$ ist $r(4) = 400e^{-2} \approx 54 < 60$. Ab 13 Uhr gehen also immer mehr Personen, als kommen, und $N$ fällt. Am vollsten ist es für $t \ge 4$ direkt um 13 Uhr mit $N(4) = 400 - 1200e^{-2} \approx 238$ Personen.
+
+    d) $r(10) = 1000e^{-5} \approx 7$ Personen pro Stunde. Kurz vor Schluss kommt fast niemand mehr, eher null. Außerdem gehen die meisten in der letzten Stunde, die konstante Abgangsrate passt dann nicht.

@@ -1,0 +1,256 @@
+titel: Aufbau der Materie und Standardmodell
+kurz: Untersuchungsmethoden, Quarks und Leptonen, Wechselwirkungen, Großforschung
+lernbereich: '13.3'
+vis:
+- id: quarks
+  titel: Hadronen aus Quarks bauen
+  lp: [13.3.K1, 13.3.I2]
+glossar:
+- [Standardmodell, Theorie der Elementarteilchen und ihrer Wechselwirkungen (ohne Gravitation).]
+- [Quark, 'Elementarteilchen mit Drittelladung, aus dem Hadronen bestehen. Quarks treten nie einzeln auf.']
+- [Lepton, 'Elementarteilchen, das die starke Wechselwirkung nicht spürt, zum Beispiel Elektron und Neutrino.']
+- [Hadron, 'Aus Quarks zusammengesetztes Teilchen. Baryonen bestehen aus drei Quarks, Mesonen aus Quark und Antiquark.']
+- [Austauschteilchen, 'Teilchen, das eine Wechselwirkung vermittelt: Photon, Gluonen, W- und Z-Teilchen.']
+- [Antiteilchen, 'Teilchen mit gleicher Masse und entgegengesetzten Ladungen, zum Beispiel das Positron zum Elektron.']
+- [Streuexperiment, 'Experiment, bei dem man Teilchen auf eine Probe schießt und aus der Ablenkung auf ihren Aufbau schließt.']
+karten:
+- - Woraus besteht ein Proton?
+  - uud, Ladung $\frac{2}{3} + \frac{2}{3} - \frac{1}{3} = 1$
+- - Woraus besteht ein Neutron?
+  - udd, Ladung $\frac{2}{3} - \frac{1}{3} - \frac{1}{3} = 0$
+- - Welche vier fundamentalen Wechselwirkungen gibt es?
+  - Starke, elektromagnetische, schwache und Gravitation
+- - Austauschteilchen der starken Wechselwirkung?
+  - Gluonen
+- - Austauschteilchen der elektromagnetischen Wechselwirkung?
+  - Photon
+- - Austauschteilchen der schwachen Wechselwirkung?
+  - $W^+$, $W^-$ und $Z^0$
+- - Welche Teilchen spüren die starke Wechselwirkung?
+  - Quarks und alles, was aus ihnen besteht (und Gluonen)
+- - Was zeigte das Rutherford'sche Streuexperiment?
+  - Das Atom ist fast leer. Die positive Ladung und fast die ganze Masse sitzen in einem winzigen Kern.
+- - Welche Zahlen bleiben bei jeder Reaktion erhalten?
+  - Elektrische Ladung, Baryonenzahl und Leptonenzahl (dazu Energie und Impuls)
+- - Welche Baryonenzahl hat ein Quark?
+  - $\frac{1}{3}$, ein Antiquark $-\frac{1}{3}$
+- - Warum braucht man für kleine Strukturen hohe Energien?
+  - Große Impulse bedeuten kleine Wellenlängen ($\lambda = \frac{h}{p}$), und nur damit löst man kleine Strukturen auf. Außerdem kann aus der Energie neue Masse entstehen.
+- - Die drei Familien der Quarks?
+  - up/down, charm/strange, top/bottom
+- - Die drei Familien der Leptonen?
+  - Elektron, Myon, Tauon, jeweils mit eigenem Neutrino
+quiz:
+- t: mc
+  f: Welche Ladung hat das Hadron uus?
+  o:
+  - $+1$
+  - $0$
+  - $-1$
+  - $+2$
+  r: 0
+  e: $\frac{2}{3} + \frac{2}{3} - \frac{1}{3} = 1$. Es ist das $\Sigma^+$.
+- t: mc
+  f: Welches Teilchen ist **kein** Elementarteilchen?
+  o:
+  - Proton
+  - Elektron
+  - up-Quark
+  - Photon
+  r: 0
+  e: Das Proton besteht aus drei Quarks.
+- t: mc
+  f: Warum ist der Zerfall $p \to e^+ + \pi^0$ noch nie beobachtet worden?
+  o:
+  - Die Baryonenzahl wäre nicht erhalten.
+  - Die Ladung wäre nicht erhalten.
+  - Die Energie würde nicht reichen.
+  - Pionen gibt es nicht.
+  r: 0
+  e: Links ist die Baryonenzahl 1, rechts 0.
+- t: luecke
+  f: Ergänze.
+  text: Beim $\beta^-$-Zerfall wandelt sich ein {0} um. Zuständig ist die {1} Wechselwirkung.
+  luecken:
+  - o:
+    - d-Quark in ein u-Quark
+    - u-Quark in ein d-Quark
+    r: 0
+  - o:
+    - schwache
+    - starke
+    - elektromagnetische
+    r: 0
+  e: Aus udd (Neutron) wird uud (Proton).
+- t: eingabe
+  f: Welche Ladung (in Einheiten von e) hat ein Meson aus u und Anti-d?
+  antwort:
+  - '1'
+  - '+1'
+  e: $\frac{2}{3} + \frac{1}{3} = 1$, es ist das $\pi^+$.
+- t: mc
+  f: Welche Teilchen sind Leptonen?
+  o:
+  - Elektron
+  - Myon
+  - Neutrino
+  - Neutron
+  r: [0, 1, 2]
+  e: Das Neutron ist ein Baryon.
+- t: fehler
+  f: Reaktion $n \to p + e^- + \overline{\nu}_e$. Welche Bilanz ist falsch?
+  schritte:
+  - 'Ladung: $0 = 1 - 1 + 0$'
+  - 'Baryonenzahl: $1 = 1 + 0 + 0$'
+  - 'Leptonenzahl: $0 = 0 + 1 + 1$'
+  - Die Energie reicht, weil das Neutron schwerer ist.
+  r: 2
+  e: Das Antineutrino hat die Leptonenzahl $-1$, also $0 = 0 + 1 - 1$.
+- t: sortieren
+  f: Ordne von groß nach klein.
+  schritte:
+  - Atom
+  - Atomkern
+  - Proton
+  - Quark
+  e: Atom $10^{-10}\ m$, Kern $10^{-14}\ m$, Proton $10^{-15}\ m$, Quark kleiner als $10^{-18}\ m$.
+- t: mc
+  f: Welche Methode eignet sich, um die Anordnung von Atomen in einem Kristall zu bestimmen?
+  o:
+  - Interferenz von Röntgenstrahlung
+  - Rutherford-Streuung
+  - Blick durch ein Lichtmikroskop
+  - Proton-Proton-Kollision
+  r: 0
+  e: Die Wellenlänge von Röntgenstrahlung passt zu Atomabständen.
+- t: mc
+  f: Was ist das Ergebnis, wenn man versucht, zwei Quarks weit voneinander zu trennen?
+  o:
+  - Es entstehen neue Quark-Antiquark-Paare.
+  - Man erhält zwei freie Quarks.
+  - Sie zerfallen in Elektronen.
+  - Die Kraft wird immer schwächer.
+  r: 0
+  e: Die starke Kraft lässt mit dem Abstand nicht nach. Die hineingesteckte Energie reicht irgendwann für neue Teilchen.
+aufgaben:
+- n: leicht
+  titel: Quarks zählen
+  lp: [13.3.K1, 13.3.I2]
+  text: |
+    a) Berechne aus den Quarkladungen (u, c, t: $+\frac{2}{3}$; d, s, b: $-\frac{1}{3}$) die Ladung von uud, udd, uuu, uds und sss.
+
+    b) Welche Ladung und Baryonenzahl hat das Meson aus d und Anti-u?
+
+    c) Warum haben alle beobachteten Hadronen ganzzahlige Ladungen?
+  tipps:
+  - Antiquarks haben die entgegengesetzte Ladung.
+  loesung: |
+    a) uud: $+1$, udd: 0, uuu: $+2$, uds: 0, sss: $-1$.
+
+    b) $-\frac{1}{3} - \frac{2}{3} = -1$, Baryonenzahl $\frac{1}{3} - \frac{1}{3} = 0$. Es ist das $\pi^-$.
+
+    c) Es gibt nur Kombinationen aus drei Quarks, drei Antiquarks oder Quark und Antiquark (und seltene Formen aus diesen Bausteinen). Dabei ergeben die Drittelladungen immer ganze Zahlen.
+- n: leicht
+  titel: Erhaltungssätze anwenden
+  lp: [13.3.K1, 13.3.I2]
+  text: |
+    Prüfe mit Ladung, Baryonenzahl und Leptonenzahl, ob die Reaktion möglich ist.
+
+    a) $n \to p + e^- + \overline{\nu}_e$
+
+    b) $\mu^- \to e^- + \overline{\nu}_e + \nu_\mu$
+
+    c) $p + p \to p + p + n$
+
+    d) $n \to e^+ + e^-$
+  tipps:
+  - Leptonen haben die Leptonenzahl $+1$, Antileptonen $-1$.
+  loesung: |
+    a) Ladung $0 = 1 - 1$, Baryonenzahl $1 = 1$, Leptonenzahl $0 = 1 - 1$. Möglich.
+
+    b) Ladung $-1 = -1$, Baryonenzahl 0, Leptonenzahl $1 = 1 - 1 + 1$. Möglich.
+
+    c) Baryonenzahl $2 \ne 3$. Nicht möglich.
+
+    d) Baryonenzahl $1 \ne 0$. Nicht möglich.
+- n: mittel
+  titel: Wie klein kann man sehen?
+  lp: [13.3.K1, 13.3.I1]
+  text: |
+    Um eine Struktur aufzulösen, muss die Wellenlänge der verwendeten Teilchen kleiner sein als die Struktur.
+
+    a) Berechne die Wellenlänge von Elektronen mit $20\ GeV$. Bei so hohen Energien gilt $E \approx pc$.
+
+    b) Der Radius des Protons beträgt etwa $0{,}84 \cdot 10^{-15}\ m$. Beurteile, ob diese Elektronen sein Inneres untersuchen können.
+
+    c) Warum genügt für Kristalle Röntgenstrahlung mit $10\ keV$?
+  tipps:
+  - $\lambda = \frac{h}{p} = \frac{hc}{E}$
+  - $hc = 1240\ eV \cdot nm$
+  loesung: |
+    a) $\lambda = \frac{1240\ eV \cdot nm}{2{,}0 \cdot 10^{10}\ eV} = 6{,}2 \cdot 10^{-8}\ nm = 6{,}2 \cdot 10^{-17}\ m$.
+
+    b) Das ist mehr als zehnmal kleiner als der Protonenradius. Strukturen im Proton sind erkennbar. So fand man um 1970 Hinweise auf die Quarks.
+
+    c) $\lambda = 0{,}12\ nm$, das entspricht den Atomabständen im Kristall. Kürzere Wellenlängen sind dafür nicht nötig.
+- n: mittel
+  titel: Rutherford deutet Streuung
+  lp: [13.3.K1, 13.3.I1]
+  text: |
+    $\alpha$-Teilchen treffen auf eine sehr dünne Goldfolie. Fast alle fliegen ungehindert durch, einige werden abgelenkt, etwa eines von 8000 fliegt zurück.
+
+    a) Welche Schlüsse auf den Aufbau des Atoms erlauben die drei Beobachtungen?
+
+    b) Warum widerspricht das Ergebnis der Vorstellung, die positive Ladung sei gleichmäßig über das Atom verteilt?
+
+    c) Vergleiche mit modernen Kollisionsexperimenten.
+  tipps:
+  - Was müsste einem $\alpha$-Teilchen begegnen, damit es umkehrt?
+  loesung: |
+    a) Durchfliegen: Das Atom ist fast leer. Ablenkung: Es gibt ein positiv geladenes Zentrum, das $\alpha$-Teilchen abstößt. Zurückfliegen: Dieses Zentrum ist sehr klein, trägt viel Ladung und hat eine viel größere Masse als das $\alpha$-Teilchen.
+
+    b) Eine verteilte Ladung hätte nur ein schwaches Feld. Kein schnelles $\alpha$-Teilchen würde dadurch umgelenkt.
+
+    c) Beides sind Methoden, bei denen man Teilchen aufeinander schießt und aus den Spuren Schlüsse zieht. Rutherford untersuchte die Ablenkung am vorhandenen Kern. In Kollisionsexperimenten ist die Energie so hoch, dass neue Teilchen entstehen, die man in großen Detektoren nachweist.
+- n: abitur
+  titel: Betazerfall im Standardmodell
+  lp: [13.3.K1, 13.3.I2]
+  text: |
+    a) Beschreibe den $\beta^-$-Zerfall eines Neutrons auf der Ebene der Quarks und nenne Wechselwirkung und Austauschteilchen. **(4 BE)**
+
+    b) Prüfe die Erhaltungssätze und begründe damit, warum ein Antineutrino entstehen muss. **(4 BE)**
+
+    c) Formuliere den $\beta^+$-Zerfall entsprechend. **(3 BE)**
+
+    d) Ordne die vier Wechselwirkungen je einem Phänomen zu: Zusammenhalt des Kerns, Licht einer Lampe, Umwandlung eines Quarks, Umlauf der Erde. **(2 BE)**
+  tipps:
+  - udd wird zu uud.
+  - Welche Ladung muss das Austauschteilchen mitnehmen?
+  loesung: |
+    a) Ein d-Quark wandelt sich in ein u-Quark um und sendet ein $W^-$ aus. Dieses zerfällt in ein Elektron und ein Elektron-Antineutrino. Es ist die schwache Wechselwirkung. Aus udd wird uud, also aus dem Neutron ein Proton.
+
+    b) Ladung: $0 = 1 - 1 + 0$. Baryonenzahl: $1 = 1$. Leptonenzahl: Links 0, rechts bringt das Elektron $+1$. Damit die Summe 0 bleibt, ist ein Teilchen mit der Leptonenzahl $-1$ nötig, das Antineutrino.
+
+    c) Ein u-Quark wird zu einem d-Quark und sendet ein $W^+$ aus, das in ein Positron und ein Neutrino zerfällt: $p \to n + e^+ + \nu_e$ (nur im Kern möglich, weil das freie Proton leichter ist als das Neutron).
+
+    d) Kern: starke, Licht: elektromagnetische, Umwandlung: schwache, Erde: Gravitation.
+- n: abitur
+  titel: Milliarden für Teilchen?
+  lp: [13.3.K2, 13.3.K1]
+  text: |
+    Das Forschungszentrum CERN hat ein Jahresbudget von rund $1{,}3$ Milliarden Schweizer Franken, das über 20 Mitgliedsstaaten gemeinsam aufbringen. Im Beschleuniger LHC haben Protonen eine Energie von bis zu $6{,}8\ TeV$.
+
+    a) Berechne die Energie eines solchen Protons in Joule und vergleiche sie mit seiner Ruheenergie ($938\ MeV$). **(3 BE)**
+
+    b) Jemand sagt: „Das Geld wäre bei der Krebsforschung besser aufgehoben. Quarks braucht im Alltag niemand.“ Entwickle je zwei Argumente für und gegen Großforschung und beurteile, wie stichhaltig sie sind. **(6 BE)**
+
+    c) Formuliere deinen eigenen Standpunkt mit einer Begründung und einer Bedingung. **(3 BE)**
+  tipps:
+  - $1\ eV = 1{,}60 \cdot 10^{-19}\ J$
+  - Denke an Nutzen, der nicht geplant war, und an die Frage, wer entscheidet.
+  loesung: |
+    a) $6{,}8 \cdot 10^{12} \cdot 1{,}60 \cdot 10^{-19}\ J = 1{,}1 \cdot 10^{-6}\ J$. $\frac{6{,}8 \cdot 10^{12}}{9{,}38 \cdot 10^8} \approx 7{,}2 \cdot 10^3$: rund 7200-mal die Ruheenergie.
+
+    b) Dafür: Grundlagenforschung liefert Wissen über den Aufbau der Welt, das ist ein eigener Wert wie Kunst oder Philosophie. Außerdem entstehen Anwendungen, die niemand geplant hat (das World Wide Web am CERN, Beschleuniger und Detektoren für die Medizin). Das zweite Argument ist gut belegt, sagt aber nicht, ob gezielte Forschung denselben Nutzen billiger gebracht hätte. Weiteres Argument: internationale Zusammenarbeit und Ausbildung. Dagegen: Das Geld fehlt an anderer Stelle, und der Nutzen ist nicht vorhersagbar. Das ist richtig, allerdings verteilt sich die Summe auf viele Staaten, und gestrichenes Geld käme nicht automatisch der Krebsforschung zugute. Zudem nutzt auch die Krebstherapie Teilchenbeschleuniger.
+
+    c) Beispiel: Ich halte Großforschung für sinnvoll, weil Staaten hier gemeinsam Fragen klären, die keiner allein bezahlen kann. Bedingung: Ergebnisse müssen öffentlich zugänglich sein, und über neue Anlagen muss offen entschieden werden, mit Blick auf Kosten und Energieverbrauch.

@@ -1,0 +1,370 @@
+titel: Atommodell der Quantenphysik
+kurz: Potentialtopf, Orbitale, Energieniveaus, Spektren, Franck-Hertz-Versuch
+lernbereich: '13.2'
+vis:
+- id: topf
+  titel: Elektron im Potentialtopf
+  lp: [13.2.K1, 13.2.I1]
+- id: endlich
+  titel: Topf mit endlichen Wänden
+  lp: [13.2.K2, 13.2.I2]
+- id: potentiale
+  titel: 'Andere Potentiale: Coulomb, Doppeltopf, Parabel'
+  lp: [13.2.K2, 13.2.I2]
+- id: wasserstoff
+  titel: Übergänge im Wasserstoffatom
+  lp: [13.2.K4, 13.2.K5, 13.2.I3, 13.2.I4]
+- id: franckhertz
+  titel: Franck-Hertz-Versuch
+  lp: [13.2.K6, 13.2.I5]
+glossar:
+- [Potentialtopf, 'Modell für ein eingesperrtes Teilchen. Innen ist die potentielle Energie null, außen hoch oder unendlich hoch.']
+- [Quantenzahl, 'Zahl, die einen Zustand kennzeichnet, zum Beispiel die Hauptquantenzahl $n$.']
+- [Orbital, Räumliche Darstellung der Aufenthaltswahrscheinlichkeit eines Elektrons in einem bestimmten Zustand.]
+- [Grundzustand, Zustand mit der kleinsten möglichen Energie.]
+- [Ionisierungsenergie, 'Energie, die nötig ist, um ein Elektron aus dem Grundzustand vollständig vom Atom zu trennen.']
+- [Tunneleffekt, 'Quantenobjekte können eine Barriere durchqueren, obwohl ihre Energie dafür klassisch nicht reicht.']
+- [Resonanzabsorption, 'Aufnahme eines Photons, dessen Energie genau zum Abstand zweier Niveaus passt.']
+- [Franck-Hertz-Versuch, 'Experiment, das mit Elektronenstößen zeigt, dass Atome Energie nur in bestimmten Portionen aufnehmen.']
+- [Charakteristische Röntgenstrahlung, 'Linien im Röntgenspektrum, die vom Anodenmaterial abhängen. Sie entstehen bei Übergängen in innere Schalen.']
+karten:
+- - Energieniveaus im unendlich hohen Potentialtopf?
+  - $E_n = \frac{h^2}{8mL^2} \cdot n^2$ mit $n = 1, 2, 3, …$
+- - Bedingung für die Wellenfunktion im Topf?
+  - 'Knoten an den Wänden: $L = n \cdot \frac{\lambda}{2}$'
+- - Wie viele Bäuche hat $|\psi_n|^2$ im unendlich hohen Topf?
+  - $n$
+- - Warum kann die Energie im Topf nicht null sein?
+  - Dann wäre $\lambda$ unendlich groß und passte nicht zwischen die Wände. $n = 0$ gibt $\psi = 0$, also kein Teilchen.
+- - Was ändert sich bei endlich hohen Wänden?
+  - $\psi$ reicht ein Stück in die Wand hinein, die Energien liegen etwas tiefer, und es gibt nur endlich viele gebundene Zustände.
+- - Energieniveaus des Wasserstoffatoms?
+  - $E_n = -13{,}6\ eV \cdot \frac{1}{n^2}$
+- - Welche Quantenzahlen beschreiben ein Orbital?
+  - Hauptquantenzahl $n$ (Größe, Energie), Nebenquantenzahl $l$ (Form), Magnetquantenzahl $m$ (Lage im Raum)
+- - Wie entsteht eine Emissionslinie?
+  - Ein Atom geht in einen niedrigeren Zustand über und sendet ein Photon mit $hf = E_m - E_n$ aus.
+- - Welche Übergänge des Wasserstoffs liegen im sichtbaren Bereich?
+  - 'Übergänge auf $n = 2$ (Balmer-Serie): 656 nm, 486 nm, 434 nm, 410 nm'
+- - Unterschied zwischen Anregung durch Photonen und durch Elektronenstöße?
+  - Ein Photon muss genau die passende Energie haben und verschwindet. Ein Elektron braucht mindestens die Anregungsenergie, gibt sie ab und behält den Rest.
+- - Woran erkennt man beim Franck-Hertz-Versuch mit Quecksilber die Anregungsenergie?
+  - 'Am Abstand der Maxima im $U$-$I$-Diagramm: 4,9 V, also 4,9 eV.'
+- - Wie entsteht charakteristische Röntgenstrahlung?
+  - Ein schnelles Elektron schlägt eines aus einer inneren Schale. Ein Elektron aus einer höheren Schale rückt nach und sendet ein Röntgenphoton aus.
+- - Wie kommt die Atombindung im Topfmodell zustande?
+  - Zwei benachbarte Töpfe verschmelzen, die Elektronen haben mehr Platz. Die Energie des tiefsten gemeinsamen Zustands sinkt.
+quiz:
+- t: mc
+  f: Die Breite des Potentialtopfs wird halbiert. Was passiert mit den Energien?
+  o:
+  - Sie werden viermal so groß.
+  - Sie werden doppelt so groß.
+  - Sie halbieren sich.
+  - Sie bleiben gleich.
+  r: 0
+  e: $E_n \sim \frac{1}{L^2}$
+- t: eingabe
+  f: Im unendlich hohen Topf ist $E_1 = 2{,}0\ eV$. Wie groß ist $E_3$ in eV?
+  antwort:
+  - '18'
+  - 18 eV
+  - 18,0
+  e: $E_n = n^2E_1$
+- t: mc
+  f: Ein Wasserstoffatom im Grundzustand wird mit Photonen von 11,0 eV bestrahlt. Was geschieht?
+  o:
+  - Nichts, die Energie passt zu keinem Übergang.
+  - Es wird auf $n = 2$ angeregt, der Rest wird Bewegungsenergie.
+  - Es wird ionisiert.
+  - Es sendet zwei Photonen aus.
+  r: 0
+  e: Nötig wären genau 10,2 eV oder 12,1 eV. Photonen geben ihre Energie ganz oder gar nicht ab.
+- t: mc
+  f: Wasserstoffatome im Grundzustand werden mit Elektronen von 11,0 eV beschossen. Welche Anregung ist möglich?
+  o:
+  - Anregung auf $n = 2$, das Elektron behält 0,8 eV.
+  - keine, die Energie passt nicht genau
+  - Ionisation
+  - Anregung auf $n = 3$
+  r: 0
+  e: Elektronen können einen Teil ihrer Energie abgeben.
+- t: luecke
+  f: Ergänze.
+  text: Die Wellenfunktion $\psi_2$ im unendlich hohen Topf hat innen {0} Knoten. Dort ist die Nachweiswahrscheinlichkeit {1}.
+  luecken:
+  - o:
+    - einen
+    - keinen
+    - zwei
+    r: 0
+  - o:
+    - 'null'
+    - am größten
+    r: 0
+  e: $n - 1$ Knoten im Inneren
+- t: sortieren
+  f: Ordne den Ablauf beim Franck-Hertz-Versuch, wenn die Spannung 4,9 V erreicht.
+  schritte:
+  - Elektronen erreichen kurz vor dem Gitter 4,9 eV
+  - Sie stoßen unelastisch mit Quecksilberatomen
+  - Die Atome werden angeregt, die Elektronen verlieren ihre Energie
+  - Sie schaffen das Gegenfeld nicht mehr
+  - Die Stromstärke sinkt
+  e: Danach senden die Atome UV-Photonen mit 253 nm aus.
+- t: fehler
+  f: Welche Aussage zum Wasserstoffatom ist falsch?
+  schritte:
+  - Der Grundzustand hat $-13{,}6\ eV$.
+  - Von $n = 3$ nach $n = 2$ wird rotes Licht ausgesendet.
+  - Das Elektron kreist auf einer Bahn mit festem Radius um den Kern.
+  - Es gibt unendlich viele gebundene Zustände.
+  r: 2
+  e: Orbitale beschreiben Wahrscheinlichkeiten, keine Bahnen.
+- t: mc
+  f: Was ist beim Topf mit endlich hohen Wänden anders als beim unendlich hohen?
+  o:
+  - Es gibt nur endlich viele gebundene Zustände.
+  - Das Teilchen kann außerhalb nachgewiesen werden.
+  - Die Energien sind höher.
+  - Die Energien sind nicht mehr diskret.
+  r: [0, 1]
+  e: Die Wellenfunktion hat etwas mehr Platz, deshalb liegen die Energien tiefer.
+- t: eingabe
+  f: Wie viel Energie in eV braucht man, um Wasserstoff aus dem Zustand $n = 2$ zu ionisieren?
+  antwort:
+  - 3,4
+  - 3,40
+  - 3,4 eV
+  e: $\frac{13{,}6}{4}$
+- t: mc
+  f: Welche Linien im Röntgenspektrum hängen vom Material der Anode ab?
+  o:
+  - die charakteristischen Linien
+  - die Grenzwellenlänge
+  - beide
+  - keine
+  r: 0
+  e: Die Grenzwellenlänge hängt nur von der Spannung ab, die Linien von den Energieniveaus der Atome.
+aufgaben:
+- n: leicht
+  titel: Niveaus im Topf
+  lp: [13.2.K1, 13.2.I1]
+  text: |
+    Ein Elektron ist in einem unendlich hohen Potentialtopf der Breite $L = 0{,}50\ nm$ eingesperrt.
+
+    a) Leite $E_n = \frac{h^2n^2}{8mL^2}$ her.
+
+    b) Berechne die drei niedrigsten Energien in eV.
+
+    c) Welche Wellenlänge hat das Photon beim Übergang von $n = 2$ nach $n = 1$?
+  tipps:
+  - $L = n\frac{\lambda}{2}$ und $p = \frac{h}{\lambda}$
+  - $E = \frac{p^2}{2m}$
+  loesung: |
+    a) Stehende Welle mit Knoten an den Wänden: $\lambda_n = \frac{2L}{n}$. $p_n = \frac{h}{\lambda_n} = \frac{nh}{2L}$. $E_n = \frac{p_n^2}{2m} = \frac{n^2h^2}{8mL^2}$. Im Topf ist die potentielle Energie null, also ist das die Gesamtenergie.
+
+    b) $E_1 = \frac{(6{,}63 \cdot 10^{-34})^2}{8 \cdot 9{,}11 \cdot 10^{-31} \cdot (5{,}0 \cdot 10^{-10})^2}\ J = 2{,}4 \cdot 10^{-19}\ J = 1{,}5\ eV$. $E_2 = 6{,}0\ eV$, $E_3 = 13{,}6\ eV$ (mit dem ungerundeten $E_1$).
+
+    c) $\Delta E = 4{,}5\ eV$, $\lambda = \frac{hc}{\Delta E} = 2{,}7 \cdot 10^{-7}\ m$ (ultraviolett).
+- n: leicht
+  titel: Wellenfunktionen zeichnen
+  lp: [13.2.K1, 13.2.I1]
+  text: |
+    a) Skizziere $\psi_3$ und $|\psi_3|^2$ im unendlich hohen Topf.
+
+    b) An welchen Stellen ist die Nachweiswahrscheinlichkeit am größten, wo ist sie null?
+
+    c) Vergleiche mit einem klassischen Teilchen, das zwischen den Wänden hin- und herfliegt.
+  tipps:
+  - Drei halbe Wellen passen in den Topf.
+  loesung: |
+    a)
+
+    ```graph
+    x 0 1 0.25
+    y -1.3 1.3 0.5
+    achse x/L ; ψ
+    f sin(9.42478x) ; 0 1 | ψ₃
+    f.2 sin(9.42478x)^2 ; 0 1 | ∣ψ₃∣²
+    ```
+
+    b) Am größten bei $\frac{L}{6}$, $\frac{L}{2}$ und $\frac{5L}{6}$. Null an den Wänden, bei $\frac{L}{3}$ und bei $\frac{2L}{3}$.
+
+    c) Klassisch wäre das Teilchen überall gleich wahrscheinlich zu finden, und jede Energie wäre möglich, auch null.
+- n: mittel
+  titel: Linien des Wasserstoffs
+  lp: [13.2.K4, 13.2.K3, 13.2.I3, 13.2.I4]
+  text: |
+    Die Energieniveaus des Wasserstoffatoms sind $E_n = -\frac{13{,}6\ eV}{n^2}$.
+
+    a) Zeichne ein Energieniveauschema mit den Niveaus $n = 1$ bis 5.
+
+    b) Berechne die Wellenlängen der Übergänge $3 \to 2$, $4 \to 2$ und $5 \to 2$.
+
+    c) Gemessen werden 656 nm, 486 nm und 434 nm. Beurteile das Modell.
+
+    d) Warum liegen alle Übergänge auf $n = 1$ im Ultravioletten?
+  tipps:
+  - '$\lambda = \frac{hc}{\Delta E}$, praktisch: $hc = 1240\ eV \cdot nm$'
+  loesung: |
+    a) $-13{,}6$; $-3{,}40$; $-1{,}51$; $-0{,}85$; $-0{,}54$ eV.
+
+    ```graph
+    titel Energieniveaus von Wasserstoff
+    leer
+    groesse 380 330
+    x 0 10
+    y -14.5 1.2
+    strich.4 1.5 0 8 0
+    text.4 9 -0.1 0 eV
+    strecke 1.5 -13.6 8 -13.6
+    strecke 1.5 -3.4 8 -3.4
+    strecke 1.5 -1.51 8 -1.51
+    strecke 1.5 -0.85 8 -0.85
+    strecke 1.5 -0.54 8 -0.54
+    text 0.7 -13.8 n = 1
+    text 0.7 -3.6 n = 2
+    text 0.7 -1.8 n = 3
+    text 9 -13.8 −13,6
+    text 9 -3.6 −3,40
+    text 9 -1.8 −1,51
+    pfeil.2 3 -1.51 3 -3.4
+    pfeil.2 4 -0.85 4 -3.4
+    pfeil.2 5 -0.54 5 -3.4
+    ```
+
+    b) $3 \to 2$: $1{,}89\ eV$, 656 nm. $4 \to 2$: $2{,}55\ eV$, 486 nm. $5 \to 2$: $2{,}86\ eV$, 434 nm.
+
+    c) Die Werte stimmen im Rahmen der Genauigkeit überein. Das bestätigt das Niveauschema für Wasserstoff. Über andere Atome sagt der Vergleich nichts.
+
+    d) Der kleinste Abstand ist $E_2 - E_1 = 10{,}2\ eV$, das entspricht 122 nm. Alle anderen Übergänge auf $n = 1$ haben noch mehr Energie, also noch kleinere Wellenlängen.
+- n: mittel
+  titel: Töpfe, Orbitale und Bindung
+  lp: [13.2.K2, 13.2.K3, 13.2.I2, 13.2.I3]
+  text: |
+    a) Nenne alle Orbitale zu $n = 3$ und die Zahl ihrer Knotenflächen.
+
+    b) Beschreibe, wie sich die Energieniveaus im Coulomb-Potential von denen im unendlich hohen Topf unterscheiden, und begründe das mit der Form des Potentials.
+
+    c) Erkläre mit zwei benachbarten Töpfen, warum das $H_2$-Molekül weniger Energie hat als zwei getrennte Atome.
+  tipps:
+  - $l$ läuft von 0 bis $n - 1$, $m$ von $-l$ bis $l$.
+  - Wie breit ist der Bereich, in dem sich das Elektron bei höherer Energie aufhält?
+  - 'Animation „Andere Potentiale“: Stell den Doppeltopf ein und schieb die Töpfe zusammen.'
+  loesung: |
+    a) Ein 3s-, drei 3p- und fünf 3d-Orbitale, zusammen 9. Alle haben $n - 1 = 2$ Knotenflächen.
+
+    b) Im Topf mit festen Wänden wachsen die Abstände der Niveaus ($E_n \sim n^2$). Das Coulomb-Potential wird nach oben immer breiter. Bei höherer Energie hat das Elektron mehr Platz, die Wellenlänge kann größer sein, als sie bei fester Breite wäre. Die Niveaus rücken deshalb zusammen ($E_n \sim -\frac{1}{n^2}$).
+
+    c) Kommen sich die Töpfe nahe, reicht die Wellenfunktion von einem in den anderen. Das gemeinsame tiefste Niveau liegt unter dem der einzelnen Töpfe, weil das Elektron mehr Platz hat (größere Wellenlänge, kleinere kinetische Energie). Beide Elektronen des $H_2$ besetzen dieses Niveau. Trennen kostet Energie, also ist das Molekül stabil.
+- n: mittel
+  titel: Natriumdampf leuchtet
+  lp: [13.2.K4, 13.2.K5, 13.2.I4]
+  text: |
+    Ausgewählte Energieniveaus von Natrium: 3s $-5{,}14\ eV$ (Grundzustand), 3p $-3{,}03\ eV$, 4s $-1{,}95\ eV$, 4p $-1{,}39\ eV$.
+
+    a) Berechne die Wellenlänge des Lichts beim Übergang von 3p nach 3s und gib seine Farbe an.
+
+    b) UV-Licht hebt Atome aus dem Grundzustand auf 4p. Berechne seine Wellenlänge.
+
+    c) Danach kehrt ein Atom über 4s und 3p in den Grundzustand zurück. Berechne die Energien der drei Photonen und erkläre daran den Begriff Fluoreszenz.
+  tipps:
+  - $\lambda = \frac{1240\ eV \cdot nm}{\Delta E}$
+  - Die Summe der drei Energien kennst du schon.
+  loesung: |
+    a) $\Delta E = 2{,}11\ eV$, $\lambda = 588\ nm$, gelb (Straßenlampen mit Natriumdampf).
+
+    b) $\Delta E = 3{,}75\ eV$, $\lambda = 331\ nm$.
+
+    c) $4p \to 4s$: $0{,}56\ eV$, $4s \to 3p$: $1{,}08\ eV$, $3p \to 3s$: $2{,}11\ eV$, zusammen $3{,}75\ eV$. Das Atom nimmt ein energiereiches UV-Photon auf und gibt die Energie in mehreren kleineren Portionen ab. Eines davon ist sichtbar: Der Dampf leuchtet unter UV-Licht, das ist Fluoreszenz.
+- n: mittel
+  titel: Charakteristisches Röntgenspektrum
+  lp: [13.2.K5, 13.2.I4]
+  text: |
+    Bei Molybdän liegt das K-Niveau bei $-20{,}0\ keV$, das L-Niveau bei etwa $-2{,}6\ keV$.
+
+    a) Erkläre, wie eine $K_\alpha$-Linie entsteht.
+
+    b) Berechne ihre Energie und Wellenlänge.
+
+    c) Ab welcher Röhrenspannung tritt sie auf? Begründe, warum die Energiedifferenz zwischen L und K nicht genügt.
+  tipps:
+  - Übergang vom L- ins K-Niveau
+  - Wo ist im Atom noch Platz für ein angeregtes Elektron?
+  loesung: |
+    a) Ein schnelles Elektron schlägt ein Elektron aus der K-Schale heraus. In die Lücke rückt ein Elektron aus der L-Schale nach. Die frei werdende Energie wird als Röntgenphoton ausgesendet.
+
+    b) $\Delta E = 17{,}4\ keV$, $\lambda = \frac{1240\ eV \cdot nm}{17\,400\ eV} = 0{,}0713\ nm = 71\ pm$.
+
+    c) Ab $20{,}0\ kV$. Die L-Schale ist voll besetzt, ein K-Elektron kann nicht dorthin angehoben werden. Es muss (fast) ganz aus dem Atom entfernt werden.
+- n: mittel
+  titel: Photonen oder Elektronen?
+  lp: [13.2.K6, 13.2.K5, 13.2.I5]
+  text: |
+    Wasserstoffatome im Grundzustand werden mit a) Photonen und b) Elektronen der Energie $12{,}0\ eV$ beschossen. Untersuche jeweils, was passieren kann, und gib gegebenenfalls das ausgesendete Licht an. c) Fasse den Unterschied in zwei Sätzen zusammen.
+  tipps:
+  - 'Anregungsenergien: 10,2 eV ($n = 2$), 12,1 eV ($n = 3$)'
+  loesung: |
+    a) $12{,}0\ eV$ passt zu keinem Übergang aus dem Grundzustand. Die Photonen werden nicht absorbiert, das Gas ist für sie durchsichtig.
+
+    b) Ein Elektron kann $10{,}2\ eV$ abgeben und das Atom auf $n = 2$ anregen. Es fliegt mit $1{,}8\ eV$ weiter. Das Atom sendet danach ein Photon mit $10{,}2\ eV$ (122 nm, ultraviolett) aus. Für $n = 3$ reicht die Energie nicht.
+
+    c) Ein Photon wird nur absorbiert, wenn seine Energie genau zu einem Übergang passt, und verschwindet dabei. Ein Elektron muss mindestens die Anregungsenergie haben und behält den Überschuss.
+- n: abitur
+  titel: Franck-Hertz-Versuch
+  lp: [13.2.K6, 13.2.I5]
+  text: |
+    In einer Röhre mit Quecksilberdampf werden Elektronen durch eine Spannung $U$ zu einem Gitter beschleunigt. Zwischen Gitter und Auffänger liegt eine kleine Gegenspannung. Gemessen wird die Stromstärke $I$ am Auffänger.
+
+    ```graph
+    titel Franck-Hertz-Kurve
+    x 0 17 4.9
+    y 0 6 2
+    achse U in V ; I
+    f 0.3x*(1-0.72*e^(-(x-6.4)^2/0.9))*(1-0.72*e^(-(x-11.5)^2/0.9))*(1-0.72*e^(-(x-16.5)^2/0.9))
+    ```
+
+    a) Erläutere die Aufgabe von Glühkathode, Gitter, Gegenspannung und Quecksilberdampf. **(4 BE)**
+
+    b) Erkläre chronologisch und kausal richtig, warum die Stromstärke zuerst steigt, dann einbricht und wieder steigt. **(5 BE)**
+
+    c) Erkläre den zweiten Einbruch und bestimme die Anregungsenergie. **(3 BE)**
+
+    d) Berechne die Wellenlänge der Strahlung, die man in der Röhre nachweisen kann, und erkläre, warum man sie nicht sieht. **(3 BE)**
+  tipps:
+  - Unterscheide elastische und unelastische Stöße.
+  - Der Abstand der Maxima zählt, nicht die Lage des ersten.
+  - $\lambda = \frac{1240\ eV \cdot nm}{4{,}9\ eV}$
+  loesung: |
+    a) Die Glühkathode gibt Elektronen ab. Die Spannung zwischen Kathode und Gitter beschleunigt sie. Die Gegenspannung hält Elektronen zurück, die hinter dem Gitter zu wenig Energie haben. Der Quecksilberdampf liefert die Atome als Stoßpartner.
+
+    b) Mit steigender Spannung erreichen mehr Elektronen den Auffänger, der Strom steigt. Stöße mit den schweren Atomen sind zunächst elastisch, die Elektronen verlieren fast keine Energie. Erreichen Elektronen vor dem Gitter 4,9 eV, können sie Atome anregen. Bei diesen unelastischen Stößen geben sie ihre Energie ab. Sie überwinden die Gegenspannung nicht mehr, der Strom sinkt. Steigt die Spannung weiter, findet der Stoß früher statt. Auf dem restlichen Weg werden die Elektronen wieder schnell genug, der Strom steigt erneut.
+
+    c) Bei der doppelten Energie können Elektronen auf ihrem Weg zweimal nacheinander Atome anregen. Der Abstand benachbarter Maxima beträgt rund 4,9 V, die Anregungsenergie also 4,9 eV.
+
+    d) $\lambda = \frac{1240}{4{,}9}\ nm = 253\ nm$. Das ist Ultraviolett. Normales Glas absorbiert es, und das Auge ist dafür unempfindlich.
+- n: abitur
+  titel: Farbstoff als Potentialtopf
+  lp: [13.2.K1, 13.2.K2, 13.2.I1, 13.2.I2]
+  text: |
+    In einem langgestreckten Farbstoffmolekül können sich sechs Elektronen längs einer Kette der Länge $L = 1{,}0\ nm$ bewegen. Jedes Niveau kann zwei Elektronen aufnehmen. Das Molekül wird als unendlich hoher Potentialtopf beschrieben.
+
+    a) Gib an, welche Niveaus im Grundzustand besetzt sind, und welcher Übergang die kleinste Energie benötigt. **(3 BE)**
+
+    b) Berechne die Wellenlänge des Lichts, das dabei absorbiert wird. **(5 BE)**
+
+    c) Ein ähnliches Molekül ist länger. Begründe, in welche Richtung sich die Absorption verschiebt. **(2 BE)**
+
+    d) Nenne zwei Vereinfachungen und erläutere, wie sich endlich hohe Wände auf die Energien auswirken. **(4 BE)**
+  tipps:
+  - Je zwei Elektronen in $n = 1, 2, 3$
+  - $\Delta E = (4^2 - 3^2) \cdot \frac{h^2}{8mL^2}$
+  loesung: |
+    a) Besetzt sind $n = 1, 2, 3$ mit je zwei Elektronen. Der Übergang $3 \to 4$ braucht am wenigsten Energie.
+
+    b) $E_1 = \frac{h^2}{8mL^2} = 6{,}0 \cdot 10^{-20}\ J = 0{,}38\ eV$. $\Delta E = 7E_1 = 2{,}6\ eV$. $\lambda = \frac{hc}{\Delta E} = 4{,}7 \cdot 10^{-7}\ m = 470\ nm$, blaues Licht.
+
+    c) $\Delta E \sim \frac{1}{L^2}$ wird kleiner, also größere Wellenlänge, Richtung Rot.
+
+    d) Die Elektronen beeinflussen sich in Wirklichkeit gegenseitig, und das Potential längs der Kette ist nicht konstant. Bei endlich hohen Wänden reicht die Wellenfunktion etwas nach außen. Das Elektron hat mehr Platz, die Wellenlängen sind größer und die Energien kleiner, am stärksten bei den hohen Niveaus.

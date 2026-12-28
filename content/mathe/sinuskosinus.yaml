@@ -1,0 +1,236 @@
+titel: Sinus- und Kosinusfunktion
+kurz: Ableitung von sin und cos, Schwingungen, Verknüpfung mit linearen Funktionen
+lernbereich: 12.1-3
+vis:
+- id: sinus
+  titel: Steigung der Sinuskurve
+  lp: [12.1-3.K1]
+- id: sinusform
+  titel: Amplitude, Periode, Verschiebung
+  lp: [12.1-3.K2]
+glossar:
+- [Bogenmaß, Winkelmaß über die Länge des Bogens im Einheitskreis. $180° = \pi$.]
+- [Amplitude, Größte Auslenkung einer Schwingung von der Mittellage.]
+- [Periode, 'Kleinste Strecke in x-Richtung, nach der sich der Graph wiederholt.']
+karten:
+- - Ableitung von $\sin x$?
+  - $\cos x$
+- - Ableitung von $\cos x$?
+  - $-\sin x$
+- - Stammfunktion von $\sin x$?
+  - $-\cos x$
+- - Stammfunktion von $\cos x$?
+  - $\sin x$
+- - Periode von $\sin(bx)$?
+  - $\frac{2\pi}{|b|}$
+- - Ableitung von $a \cdot \sin(bx + c)$?
+  - $a \cdot b \cdot \cos(bx + c)$
+- - Wie oft muss man $\sin x$ ableiten, bis wieder $\sin x$ entsteht?
+  - 'Viermal: $\sin, \cos, -\sin, -\cos, \sin$.'
+- - Warum muss man im Bogenmaß rechnen?
+  - Nur dann hat die Sinuskurve bei 0 die Steigung 1 und $(\sin x)' = \cos x$ stimmt.
+- - An welchen Stellen ist $\cos x = 0$?
+  - $x = \frac{\pi}{2} + k\pi$ mit $k \in \mathbb{Z}$
+- - Welche Wertemenge hat $a\sin(bx) + d$ für $a > 0$?
+  - $[d - a;\ d + a]$
+- - Warum hat $f(x) = 2x + \sin x$ keine Extremstelle?
+  - $f'(x) = 2 + \cos x \ge 1 > 0$, also streng monoton steigend.
+quiz:
+- t: mc
+  f: Welche Ableitung hat $f(x) = \cos(3x)$?
+  o:
+  - $-3\sin(3x)$
+  - $3\sin(3x)$
+  - $-\sin(3x)$
+  - $-3\sin x$
+  r: 0
+  e: 'Kettenregel: äußere Ableitung $-\sin$, innere Ableitung 3.'
+- t: eingabe
+  f: Berechne die Steigung von $f(x) = \sin x$ an der Stelle $x = \pi$.
+  antwort:
+  - '-1'
+  - −1
+  e: $f'(\pi) = \cos\pi = -1$.
+- t: mc
+  f: Welche Periode hat $f(x) = 5\sin(4x)$?
+  o:
+  - $\frac{\pi}{2}$
+  - $4$
+  - $8\pi$
+  - $5$
+  r: 0
+  e: $\frac{2\pi}{4} = \frac{\pi}{2}$. Die 5 ist die Amplitude.
+- t: mc
+  f: Welche Ableitung hat $f(x) = x \cdot \sin x$?
+  o:
+  - $\sin x + x\cos x$
+  - $\cos x$
+  - $x\cos x$
+  - $\sin x - x\cos x$
+  r: 0
+  e: Produktregel.
+- t: mc
+  f: An welchen Stellen hat der Graph von $f(x) = x + \cos x$ eine waagrechte Tangente?
+  o:
+  - $x = \frac{\pi}{2}$
+  - $x = 0$
+  - $x = \frac{5\pi}{2}$
+  - $x = \pi$
+  r: [0, 2]
+  e: $f'(x) = 1 - \sin x = 0$ für $\sin x = 1$, also $x = \frac{\pi}{2} + 2k\pi$.
+- t: luecke
+  f: Ergänze.
+  text: Wo die Sinuskurve einen Hochpunkt hat, hat ihre Ableitung {0}. Wo sie am stärksten steigt, hat die Ableitung {1}.
+  luecken:
+  - o:
+    - eine Nullstelle
+    - einen Hochpunkt
+    - einen Tiefpunkt
+    r: 0
+  - o:
+    - den Wert 1
+    - den Wert 0
+    - den Wert −1
+    r: 0
+  e: Die stärkste Steigung liegt bei $x = 0$ und beträgt $\cos 0 = 1$.
+- t: eingabe
+  f: Wie viele Lösungen hat $\sin x = 0{,}5$ im Intervall $[0; 2\pi]$?
+  antwort:
+  - '2'
+  - zwei
+  e: $x = \frac{\pi}{6}$ und $x = \frac{5\pi}{6}$.
+- t: fehler
+  f: Gesucht sind die Extremstellen von $f(x) = x - 2\sin x$ in $[0; \pi]$. Wo ist der Fehler?
+  schritte:
+  - $f'(x) = 1 - 2\cos x$
+  - $\cos x = \frac{1}{2}$
+  - $x = \frac{\pi}{6}$
+  - Vorzeichenwechsel von $f'$ prüfen
+  r: 2
+  e: $\cos\frac{\pi}{3} = \frac{1}{2}$, richtig ist also $x = \frac{\pi}{3}$.
+- t: mc
+  f: Der Graph von $\sin x$ wird um 2 nach oben und um $\frac{\pi}{2}$ nach rechts verschoben. Welcher Term gehört dazu?
+  o:
+  - $\sin(x - \frac{\pi}{2}) + 2$
+  - $\sin(x + \frac{\pi}{2}) + 2$
+  - $2\sin(x - \frac{\pi}{2})$
+  - $\sin(x + 2) - \frac{\pi}{2}$
+  r: 0
+  e: Nach rechts bedeutet Minus in der Klammer.
+- t: sortieren
+  f: Ordne die aufeinanderfolgenden Ableitungen von $f(x) = \sin x$, beginnend mit $f'$.
+  schritte:
+  - $\cos x$
+  - $-\sin x$
+  - $-\cos x$
+  - $\sin x$
+  e: Nach vier Ableitungen beginnt es von vorn.
+aufgaben:
+- n: leicht
+  titel: Ableitungen und Stammfunktionen
+  lp: [12.1-3.K2]
+  text: |
+    a) Leite ab: $f(x) = 3\sin x - x$, $g(x) = \cos(2x + 1)$, $h(x) = x^2 \cos x$.
+
+    b) Gib eine Stammfunktion an: $u(x) = 2\cos x$, $v(x) = \sin(2x)$.
+  tipps:
+  - Bei $g$ Kettenregel, bei $h$ Produktregel.
+  - Prüfe Stammfunktionen durch Ableiten.
+  loesung: |
+    a) $f'(x) = 3\cos x - 1$, $g'(x) = -2\sin(2x + 1)$, $h'(x) = 2x\cos x - x^2\sin x$.
+
+    b) $U(x) = 2\sin x$, $V(x) = -\frac{1}{2}\cos(2x)$.
+- n: leicht
+  titel: Ableitung graphisch begründen
+  lp: [12.1-3.K1]
+  text: |
+    Skizziere die Sinuskurve für $0 \le x \le 2\pi$. Lies an den Stellen $0, \frac{\pi}{2}, \pi, \frac{3\pi}{2}, 2\pi$ die Steigung ab und begründe damit, dass die Ableitung die Kosinusfunktion sein kann. Übertrage die Überlegung auf $\cos x$.
+  tipps:
+  - Wo ist die Tangente waagrecht?
+  - Zeichne bei $x = 0$ die Gerade $y = x$ ein.
+  loesung: |
+    | $x$ | 0 | $\frac{\pi}{2}$ | $\pi$ | $\frac{3\pi}{2}$ | $2\pi$ |
+    |---|---|---|---|---|---|
+    | Steigung von $\sin$ | 1 | 0 | −1 | 0 | 1 |
+    | $\cos x$ | 1 | 0 | −1 | 0 | 1 |
+
+    Zwischen diesen Stellen nimmt die Steigung ohne Sprung ab (von $0$ bis $\pi$) und wieder zu (von $\pi$ bis $2\pi$), genau wie die Kosinuskurve. Die Kosinuskurve ist die um $\frac{\pi}{2}$ nach links verschobene Sinuskurve. Also ist auch ihre Ableitung um $\frac{\pi}{2}$ nach links verschoben: $\cos(x + \frac{\pi}{2}) = -\sin x$.
+- n: mittel
+  titel: Gerade plus Welle
+  lp: [12.1-3.K2]
+  text: |
+    Gegeben ist $f(x) = \frac{1}{2}x + \sin x$ für $0 \le x \le 2\pi$.
+
+    a) Bestimme die Extrempunkte im Inneren des Intervalls.
+
+    b) Bestimme den Wendepunkt im Inneren und die Gleichung der Wendetangente.
+
+    c) Bestimme den größten und den kleinsten Funktionswert.
+  tipps:
+  - $f'(x) = \frac{1}{2} + \cos x$
+  - $\cos x = -\frac{1}{2}$ hat in $[0; 2\pi]$ zwei Lösungen.
+  - Bei c) auch die Ränder prüfen.
+  loesung: |
+    a) $\cos x = -\frac{1}{2}$ für $x = \frac{2\pi}{3}$ und $x = \frac{4\pi}{3}$. Vorzeichen von $f'$: +, −, +. Hochpunkt $(\frac{2\pi}{3} \mid \frac{\pi}{3} + \frac{\sqrt{3}}{2})$, Tiefpunkt $(\frac{4\pi}{3} \mid \frac{2\pi}{3} - \frac{\sqrt{3}}{2})$.
+
+    b) $f''(x) = -\sin x$, im Inneren Nullstelle $x = \pi$ mit Vorzeichenwechsel. $W(\pi \mid \frac{\pi}{2})$, $f'(\pi) = -\frac{1}{2}$. Wendetangente: $y = -\frac{1}{2}x + \pi$.
+
+    c) Werte: $f(0) = 0$, Hochpunkt $\approx 1{,}91$, Tiefpunkt $\approx 1{,}23$, $f(2\pi) = \pi \approx 3{,}14$. Kleinster Wert 0, größter Wert $\pi$ am rechten Rand.
+- n: mittel
+  titel: Ebbe und Flut
+  lp: [12.1-3.K2]
+  text: |
+    Der Wasserstand in einem Hafen wird näherungsweise durch $h(t) = 2{,}5 + 1{,}5\sin(\frac{\pi}{6}(t - 1))$ beschrieben ($t$ in Stunden nach Mitternacht, $h$ in Metern).
+
+    a) Gib den höchsten und den niedrigsten Wasserstand an und die Uhrzeit, zu der das Wasser zum ersten Mal am höchsten steht.
+
+    b) Bestimme, wie schnell das Wasser um 1 Uhr steigt (in Zentimetern pro Minute).
+  tipps:
+  - Der Sinus wird 1, wenn das Argument $\frac{\pi}{2}$ ist.
+  - $h'(1)$ berechnen, dann Meter pro Stunde umrechnen.
+  loesung: |
+    a) Höchster Stand 4 m, niedrigster 1 m. $\frac{\pi}{6}(t - 1) = \frac{\pi}{2}$ ergibt $t = 4$, also um 4 Uhr.
+
+    b) $h'(t) = 1{,}5 \cdot \frac{\pi}{6}\cos(…)$, $h'(1) = \frac{\pi}{4} \approx 0{,}785$ Meter pro Stunde, das sind rund 1,3 Zentimeter pro Minute.
+- n: abitur
+  titel: Schar mit linearem Anteil
+  lp: [12.1-3.K1, 12.1-3.K2]
+  text: |
+    Gegeben ist die Schar $f_a(x) = ax + \cos x$ mit $a \in \mathbb{R}$ und $D = \mathbb{R}$.
+
+    a) Untersuche, für welche Werte von $a$ die Funktion $f_a$ streng monoton steigend ist. **(4 BE)**
+
+    b) Zeige, dass alle Wendepunkte von $G_{f_a}$ auf der Geraden $y = ax$ liegen. **(4 BE)**
+
+    c) Begründe, dass $G_{f_0}$ achsensymmetrisch zur y-Achse ist, $G_{f_a}$ für $a \ne 0$ aber nicht. **(3 BE)**
+  tipps:
+  - $f_a'(x) = a - \sin x$. Welche Werte nimmt $\sin x$ an?
+  - Der Fall $a = 1$ verdient eine eigene Überlegung.
+  - An den Wendestellen ist $\cos x = 0$.
+  loesung: |
+    a) $f_a'(x) = a - \sin x$ liegt zwischen $a - 1$ und $a + 1$. Für $a > 1$ ist $f_a'(x) > 0$. Für $a = 1$ ist $f_a'(x) \ge 0$, und nur an einzelnen Stellen $x = \frac{\pi}{2} + 2k\pi$ gleich 0, also immer noch streng monoton steigend. Für $a < 1$ gibt es Stellen mit $f_a'(x) < 0$. Ergebnis: $a \ge 1$.
+
+    b) $f_a''(x) = -\cos x = 0$ für $x = \frac{\pi}{2} + k\pi$, jeweils mit Vorzeichenwechsel. Dort ist $f_a(x) = ax + \cos x = ax + 0 = ax$.
+
+    c) $f_0(-x) = \cos(-x) = \cos x$. Für $a \ne 0$ ist $f_a(-x) = -ax + \cos x$, und das ist zum Beispiel für $x = 1$ nicht gleich $a + \cos 1$.
+- n: abitur
+  titel: Riesenrad
+  lp: [12.1-3.K2]
+  text: |
+    Die Höhe einer Gondel über dem Boden wird durch $h(t) = 32 - 30\cos(\frac{\pi}{5}t)$ beschrieben ($t$ in Minuten, $h$ in Metern).
+
+    a) Gib Durchmesser, niedrigste Höhe und Dauer einer Umdrehung an. **(3 BE)**
+
+    b) Bestimme, wie lange die Gondel in einer Umdrehung höher als 47 m ist. **(4 BE)**
+
+    c) Berechne die größte Geschwindigkeit in senkrechter Richtung und gib an, in welcher Höhe sie auftritt. **(4 BE)**
+  tipps:
+  - 'Periode: $\frac{2\pi}{\pi / 5}$'
+  - $\cos(\frac{\pi}{5}t) = -\frac{1}{2}$
+  - Der Sinus in $h'$ ist höchstens 1.
+  loesung: |
+    a) Durchmesser 60 m, niedrigste Höhe 2 m, Umdrehung 10 Minuten.
+
+    b) $32 - 30\cos(\frac{\pi}{5}t) = 47$ ergibt $\cos(\frac{\pi}{5}t) = -\frac{1}{2}$, also $\frac{\pi}{5}t = \frac{2\pi}{3}$ oder $\frac{4\pi}{3}$, $t = \frac{10}{3}$ oder $t = \frac{20}{3}$. Dazwischen ist die Gondel höher: $\frac{10}{3}$ Minuten, also 3 Minuten 20 Sekunden.
+
+    c) $h'(t) = 6\pi\sin(\frac{\pi}{5}t)$, größter Wert $6\pi \approx 18{,}8$ Meter pro Minute (rund 0,31 m/s). Er tritt auf, wenn $\sin = 1$, also $\cos = 0$ ist, in der Höhe 32 m (Höhe der Achse).

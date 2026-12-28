@@ -1,0 +1,30 @@
+public class Addierer {
+  static boolean nand(boolean a, boolean b) {
+    return !(a && b);
+  }
+
+  // Ab hier nur noch nand und die eigenen Methoden verwenden.
+  static boolean nicht(boolean a) {
+    return a;
+  }
+
+  static boolean und(boolean a, boolean b) {
+    return a;
+  }
+
+  static boolean oder(boolean a, boolean b) {
+    return a;
+  }
+
+  static boolean xoder(boolean a, boolean b) {
+    return a;
+  }
+
+  public static boolean summe(boolean a, boolean b, boolean uebertrag) {
+    return a;
+  }
+
+  public static boolean uebertragAus(boolean a, boolean b, boolean uebertrag) {
+    return a;
+  }
+}

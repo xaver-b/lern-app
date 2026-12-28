@@ -1,0 +1,26 @@
+public class Knoten extends Baumelement {
+  private int inhalt;
+  private Baumelement links;
+  private Baumelement rechts;
+
+  public Knoten(Baumelement links, int inhalt, Baumelement rechts) {
+    this.links = links;
+    this.inhalt = inhalt;
+    this.rechts = rechts;
+  }
+
+  /** Anzahl der Blätter in diesem Teilbaum. */
+  public int blaetter() {
+    return 0;
+  }
+
+  /** Höhe: Anzahl der Kanten auf dem längsten Pfad nach unten. */
+  public int hoehe() {
+    return 0;
+  }
+
+  /** Anzahl der Zahlen z mit von <= z <= bis im geordneten Binärbaum. */
+  public int anzahlZwischen(int von, int bis) {
+    return 0;
+  }
+}

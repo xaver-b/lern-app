@@ -1,0 +1,322 @@
+titel: Literatur von 1945 bis 1989
+kurz: Trümmerliteratur, Aufarbeitung, zwei deutsche Staaten, Neue Subjektivität
+lernbereich: D.2-2
+vis:
+- id: nachkriegszeit
+  titel: Ost und West auf einen Blick
+  lp: [D.2-2.K8, D.2-1.K1]
+glossar:
+- [Trümmerliteratur, 'Literatur nach 1945 über Kriegsheimkehrer, Hunger und zerstörte Städte. Auch Kahlschlagliteratur.']
+- [Kahlschlag, 'Programm eines sprachlichen Neubeginns: einfach, karg, ohne Pathos (Wolfgang Weyrauch).']
+- [Kurzgeschichte, 'Kurze Erzählung mit unmittelbarem Einstieg, alltäglicher Situation, Andeutungen und offenem Schluss.']
+- [Gruppe 47, 'Von Hans Werner Richter begründetes Treffen, bei dem Autoren einander vorlasen und sich kritisierten.']
+- [Hermetische Lyrik, 'Schwer zugängliche, verschlüsselte Gedichte mit dichten Bildern und viel Schweigen.']
+- [Dokumentartheater, 'Dramen, die Akten, Protokolle und Reden verwenden, um Geschichte aufzuklären.']
+- [Sozialistischer Realismus, 'Staatlich geforderte Kunst der DDR: positive Helden, Parteilichkeit, Zuversicht.']
+- [Bitterfelder Weg, 'DDR-Programm ab 1959: Schriftsteller in die Betriebe, Arbeiter an die Feder.']
+- [Neue Subjektivität, Hinwendung zu persönlichen Erfahrungen und Alltag in den 1970er Jahren.]
+- [Ausbürgerung, Entzug der Staatsangehörigkeit. 1976 traf sie den Liedermacher Wolf Biermann.]
+karten:
+- - Was wollte die Trümmerliteratur?
+  - Wahr und einfach sagen, was ist, nach dem Missbrauch der Sprache durch die Nationalsozialisten
+- - Merkmale der Kurzgeschichte?
+  - Einstieg mitten im Geschehen, wenige Figuren, Alltag, Wendepunkt, Symbole, offenes Ende
+- - Worum geht es in Borcherts „Draußen vor der Tür“?
+  - Der Heimkehrer Beckmann findet nirgends Platz und niemanden, der Verantwortung übernimmt.
+- - Was ist Celans „Todesfuge“?
+  - Ein Gedicht über die Vernichtungslager in der Form einer musikalischen Fuge, mit wiederkehrenden Bildern wie der schwarzen Milch
+- - Was meinte Adorno 1949 mit seinem Satz über Gedichte nach Auschwitz?
+  - Er nannte es barbarisch, nach Auschwitz ein Gedicht zu schreiben. Später schränkte er das ein.
+- - Zwei Werke der Aufarbeitung im Westen?
+  - Grass, „Die Blechtrommel“ (1959), Weiss, „Die Ermittlung“ (1965), auch Böll, „Ansichten eines Clowns“ (1963)
+- - Was brachte „1968“ für die Literatur?
+  - Politisierung, Kritik an Autoritäten und an der verschwiegenen Schuld der Eltern
+- - Drei DDR-Werke mit kritischem Blick?
+  - Christa Wolf, „Nachdenken über Christa T.“, Plenzdorf, „Die neuen Leiden des jungen W.“, Heiner Müller, „Die Umsiedlerin“
+- - Folge der Biermann-Ausbürgerung?
+  - Viele Autorinnen und Autoren protestierten, etliche verließen die DDR, etwa Sarah Kirsch, Jurek Becker, Günter Kunert.
+- - Wie sagte man in der DDR Kritisches?
+  - Durch Mythos und Geschichte (Wolf, „Kassandra“), Ironie und Schreiben zwischen den Zeilen
+- - Was ist „Väterliteratur“?
+  - Texte der 1970er und 80er Jahre, in denen Kinder nach der NS-Vergangenheit der Eltern fragen
+- - Österreich und Schweiz?
+  - Bachmann, Bernhard, Jelinek; Frisch, „Andorra“, „Homo faber“, Dürrenmatt, „Die Physiker“, „Der Besuch der alten Dame“
+quiz:
+- t: mc
+  f: Warum wirken Kurzgeschichten nach 1945 oft so karg?
+  o:
+  - Autoren misstrauten großen Worten, die der NS-Staat missbraucht hatte.
+  - Papier war überall verboten.
+  - Sie waren für Kinder.
+  - Die Autoren kannten keine Adjektive.
+  r: 0
+  e: Papiermangel gab es auch, entscheidend war aber die Haltung zur Sprache.
+- t: mc
+  f: Was kennzeichnet die Kurzgeschichte?
+  o:
+  - unvermittelter Beginn
+  - offener Schluss
+  - Vorstellung aller Figuren am Anfang
+  - Alltagssituation mit Wendepunkt
+  r: [0, 1, 3]
+  e: Wer die Figuren sind, erschließt man aus Andeutungen.
+- t: mc
+  f: Peter Weiss verwendet in „Die Ermittlung“ Aussagen aus dem Frankfurter Auschwitz-Prozess. Wie heißt diese Form?
+  o:
+  - Dokumentartheater
+  - absurdes Theater
+  - Lustspiel
+  - klassisches Drama
+  r: 0
+  e: Verdichtet und in Versen angeordnet, aber auf Aussagen gestützt.
+- t: luecke
+  f: Ergänze.
+  text: Der sozialistische Realismus verlangte {0}. „Nachdenken über Christa T.“ zeigt dagegen {1}. Das Buch erschien {2}.
+  luecken:
+  - o:
+    - positive Helden
+    - zerrissene Außenseiter
+    r: 0
+  - o:
+    - eine Frau, die sich nicht anpassen kann
+    - eine Aktivistin der Arbeit
+    r: 0
+  - o:
+    - nur in kleiner Auflage
+    - in jeder Schule
+    r: 0
+  e: Die Zensur steuerte auch über Papier und Auflage.
+- t: sortieren
+  f: Ordne zeitlich.
+  schritte:
+  - Borchert, „Draußen vor der Tür“
+  - Gründung beider deutscher Staaten
+  - Grass, „Die Blechtrommel“
+  - Bau der Berliner Mauer
+  - Ausbürgerung Biermanns
+  - Fall der Mauer
+  e: 1947, 1949, 1959, 1961, 1976, 1989
+- t: fehler
+  f: Welcher Satz ist falsch?
+  schritte:
+  - Die Gruppe 47 bot jungen Autoren ein Forum.
+  - Bachmann und Celan lasen dort.
+  - Die Gruppe 47 war die Schriftstellerorganisation der DDR.
+  - Kritik erfolgte sofort nach der Lesung.
+  r: 2
+  e: Sie war ein lockerer Kreis im Westen, in der DDR gab es den Schriftstellerverband.
+- t: mc
+  f: Was meint „Neue Subjektivität“?
+  o:
+  - Persönliches und Alltag werden wieder Thema, oft in schlichter Sprache.
+  - Der Staat bestimmt die Themen.
+  - Alle schreiben Balladen.
+  - Autoren verzichten auf das Wort „ich“.
+  r: 0
+  e: Als Reaktion auf die stark politische Literatur um 1968.
+- t: mc
+  f: Warum konnte Christa Wolf in „Kassandra“ die Gegenwart kritisieren?
+  o:
+  - Der antike Stoff erlaubte es, über Krieg, Männerherrschaft und Verblendung zu sprechen.
+  - Der Stoff war geheim.
+  - Das Buch erschien ohne Namen.
+  - Troja lag in der DDR.
+  r: 0
+  e: Die Ausgabe in der DDR erschien trotzdem mit gekürzten Stellen in den Vorlesungen.
+- t: mc
+  f: Beckmann wird überall abgewiesen und will die Verantwortung für Tote zurückgeben. Welche Frage stellt das Drama?
+  o:
+  - Wer übernimmt Verantwortung für den Krieg?
+  - Wie gewinnt man Kriege?
+  - Wie baut man Türen?
+  - Soll man heiraten?
+  r: 0
+  e: Der Oberst lacht nur, das ist die Anklage.
+- t: mc
+  f: Warum ist „Stunde Null“ als Begriff umstritten?
+  o:
+  - Personen, Denkweisen und Institutionen bestanden weiter.
+  - Die Uhren wurden umgestellt.
+  - Es gab 1945 keine Literatur.
+  - Der Begriff ist englisch.
+  r: 0
+  e: Auch die Literatur knüpfte an Älteres an, viele Exilautoren wurden zunächst kaum gelesen.
+aufgaben:
+- n: leicht
+  titel: Kurzgeschichte erkennen
+  lp: [D.2-2.K8, D.2-2.K3]
+  text: |
+    ```quelle
+    **Kohlen**
+
+    Sie zählte wieder. Elf. Gestern waren es vierzehn gewesen.
+
+    „Hast du geheizt?“, fragte sie, ohne sich umzudrehen.
+
+    „Nein“, sagte er.
+
+    Sein Mantel hing am Haken. An der Tasche war ein schwarzer Rand, kaum breiter als ein Daumen. Sie sah ihn an, dann den Eimer, dann wieder den Rand.
+
+    „Die Frau Lenz hustet“, sagte er nach einer Weile. „Man hört es durch die Wand.“
+
+    Sie nahm drei Stücke heraus, legte sie auf ein Blatt Zeitung und schlug es zu.
+
+    „Das ist für morgen“, sagte sie. „Aber sag, es ist von dir.“
+
+    *(für diese App geschrieben, im Stil der Nachkriegszeit)*
+    ```
+
+    a) Belege vier Merkmale der Kurzgeschichte.
+
+    b) Was wird nur angedeutet?
+  tipps:
+  - Wer hat die Kohlen genommen, und wozu?
+  loesung: |
+    a) Unvermittelter Einstieg („Sie zählte wieder.“), wenige, fast namenlose Figuren, alltägliche Notsituation, einfache Sprache mit kurzen Sätzen und Dialog, Wendepunkt (Sie packt selbst Kohlen ein), Symbol (der schwarze Rand als Schuldzeichen), offener Schluss.
+
+    b) Er hat drei Kohlen genommen und der kranken Nachbarin gegeben, sagt es aber nicht offen, wohl aus Scham. Sie durchschaut ihn und klagt nicht an. „Aber sag, es ist von dir“ gibt ihm sein gutes Gesicht zurück. Nähe entsteht nicht durch Worte, sondern durch eine Handlung.
+- n: leicht
+  titel: Ost oder West?
+  lp: [D.2-2.K8]
+  text: |
+    Ordne ein und begründe: Welche Erwartung, welches Problem steckt dahinter?
+
+    a) Ein Roman endet damit, dass eine Brigade den Plan übererfüllt und ein Zweifler überzeugt wird.
+
+    b) Ein Clown verarmt, weil er die Heuchelei ehemaliger Mitläufer nicht mitmacht.
+
+    c) Ein 17-Jähriger in Jeans liest in einer Gartenlaube Goethes „Werther“ und schickt Tonbänder.
+
+    d) Ein Theaterstück besteht aus Zeugenaussagen eines Prozesses.
+  tipps:
+  - Achte auf Staat, Schuld, Jugend.
+  loesung: |
+    a) DDR, sozialistischer Realismus: positive Helden, erzieherischer Optimismus. b) Bundesrepublik: Böll, „Ansichten eines Clowns“, Kritik am Verdrängen im Wirtschaftswunder. c) DDR: Plenzdorf, „Die neuen Leiden des jungen W.“ (1972), Anspruch der Jugend auf Selbstverwirklichung, möglich in einer kurzen Phase der Lockerung. d) Bundesrepublik: Weiss, „Die Ermittlung“ (1965), Aufarbeitung durch Dokumente. Das Stück wurde am selben Tag in Ost und West aufgeführt.
+- n: mittel
+  titel: Kann man nach Auschwitz dichten?
+  lp: [D.2-2.K8, D.2-3.K1, D.2-2.K2]
+  text: |
+    Adorno nannte es 1949 barbarisch, nach Auschwitz ein Gedicht zu schreiben. Paul Celan, dessen Eltern im Lager starben, veröffentlichte die „Todesfuge“ (entstanden um 1945).
+
+    a) Erläutere, was Adornos Bedenken meinen könnte.
+
+    b) Erkläre, wie ein Gedicht darauf antworten kann.
+  tipps:
+  - Genuss, Schönheit, Sinn
+  - Was kann ein Gedicht, was ein Geschichtsbuch nicht kann?
+  loesung: |
+    a) Kunst gibt Leiden eine schöne Form und macht es genießbar. Sie könnte dem Sinnlosen einen Sinn geben. Außerdem gehörte Kultur zu der Gesellschaft, die das Verbrechen hervorbrachte: Täter liebten Musik und Goethe. Es ist also weniger ein Verbot als ein Vorwurf an eine Kultur, die weitermacht wie zuvor.
+
+    b) Ein Gedicht kann die Schönheit selbst zum Problem machen. Celan benutzt die Form der Fuge, also gerade die deutsche Musiktradition, und lässt Tanz, Musik und Mord nebeneinander stehen. Das paradoxe Bild der schwarzen Milch zeigt, dass gewohnte Sprache versagt. Wiederholungen ohne Satzzeichen erzeugen einen Zwang, dem man nicht entkommt. Es gibt den Toten eine Stimme, ohne zu erklären oder zu trösten. Adorno räumte später ein, dass das Leiden ein Recht auf Ausdruck habe.
+- n: mittel
+  titel: Schreiben unter Aufsicht
+  lp: [D.2-2.K8, D.2-2.K14]
+  text: |
+    In einem Land mit Zensur soll dieser Satz nicht erscheinen: „Wir dürfen nicht reisen, und niemand sagt uns, warum.“
+
+    a) Schreibe eine kurze Szene (6 bis 8 Sätze), die dasselbe sagt, ohne es auszusprechen.
+
+    b) Erkläre deine Mittel und nenne ein Beispiel aus der DDR-Literatur.
+  tipps:
+  - Fabel, Mythos, Kinderfrage, Landkarte
+  loesung: |
+    a) Beispiel: *In unserem Klassenzimmer hing eine Karte. An den Rändern war sie abgegriffen, in der Mitte wie neu. „Was ist da drüben?“, fragte Jan und zeigte auf das Weiß neben der Küste. „Papier“, sagte Frau Schramm. In der Pause stellte Jan sich davor und hauchte dagegen, bis das Weiß feucht wurde. Am nächsten Tag hing die Karte höher.*
+
+    b) Das Reiseverbot wird zur Karte, das Schweigen zur knappen Auskunft „Papier“, die Kontrolle zur Handlung „hing höher“. Ein Kind darf fragen, was Erwachsene vermeiden. Leser ergänzen den Sinn, der Text bleibt angreifbar nur durch Deutung. Beispiel: Christa Wolf verlegt in „Kassandra“ Kritik an Aufrüstung und Verblendung nach Troja, Heiner Müller nutzt antike Stoffe.
+- n: mittel
+  titel: Privat und doch politisch?
+  lp: [D.2-2.K8, D.2-2.K3, D.2-2.K2]
+  text: |
+    ```gedicht
+    # Dienstag | für diese App geschrieben, im Ton der 1970er Jahre
+    Du rufst an und fragst,
+    ob ich zur Demo komme.
+
+    Ich habe den Hörer
+    zwischen Schulter und Ohr
+    und schäle eine Kartoffel.
+
+    Ja, sage ich, gleich.
+
+    Aus dem Fenster gegenüber
+    winkt keiner.
+    ```
+
+    a) Weise am Text Merkmale der **Neuen Subjektivität** nach. b) Beurteile, ob das Gedicht unpolitisch ist. c) In der DDR galt dagegen das „Wir“. Erkläre, warum schon ein solches „Ich“ dort als Kritik gelesen werden konnte, und nenne ein Werk.
+  tipps:
+  - Was tut das Ich, während es „gleich“ sagt?
+  loesung: |
+    a) Alltägliche Szene (Telefon, Kartoffel), ein Ich mit seinem Augenblick, schlichte Sprache ohne Reim und fast ohne Bilder, kurze Verse, keine Botschaft. Der Titel nennt einen beliebigen Wochentag.
+
+    b) Politik kommt vor, aber als Anruf von außen. „Ja, sage ich, gleich“ schiebt sie auf. Die letzten Verse zeigen Einsamkeit zwischen Nachbarn. Das Gedicht fordert nichts, es zeigt aber die Müdigkeit nach 1968 und fragt, was gemeinsames Handeln einem Einsamen bedeutet. Unpolitisch ist das nur auf den ersten Blick.
+
+    c) Der sozialistische Realismus verlangte zuversichtliche Helden, die im Kollektiv aufgehen. Wer von Zweifel, Eigensinn oder Scheitern erzählt, widerspricht diesem Bild, ohne den Staat zu nennen. Beispiele: Christa Wolf, „Nachdenken über Christa T.“, oder Plenzdorf, „Die neuen Leiden des jungen W.“.
+- n: abitur
+  titel: Kurzprosa interpretieren
+  lp: [D.2-2.K3, D.2-2.K8, D.3-2.K5]
+  text: |
+    ```quelle
+    **Der Schrank**
+
+    Der Schrank stand seit dem Frühjahr bei ihnen. Er war aus Nussholz und zu groß für die Kammer, sodass man seitlich gehen musste, wenn man ans Fenster wollte.
+
+    „Ein gutes Stück“, sagte der Vater jeden Sonntag und legte die Hand darauf, wie man einem Pferd die Hand auflegt.
+
+    Innen roch er fremd. Ruth hatte es sofort gemerkt, aber die Mutter hatte Lavendel hineingehängt, zwei Säckchen, dann vier.
+
+    An einem Nachmittag, als es regnete, zog Ruth die unterste Lade ganz heraus. Dahinter klemmte ein Heft. Auf dem Umschlag stand in runder Schrift: Rechnen, Klasse 3, und ein Name, der nicht ihrer war.
+
+    Sie schlug es auf. Sieben Seiten Aufgaben, sauber, rote Haken. Auf der achten Seite stand nur das Datum. November. Darunter war nichts.
+
+    „Wem gehört das?“, fragte sie beim Abendbrot.
+
+    Der Vater sah auf seinen Teller. Die Mutter stand auf und schloss das Fenster, obwohl es geschlossen war.
+
+    „Iss“, sagte der Vater.
+
+    In der Nacht hörte Ruth sie reden, leise und schnell, und dann das Knarren der Lade. Am Morgen war das Heft fort. Der Lavendel hing noch da, sechs Säckchen jetzt.
+
+    Ruth nahm ihr eigenes Heft, schlug die erste freie Seite auf und schrieb den Namen hinein. Er war nicht schwer. Sie schrieb ihn noch einmal.
+
+    *(für diese App geschrieben)*
+    ```
+
+    a) Interpretieren Sie den Text. **(etwa 70 %)**
+
+    b) Vergleichen Sie, wie hier und in Jenny Erpenbecks „Heimsuchung“ von enteignetem Besitz und vom Schweigen darüber erzählt wird. **(etwa 30 %)**
+  tipps:
+  - Woher kommt der Schrank? Was bedeutet das Datum November?
+  - Verfolge den Lavendel.
+  - Was tut Ruth am Ende, was die Eltern nicht tun?
+  loesung: |
+    **a)** *Hypothese:* Der Text zeigt an einem Möbelstück, wie eine Familie vom Raub an jüdischen Nachbarn profitiert und das Wissen darüber unterdrückt. Das Kind leistet, was die Erwachsenen verweigern: Es bewahrt den Namen.
+
+    *Aufbau:* Beschreibung des Schranks und der Gewohnheit, Entdeckung des Hefts, gescheitertes Gespräch, Verschwinden, Handlung des Kindes. Der Wendepunkt ist die leere achte Seite.
+
+    *Andeutungen:* Nirgends steht, wem der Schrank gehörte. Hinweise sind das Auftauchen „seit dem Frühjahr“, der fremde Geruch, das abgebrochene Schulheft mit „November“. Das lässt an die Pogrome vom November 1938 und an den Raub jüdischen Besitzes denken. Die Leser müssen den Zusammenhang selbst herstellen und werden so zu Mitwissern.
+
+    *Symbole:* Der **Schrank** ist zu groß, man muss „seitlich gehen“: Die Schuld nimmt Raum ein und zwingt zum Ausweichen. Der Vater behandelt ihn wie lebendigen Besitz. Der **Lavendel** überdeckt den Geruch, die Zahl wächst von zwei über vier auf sechs: Verdrängung braucht immer mehr Aufwand. Das **Heft** bricht ab wie ein Leben. Das Fenster, das die Mutter schließt, „obwohl es geschlossen war“, zeigt Angst.
+
+    *Erzählweise:* Sie-Form, personal aus Ruths Sicht. Gefühle werden nicht benannt, der Ton ist karg. Der Dialog besteht aus einer Frage und dem Befehl „Iss“. So erinnert der Text an Kurzgeschichten der Nachkriegszeit.
+
+    *Schluss:* Ruth schreibt den Namen zweimal in ihr eigenes Heft: ein kindliches Denkmal. Der Text nennt ihn uns aber nicht. Die Lücke bleibt.
+
+    **b)** In „Heimsuchung“ wechselt ein Seegrundstück samt Badehaus während der NS-Zeit den Besitzer: Der Architekt erwirbt es günstig von der jüdischen Familie des Tuchfabrikanten, die auswandern muss oder ermordet wird. Auch dort tragen Gegenstände (das Badehaus und die Handtücher darin) die Spur der Vertriebenen. Unterschiede: Erpenbeck erzählt über ein Jahrhundert mit vielen Figuren und nutzt auch die Sprache von Verträgen, der kurze Text bleibt bei einem Kind und wenigen Tagen. Bei Erpenbeck rechtfertigt sich der Architekt damit, er habe geholfen, hier schweigen die Eltern. Beide klagen nicht laut an, sondern lassen Dinge sprechen, und beide zeigen das Erinnern als Aufgabe der Literatur. Im Roman gibt es für das Mädchen Doris keine Rettung, nur die Erzählung bewahrt seinen Namen. Darin ähnelt sie Ruths Heft.
+- n: abitur
+  titel: Literatur und Verantwortung
+  lp: [D.2-2.K8, D.2-2.K2, D.3-2.K6]
+  text: |
+    „Literatur nach 1945 war vor allem ein Gewissen, weniger eine Kunst.“ Erörtern Sie die Aussage anhand mehrerer Beispiele aus beiden deutschen Staaten.
+  tipps:
+  - 'Trenne: Was sollte Literatur leisten? Wie gut war sie gemacht?'
+  - Denk an Celan, Grass, Wolf, Neue Subjektivität.
+  loesung: |
+    **Zustimmung:** Borchert, Böll und Weiss stellen Fragen, die Politik und Familien vermieden: Wer trägt Verantwortung? Die Gruppe 47 und später die Autoren um 1968 verstanden Schreiben als Einmischung. In der DDR wurde Literatur, wo Presse nicht frei war, zum Ersatz für öffentliche Debatten.
+
+    **Einwand 1: Das Gewissen spricht durch Form.** Celans „Todesfuge“ wirkt durch Rhythmus und Bild. Grass erfindet mit dem trommelnden Oskar einen grotesken Erzähler, der niemandem Trost erlaubt. Ohne Kunst wäre daraus nur eine Meinung geworden.
+
+    **Einwand 2: Moral kann Kunst verarmen lassen.** Der sozialistische Realismus verlangte die richtige Haltung und brachte viele schablonenhafte Texte hervor. Christa Wolf wird dort stark, wo sie die Vorgabe verlässt und Zweifel erzählt.
+
+    **Einwand 3: Es gab anderes.** Hermetische Lyrik, konkrete Poesie mit Sprachspielen, die Neue Subjektivität mit Liebe, Alltag und Krankheit.
+
+    **Ergebnis:** Der Gegensatz ist falsch gestellt. Wirkliche Bedeutung behielten Texte, bei denen Verantwortung in der Sprache selbst liegt. Zuzustimmen ist insofern, als der Bruch von 1945 jede Kunst unter Rechtfertigung stellte.

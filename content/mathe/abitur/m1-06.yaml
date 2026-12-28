@@ -1,0 +1,20 @@
+id: m1-06
+satz: 1
+bereich: Analysis
+gruppe: A2
+titel: Verschachtelte e-Funktion
+einleitung: |
+  Gegeben ist $f(x) = e^{2x} - 4e^x + 3$ mit $D_f = \mathbb{R}$.
+teile:
+- nr: a
+  text: |
+    Bestimme die Nullstellen von $f$.
+  be: 3
+  loesung: |
+    Substitution $z = e^x$: $z^2 - 4z + 3 = 0$ (1 BE), $z = 1$ oder $z = 3$ (1 BE), also $x = 0$ oder $x = \ln 3$ (1 BE).
+- nr: b
+  text: |
+    Zeige, dass $-1$ der kleinste Funktionswert ist.
+  be: 2
+  loesung: |
+    Zum Beispiel $f(x) = (e^x - 2)^2 - 1$ (1 BE). Das Quadrat ist nie negativ und wird 0 für $x = \ln 2$ (1 BE). Auch möglich: $f'(x) = 2e^x(e^x - 2)$ mit Wechsel von − nach + bei $\ln 2$ und $f(\ln 2) = -1$.

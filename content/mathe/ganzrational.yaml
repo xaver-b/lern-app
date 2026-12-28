@@ -1,0 +1,270 @@
+titel: Ganzrationale Funktionen und Stammfunktionen
+kurz: Kurvendiskussion mit Parameter, Funktionenscharen, von f zu F
+lernbereich: 12.1-1
+vis:
+- id: schar
+  titel: Funktionenschar
+  lp: [12.1-1.K1]
+- id: stammfunktion
+  titel: Von f zur Stammfunktion F
+  lp: [12.1-1.K2]
+glossar:
+- [Funktionenschar, Unendlich viele Funktionen mit gleicher Bauart. Ein Parameter wie $a$ unterscheidet sie.]
+- [Stammfunktion, '$F$ heißt Stammfunktion von $f$, wenn $F''(x) = f(x)$ für alle $x$ der Definitionsmenge gilt.']
+- [Wendepunkt, 'Punkt, an dem der Graph seine Krümmung ändert. $f''''$ hat dort eine Nullstelle mit Vorzeichenwechsel.']
+- [Terrassenpunkt, Wendepunkt mit waagrechter Tangente.]
+- [Ortskurve, 'Kurve, auf der alle Punkte einer bestimmten Art (z. B. alle Tiefpunkte) einer Funktionenschar liegen.']
+karten:
+- - Woran erkennt man eine Extremstelle sicher?
+  - $f'(x_0) = 0$ **und** $f'$ wechselt bei $x_0$ das Vorzeichen (oder $f''(x_0) \ne 0$).
+- - $f'(x_0) = 0$ und $f''(x_0) = 0$. Was nun?
+  - Keine Entscheidung möglich. Vorzeichen von $f'$ links und rechts prüfen.
+- - Wie findet man Wendestellen?
+  - $f''(x) = 0$ lösen und den Vorzeichenwechsel von $f''$ prüfen.
+- - Wann ist $G_f$ linksgekrümmt?
+  - Wo $f''(x) > 0$ gilt.
+- - Wie zeigt man Achsensymmetrie zur y-Achse, wie Punktsymmetrie zum Ursprung?
+  - $f(-x) = f(x)$ bzw. $f(-x) = -f(x)$.
+- - Was bestimmt das Verhalten einer ganzrationalen Funktion für $x \to \pm\infty$?
+  - Nur der Summand mit der höchsten Potenz.
+- - Stammfunktion von $x^n$ (für $n \ne -1$)?
+  - $\frac{1}{n+1}x^{n+1} + C$
+- - Worin unterscheiden sich zwei Stammfunktionen derselben Funktion (auf einem Intervall)?
+  - Nur um eine Konstante. Die Graphen sind in y-Richtung verschoben.
+- - $f$ hat eine Nullstelle mit Wechsel von + nach −. Was gilt für $F$?
+  - $G_F$ hat dort einen Hochpunkt.
+- - $f$ hat eine Extremstelle. Was gilt für $F$?
+  - $G_F$ hat dort eine Wendestelle, denn $F'' = f'$ wechselt das Vorzeichen.
+- - Wie bestimmt man den gemeinsamen Punkt aller Graphen einer Schar?
+  - $f_a(x) = f_b(x)$ für $a \ne b$ lösen, oder die $x$ suchen, für die der Parameter wegfällt.
+- - Wie findet man die Ortskurve der Tiefpunkte?
+  - Koordinaten in Abhängigkeit von $a$ angeben, $x$ nach $a$ auflösen und in $y$ einsetzen.
+quiz:
+- t: mc
+  f: Welche Funktion ist eine Stammfunktion von $f(x) = 6x^2 - 4$?
+  o:
+  - $2x^3 - 4x + 7$
+  - $12x$
+  - $2x^3 - 4$
+  - $3x^3 - 4x$
+  r: 0
+  e: 'Ableiten: $(2x^3 - 4x + 7)'' = 6x^2 - 4$. Die Konstante fällt weg.'
+- t: mc
+  f: $f'$ hat bei $x = 2$ eine Nullstelle **ohne** Vorzeichenwechsel, und $f'$ ist sonst positiv. Was hat $G_f$ dort?
+  o:
+  - einen Terrassenpunkt
+  - einen Hochpunkt
+  - einen Tiefpunkt
+  - eine Nullstelle
+  r: 0
+  e: Die Tangente ist waagrecht, der Graph steigt davor und danach.
+- t: eingabe
+  f: Gegeben ist $f_a(x) = x^2 - 2ax + 3$. An welcher Stelle liegt der Tiefpunkt für $a = 5$?
+  antwort:
+  - '5'
+  e: $f_a'(x) = 2x - 2a = 0$ ergibt $x = a$.
+- t: eingabe
+  f: Wie viele Wendestellen kann eine ganzrationale Funktion vierten Grades höchstens haben?
+  antwort:
+  - '2'
+  - zwei
+  e: $f''$ hat Grad 2, also höchstens zwei Nullstellen.
+- t: mc
+  f: Der Graph von $f$ verläuft für $x < 1$ unterhalb und für $x > 1$ oberhalb der x-Achse. Was gilt für jede Stammfunktion $F$?
+  o:
+  - $F$ hat bei $x = 1$ ein Minimum.
+  - $F$ ist für $x > 1$ streng monoton steigend.
+  - $F(1) = 0$
+  - $F$ hat bei $x = 1$ eine Wendestelle.
+  r: [0, 1]
+  e: $F' = f$ wechselt bei 1 von − nach +. Über den Wert $F(1)$ weiß man nichts.
+- t: sortieren
+  f: Bringe die Schritte zur Bestimmung der Extrempunkte in eine sinnvolle Reihenfolge.
+  schritte:
+  - Ableitung $f'$ bestimmen
+  - Gleichung $f'(x) = 0$ lösen
+  - Vorzeichenwechsel von $f'$ prüfen
+  - y-Koordinaten mit $f$ berechnen
+  e: Die y-Koordinate kommt immer aus $f$, nicht aus $f'$.
+- t: fehler
+  f: In welcher Zeile steckt der Fehler? Gesucht sind die Extremstellen von $f(x) = x^3 - 12x$.
+  schritte:
+  - $f'(x) = 3x^2 - 12$
+  - $3x^2 - 12 = 0$
+  - $x^2 = 4$
+  - $x = 2$, also genau eine Extremstelle
+  r: 3
+  e: $x^2 = 4$ hat zwei Lösungen, $x = 2$ und $x = -2$.
+- t: luecke
+  f: Ergänze zum Zusammenhang von $f$ und $F$.
+  text: Wo $f$ positiv ist, {0} der Graph von $F$. Wo $f$ ein Extremum hat, liegt bei $F$ {1}. Wo $f$ streng monoton fällt, ist der Graph von $F$ {2}.
+  luecken:
+  - o:
+    - steigt
+    - fällt
+    r: 0
+  - o:
+    - eine Wendestelle
+    - ein Extremum
+    - eine Nullstelle
+    r: 0
+  - o:
+    - rechtsgekrümmt
+    - linksgekrümmt
+    r: 0
+  e: Es ist $F' = f$ und $F'' = f'$.
+- t: mc
+  f: Durch welchen Punkt gehen alle Graphen der Schar $f_a(x) = ax^2 - 4a + 1$ mit $a \ne 0$?
+  o:
+  - $(2 \mid 1)$
+  - $(0 \mid 1)$
+  - $(1 \mid 2)$
+  - $(4 \mid 1)$
+  r: 0
+  e: $f_a(x) = a(x^2 - 4) + 1$. Für $x = \pm 2$ fällt $a$ weg.
+- t: eingabe
+  f: $F$ ist Stammfunktion von $f(x) = 2x$ mit $F(3) = 10$. Berechne $F(0)$.
+  antwort:
+  - '1'
+  e: $F(x) = x^2 + C$, $9 + C = 10$, also $C = 1$.
+aufgaben:
+- n: leicht
+  titel: Kurvendiskussion ohne Parameter
+  lp: [12.1-1.K1]
+  text: |
+    Gegeben ist $f(x) = \frac{1}{4}x^4 - 2x^2$ mit $D_f = \mathbb{R}$.
+
+    a) Untersuche $G_f$ auf Symmetrie und bestimme die Nullstellen.
+
+    b) Bestimme Lage und Art der Extrempunkte.
+
+    c) Bestimme die Wendestellen.
+  tipps:
+  - Klammere bei den Nullstellen $x^2$ aus.
+  - $f'(x) = x^3 - 4x = x(x^2 - 4)$
+  - $f''(x) = 3x^2 - 4$
+  loesung: |
+    a) $f(-x) = f(x)$, also achsensymmetrisch zur y-Achse. $\frac{1}{4}x^2(x^2 - 8) = 0$ ergibt $x = 0$ (doppelt) und $x = \pm 2\sqrt{2}$.
+
+    b) $f'(x) = x(x-2)(x+2)$. Vorzeichen von $f'$: − für $x < -2$, + zwischen −2 und 0, − zwischen 0 und 2, + für $x > 2$. Tiefpunkte $(-2 \mid -4)$ und $(2 \mid -4)$, Hochpunkt $(0 \mid 0)$.
+
+    c) $3x^2 - 4 = 0$ ergibt $x = \pm\frac{2}{\sqrt{3}} = \pm\frac{2\sqrt{3}}{3}$. $f''$ ist dort eine Parabel mit zwei einfachen Nullstellen, wechselt also das Vorzeichen.
+- n: leicht
+  titel: Stammfunktionen angeben
+  lp: [12.1-1.K2]
+  text: |
+    Gib jeweils die Stammfunktion $F$ an, die die Bedingung erfüllt.
+
+    a) $f(x) = 3x^2 - 2x + 1$, $F(1) = 5$
+
+    b) $f(x) = x^3 - 6x$, der Graph von $F$ geht durch $(2 \mid 0)$
+
+    c) $f(x) = (x-1)^2$, $F(0) = 0$
+  tipps:
+  - Erst eine allgemeine Stammfunktion mit $+ C$, dann einsetzen.
+  - Bei c) hilft Ausmultiplizieren.
+  loesung: |
+    a) $F(x) = x^3 - x^2 + x + C$. $F(1) = 1 + C = 5$, also $F(x) = x^3 - x^2 + x + 4$.
+
+    b) $F(x) = \frac{1}{4}x^4 - 3x^2 + C$. $F(2) = 4 - 12 + C = 0$, also $C = 8$.
+
+    c) $f(x) = x^2 - 2x + 1$, $F(x) = \frac{1}{3}x^3 - x^2 + x$.
+- n: mittel
+  titel: Schar mit wandernden Tiefpunkten
+  lp: [12.1-1.K1]
+  text: |
+    Gegeben ist die Schar $f_a(x) = x^3 - 3a^2x$ mit $a > 0$.
+
+    a) Zeige, dass alle Graphen punktsymmetrisch zum Ursprung sind.
+
+    b) Bestimme den Tiefpunkt $T_a$ in Abhängigkeit von $a$.
+
+    c) Ermittle die Gleichung der Kurve, auf der alle Tiefpunkte liegen.
+
+    d) Für welches $a$ hat die Tangente im Wendepunkt die Steigung $-12$?
+  tipps:
+  - $a$ behandelst du beim Ableiten wie eine Zahl.
+  - $f_a'(x) = 3x^2 - 3a^2$
+  - 'Bei c): Aus $x = a$ folgt sofort $y$ in Abhängigkeit von $x$.'
+  loesung: |
+    a) $f_a(-x) = -x^3 + 3a^2x = -f_a(x)$.
+
+    b) $3x^2 - 3a^2 = 0$ ergibt $x = \pm a$. $f_a''(a) = 6a > 0$, also Minimum. $f_a(a) = a^3 - 3a^3 = -2a^3$. $T_a(a \mid -2a^3)$.
+
+    c) $x = a$ in $y = -2a^3$ einsetzen: $y = -2x^3$ mit $x > 0$.
+
+    d) Wendestelle $x = 0$, $f_a'(0) = -3a^2 = -12$, also $a = 2$ (wegen $a > 0$).
+- n: mittel
+  titel: Vom Graphen von f zum Graphen von F
+  lp: [12.1-1.K2]
+  text: |
+    Die Abbildung zeigt den Graphen einer Funktion $f$. $F$ ist die Stammfunktion mit $F(0) = 1$.
+
+    ```graph
+    x -2 5
+    y -3 4
+    f x^2-4x+3 ; -0.2 4.4 | f
+    ```
+
+    a) Gib die Extremstellen von $F$ und ihre Art an.
+
+    b) Gib die Wendestelle von $F$ an und erläutere deine Antwort.
+
+    c) Bestimme den Term von $F$ und prüfe damit a) und b). Es ist $f(x) = x^2 - 4x + 3$.
+  tipps:
+  - Nullstellen von $f$ mit Vorzeichenwechsel werden Extremstellen von $F$.
+  - Wo hat $f$ seinen Scheitel?
+  loesung: |
+    a) $f$ wechselt bei $x = 1$ von + nach −, also Maximum von $F$. Bei $x = 3$ von − nach +, also Minimum.
+
+    b) $f$ hat bei $x = 2$ ein Minimum. Dort wechselt $f' = F''$ das Vorzeichen, also hat $F$ bei $x = 2$ eine Wendestelle.
+
+    c) $F(x) = \frac{1}{3}x^3 - 2x^2 + 3x + 1$. $F'(x) = (x-1)(x-3)$ und $F''(x) = 2x - 4$ bestätigen die Stellen. $F(1) = \frac{7}{3}$, $F(3) = 1$.
+- n: abitur
+  titel: Anzahl der Nullstellen in einer Schar
+  lp: [12.1-1.K1]
+  text: |
+    Gegeben ist die Schar $f_k(x) = x^3 - 3x^2 + k$ mit $k \in \mathbb{R}$.
+
+    a) Bestimme die Extrempunkte von $G_{f_k}$ in Abhängigkeit von $k$. **(4 BE)**
+
+    b) Untersuche, für welche $k$ die Funktion $f_k$ genau eine, genau zwei bzw. genau drei Nullstellen hat. **(4 BE)**
+
+    c) Zeige, dass alle Wendetangenten der Schar parallel sind, und gib die Gleichung für $k = 2$ an. **(4 BE)**
+  tipps:
+  - Der Parameter $k$ verschiebt den Graphen nur in y-Richtung.
+  - Für drei Nullstellen muss der Hochpunkt über und der Tiefpunkt unter der x-Achse liegen.
+  - 'Wendestelle: $6x - 6 = 0$'
+  loesung: |
+    a) $f_k'(x) = 3x^2 - 6x = 3x(x - 2)$. Bei $x = 0$ Wechsel von + nach −: Hochpunkt $(0 \mid k)$. Bei $x = 2$ Wechsel von − nach +: Tiefpunkt $(2 \mid k - 4)$.
+
+    b) Drei Nullstellen, wenn $k > 0$ und $k - 4 < 0$, also $0 < k < 4$. Zwei, wenn ein Extrempunkt auf der x-Achse liegt: $k = 0$ oder $k = 4$. Genau eine für $k < 0$ oder $k > 4$.
+
+    c) $f_k''(x) = 6x - 6$, Wendestelle $x = 1$ für jedes $k$. $f_k'(1) = -3$ hängt nicht von $k$ ab, also sind alle Wendetangenten parallel. Für $k = 2$: $f_2(1) = 0$, $y = -3x + t$, $0 = -3 + t$, also $y = -3x + 3$.
+- n: abitur
+  titel: Eigenschaften begründen statt rechnen
+  lp: [12.1-1.K1, 12.1-1.K2]
+  text: |
+    Von einer ganzrationalen Funktion $f$ dritten Grades ist bekannt: $G_f$ berührt die x-Achse bei $x = 0$ und schneidet sie bei $x = 3$. Für $x \to +\infty$ geht $f(x) \to +\infty$.
+
+    a) Gib einen möglichen Term an und begründe, dass alle passenden Terme die Form $f(x) = a \cdot x^2(x - 3)$ mit $a > 0$ haben. **(3 BE)**
+
+    b) Skizziere einen möglichen Graphen und begründe damit Anzahl und Lage der Extremstellen jeder Stammfunktion $F$. **(4 BE)**
+
+    c) Beurteile die Aussage: „Es gibt eine Stammfunktion von $f$, die keine Nullstelle hat.“ **(4 BE)**
+  tipps:
+  - '„Berührt“ bedeutet: doppelte Nullstelle.'
+  - Wechselt $f$ bei $x = 0$ das Vorzeichen?
+  - $F$ hat Grad 4 mit positivem Leitkoeffizienten und genau ein Minimum.
+  loesung: |
+    a) Berühren bei 0 heißt doppelte Nullstelle, dazu die einfache Nullstelle 3. Mehr als drei Nullstellen (mit Vielfachheit) gibt es bei Grad 3 nicht, also bleibt nur ein Faktor $a$. Wegen $f(x) \to +\infty$ für $x \to +\infty$ ist $a > 0$. Beispiel: $f(x) = x^3 - 3x^2$.
+
+    b) $f$ ist links von 0 und zwischen 0 und 3 negativ, rechts von 3 positiv. Bei $x = 0$ gibt es keinen Vorzeichenwechsel, $F$ hat dort nur einen Terrassenpunkt. Bei $x = 3$ wechselt $f$ von − nach +: $F$ hat genau eine Extremstelle, ein Minimum bei $x = 3$.
+
+    ```graph
+    x -2 4
+    y -5 4
+    f x^3-3x^2 | f
+    ```
+
+    c) Die Aussage stimmt. $F$ fällt bis $x = 3$ und steigt danach, $F(3)$ ist also der kleinste Wert. Addiert man eine genügend große Konstante, wird $F(3) > 0$, und $F$ hat keine Nullstelle.

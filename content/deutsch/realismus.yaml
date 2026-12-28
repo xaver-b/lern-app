@@ -1,0 +1,346 @@
+titel: Vom Vormärz zum Naturalismus
+kurz: 'Realistische Literatur im 19. Jahrhundert: politisch, poetisch, naturalistisch'
+lernbereich: D.2-2
+vis:
+- id: fontane
+  titel: Fontane genau gelesen
+  lp: [D.2-2.K6, D.2-2.K3]
+- id: sekundenstil
+  titel: Raffen, decken, dehnen
+  lp: [D.2-2.K6, D.2-2.K3]
+glossar:
+- [Vormärz, 'Politisch engagierte Literatur vor der Märzrevolution 1848, etwa von Heine, Büchner, Herwegh.']
+- [Biedermeier, 'Gleichzeitige Strömung, die Rückzug, Familie, Natur und Entsagung gestaltet, etwa bei Mörike und Stifter.']
+- [Poetischer Realismus, 'Literatur etwa 1848 bis 1890, die Wirklichkeit zeigt, aber künstlerisch ordnet und verklärt.']
+- [Verklärung, 'Künstlerische Umformung der Wirklichkeit, die im Alltäglichen das Wesentliche und Schöne zeigt.']
+- [Naturalismus, 'Strömung etwa 1880 bis 1900, die Milieu, Elend und Triebe möglichst genau abbildet.']
+- [Milieutheorie, 'Annahme, dass Herkunft, Umgebung und Zeit den Menschen bestimmen (Hippolyte Taine).']
+- [Determinismus, 'Vorstellung, dass das Handeln durch Ursachen festgelegt und der Wille nicht frei ist.']
+- [Sekundenstil, Genaue Wiedergabe jedes Augenblicks. Die Erzählzeit ist so lang wie die erzählte Zeit oder länger.]
+- [Soziales Drama, 'Drama, das gesellschaftliches Elend und seine Ursachen zeigt, oft mit einer Gruppe als Held.']
+- [Leitmotiv, 'Wiederkehrendes Bild oder Wort, das eine Bedeutung durch den Text trägt.']
+- [Dinggedicht, 'Gedicht, das einen Gegenstand oder ein Wesen von innen her darstellt, ohne dass ein Ich hervortritt.']
+karten:
+- - Was heißt Idealismus-Kritik?
+  - Ablehnung der Vorstellung, Ideen und edle Menschen lenkten die Welt. Entscheidend sind Verhältnisse, Körper, Geld.
+- - Welche Wissenschaftler prägen die Zeit?
+  - Darwin (Evolution), Marx (Ökonomie und Klassen), Comte (Positivismus), Taine (Milieu)
+- - Was ist Heines „Die schlesischen Weber“?
+  - Ein politisches Gedicht zum Weberaufstand 1844, dreifacher Fluch gegen Gott, König und Vaterland
+- - Warum ist Büchners „Woyzeck“ so modern?
+  - Offene Form, Alltagssprache, ein armer Mensch als Hauptfigur, Frage nach der Freiheit des Handelns
+- - Drei Merkmale des poetischen Realismus?
+  - Alltägliche Stoffe, distanzierter und oft humorvoller Erzähler, Verklärung statt Elendsschilderung
+- - Typisch für Fontane?
+  - Lange Gespräche („Causerie“), Andeutungen, Symbole, Gesellschaftskritik ohne Anklage
+- - Bedeutende Realisten?
+  - Fontane, Storm, Keller, Raabe, C. F. Meyer; auch Marie von Ebner-Eschenbach
+- - Formel von Arno Holz?
+  - Kunst = Natur − x. Das x, der Eingriff des Künstlers, soll möglichst klein sein.
+- - Sprache im Naturalismus?
+  - Dialekt, Soziolekt, Satzabbrüche, Ausrufe, lange Regieanweisungen
+- - Wichtige Werke des Naturalismus?
+  - Hauptmanns „Die Weber“, „Vor Sonnenaufgang“, „Bahnwärter Thiel“ (Übergang), Holz und Schlaf „Papa Hamlet“
+- - Unterschied zwischen Realismus und Naturalismus in einem Satz?
+  - Der Realismus verklärt Ausschnitte des bürgerlichen Lebens, der Naturalismus legt auch Elend und Triebe schonungslos offen.
+- - Woran scheitern Fontanes Figuren meist?
+  - An Standesgrenzen und Ehrbegriffen, die sie selbst verinnerlicht haben
+quiz:
+- t: mc
+  f: „Wir weben, wir weben!“ Welche Wirkung hat dieser Refrain bei Heine?
+  o:
+  - Er ahmt den Takt des Webstuhls nach und klingt wie eine Drohung.
+  - Er beruhigt wie ein Schlaflied.
+  - Er zeigt Freude an der Arbeit.
+  - Er erklärt die Technik.
+  r: 0
+  e: Aus der Arbeit am Tuch wird die Arbeit am Leichentuch der alten Ordnung.
+- t: mc
+  f: Was meint „poetisch“ in „poetischer Realismus“?
+  o:
+  - Die Wirklichkeit wird künstlerisch ausgewählt und geformt.
+  - Alle Texte sind gereimt.
+  - Nur Gedichte gehören dazu.
+  - Die Handlung ist märchenhaft.
+  r: 0
+  e: Hässliches wird nicht geleugnet, aber gedämpft oder nur angedeutet.
+- t: mc
+  f: Was gehört zum Naturalismus?
+  o:
+  - Dialekt auf der Bühne
+  - Einfluss von Vererbung und Milieu
+  - Verklärung des Alltags
+  - Darstellung von Armut und Alkohol
+  r: [0, 1, 3]
+  e: Verklärung lehnten die Naturalisten ab.
+- t: luecke
+  f: Ergänze.
+  text: In Fontanes „Irrungen, Wirrungen“ lieben sich ein {0} und eine {1}. Sie trennen sich wegen {2}. Der Erzähler {3}.
+  luecken:
+  - o:
+    - Baron
+    - König
+    r: 0
+  - o:
+    - Näherin
+    - Gräfin
+    r: 0
+  - o:
+    - des Standesunterschieds
+    - eines Duells
+    r: 0
+  - o:
+    - klagt nicht an, sondern zeigt
+    - verurteilt beide
+    r: 0
+  e: Die Kritik entsteht durch das, was die Figuren hinnehmen.
+- t: sortieren
+  f: Ordne zeitlich.
+  schritte:
+  - Büchner arbeitet am „Woyzeck“
+  - Heines „Die schlesischen Weber“
+  - Märzrevolution
+  - Fontanes „Irrungen, Wirrungen“
+  - Hauptmanns „Die Weber“
+  e: 1836/37, 1844, 1848, 1887/88, 1892
+- t: fehler
+  f: Welcher Satz über den Sekundenstil stimmt nicht?
+  schritte:
+  - Er gibt auch Geräusche und Pausen wieder.
+  - Die Erzählzeit deckt oder übertrifft die erzählte Zeit.
+  - Er fasst Jahre in einem Satz zusammen.
+  - Er stammt aus dem Naturalismus.
+  r: 2
+  e: Das wäre Zeitraffung.
+- t: mc
+  f: Welche Frage stellt Büchners „Woyzeck“ an die Idealisten?
+  o:
+  - Kann einer moralisch frei handeln, der arm, krank und gedemütigt ist?
+  - Wie schreibt man ein Sonett?
+  - Soll man die Antike nachahmen?
+  - Ist Reichtum eine Tugend?
+  r: 0
+  e: „Wir arme Leut“ ist Woyzecks Antwort auf die Moralpredigt des Hauptmanns.
+- t: mc
+  f: Bei Fontane versteckt sich hinter einem kleinen Wohnhaus „wie durch eine Kulisse“ die eigentliche Gärtnerei. Wie lässt sich das deuten?
+  o:
+  - Hinter der sichtbaren Oberfläche liegt eine zweite Wirklichkeit.
+  - Das Haus ist ein Theater.
+  - Der Erzähler kennt den Ort nicht.
+  - Die Gärtnerei ist bankrott.
+  r: 0
+  e: 'Der Romananfang führt damit ein Thema ein: Schein, Verborgenes, falsche Größe.'
+- t: mc
+  f: Warum wurde die Aufführung von „Die Weber“ zunächst verboten?
+  o:
+  - Die Behörden fürchteten Aufruhr.
+  - Das Stück war zu kurz.
+  - Es war in Versen.
+  - Hauptmann hatte kein Abitur.
+  r: 0
+  e: Kaiser Wilhelm II. kündigte nach der öffentlichen Aufführung sogar seine Loge im Deutschen Theater.
+- t: mc
+  f: Welches Motiv verbindet Heines Gedicht und Hauptmanns Drama?
+  o:
+  - der Aufstand der schlesischen Weber von 1844
+  - die Liebe zum Meer
+  - der Traum vom Süden
+  - ein Gerichtsprozess
+  r: 0
+  e: 'Gleicher Stoff, verschiedene Mittel: Fluchlied und soziales Drama.'
+aufgaben:
+- n: leicht
+  titel: Realistisch oder naturalistisch?
+  lp: [D.2-2.K6]
+  text: |
+    Ordne die beiden kurzen Texte zu und begründe an drei Merkmalen.
+
+    ```quelle
+    **A** Die alte Frau Behrend stellte jeden Abend ein zweites Glas auf den Tisch, obwohl seit elf Jahren niemand mehr daraus getrunken hatte. „Es steht sich besser zu zweit“, sagte sie, wenn man sie danach fragte, und lächelte, als wäre damit alles gesagt.
+
+    **B** „Na, nu … nu gib schon her!“ – Er griff daneben. Das Glas … tik … tik … der Tropfen vom Tischrand. Draußen ein Wagen. „Hast’n Jeld?“ Sie hustete. Es roch nach Petroleum und nassem Kalk.
+
+    *(für diese App geschrieben)*
+    ```
+  tipps:
+  - Erzähler, Sprache, Zeit
+  loesung: |
+    A ist poetisch-realistisch: ein alltäglicher Gegenstand (das Glas) wird zum Symbol für Verlust, der Erzähler ordnet und deutet zurückhaltend, der Schmerz ist mit leisem Humor verklärt, jahrelanges Geschehen wird gerafft. B ist naturalistisch: Dialekt und Satzabbrüche, Geräusche und Gerüche im Sekundenstil, Armut und wohl Alkohol, der Erzähler verschwindet hinter dem Geschehen.
+- n: leicht
+  titel: Drei Flüche
+  lp: [D.2-2.K6, D.2-2.K3]
+  text: |
+    ```gedicht
+    # Die schlesischen Weber | Heinrich Heine, 1844
+    Im düstern Auge keine Träne,
+    Sie sitzen am Webstuhl und fletschen die Zähne:
+    »Deutschland, wir weben dein Leichentuch,
+    Wir weben hinein den dreifachen Fluch –
+    Wir weben, wir weben!
+
+    Ein Fluch dem Gotte, zu dem wir gebeten
+    In Winterskälte und Hungersnöten
+    Wir haben vergebens gehofft und geharrt,
+    Er hat uns geäfft und gefoppt und genarrt –
+    Wir weben, wir weben!
+
+    Ein Fluch dem König, dem König der Reichen,
+    Den unser Elend nicht konnte erweichen,
+    Der den letzten Groschen von uns erpreßt,
+    Und uns wie Hunde erschießen läßt –
+    Wir weben, wir weben!
+
+    Ein Fluch dem falschen Vaterlande,
+    Wo nur gedeihen Schmach und Schande,
+    Wo jede Blume früh geknickt,
+    Wo Fäulnis und Moder den Wurm erquickt –
+    Wir weben, wir weben!
+
+    Das Schiffchen fliegt, der Webstuhl kracht,
+    Wir weben emsig Tag und Nacht –
+    Altdeutschland, wir weben dein Leichentuch,
+    Wir weben hinein den dreifachen Fluch,
+    Wir weben, wir weben!«
+    ```
+
+    a) Gegen wen richten sich die Flüche und mit welcher Begründung?
+
+    b) Welcher preußische Wahlspruch wird umgekehrt?
+
+    c) Erkläre das Bild des Leichentuchs.
+  tipps:
+  - „Mit Gott für König und …“
+  loesung: |
+    a) Gegen Gott, der die Gebete nicht erhört und die Weber verspottet hat, gegen den König, der nur für die Reichen da ist und auf sie schießen lässt, gegen das Vaterland, in dem Schande gedeiht und jede Hoffnung früh stirbt.
+
+    b) „Mit Gott für König und Vaterland“, der Wahlspruch der preußischen Landwehr seit 1813.
+
+    c) Die Weber stellen das Tuch her, in das Deutschland als Toter gehüllt wird. Aus der Ausbeutung ihrer Arbeit entsteht das Ende der alten Ordnung („Altdeutschland“). Wer das Tuch webt, hat zugleich die Macht dazu.
+- n: mittel
+  titel: Ein Romananfang
+  lp: [D.2-2.K3, D.2-2.K6]
+  text: |
+    ```quelle
+    „An dem Schnittpunkte von Kurfürstendamm und Kurfürstenstraße, schräg gegenüber dem »Zoologischen«, befand sich in der Mitte der siebziger Jahre noch eine große, feldeinwärts sich erstreckende Gärtnerei, deren kleines, dreifenstriges, in einem Vorgärtchen um etwa hundert Schritte zurück gelegenes Wohnhaus, trotz aller Kleinheit und Zurückgezogenheit, von der vorübergehenden Straße her sehr wohl erkannt werden konnte. Was aber sonst noch zu dem Gesamtgewese der Gärtnerei gehörte, ja die recht eigentliche Hauptsache derselben ausmachte, war durch eben dies kleine Wohnhaus wie durch eine Kulisse versteckt, und nur ein rot und grün gestrichenes Holztürmchen mit einem halb weggebrochenen Zifferblatt unter der Turmspitze (von Uhr selbst keine Rede) ließ vermuten, daß hinter dieser Kulisse noch etwas anderes verborgen sein müsse“
+
+    Theodor Fontane, „Irrungen, Wirrungen“ (1888), 1. Kapitel
+    ```
+
+    a) Zeige, wie Fontane Wirklichkeit herstellt.
+
+    b) Untersuche, welche Hinweise auf Themen des Romans der Anfang enthält. Lene, die Pflegetochter einer Bewohnerin, liebt einen Baron.
+  tipps:
+  - Ortsangaben, Zeit, Adjektive
+  - „noch“, „Kulisse“, „Zifferblatt“
+  loesung: |
+    a) Er nennt überprüfbare Straßen und die Zeit („Mitte der siebziger Jahre“), zählt Einzelheiten auf (dreifenstrig, hundert Schritte, rot und grün) und führt den Blick wie ein Spaziergänger. Der ironische Einschub „von Uhr selbst keine Rede“ zeigt einen Erzähler, der sich zurückhält und doch gegenwärtig ist.
+
+    b) „Noch“ kündigt an, dass es diese Idylle bald nicht mehr geben wird, die wachsende Stadt verdrängt sie. Das ist auch eine Vorausdeutung auf die Liebe. „Kulisse“ und „versteckt“ führen den Gegensatz von Schein und Sein ein: Die Beziehung muss verborgen bleiben. Das Türmchen gibt sich wie ein Schloss, ist aber ein Holzbau: ein Spiel mit der Standesgrenze. Das zerbrochene Zifferblatt ohne Uhr deutet eine Zeit außerhalb der Gesellschaft an, die nicht dauern kann. Realistische Einzelheiten werden so zu Symbolen, genau das meint „poetisch“.
+- n: mittel
+  titel: Der freie Wille
+  lp: [D.2-2.K6, D.2-2.K2, D.2-3.K1]
+  text: |
+    ```quelle
+    (Für diese App geschriebener Lexikontext) „Der Naturalismus übertrug Gedanken der Naturwissenschaft auf die Kunst. Wie ein Forscher sollte der Dichter Bedingungen festlegen und beobachten, was geschieht. Der Mensch erschien dabei als Ergebnis von Vererbung, Umgebung und geschichtlichem Augenblick. Kritiker wandten ein, eine Figur ohne Wahl könne weder schuldig noch groß sein.“
+    ```
+
+    a) Fasse die Position und den Einwand zusammen.
+
+    b) Nimm Stellung: Verliert Literatur etwas, wenn ihre Figuren nicht frei sind?
+  tipps:
+  - Mitleid, Anklage, Erkenntnis
+  loesung: |
+    a) Der Naturalismus versteht den Menschen als durch Vererbung, Milieu und Zeit bestimmt und die Dichtung als eine Art Versuch. Der Einwand: Ohne Entscheidungsfreiheit gibt es keine Schuld und keine tragische Größe.
+
+    b) Verlust: Der klassische Konflikt zwischen Pflicht und Neigung setzt Freiheit voraus. Figuren könnten zu bloßen Beispielen werden. Gewinn: Der Blick wandert von der Schuld des Einzelnen auf die Verhältnisse. Wer in Hauptmanns „Die Weber“ sieht, wie Hunger zum Aufstand führt, fragt nach Verantwortlichen außerhalb der Bühne. Büchner zeigt mit „Woyzeck“, dass gerade eine offene Antwort stark ist: Ist er Täter oder Opfer? Ergebnis zum Beispiel: Die Literatur verliert den Helden und gewinnt die Gesellschaft als Thema. Am stärksten sind Texte, die einen Rest Freiheit offenlassen.
+- n: mittel
+  titel: 'Sekundenstil: Papa Hamlet'
+  lp: [D.2-2.K6, D.2-2.K3, D.2-2.K1]
+  text: |
+    *Hinweis: In der Szene davor tötet ein betrunkener Vater sein Kind.* Niels Thienwiebel, ein verarmter Schauspieler, hat in der Nacht die Beherrschung verloren, seine Frau Amalie steht dabei:
+
+    ```quelle
+    „Die... L-ampe! Die...L-ampe! Die...L-ampe!“
+
+    „Niels!!!“
+
+    Sie war rücklings vor ihm gegen die Wand getaumelt.
+
+    „Still! Still!! K--lopft da nicht wer?“
+
+    Ihre beiden Hände hinten hatten sich platt über die Tapete gespreizt, ihre Knie schlotterten.
+
+    „K--lopft da nicht wer?“
+
+    Er hatte sich jetzt noch tiefer geduckt. Sein Schatten über ihm pendelte, seine Augen sahen jetzt plötzlich weiß aus.
+
+    Eine Diele knackte, das Öl knisterte, draußen auf die Dachrinne tropfte das Tauwetter.
+
+    Tipp ...............
+    ```
+
+    *Arno Holz und Johannes Schlaf, „Papa Hamlet“ (1889), Schluss des vorletzten Abschnitts, Punktreihen gekürzt*
+
+    a) Belege drei Merkmale des Naturalismus. b) Vergleiche erzählte Zeit und Erzählzeit. c) Der Erzähler sagt nirgends, dass das Kind tot ist. Erkläre die Wirkung. d) Zeige den Unterschied zum poetischen Realismus.
+  tipps:
+  - Wie wird gesprochen? Was hört man?
+  - Ein Geräusch bekommt eine eigene Zeile.
+  loesung: |
+    a) **Alltagssprache und Stammeln** werden genau mitgeschrieben („Die... L-ampe!“, „K--lopft da nicht wer?“). **Milieu:** Öllampe, knackende Dielen, enge Kammer, Not. **Genaue, fast technische Beobachtung** von Körpern und Geräuschen: Hände „platt über die Tapete gespreizt“, „das Öl knisterte“. Thema ist ein Verbrechen in der untersten Schicht, ohne Moral am Ende.
+
+    b) Beide sind etwa gleich lang, stellenweise dehnt der Text sogar: Ein Tropfen und die Stille danach füllen eine ganze Zeile. Das heißt **Sekundenstil**. Die Leser müssen den Schreck in Echtzeit aushalten.
+
+    c) Man erschließt die Tat aus dem Verhalten: Er duckt sich, stammelt, horcht. Der Erzähler wertet nicht und tröstet nicht. Das macht die Stille lauter als jede Erklärung, und die Leser werden zu Zeugen.
+
+    d) Im poetischen Realismus würde ein ordnender Erzähler auswählen und dämpfen, etwa durch Andeutung oder Symbol, und ein Rest von Sinn bliebe. Hier fehlt diese Verklärung: Nur Laute und Bewegungen, keine Einordnung.
+- n: abitur
+  titel: Weberlied und Mondnacht
+  lp: [D.2-2.K3, D.2-2.K10, D.3-2.K5]
+  text: |
+    a) Interpretieren Sie Heines „Die schlesischen Weber“ (Text in der zweiten Aufgabe). **(etwa 65 %)**
+
+    b) Vergleichen Sie das Verhältnis des Sprechers zur Welt mit dem in Eichendorffs „Mondnacht“ (siehe Thema Klassik und Romantik). **(etwa 35 %)**
+  tipps:
+  - Achte auf Rahmen und direkte Rede, Rhythmus, Tierbilder.
+  - Beide benutzen liedhafte Formen.
+  loesung: |
+    **a)** Hypothese: Heine verwandelt die Klage der Weber in eine drohende Ankündigung, dass die ausgebeutete Arbeit selbst die alte Ordnung zu Grabe trägt.
+
+    Aufbau: Zwei Verse führen die Weber von außen ein, dann sprechen sie selbst. Drei Strophen verfluchen Gott, König, Vaterland, die letzte kehrt zum Anfang zurück und steigert ihn. Diese Kreisform gleicht dem Hin und Her des Schiffchens.
+
+    Sprache und Form: „keine Träne“ weist Mitleid zurück, „fletschen die Zähne“ macht sie zu gefährlichen Tieren. Später sagen sie, der König lasse sie „wie Hunde erschießen“: Die Obrigkeit hat sie zu Tieren gemacht. Die Anapher „Ein Fluch dem …“ wirkt wie eine Beschwörung. Trikolon „geäfft und gefoppt und genarrt“ steigert den Betrug durch Gott. „König der Reichen“ entlarvt den Landesvater. Verwesung („Fäulnis und Moder“) zeigt ein Land, das schon tot ist. Paarreime und der vierhebige, unregelmäßig gefüllte Vers hämmern, der Refrain „Wir weben, wir weben!“ ahmt die Maschine nach und zeigt ein Kollektiv. Statt „Deutschland“ heißt es am Ende „Altdeutschland“: Verflucht wird die alte Ordnung, nicht jede Zukunft.
+
+    Kontext: Aufstand 1844 in Schlesien, vom Militär niedergeschlagen. Das Gedicht wurde als Flugblatt verbreitet und verboten. Es gehört zur politischen Lyrik des Vormärz.
+
+    **b)** Eichendorffs Ich steht allein in einer friedlichen Natur und sucht eine höhere Heimat, seine Seele fliegt fort. Heines „wir“ steht in der Arbeitswelt, es gibt keinen Himmel, der hilft: Aus der Hoffnung auf Gott wird ein Fluch. Dort zarte Verben und Konjunktiv, hier Indikativ und harte Laute. Beide nutzen den Ton des Lieds, einmal für Harmonie, einmal als Kampfmittel. Der Unterschied zeigt den Schritt von der Romantik zum Vormärz: Dichtung soll nicht mehr von der Einheit träumen, sondern eingreifen. Gemeinsam ist ihnen die Erfahrung, dass die Gegenwart nicht heil ist.
+- n: abitur
+  titel: Glück und Ordnung bei Fontane
+  lp: [D.2-2.K3, D.2-2.K6, D.3-2.K5]
+  text: |
+    Botho von Rienäcker hat sich von der Näherin Lene Nimptsch getrennt und die reiche Käthe geheiratet. Am Ende des Romans liest Käthe aus der Zeitung vor:
+
+    ```quelle
+    „»... Ihre heute vollzogene eheliche Verbindung zeigen ergebenst an: Gideon Franke, Fabrikmeister, Magdalene Franke, geb. Nimptsch ... Nimptsch. Kannst du dir was Komischeres denken? Und dann Gideon!«
+
+    Botho nahm das Blatt, aber freilich nur, weil er seine Verlegenheit dahinter verbergen wollte. Dann gab er es ihr zurück und sagte mit soviel Leichtigkeit im Ton, als er aufbringen konnte: »Was hast du nur gegen Gideon, Käthe? Gideon ist besser als Botho.«“
+
+    Theodor Fontane, „Irrungen, Wirrungen“ (1888), Schluss
+    ```
+
+    Interpretieren Sie den Schluss. Zeigen Sie dabei, wie Fontane Gesellschaftskritik übt.
+  tipps:
+  - Was weiß Käthe nicht?
+  - 'Namen: Gideon ist eine Gestalt aus der Bibel.'
+  - Der letzte Satz ist doppeldeutig.
+  loesung: |
+    **Situation:** Ein scheinbar harmloses Frühstück. Käthe lacht über einen Namen, Botho erfährt, dass Lene geheiratet hat.
+
+    **Hypothese:** Der Schluss zeigt ein Glück, das der gesellschaftlichen Ordnung geopfert wurde, ohne dass jemand es ausspricht. Gerade die Beiläufigkeit ist die Kritik.
+
+    **Gestaltung:** Dramatische Ironie: Die Lesenden kennen Lene, Käthe nicht. Ihr „Kannst du dir was Komischeres denken?“ wirkt oberflächlich, sie urteilt nach dem Klang, also nach Stand. Der Erzähler greift nur kurz ein: „aber freilich nur, weil er seine Verlegenheit dahinter verbergen wollte“. Die Zeitung wird zur Kulisse, wie das Haus am Anfang des Romans. „Mit soviel Leichtigkeit im Ton, als er aufbringen konnte“ zeigt, wie viel Kraft die Haltung kostet.
+
+    **Der letzte Satz:** Auf der Oberfläche verteidigt Botho einen Namen. Für die Lesenden vergleicht er Männer: Gideon Franke, der bürgerliche Fabrikmeister, steht zu Lene, trotz ihrer Vergangenheit, Botho tat es nicht. Es ist sein Eingeständnis. Dass Käthe es nicht versteht, macht ihn in seiner Ehe einsam.
+
+    **Kritik:** Niemand zwang Botho mit Gewalt. Schulden der Familie und die Überzeugung, dass „Ordnung“ sein müsse, genügten. Fontane klagt nicht an, er zeigt, wie Menschen die Regeln verinnerlichen, die sie unglücklich machen. Der Adlige gesteht dem Handwerker den höheren menschlichen Wert zu, die Rangordnung kehrt sich um.
+
+    **Einordnung:** Poetischer Realismus: Gespräch, Andeutung, Alltagsgegenstand, gedämpfter Schmerz statt Katastrophe.

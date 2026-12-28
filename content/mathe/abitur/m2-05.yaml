@@ -1,0 +1,20 @@
+id: m2-05
+satz: 2
+bereich: Analysis
+gruppe: A2
+titel: Logarithmus einer Parabel
+einleitung: |
+  Gegeben ist $f(x) = \ln(5 - x^2)$ mit maximaler Definitionsmenge.
+teile:
+- nr: a
+  text: |
+    Bestimme die Definitionsmenge und die Nullstellen.
+  be: 3
+  loesung: |
+    $5 - x^2 > 0$, $D_f = ]-\sqrt{5}; \sqrt{5}[$ (1 BE). $5 - x^2 = 1$ (1 BE), $x = \pm 2$ (1 BE).
+- nr: b
+  text: |
+    Begründe ohne Ableitung, dass der Graph den Hochpunkt $(0 \mid \ln 5)$ hat.
+  be: 2
+  loesung: |
+    $5 - x^2$ hat bei $x = 0$ seinen größten Wert 5 (1 BE). Weil $\ln$ streng monoton steigend ist, hat auch $f$ dort seinen größten Wert $\ln 5$ (1 BE).

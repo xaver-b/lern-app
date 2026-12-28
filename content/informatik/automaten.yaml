@@ -1,0 +1,263 @@
+titel: Formale Sprachen und Automaten
+kurz: Grammatiken, EBNF, Syntaxdiagramme, endliche Automaten und Turingmaschinen.
+lernbereich: '13.3'
+vis:
+  - { id: automat, titel: Automat selber bauen, lp: [13.3.K3, 13.3.K5, 13.3.I5, 13.3.I6] }
+  - { id: turing, titel: Turingmaschine selber bauen, lp: [13.3.K7, 13.3.K8, 13.3.I7] }
+  - { id: ebnf, titel: EBNF und Syntaxdiagramm, lp: [13.3.K2, 13.3.I3] }
+glossar:
+  - [Alphabet, Endliche Menge von Zeichen. Auch Zeichenvorrat.]
+  - [Wort, 'Endliche Folge von Zeichen eines Alphabets.']
+  - [Formale Sprache, Menge von Wörtern über einem Alphabet.]
+  - [Syntax, 'Regeln für den Aufbau der Wörter einer Sprache.']
+  - [Semantik, Bedeutung der Wörter einer Sprache.]
+  - [Grammatik, 'Beschreibung einer formalen Sprache durch Terminale, Nichtterminale, Produktionsregeln und ein Startsymbol.']
+  - [Terminal, 'Zeichen, das im fertigen Wort vorkommt und nicht mehr ersetzt wird.']
+  - [Nichtterminal, 'Platzhalter in einer Grammatik, der durch Regeln ersetzt wird.']
+  - [EBNF, 'Erweiterte Backus-Naur-Form: kurze Schreibweise für Grammatikregeln mit Wiederholung, Auswahl und Option.']
+  - [Syntaxdiagramm, 'Grafische Darstellung einer Grammatikregel als Wege durch ein Gleisnetz.']
+  - [Ableitung, 'Folge von Regelanwendungen vom Startsymbol bis zu einem Wort.']
+  - [Ableitungsbaum, 'Baum, der zeigt, wie ein Wort aus dem Startsymbol entsteht.']
+  - [Endlicher Automat, 'Modell mit endlich vielen Zuständen, das ein Wort zeichenweise liest und akzeptiert oder ablehnt.']
+  - [Fangzustand, 'Zustand ohne Ausweg, in den ein Automat bei einem Fehler geht. Auch Fehlerzustand.']
+  - [Reguläre Sprache, 'Sprache, die von einem endlichen Automaten erkannt wird.']
+  - [Nichtdeterministisch, 'Zu einem Zustand und Zeichen kann es mehrere oder auch keinen Folgezustand geben.']
+  - [Turingmaschine, 'Rechenmodell mit endlich vielen Zuständen und einem unbegrenzten Band zum Lesen und Schreiben.']
+  - [Konfiguration, 'Momentaufnahme einer Turingmaschine: Zustand, Bandinhalt und Kopfposition.']
+  - [Turing-erkennbar, 'Sprache, deren Wörter genau von einer Turingmaschine akzeptiert werden.']
+karten:
+  - [Was ist eine formale Sprache?, Eine Menge von Wörtern über einem Alphabet.]
+  - [Unterschied zwischen Syntax und Semantik?, 'Syntax: Aufbau. Semantik: Bedeutung.']
+  - [Aus welchen vier Teilen besteht eine Grammatik?, 'Terminale, Nichtterminale, Produktionsregeln, Startsymbol.']
+  - ['Was bedeuten `[ ]` und `{ }` in EBNF?', '`[ ]`: keinmal oder einmal. `{ }`: beliebig oft, auch keinmal.']
+  - ['Wie schreibt man „mindestens eine Ziffer“ in EBNF?', '`Ziffer {Ziffer}`']
+  - [Was steht in den Blättern eines Ableitungsbaums?, 'Terminale. Von links nach rechts gelesen ergeben sie das Wort.']
+  - [Wann akzeptiert ein endlicher Automat ein Wort?, 'Wenn er nach dem letzten Zeichen in einem Endzustand ist.']
+  - [Wozu dient ein Fangzustand?, 'Er nimmt alle ungültigen Eingaben auf und wird nie mehr verlassen.']
+  - [Wann akzeptiert ein nichtdeterministischer Automat?, 'Wenn es mindestens einen Weg gibt, der in einem Endzustand endet.']
+  - [Können nichtdeterministische endliche Automaten mehr Sprachen erkennen als deterministische?, 'Nein. Zu jedem NEA gibt es einen gleichwertigen DEA, der aber größer sein kann.']
+  - ['Warum ist $a^n b^n$ nicht regulär?', 'Ein endlicher Automat hat nur endlich viele Zustände und kann sich nicht beliebig große Anzahlen von a merken.']
+  - [Was gehört zu einem Übergang einer Turingmaschine?, 'Zustand und gelesenes Zeichen, dazu geschriebenes Zeichen, Bewegung (L, R, N) und neuer Zustand.']
+  - [Was ist eine Konfiguration einer Turingmaschine?, 'Zustand, Bandinhalt und Position des Kopfs.']
+  - [Unterschied zwischen Eingabealphabet und Bandalphabet?, 'Das Bandalphabet enthält zusätzlich das leere Feld und Hilfszeichen.']
+quiz:
+  - { t: mc, f: 'Welches Wort passt zu `W = ''a'' {''b''} [''c'']`?', o: ['abbbc', 'bbc', 'abcc', 'aabc'], r: 0, e: 'Genau ein a, beliebig viele b, höchstens ein c.' }
+  - { t: mc, f: 'Welche Wörter akzeptiert der Automat aus dem Heft für „endet auf ab“?', o: ['ab', 'abab', 'aba', 'bbab'], r: [0, 1, 3], e: '`aba` endet auf a, der Automat steht dann in q1.' }
+  - { t: eingabe, f: 'Wie viele Wörter der Länge 3 gibt es über einem Alphabet mit 4 Zeichen?', antwort: ['64'], e: '$4^3 = 64$.' }
+  - { t: mc, f: 'Wann akzeptiert ein DEA das leere Wort?', o: [Nie, Immer, Wenn der Startzustand ein Endzustand ist, Wenn es einen Fangzustand gibt], r: 2, e: 'Ohne Eingabe bleibt der Automat im Startzustand.' }
+  - t: sortieren
+    f: 'Leite `( 3 )` aus der Grammatik T → Z | T + T | ( T ), Z → 1 | 2 | 3 ab.'
+    schritte: ['T', '( T )', '( Z )', '( 3 )']
+    e: 'Jeder Schritt ersetzt ein Nichtterminal nach einer Regel.'
+  - t: fehler
+    f: 'Die Grammatik soll Bezeichner beschreiben: Buchstabe zuerst, danach beliebig viele Buchstaben oder Ziffern. Welche Zeile ist falsch?'
+    schritte: ['`Name = Buchstabe {Zeichen}`', '`Zeichen = Buchstabe Ziffer`', '`Buchstabe = ''a'' | ''b'' | ''c''`', '`Ziffer = ''0'' | ''1''`']
+    r: 1
+    e: 'Es muss `Buchstabe | Ziffer` heißen. So müsste nach jedem weiteren Buchstaben eine Ziffer kommen.'
+  - { t: mc, f: 'Welche Sprachen sind regulär?', o: ['Wörter mit gerader Anzahl von a', '$a^n b^n$', 'Vierstellige PINs', 'Beliebig tief geschachtelte Klammern'], r: [0, 2], e: 'Gerade oder ungerade braucht nur zwei Zustände. Endliche Sprachen sind immer regulär. Die beiden anderen verlangen unbegrenztes Zählen.' }
+  - t: luecke
+    f: Ergänze den Text zur Turingmaschine.
+    text: 'Die Turingmaschine liest und {0} auf einem unbegrenzten {1}. Zustand, Bandinhalt und Kopfposition bilden zusammen die {2}.'
+    luecken: [{ o: [schreibt, rechnet, sortiert], r: 0 }, { o: [Band, Stapel, Register], r: 0 }, { o: [Konfiguration, Grammatik, Syntax], r: 0 }]
+    e: Das Band ist der entscheidende Unterschied zum endlichen Automaten.
+  - { t: mc, f: 'Ein NEA ist nach `101` in den möglichen Zuständen {q0, q1}. Nur q2 ist Endzustand. Was gilt?', o: ['101 wird akzeptiert.', '101 wird nicht akzeptiert.', 'Es hängt vom Zufall ab.'], r: 1, e: 'Kein möglicher Zustand ist ein Endzustand, also führt kein Weg zum Erfolg.' }
+  - { t: mc, f: 'Was passiert bei der Maschine für $a^n b^n$ aus dem Heft mit der Eingabe `aab`?', o: ['Sie akzeptiert.', 'Sie läuft endlos.', 'Sie hält in q1, weil es für □ keine Regel gibt.', 'Sie hält in q3.'], r: 2, e: 'Nach dem Streichen von a und b sucht q1 für das zweite a ein b, findet aber nur □. Ohne Regel hält die Maschine und lehnt ab.' }
+  - { t: eingabe, f: 'Ein NEA hat 4 Zustände. Wie viele Zustände (Mengen) kann ein gleichwertiger DEA nach der Mengenmethode höchstens haben?', antwort: ['16'], e: 'Eine Menge mit 4 Elementen hat $2^4 = 16$ Teilmengen.' }
+aufgaben:
+  - n: leicht
+    titel: Kennzeichen als EBNF
+    lp: [13.3.K1, 13.3.K2, 13.3.I3]
+    text: Gib für das vereinfachte Autokennzeichen aus dem Heft (ein bis drei Großbuchstaben, Bindestrich, ein oder zwei Großbuchstaben, Leerzeichen, Zahl mit ein bis vier Ziffern ohne führende Null) eine Grammatik in EBNF an und zeichne das Syntaxdiagramm der Startregel.
+    tipps: ['„Höchstens drei“ schreibst du als `B [B] [B]`.', 'Unterscheide `Ziffer` und `ZifferOhneNull`.']
+    loesung: |
+      ```ebnf
+      Kennzeichen = B [B] [B] '-' B [B] ' ' Zahl
+      Zahl        = ZifferOhneNull [Ziffer] [Ziffer] [Ziffer]
+      Ziffer      = '0' | ZifferOhneNull
+      ZifferOhneNull = '1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9'
+      B           = 'A' | 'B' | … | 'Z'
+      ```
+
+      ```syntax
+      Kennzeichen = B [B] [B] '-' B [B] '␣' Zahl
+      ```
+
+      Das Zeichen ␣ steht im Diagramm für das Leerzeichen.
+  - n: leicht
+    titel: Gerade Anzahl
+    lp: [13.3.K3, 13.3.I5]
+    text: Entwirf einen deterministischen Automaten über $\{a, b\}$, der genau die Wörter mit einer geraden Anzahl von a akzeptiert. Gib an, ob das leere Wort dazugehört.
+    tipps: ['Was muss sich der Automat merken? Es genügen zwei Zustände.', 'Ein b ändert nichts.']
+    loesung: |
+      ```bild
+      titel Automat für gerade Anzahl von a
+      text s -1 0 Start
+      doppelkreis g 0 0 gerade
+      kreis u 2.4 0 ungerade
+      pfeil s g
+      pfeil g g b
+      pfeil u u b
+      pfeil~30 g u a
+      pfeil~30 u g a
+      ```
+
+      Das leere Wort hat null a, das ist gerade. Es wird akzeptiert, weil der Startzustand Endzustand ist.
+  - n: mittel
+    titel: Automat für Gleitkommazahlen
+    lp: [13.3.K3, 13.3.I5, 13.3.K4]
+    text: Zeichne einen deterministischen Automaten für die Gleitkommazahlen aus dem Heft (`Zahl`). Verwende `z` als Abkürzung für eine beliebige Ziffer. Erläutere, wohin alle nicht gezeichneten Übergänge führen.
+    tipps: ['Zustände: Start, nach Minus, Ziffern vor dem Komma, nach dem Komma, Ziffern nach dem Komma.', 'Nur der letzte ist ein Endzustand.']
+    loesung: |
+      ```bild
+      titel Automat für Gleitkommazahlen
+      text s -0.9 0 Start
+      kreis q0 0 0 q0
+      kreis q1 0.9 1.5 q1
+      kreis q2 1.8 0 q2
+      kreis q3 3.2 0 q3
+      doppelkreis q4 4.6 0 q4
+      pfeil s q0
+      pfeil q0 q1 -
+      pfeil q0 q2 z
+      pfeil q1 q2 z
+      pfeil q2 q2 z
+      pfeil q2 q3 ,
+      pfeil q3 q4 z
+      pfeil q4 q4 z
+      ```
+
+      Alle fehlenden Übergänge führen in einen Fangzustand, der kein Endzustand ist und für jedes Zeichen in sich selbst übergeht. Den fertigen Java-Code kannst du unter „Programmieren“ selbst schreiben.
+  - n: mittel
+    titel: Vom NEA zum DEA
+    lp: [13.3.K5, 13.3.I6]
+    text: |
+      Betrachte den NEA aus dem Heft (vorletztes Zeichen ist 1).
+
+      a) Gib für das Wort `0110` nach jedem Zeichen die Menge der möglichen Zustände an. b) Entwickle daraus einen DEA, dessen Zustände Mengen sind.
+    tipps: ['Start ist {q0}.', 'Von {q0, q1} bei 1: q0 liefert q0 und q1, q1 liefert q2.', 'Es entstehen vier Mengen.']
+    loesung: |
+      a) {q0} –0→ {q0} –1→ {q0, q1} –1→ {q0, q1, q2} –0→ {q0, q2}. Enthält q2, also akzeptiert.
+
+      b)
+
+      | Zustand | bei 0 | bei 1 | Endzustand? |
+      |---|---|---|---|
+      | A = {q0} | A | B | nein |
+      | B = {q0, q1} | D | C | nein |
+      | C = {q0, q1, q2} | D | C | ja |
+      | D = {q0, q2} | A | B | ja |
+
+      ```bild
+      titel DEA, vorletztes Zeichen ist 1
+      text s -1 0 Start
+      kreis A 0 0 A
+      kreis B 2 0 B
+      doppelkreis C 4 0 C
+      doppelkreis D 2 1.8 D
+      pfeil s A
+      pfeil A A 0
+      pfeil A B 1
+      pfeil B C 1
+      pfeil C C 1
+      pfeil C D 0
+      pfeil~20 B D 0
+      pfeil~20 D B 1
+      pfeil D A 0
+      ```
+  - n: abitur
+    titel: Sprache einer Heizungssteuerung
+    lp: [13.3.K1, 13.3.K2, 13.3.K3, 13.3.I2, 13.3.I4]
+    text: |
+      Eine Heizung versteht Befehle dieser Form: Raumbuchstabe `K` oder `B`, dann `=`, dann eine Temperatur aus zwei Ziffern, die mit 1 oder 2 beginnt. Danach können beliebig viele weitere Befehle folgen, jeweils durch `;` getrennt. Beispiel: `K=21;B=18`
+
+      a) Gib eine Grammatik in EBNF an. **(4 BE)**
+
+      b) Gib eine Ableitung für `B=20` an und zeichne den Ableitungsbaum. **(4 BE)**
+
+      c) Zeichne einen deterministischen Automaten. Den Fangzustand darfst du weglassen. **(5 BE)**
+
+      d) `K=29;K=11` ist syntaktisch richtig. Erläutere, inwiefern es semantisch fragwürdig ist. **(1 BE)**
+    tipps: ['`Eingabe = Befehl {'';'' Befehl}`', 'Nach der zweiten Ziffer ist ein Wort vollständig, dort ist der Endzustand.', 'Das Semikolon führt zurück zum Anfang.']
+    loesung: |
+      a)
+
+      ```ebnf
+      Eingabe = Befehl {';' Befehl}
+      Befehl  = Raum '=' Zehner Ziffer
+      Raum    = 'K' | 'B'
+      Zehner  = '1' | '2'
+      Ziffer  = '0' | '1' | '2' | '3' | '4' | '5' | '6' | '7' | '8' | '9'
+      ```
+
+      b) Eingabe → Befehl → Raum = Zehner Ziffer → B = Zehner Ziffer → B = 2 Ziffer → B = 2 0
+
+      ```baum
+      Eingabe(Befehl(Raum(B),=,Zehner(2),Ziffer(0)))
+      ```
+
+      c)
+
+      ```bild
+      titel Automat für Heizungsbefehle
+      text s -0.9 0 Start
+      kreis q0 0 0 q0
+      kreis q1 1.4 0 q1
+      kreis q2 2.8 0 q2
+      kreis q3 4.2 0 q3
+      doppelkreis q4 5.8 0 q4
+      pfeil s q0
+      pfeil q0 q1 K, B
+      pfeil q1 q2 =
+      pfeil q2 q3 1, 2
+      pfeil q3 q4 0–9
+      pfeil~140 q4 q0 ;
+      ```
+
+      Nach einem Semikolon muss wieder ein vollständiger Befehl kommen, deshalb ist q0 kein Endzustand.
+
+      d) Derselbe Raum bekommt in einer Eingabe zwei verschiedene Temperaturen. Der Aufbau stimmt, die Bedeutung ist widersprüchlich.
+  - n: abitur
+    titel: Palindrome
+    lp: [13.3.K6, 13.3.K7, 13.3.K8, 13.3.I7]
+    text: |
+      Ein Palindrom ist ein Wort, das vorwärts und rückwärts gleich ist. Betrachtet werden Palindrome über $\{0, 1\}$, auch das leere Wort.
+
+      a) Begründe, dass diese Sprache nicht regulär ist. **(4 BE)**
+
+      b) Beschreibe die Idee einer Turingmaschine, die Palindrome erkennt, und gib ihre Übergänge an. **(8 BE)**
+
+      c) Gib die ersten fünf Konfigurationen für das Wort `101` an. **(3 BE)**
+    tipps: ['Betrachte Wörter der Form $0^n 1 0^n$.', 'Erstes Zeichen löschen, merken (im Zustand!), ans Ende laufen, vergleichen, löschen, zurück.', 'Für die gemerkte 0 und die gemerkte 1 brauchst du getrennte Zustände.', 'Bei ungerader Länge bleibt am Ende ein Zeichen übrig.']
+    loesung: |
+      a) Angenommen, ein endlicher Automat mit $k$ Zuständen erkennt die Sprache. Unter den Anfängen $0^0, 0^1, …, 0^k$ gibt es zwei, $0^i$ und $0^j$ mit $i \neq j$, nach denen er im selben Zustand ist. Dann behandelt er $0^i 1 0^i$ und $0^j 1 0^i$ gleich. Das erste ist ein Palindrom, das zweite nicht. Widerspruch.
+
+      b) Die Maschine löscht das erste Zeichen und merkt es sich im Zustand. Dann läuft sie nach rechts und vergleicht das letzte Zeichen. Stimmt es überein, wird es gelöscht, der Kopf läuft zurück und alles beginnt von vorne. Bleibt höchstens ein Zeichen übrig, ist das Wort ein Palindrom.
+
+      ```tm
+      start q0
+      ende qe
+      q0 0 -> r0 □ R
+      q0 1 -> r1 □ R
+      q0 □ -> qe □ N
+      r0 0 -> r0 0 R
+      r0 1 -> r0 1 R
+      r0 □ -> p0 □ L
+      p0 0 -> z □ L
+      p0 □ -> qe □ N
+      r1 0 -> r1 0 R
+      r1 1 -> r1 1 R
+      r1 □ -> p1 □ L
+      p1 1 -> z □ L
+      p1 □ -> qe □ N
+      z 0 -> z 0 L
+      z 1 -> z 1 L
+      z □ -> q0 □ R
+      ```
+
+      `r0` und `r1`: nach rechts laufen mit gemerkter 0 oder 1. `p0` und `p1`: letztes Zeichen prüfen. `z`: zurück.
+
+      c) `q0 101`, `□ r1 01`, `□0 r1 1`, `□01 r1 □`, `□0 p1 1`
+programme:
+  - { id: gleitkomma, n: leicht, lp: [13.3.K4], datei: Pruefautomat, titel: Automat für Gleitkommazahlen, text: 'Setze den Automaten für Zahlen wie `-3,14` um. Zustand 4 ist der einzige Endzustand, Zustand 5 der Fangzustand.', tipps: ['In `pruefen`: für jedes Zeichen einmal `schalten(wort.charAt(i))`.', 'Von Zustand 2 geht es bei `,` nach 3. Bei einer Ziffer bleibt der Zustand.', 'Vergiss kein `break`.'] }
+  - { id: automat, n: mittel, lp: [13.3.K4, 13.3.I5], datei: Automat, titel: Ein Automat für alle Sprachen, text: 'Statt den Automaten fest zu programmieren, liest diese Klasse ihn aus einer Tabelle. Zähle außerdem rekursiv, wie viele Wörter einer Länge akzeptiert werden.', tipps: ['`alphabet.indexOf(zeichen)` liefert die Spalte oder −1.', '`zustand = tabelle[zustand][nummer];`', 'Rekursion: Bei Restlänge 0 zählt der Zustand 1, wenn er Endzustand ist. Sonst summiere über alle Folgezustände.'] }
+  - { id: turing, n: abitur, lp: [13.3.K7, 13.3.I7], datei: Turingmaschine, titel: Turingmaschine simulieren, text: 'Vervollständige den Simulator. Getestet wird er mit einer Maschine, die zu einer Binärzahl 1 addiert.', tipps: ['Eine Regel passt, wenn `r.zustand.equals(zustand)` und `r.liest == zeichen` ist.', 'Pro Schritt: schreiben, `kopf` bewegen, Zustand wechseln.', 'Ohne passende Regel: `return false;`'] }

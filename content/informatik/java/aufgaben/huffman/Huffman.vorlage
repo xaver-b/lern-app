@@ -1,0 +1,16 @@
+public class Huffman {
+  /** Liest Bits und gibt den Text zurück: 0 heißt links, 1 heißt rechts. */
+  public static String decodieren(HuffmanKnoten wurzel, String bits) {
+    String text = "";
+    HuffmanKnoten aktuell = wurzel;
+    for (int i = 0; i < bits.length(); i++) {
+      // Einen Schritt nach unten gehen. Am Blatt: Zeichen merken und zurück zur Wurzel.
+    }
+    return text;
+  }
+
+  /** Sucht rekursiv das Codewort eines Zeichens, null wenn es fehlt. */
+  public static String codewort(HuffmanKnoten k, char gesucht) {
+    return null;
+  }
+}

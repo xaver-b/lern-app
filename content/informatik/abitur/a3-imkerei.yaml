@@ -1,0 +1,119 @@
+id: a3
+bereich: III
+satz: 1
+titel: Vernetzte Imkerei
+einleitung: Eine Imkerei stattet ihre Bienenstöcke mit Waagen, Temperaturfühlern und Mikrofonen aus. Jeder Stock hat einen Mikrocontroller, der Messwerte über Mobilfunk an einen Server im Internet sendet. Bei Hitze öffnet ein kleiner Motor eine Lüftungsklappe. Der Imker sieht die Werte in einer App und kann die Klappe von dort bedienen.
+teile:
+  - nr: 1a
+    text: Erläutere an diesem Beispiel den Begriff „Internet der Dinge“. Ordne dabei die Begriffe Sensor, Aktor, Client und Server zu.
+    be: 4
+    loesung: |
+      Im Internet der Dinge sind Gegenstände mit Sensoren und Aktoren vernetzt und tauschen selbstständig Daten aus. Hier: Sensoren sind Waage, Temperaturfühler und Mikrofon. Aktor ist der Motor der Lüftungsklappe. Clients sind die Mikrocontroller und die App. Server ist der Rechner im Internet, der Werte annimmt und bereitstellt.
+
+      Begriff 2 BE, Zuordnung 2 BE.
+  - nr: 1b
+    text: Beschreibe zwei unterschiedliche Angriffsszenarien auf dieses System. Gib jeweils das verletzte Schutzziel an.
+    be: 6
+    loesung: |
+      **Szenario 1:** Die App ist mit einem kurzen Passwort geschützt. Ein Angreifer probiert automatisch häufige Passwörter durch, meldet sich an und schließt an einem heißen Tag alle Klappen. Verletzt ist vor allem die Authentizität: Die Befehle stammen nicht vom Imker. Weil der Angreifer die Klappenstellung unbefugt ändert, ist auch die Integrität des Systems betroffen.
+
+      **Szenario 2:** Angenommen, die Messwerte werden mit Standortangabe unverschlüsselt übertragen. Ein Dieb liest mit und erfährt, wo wertvolle Völker stehen. Verletzt ist die Vertraulichkeit.
+
+      Je Szenario Ablauf 2 BE, Schutzziel 1 BE. Andere passende Szenarien sind gleichwertig.
+  - nr: 1c
+    text: Nenne je eine organisatorische, technische und physische Maßnahme und begründe, warum auch damit keine vollständige Sicherheit erreicht wird.
+    be: 4
+    loesung: |
+      Organisatorisch: Regel für lange Passwörter und feste Zuständigkeit für Updates. Technisch: verschlüsselte Übertragung mit eigenem Schlüssel je Gerät. Physisch: abschließbares Gehäuse für den Mikrocontroller. Vollständige Sicherheit gibt es nicht, weil Software unbekannte Fehler enthält, Menschen Fehler machen und jeder weitere Schutz Geld kostet, das in einem sinnvollen Verhältnis zum Schaden stehen muss.
+
+      Je Maßnahme 1 BE, Begründung 1 BE.
+  - nr: 2a
+    vor: |
+      Sechs Stöcke sollen mit k-Means in Gruppen eingeteilt werden. Angegeben sind skalierte Werte für Gewicht und Aktivität:
+
+      S1 (2|1), S2 (3|2), S3 (8|7), S4 (4|3), S5 (9|6), S6 (7|8)
+    text: Führe den Algorithmus für $k = 2$ mit den Startzentren $Z_1 = (2|1)$ und $Z_2 = (3|2)$ durch, bis er endet. Gib in jedem Durchlauf die Zuordnung und die neuen Zentren an.
+    be: 6
+    loesung: |
+      | Durchlauf | Cluster 1 | Cluster 2 | neues $Z_1$ | neues $Z_2$ |
+      |---|---|---|---|---|
+      | 1 | S1 | S2, S3, S4, S5, S6 | (2\|1) | (6,2\|5,2) |
+      | 2 | S1, S2, S4 | S3, S5, S6 | (3\|2) | (8\|7) |
+      | 3 | S1, S2, S4 | S3, S5, S6 | unverändert | unverändert |
+
+      Zur Kontrolle im zweiten Durchlauf bei S4 mit quadrierten Abständen: zu $Z_1$ ist es $2^2 + 2^2 = 8$, zu $Z_2$ ist es $2{,}2^2 + 2{,}2^2 = 9{,}68$.
+
+      Durchlauf 1 2 BE, Durchlauf 2 3 BE, Abbruch erkannt 1 BE.
+  - nr: 2b
+    text: Erläutere, wie man mit der Ellbogenmethode ein geeignetes $k$ findet, und begründe, warum man $k$ nicht einfach möglichst groß wählt.
+    be: 3
+    loesung: |
+      Man führt k-Means für mehrere $k$ durch und trägt jeweils die Summe der quadrierten Abstände zum eigenen Zentrum auf. Wo die Kurve von steil nach flach abknickt, bringt ein weiteres Cluster nur noch wenig. Dieses $k$ wählt man. Bei großem $k$ wird die Summe zwar immer kleiner, bei $k = 6$ hier sogar 0, aber dann ist jeder Stock eine eigene Gruppe und man erfährt nichts über Gemeinsamkeiten.
+
+      Methode 2 BE, Begründung 1 BE.
+  - nr: 3a
+    vor: |
+      Ein künstliches neuronales Netz soll warnen, wenn ein Volk bald ausschwärmt. Eingaben sind die skalierten Werte Gewicht $x_1$ und Lautstärke $x_2$.
+
+      ```bild
+      titel Netz zur Schwarmwarnung
+      kreis x1 0 0 x1
+      kreis x2 0 2.4 x2
+      kreis h1 3 0 h1
+      kreis h2 3 2.4 h2
+      kreis o 5.4 1.2 o
+      pfeil x1 h1 1
+      pfeil~-45 x2 h1 2
+      pfeil~-45 x1 h2 -1
+      pfeil x2 h2 3
+      pfeil h1 o 2
+      pfeil h2 o 1
+      ```
+
+      Alle Neuronen der verdeckten Schicht und der Ausgabeschicht verwenden Heaviside. Die Schwellenwerte sind 2 für $h_1$, 1 für $h_2$ und 3 für $o$.
+    text: Berechne die Ausgabe für die Eingaben $(x_1; x_2) = (1; 1)$ und $(1; 0{,}5)$. Bei beiden ist der Sollwert 1. Gib jeweils die quadrierte Abweichung an.
+    be: 5
+    loesung: |
+      (1; 1): $h_1$: $1 + 2 = 3 \ge 2$, also 1. $h_2$: $-1 + 3 = 2 \ge 1$, also 1. $o$: $2 + 1 = 3 \ge 3$, also **1**. Abweichung 0.
+
+      (1; 0,5): $h_1$: $1 + 1 = 2 \ge 2$, also 1. $h_2$: $-1 + 1{,}5 = 0{,}5 < 1$, also 0. $o$: $2 + 0 = 2 < 3$, also **0**. Quadrierte Abweichung $(0 - 1)^2 = 1$.
+
+      Je Eingabe 2 BE, Abweichungen 1 BE.
+  - nr: 3b
+    text: Beschreibe allgemein die Zielsetzung der Fehlerrückführung. Nenne außerdem zwei Hyperparameter und erläutere, woran man Überanpassung erkennt.
+    be: 4
+    loesung: |
+      Die Fehlerrückführung bestimmt von der Ausgabe rückwärts, wie jedes Gewicht (und jeder Schwellenwert) geändert werden muss, damit die Kostenfunktion kleiner wird. Hyperparameter sind zum Beispiel die Zahl der verdeckten Schichten und die Lernrate. Überanpassung erkennt man daran, dass die Kosten bei Trainingsdaten weiter sinken, bei unbekannten Testdaten aber steigen oder deutlich höher bleiben.
+
+      Zielsetzung 2 BE, Hyperparameter 1 BE, Überanpassung 1 BE.
+  - nr: 4
+    vor: |
+      Die Abstammung der Königinnen steht in einer Wissensbasis. `stammt_ab(luise, alma).` bedeutet: Luise stammt direkt von Alma ab.
+
+      ```prolog
+      stammt_ab(luise, alma).
+      stammt_ab(minna, alma).
+      stammt_ab(olga, luise).
+      stammt_ab(paula, olga).
+      sanftmuetig(alma).
+      sanftmuetig(olga).
+      sanftmuetig(paula).
+      ```
+    text: Ergänze Regeln für ein Prädikat `nachkomme(X, Y)`, das auch über mehrere Generationen gilt. Formuliere eine Anfrage nach allen sanftmütigen Nachkommen von Alma und gib das Ergebnis an.
+    be: 4
+    loesung: |
+      ```prolog
+      nachkomme(X, Y) :- stammt_ab(X, Y).
+      nachkomme(X, Y) :- stammt_ab(X, Z), nachkomme(Z, Y).
+      ```
+
+      `?- nachkomme(X, alma), sanftmuetig(X).` liefert olga und paula.
+
+      Regeln 2 BE, Anfrage 1 BE, Ergebnis 1 BE.
+  - nr: 5
+    text: Eine Versicherung möchte die Daten aller Imkereien mit KI auswerten und Beiträge danach festlegen. Nimm dazu aus Sicht einzelner Imker und aus Sicht der Gesellschaft Stellung.
+    be: 4
+    loesung: |
+      Einzelne Imker: Wer gut arbeitet, zahlt vielleicht weniger. Dafür gibt man Einblick in seinen Betrieb, und eine falsche Einstufung ist schwer nachzuvollziehen und anzufechten. Gesellschaft: Krankheiten könnten früh erkannt und Bestände geschützt werden. Kleine Betriebe ohne Technik könnten aber benachteiligt werden. Mögliches Urteil: vertretbar, wenn die Teilnahme freiwillig ist, die Regeln offenliegen und ein Mensch entscheidet.
+
+      Beide Sichten 2 BE, begründetes Urteil 2 BE.

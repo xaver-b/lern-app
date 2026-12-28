@@ -1,0 +1,17 @@
+public class Netz {
+  /** Eine Schicht mit Identität als Aktivierung. gewichte[j][i] führt von Neuron i zu Neuron j der nächsten Schicht. */
+  public static double[] schicht(double[][] gewichte, double[] eingabe) {
+    double[] ausgabe = new double[gewichte.length];
+    return ausgabe;
+  }
+
+  /** Alle Schichten nacheinander durchrechnen. */
+  public static double[] forward(double[][][] netz, double[] eingabe) {
+    return eingabe;
+  }
+
+  /** Summe der quadrierten Abweichungen. */
+  public static double kosten(double[] ausgabe, double[] soll) {
+    return -1;
+  }
+}

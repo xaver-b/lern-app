@@ -1,0 +1,290 @@
+titel: Radioaktivität und Kernenergie
+kurz: Nachweis, Zerfallsgesetz, Altersbestimmung, Strahlenschutz, Kernreaktor
+lernbereich: 13.4-2
+vis:
+- id: zerfall
+  titel: Radioaktiver Zerfall als Zufall
+  lp: [13.4-2.K2, 13.4-2.I2]
+- id: kettenreaktion
+  titel: Kettenreaktion
+  lp: [13.4-2.K5, 13.4-2.I5]
+glossar:
+- [Aktivität, '$A = -\dot{N}$, Zahl der Zerfälle pro Sekunde. Einheit Becquerel: $1\ Bq = \frac{1}{s}$.']
+- [Halbwertszeit, 'Zeit, in der die Hälfte der anfangs vorhandenen Kerne zerfällt.']
+- [Zerfallskonstante, '$\lambda = \frac{\ln 2}{T}$, Zerfallswahrscheinlichkeit pro Zeit.']
+- [Nullrate, 'Zählrate ohne Präparat, verursacht durch natürliche Strahlung.']
+- [Energiedosis, '$D = \frac{E}{m}$, absorbierte Energie pro Masse. Einheit Gray: $1\ Gy = 1\ \frac{J}{kg}$.']
+- [Äquivalentdosis, '$H = w \cdot D$, berücksichtigt die unterschiedliche biologische Wirkung der Strahlungsarten. Einheit Sievert.']
+- [Kettenreaktion, 'Jede Spaltung setzt Neutronen frei, die weitere Kerne spalten.']
+- [Moderator, 'Stoff im Reaktor (meist Wasser), der schnelle Neutronen abbremst, damit sie leichter spalten.']
+- [Steuerstab, 'Stab aus einem Stoff, der Neutronen absorbiert und so die Kettenreaktion regelt.']
+karten:
+- - Zerfallsgesetz?
+  - $N(t) = N_0 \cdot e^{-\lambda t} = N_0 \cdot \left(\frac{1}{2}\right)^{\frac{t}{T}}$
+- - Zusammenhang von Aktivität und Kernzahl?
+  - $A = \lambda \cdot N$
+- - Wie funktioniert ein Geiger-Müller-Zähler?
+  - Strahlung ionisiert Gas im Zählrohr. Die Elektronen werden zum Draht beschleunigt und lösen eine Elektronenlawine aus. Der Stromstoß wird gezählt.
+- - Reichweite und Abschirmung von $\alpha$-Strahlung?
+  - Wenige Zentimeter in Luft, Papier genügt
+- - Abschirmung von $\beta$-Strahlung?
+  - Einige Millimeter Aluminium
+- - Abschirmung von $\gamma$-Strahlung?
+  - Nur schwächbar, zum Beispiel mit dickem Blei oder Beton
+- - Warum streuen Zählraten auch bei gleicher Aktivität?
+  - Der einzelne Zerfall ist zufällig. Vorhersagbar ist nur das Verhalten vieler Kerne.
+- - Prinzip der C14-Methode?
+  - Lebewesen tauschen Kohlenstoff mit der Umgebung aus. Nach dem Tod zerfällt C-14 mit $T = 5730\ a$, aus dem Restanteil folgt das Alter.
+- - Die A-Regeln des Strahlenschutzes?
+  - Abstand halten, Abschirmung nutzen, Aufenthalt kurz halten, Aktivität klein halten, Aufnahme in den Körper vermeiden
+- - Natürliche Strahlenbelastung in Deutschland?
+  - Im Mittel rund 2,1 mSv pro Jahr, gut die Hälfte davon durch Radon und seine Folgeprodukte
+- - Wichtungsfaktoren?
+  - '$\alpha$: 20, $\beta$ und $\gamma$: 1'
+- - Aufgaben des Wassers im Druckwasserreaktor?
+  - Moderator (bremst Neutronen) und Kühlmittel (transportiert die Energie ab)
+- - Bedingung für den gleichmäßigen Betrieb eines Reaktors?
+  - Im Mittel löst genau ein Neutron jeder Spaltung eine weitere Spaltung aus.
+quiz:
+- t: mc
+  f: Nach drei Halbwertszeiten sind noch wie viele der Kerne vorhanden?
+  o:
+  - ein Achtel
+  - ein Drittel
+  - ein Sechstel
+  - keine
+  r: 0
+  e: $\left(\frac{1}{2}\right)^3$
+- t: eingabe
+  f: Ein Präparat hat die Aktivität 640 kBq und die Halbwertszeit 6 h. Wie groß ist die Aktivität nach 24 h in kBq?
+  antwort:
+  - '40'
+  - 40 kBq
+  e: 'Vier Halbwertszeiten: $\frac{640}{16}$'
+- t: mc
+  f: Ein Kern hat schon zehn Halbwertszeiten überlebt. Wie groß ist die Wahrscheinlichkeit, dass er in der nächsten Halbwertszeit zerfällt?
+  o:
+  - 50 %
+  - fast 100 %
+  - 0,1 %
+  - nicht angebbar
+  r: 0
+  e: Kerne altern nicht.
+- t: luecke
+  f: Ergänze.
+  text: $\alpha$-Strahler sind {0} besonders gefährlich, weil sie auf kurzer Strecke {1} Energie abgeben.
+  luecken:
+  - o:
+    - im Körper
+    - außerhalb des Körpers
+    r: 0
+  - o:
+    - viel
+    - wenig
+    r: 0
+  e: Von außen hält sie schon die oberste Hautschicht ab.
+- t: fehler
+  f: 'Zählrate mit Präparat: 520 pro Minute, Nullrate 20 pro Minute. Nach einer Halbwertszeit wird erneut gemessen. Welche Aussage ist falsch?'
+  schritte:
+  - Vom Präparat stammen anfangs 500 pro Minute.
+  - Später stammen vom Präparat 250 pro Minute.
+  - Gemessen werden dann 260 pro Minute.
+  - Die Nullrate ist beide Male dabei.
+  r: 2
+  e: Gemessen werden $250 + 20 = 270$ pro Minute.
+- t: sortieren
+  f: Ordne die Vorgänge in einem Kernkraftwerk mit Druckwasserreaktor.
+  schritte:
+  - Neutron spaltet Urankern
+  - Spaltprodukte erwärmen den Brennstoff und das Wasser
+  - Im Dampferzeuger entsteht Dampf in einem zweiten Kreislauf
+  - Dampf treibt die Turbine an
+  - Generator liefert elektrische Energie
+  e: Die beiden Kreisläufe halten radioaktives Wasser von der Turbine fern.
+- t: mc
+  f: Was gehört zu den Maßnahmen gegen Strahlung?
+  o:
+  - Abstand vergrößern
+  - Aufenthaltsdauer verkürzen
+  - Raum abkühlen
+  - Blei verwenden
+  r: [0, 1, 3]
+  e: Die Temperatur hat keinen Einfluss auf den Zerfall.
+- t: mc
+  f: Steuerstäbe werden weiter in den Reaktorkern eingefahren. Was passiert?
+  o:
+  - Die Leistung sinkt, weil mehr Neutronen absorbiert werden.
+  - Die Leistung steigt, weil mehr Brennstoff da ist.
+  - Die Neutronen werden schneller.
+  - Nichts
+  r: 0
+  e: Es stehen weniger Neutronen für Spaltungen bereit.
+- t: eingabe
+  f: Ein 70 kg schwerer Mensch absorbiert 0,014 J Gammastrahlung gleichmäßig. Wie groß ist die Energiedosis in mGy?
+  antwort:
+  - 0,2
+  - 0,20
+  - 0,2 mGy
+  e: $\frac{0{,}014\ J}{70\ kg} = 2{,}0 \cdot 10^{-4}\ Gy$
+- t: mc
+  f: Warum ist die C14-Methode für Dinosaurierknochen ungeeignet?
+  o:
+  - Nach vielen Millionen Jahren ist praktisch kein C-14 mehr vorhanden.
+  - Knochen enthalten keinen Kohlenstoff.
+  - Dinosaurier nahmen kein C-14 auf.
+  - Die Halbwertszeit ist zu lang.
+  r: 0
+  e: Brauchbar ist sie bis etwa 50 000 Jahre.
+aufgaben:
+- n: leicht
+  titel: Iod in der Medizin
+  lp: [13.4-2.K3, 13.4-2.I2]
+  text: |
+    Ein Präparat mit $^{131}I$ (Halbwertszeit 8,0 Tage) hat die Aktivität $400\ MBq$.
+
+    a) Wie groß ist die Aktivität nach 24 Tagen und nach 10 Tagen?
+
+    b) Nach welcher Zeit ist sie auf $4{,}0\ MBq$ gesunken?
+  tipps:
+  - $A(t) = A_0 \cdot \left(\frac{1}{2}\right)^{\frac{t}{T}}$
+  - Für b) logarithmieren.
+  loesung: |
+    a) 24 Tage sind drei Halbwertszeiten: $50\ MBq$. $A(10\ d) = 400\ MBq \cdot 2^{-\frac{10}{8{,}0}} = 168\ MBq$.
+
+    b) $2^{-\frac{t}{T}} = 0{,}010$, $t = T \cdot \frac{\ln 100}{\ln 2} = 8{,}0\ d \cdot 6{,}64 = 53\ d$.
+- n: leicht
+  titel: Dosis berechnen
+  lp: [13.4-2.K4, 13.4-2.I4]
+  text: |
+    Eine Person ($80\ kg$) nimmt einen $\alpha$-Strahler auf. Im Körper werden $4{,}0\ mJ$ absorbiert. (Vereinfachung: gleichmäßig verteilt.)
+
+    a) Berechne Energiedosis und Äquivalentdosis.
+
+    b) Vergleiche mit der mittleren natürlichen Belastung von $2{,}1\ mSv$ pro Jahr.
+
+    c) Warum ist die Annahme der gleichmäßigen Verteilung problematisch?
+  tipps:
+  - $D = \frac{E}{m}$, $H = 20 \cdot D$ für $\alpha$
+  loesung: |
+    a) $D = \frac{4{,}0 \cdot 10^{-3}\ J}{80\ kg} = 5{,}0 \cdot 10^{-5}\ Gy$, $H = 20 \cdot D = 1{,}0\ mSv$.
+
+    b) Knapp die Hälfte der natürlichen Jahresbelastung.
+
+    c) $\alpha$-Strahlung reicht im Gewebe nur Bruchteile eines Millimeters weit. Die Energie wird dort abgegeben, wo sich der Stoff anreichert, zum Beispiel in Lunge oder Knochen. Dieses Gewebe erhält eine viel höhere Dosis als der Durchschnitt.
+- n: mittel
+  titel: Messreihe auswerten
+  lp: [13.4-2.K2, 13.4-2.K1, 13.4-2.I1, 13.4-2.I2]
+  text: |
+    Mit einem Geiger-Müller-Zähler misst man bei einem kurzlebigen Präparat (die Nullrate ist schon abgezogen):
+
+    | $t$ in s | 0 | 60 | 120 | 180 | 240 |
+    |---|---|---|---|---|---|
+    | Impulse pro 10 s | 820 | 485 | 290 | 170 | 102 |
+
+    a) Beschreibe, wie der Zähler Strahlung nachweist.
+
+    b) Prüfe, ob das Zerfallsgesetz erfüllt ist, und bestimme die Halbwertszeit.
+
+    c) Eine zweite Messung liefert bei 120 s nur 276 Impulse. Erkläre, warum das kein Fehler sein muss.
+  tipps:
+  - Quotienten aufeinanderfolgender Werte
+  - $T = \frac{t \cdot \ln 2}{\ln\frac{N_0}{N}}$
+  loesung: |
+    a) Die Strahlung ionisiert Gasatome im Zählrohr. Zwischen Rohr und Draht liegt eine hohe Spannung. Die freien Elektronen werden zum Draht beschleunigt und ionisieren auf dem Weg weitere Atome, eine Lawine entsteht. Der kurze Stromstoß wird als Impuls gezählt.
+
+    b) Quotienten: 0,59; 0,60; 0,59; 0,60. Fast konstant, also exponentieller Zerfall. $\lambda = \frac{\ln\frac{820}{102}}{240\ s} = 8{,}7 \cdot 10^{-3}\ \frac{1}{s}$, $T = \frac{\ln 2}{\lambda} = 80\ s$.
+
+    c) Jeder Kern zerfällt zufällig. Die Zahl der Impulse schwankt deshalb um den Erwartungswert, typisch um etwa die Wurzel daraus: $\sqrt{290} \approx 17$. Eine Abweichung von 14 ist normal.
+- n: mittel
+  titel: Alter einer Holzprobe
+  lp: [13.4-2.K3, 13.4-2.I3]
+  text: |
+    Holz aus einem Fund hat pro Gramm Kohlenstoff noch 60 % der $^{14}C$-Aktivität von lebendem Holz ($T = 5730\ a$).
+
+    a) Erkläre das Prinzip der C14-Methode.
+
+    b) Berechne das Alter.
+
+    c) Die Aktivität ist nur auf $\pm 2$ Prozentpunkte genau bekannt. In welchem Bereich liegt das Alter?
+  tipps:
+  - $0{,}60 = 2^{-\frac{t}{T}}$
+  - Rechne mit 58 % und 62 %.
+  loesung: |
+    a) In der Atmosphäre entsteht ständig $^{14}C$ durch kosmische Strahlung. Pflanzen nehmen es mit CO₂ auf, Tiere und Menschen über die Nahrung. Solange ein Organismus lebt, bleibt der Anteil etwa gleich. Nach dem Tod kommt nichts nach, das $^{14}C$ zerfällt. Aus dem Restanteil berechnet man die Zeit seit dem Tod.
+
+    b) $t = -T \cdot \frac{\ln 0{,}60}{\ln 2} = 4{,}2 \cdot 10^3\ a$.
+
+    c) 62 %: $3{,}95 \cdot 10^3\ a$, 58 %: $4{,}50 \cdot 10^3\ a$. Das Alter liegt zwischen rund 3950 und 4500 Jahren.
+- n: mittel
+  titel: Regeln des Strahlenschutzes
+  lp: [13.4-2.K4, 13.4-2.I4]
+  text: |
+    Eine kleine $\gamma$-Quelle erzeugt in $1{,}0\ m$ Abstand die Dosisleistung $40\ \mu\frac{Sv}{h}$. Die Strahlung breitet sich gleichmäßig in alle Richtungen aus.
+
+    a) Begründe, dass die Dosisleistung mit dem Quadrat des Abstands abnimmt, und berechne sie für $4{,}0\ m$.
+
+    b) $1{,}2\ cm$ Blei halbieren diese Strahlung. Berechne die Dosisleistung in $1{,}0\ m$ hinter $3{,}6\ cm$ Blei.
+
+    c) Wie lange darf man sich ohne Schutz in $1{,}0\ m$ Abstand aufhalten, bis $1{,}0\ mSv$ erreicht ist?
+
+    d) Für welche Quellen gilt das Abstandsgesetz nicht?
+  tipps:
+  - Kugeloberfläche $4\pi r^2$
+  loesung: |
+    a) Dieselbe Strahlung verteilt sich auf eine Kugeloberfläche, die mit $r^2$ wächst. Bei vierfachem Abstand ein Sechzehntel: $2{,}5\ \mu\frac{Sv}{h}$.
+
+    b) Drei Halbwertsdicken: $\frac{40}{8} = 5{,}0\ \mu\frac{Sv}{h}$.
+
+    c) $\frac{1000\ \mu Sv}{40\ \mu Sv/h} = 25\ h$.
+
+    d) Für ausgedehnte Quellen, wenn man nahe dran ist (zum Beispiel verseuchter Boden), für gebündelte Strahlung und für $\alpha$- und $\beta$-Strahlung, die schon in Luft absorbiert wird.
+- n: abitur
+  titel: Pilze mit Cäsium
+  lp: [13.4-2.K3, 13.4-2.K4, 13.4-2.I2, 13.4-2.I4]
+  text: |
+    Nach dem Reaktorunfall von Tschernobyl 1986 gelangte $^{137}Cs$ ($T = 30\ a$) auch in bayerische Wälder. Wildpilze aus einer Probe haben heute $1200\ Bq$ pro Kilogramm. Im Handel sind höchstens $600\ \frac{Bq}{kg}$ erlaubt. Beim Verzehr rechnet man mit $1{,}3 \cdot 10^{-8}\ Sv$ pro aufgenommenem Becquerel.
+
+    a) Wie viel Prozent des 1986 abgelagerten $^{137}Cs$ waren 2026 noch vorhanden? **(3 BE)**
+
+    b) Berechne die Masse des $^{137}Cs$ in einem Kilogramm Pilze (Masse eines Atoms: $137\ u$). **(5 BE)**
+
+    c) Jemand isst $200\ g$. Berechne die Dosis und vergleiche mit der natürlichen Jahresbelastung von $2{,}1\ mSv$. **(4 BE)**
+
+    d) Beurteile die Aussage: „Der Grenzwert ist überschritten, also sind die Pilze gefährlich.“ **(3 BE)**
+  tipps:
+  - $40\ a$ sind $\frac{4}{3}$ Halbwertszeiten.
+  - $N = \frac{A}{\lambda}$, $T$ in Sekunden
+  - $1\ a = 3{,}16 \cdot 10^7\ s$
+  loesung: |
+    a) $2^{-\frac{40}{30}} = 0{,}40$, also rund 40 %.
+
+    b) $\lambda = \frac{\ln 2}{30 \cdot 3{,}16 \cdot 10^7\ s} = 7{,}3 \cdot 10^{-10}\ \frac{1}{s}$. $N = \frac{1200}{7{,}3 \cdot 10^{-10}} = 1{,}6 \cdot 10^{12}$. $m = 1{,}6 \cdot 10^{12} \cdot 137 \cdot 1{,}66 \cdot 10^{-27}\ kg = 3{,}7 \cdot 10^{-13}\ kg$, weniger als ein milliardstel Gramm.
+
+    c) $240\ Bq \cdot 1{,}3 \cdot 10^{-8}\ \frac{Sv}{Bq} = 3{,}1\ \mu Sv$. Das sind etwa 0,15 % der natürlichen Jahresbelastung.
+
+    d) Der Grenzwert ist aus Vorsicht niedrig angesetzt und gilt für den Handel, wo viele Menschen dauerhaft essen könnten. Eine einzelne Mahlzeit ändert das Risiko kaum. Ganz ohne Risiko ist keine Dosis, wenn man wie im Strahlenschutz üblich annimmt, dass auch kleine Dosen das Krebsrisiko entsprechend wenig erhöhen. Diese Annahme ist für sehr kleine Dosen nicht direkt messbar. Wer regelmäßig Wildpilze isst, sollte die Menge begrenzen.
+- n: abitur
+  titel: Kernreaktor und Energieversorgung
+  lp: [13.4-2.K5, 13.4-2.I5]
+  text: |
+    Ein Druckwasserreaktor hat die thermische Leistung $3{,}0\ GW$. Pro Spaltung von $^{235}U$ werden rund $200\ MeV$ frei.
+
+    a) Beschreibe Aufbau und Funktion von Brennstäben, Moderator, Steuerstäben und Kühlmittel. **(4 BE)**
+
+    b) Berechne die Zahl der Spaltungen pro Sekunde und die Masse an $^{235}U$, die pro Tag gespalten wird. **(5 BE)**
+
+    c) Erkläre, warum ein Druckwasserreaktor bei Verlust des Wassers zwar aufhört, Kerne zu spalten, aber trotzdem weiter gekühlt werden muss. **(3 BE)**
+
+    d) Deutschland hat im April 2023 die letzten Kernkraftwerke abgeschaltet, andere Länder bauen neue. Nimm begründet Stellung zur Kernenergienutzung und nenne eine Handlungsoption für die Energieversorgung. **(5 BE)**
+  tipps:
+  - $200\ MeV = 3{,}2 \cdot 10^{-11}\ J$
+  - Wasser ist Moderator und Kühlmittel.
+  - Was passiert mit den Spaltprodukten?
+  loesung: |
+    a) Brennstäbe enthalten Uran mit einigen Prozent $^{235}U$, dort finden die Spaltungen statt. Der Moderator (Wasser) bremst die schnellen Neutronen ab, denn langsame spalten $^{235}U$ viel häufiger. Steuerstäbe absorbieren Neutronen und regeln so die Leistung. Das Kühlmittel (ebenfalls Wasser) transportiert die Energie zum Dampferzeuger.
+
+    b) $\frac{3{,}0 \cdot 10^9\ W}{3{,}2 \cdot 10^{-11}\ J} = 9{,}4 \cdot 10^{19}$ pro Sekunde. Pro Tag: $9{,}4 \cdot 10^{19} \cdot 86\,400 = 8{,}1 \cdot 10^{24}$ Kerne, Masse $8{,}1 \cdot 10^{24} \cdot 235 \cdot 1{,}66 \cdot 10^{-27}\ kg = 3{,}2\ kg$.
+
+    c) Ohne Wasser fehlt der Moderator, die Neutronen bleiben schnell und spalten kaum noch: Die Kettenreaktion endet. Die Spaltprodukte sind aber radioaktiv und geben durch ihren Zerfall weiter Energie ab (Nachzerfallswärme, anfangs einige Prozent der Leistung). Ohne Kühlung schmilzt der Kern.
+
+    d) Eine gute Antwort nennt Argumente beider Seiten, zum Beispiel wenig CO₂ und gleichmäßige Leistung gegenüber Unfallrisiko, ungelöster Endlagerung und hohen Baukosten, gewichtet sie und kommt zu einem Schluss. Handlungsoptionen: Ausbau von Wind und Sonne mit Speichern und Netzen, Strom sparen, europäischer Verbund. Bewertet wird die Begründung, nicht die Meinung.

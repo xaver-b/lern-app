@@ -1,0 +1,20 @@
+id: m1-08
+satz: 1
+bereich: Stochastik
+gruppe: A2
+titel: Faires Spiel
+einleitung: |
+  Bei einem Spiel beträgt der Gewinn $-2$ € mit der Wahrscheinlichkeit $\frac{1}{2}$, 1 € mit der Wahrscheinlichkeit $a$ und 4 € mit der Wahrscheinlichkeit $b$. Andere Werte sind nicht möglich.
+teile:
+- nr: a
+  text: |
+    Das Spiel ist fair. Bestimme $a$ und $b$.
+  be: 3
+  loesung: |
+    $a + b = \frac{1}{2}$ (1 BE), $-1 + a + 4b = 0$ (1 BE). Abziehen: $3b = \frac{1}{2}$, $b = \frac{1}{6}$, $a = \frac{1}{3}$ (1 BE).
+- nr: b
+  text: |
+    Das Spiel wird zweimal gespielt. Ermittle die Wahrscheinlichkeit dafür, dass der Gesamtgewinn positiv ist.
+  be: 2
+  loesung: |
+    Positiv ist er, wenn beide Spiele einen Gewinn bringen oder genau eines 4 € und das andere $-2$ € (1 BE). $\left(\frac{1}{2}\right)^2 + 2 \cdot \frac{1}{2} \cdot \frac{1}{6} = \frac{5}{12}$ (1 BE).

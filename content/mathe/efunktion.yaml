@@ -1,0 +1,257 @@
+titel: Natürliche Exponentialfunktion
+kurz: e-Funktion ableiten, untersuchen und für Wachstum und Zerfall nutzen
+lernbereich: 12.1-2
+vis:
+- id: eableitung
+  titel: Funktion und Steigung bei Exponentialfunktionen
+  lp: [12.1-2.K1]
+- id: epotenz
+  titel: Wer wächst schneller?
+  lp: [12.1-2.K2]
+- id: eschar
+  titel: Schar mit e-Funktion
+  lp: [12.1-2.K3]
+- id: wachstum
+  titel: Wachstum und Zerfall
+  lp: [12.1-2.K4]
+glossar:
+- [Eulersche Zahl, '$e \approx 2{,}71828$, die Basis, bei der Funktion und Ableitung übereinstimmen.']
+- [Natürlicher Logarithmus, $\ln a$ ist die Lösung der Gleichung $e^x = a$ für $a > 0$.]
+- [Halbwertszeit, 'Zeit, in der sich der Bestand bei exponentieller Abnahme halbiert, $t_H = \frac{\ln 2}{k}$ bei $N(t) = N_0 \cdot e^{-kt}$.']
+- [Verdopplungszeit, 'Zeit, in der sich der Bestand bei exponentiellem Wachstum verdoppelt, $t_D = \frac{\ln 2}{k}$ bei $N(t) = N_0 \cdot e^{kt}$.']
+- [Asymptote, 'Gerade, der sich ein Graph beliebig genau annähert.']
+karten:
+- - Was ist das Besondere an $f(x) = e^x$?
+  - Es gilt $f'(x) = f(x)$. Die Steigung ist überall so groß wie der Funktionswert.
+- - Ableitung von $e^{u(x)}$?
+  - $u'(x) \cdot e^{u(x)}$ (Kettenregel)
+- - Produktregel?
+  - $(u \cdot v)' = u' \cdot v + u \cdot v'$
+- - Ableitung von $x \cdot e^{-x}$?
+  - $e^{-x} - x e^{-x} = (1 - x)e^{-x}$
+- - Warum klammert man bei der Ableitung $e^{…}$ aus?
+  - Weil $e^{…}$ nie 0 ist. Die Nullstellen kommen nur aus dem anderen Faktor.
+- - $\lim\limits_{x \to +\infty} \frac{x^n}{e^x}$?
+  - 0. Die Exponentialfunktion wächst schneller als jede Potenz.
+- - $\lim\limits_{x \to -\infty} x^n \cdot e^x$?
+  - 0. Der Faktor $e^x$ setzt sich durch.
+- - Wie löst man $e^{2x} = 5$?
+  - 'Logarithmieren: $2x = \ln 5$, $x = \frac{1}{2}\ln 5$.'
+- - Wie schreibt man $a^x$ mit der Basis $e$?
+  - $a^x = e^{x \cdot \ln a}$ für $a > 0$
+- - Ableitung von $a^x$?
+  - $\ln a \cdot a^x$
+- - Wie löst man $e^{2x} - 3e^x + 2 = 0$?
+  - 'Substitution $z = e^x$: $z^2 - 3z + 2 = 0$, $z = 1$ oder $z = 2$, also $x = 0$ oder $x = \ln 2$.'
+- - Halbwertszeit bei $N(t) = N_0 e^{-kt}$?
+  - $t_H = \frac{\ln 2}{k}$, unabhängig vom Anfangswert
+quiz:
+- t: mc
+  f: Welche Ableitung ist richtig für $f(x) = x^2 \cdot e^{3x}$?
+  o:
+  - $(2x + 3x^2) \cdot e^{3x}$
+  - $2x \cdot 3e^{3x}$
+  - $(2x + x^2) \cdot e^{3x}$
+  - $6x \cdot e^{3x}$
+  r: 0
+  e: 'Produktregel und beim zweiten Faktor die Kettenregel: $2x \cdot e^{3x} + x^2 \cdot 3e^{3x}$.'
+- t: mc
+  f: Wie viele Nullstellen hat $f(x) = (x^2 - 4) \cdot e^{-x}$?
+  o:
+  - zwei
+  - keine
+  - eine
+  - drei
+  r: 0
+  e: $e^{-x}$ ist nie 0, also zählen nur die Nullstellen von $x^2 - 4$.
+- t: eingabe
+  f: Berechne $\ln(e^5)$.
+  antwort:
+  - '5'
+  e: $\ln$ und $e$-Funktion heben sich auf.
+- t: mc
+  f: Welche Lösung hat $3 \cdot e^{-0{,}5x} = 12$?
+  o:
+  - $x = -2\ln 4$
+  - $x = 2\ln 4$
+  - $x = -\frac{1}{2}\ln 4$
+  - keine Lösung
+  r: 0
+  e: $e^{-0{,}5x} = 4$, $-0{,}5x = \ln 4$, $x = -2\ln 4$.
+- t: mc
+  f: Was gilt für $f(x) = (x^3 + 5x) \cdot e^{-x}$, wenn $x \to +\infty$?
+  o:
+  - $f(x) \to 0$
+  - $f(x) \to +\infty$
+  - $f(x) \to 5$
+  - $f(x) \to -\infty$
+  r: 0
+  e: Die e-Funktion überwiegt jede Potenz.
+- t: mc
+  f: Welche Aussagen über $f(x) = e^x$ stimmen?
+  o:
+  - $f$ ist streng monoton steigend.
+  - Die x-Achse ist waagrechte Asymptote.
+  - Es gibt genau eine Nullstelle.
+  - Die Tangente bei $x = 0$ hat die Steigung 1.
+  r: [0, 1, 3]
+  e: $e^x > 0$ für alle $x$, also keine Nullstelle. $f'(0) = e^0 = 1$.
+- t: eingabe
+  f: Ein Bestand verdoppelt sich alle 4 Tage. Auf das Wievielfache wächst er in 12 Tagen?
+  antwort:
+  - '8'
+  e: 'Drei Verdopplungen: $2^3 = 8$.'
+- t: fehler
+  f: Gesucht ist die Extremstelle von $f(x) = x \cdot e^{-2x}$. Wo steckt der Fehler?
+  schritte:
+  - $f'(x) = 1 \cdot e^{-2x} + x \cdot (-2)e^{-2x}$
+  - $f'(x) = (1 - 2x) \cdot e^{-2x}$
+  - $(1 - 2x) \cdot e^{-2x} = 0$
+  - $1 - 2x = 0$ oder $e^{-2x} = 0$, also $x = 0{,}5$ oder $x = 0$
+  r: 3
+  e: $e^{-2x} = 0$ hat keine Lösung. Es gibt nur $x = 0{,}5$.
+- t: luecke
+  f: Ergänze.
+  text: $e^x \cdot e^3 =$ {0} und $(e^x)^2 =$ {1}.
+  luecken:
+  - o:
+    - e^(x+3)
+    - e^(3x)
+    - 2e^(x+3)
+    r: 0
+  - o:
+    - e^(2x)
+    - e^(x²)
+    - 2e^x
+    r: 0
+  e: Beim Multiplizieren addiert man die Exponenten, beim Potenzieren multipliziert man sie.
+- t: sortieren
+  f: Löse $e^{2x} - e^x - 6 = 0$. Ordne die Schritte.
+  schritte:
+  - $z = e^x$ setzen
+  - $z^2 - z - 6 = 0$
+  - $z = 3$ oder $z = -2$
+  - $e^x = 3$ oder $e^x = -2$
+  - $x = \ln 3$ (die zweite Gleichung hat keine Lösung)
+  e: $e^x$ ist immer positiv, deshalb fällt $-2$ weg.
+aufgaben:
+- n: leicht
+  titel: Ableiten und Gleichungen lösen
+  lp: [12.1-2.K1, 12.1-2.K3]
+  text: |
+    a) Leite ab und klammere aus: $f(x) = (2x - 3)e^x$, $g(x) = x^2 e^{-x}$, $h(x) = e^{x^2 + 1}$.
+
+    b) Löse: $e^{3x - 1} = 1$, $2e^{x} = e^{2x}$, $x \cdot e^x - 2e^x = 0$.
+  tipps:
+  - Produktregel, bei $e^{-x}$ zusätzlich Kettenregel.
+  - $e^0 = 1$. Bei den anderen Gleichungen $e^x$ ausklammern oder durch $e^x$ teilen (erlaubt, weil nie 0).
+  loesung: |
+    a) $f'(x) = 2e^x + (2x - 3)e^x = (2x - 1)e^x$. $g'(x) = 2xe^{-x} - x^2e^{-x} = x(2 - x)e^{-x}$. $h'(x) = 2x \cdot e^{x^2+1}$.
+
+    b) $3x - 1 = 0$, also $x = \frac{1}{3}$. $2 = e^x$, also $x = \ln 2$. $(x - 2)e^x = 0$, also $x = 2$.
+- n: leicht
+  titel: Koffein im Blut
+  lp: [12.1-2.K4]
+  text: |
+    Nach einem Energydrink sind 80 mg Koffein im Blut. Der Körper baut pro Stunde 13 % der jeweils vorhandenen Menge ab.
+
+    a) Stelle die Menge $K(t)$ (in mg, $t$ in Stunden) als Exponentialfunktion dar und schreibe sie mit der Basis $e$.
+
+    b) Berechne die Halbwertszeit und die Menge nach 6 Stunden.
+  tipps:
+  - Nach einer Stunde sind noch 87 % da.
+  - $0{,}87 = e^{\ln 0{,}87}$
+  loesung: |
+    a) $K(t) = 80 \cdot 0{,}87^t = 80 \cdot e^{t \cdot \ln 0{,}87} \approx 80 \cdot e^{-0{,}139t}$.
+
+    b) $0{,}87^t = 0{,}5$ ergibt $t = \frac{\ln 0{,}5}{\ln 0{,}87} \approx 4{,}98$, also rund 5 Stunden. $K(6) = 80 \cdot 0{,}87^6 \approx 34{,}7$ mg.
+- n: mittel
+  titel: Kurvendiskussion mit e-Funktion
+  lp: [12.1-2.K2, 12.1-2.K3]
+  text: |
+    Gegeben ist $f(x) = (x + 1) \cdot e^{-x}$ mit $D_f = \mathbb{R}$.
+
+    a) Bestimme die Nullstelle und das Verhalten für $x \to \pm\infty$.
+
+    b) Bestimme Lage und Art des Extrempunkts sowie den Wendepunkt.
+
+    c) Gib die Gleichung der Wendetangente an.
+
+    d) Zeige, dass $F(x) = -(x + 2)e^{-x}$ eine Stammfunktion von $f$ ist.
+  tipps:
+  - $f'(x) = -x \cdot e^{-x}$
+  - $f''(x) = (x - 1)e^{-x}$
+  - Für d) musst du nur $F$ ableiten.
+  loesung: |
+    a) Nullstelle $x = -1$. $x \to +\infty$: $f(x) \to 0$, weil $e^{-x}$ überwiegt. $x \to -\infty$: $x + 1 \to -\infty$ und $e^{-x} \to +\infty$, also $f(x) \to -\infty$.
+
+    b) $f'(x) = e^{-x} - (x+1)e^{-x} = -xe^{-x}$. Bei $x = 0$ wechselt $f'$ von + nach −: Hochpunkt $(0 \mid 1)$. $f''(x) = -e^{-x} + xe^{-x} = (x-1)e^{-x}$, Vorzeichenwechsel bei $x = 1$: Wendepunkt $(1 \mid \frac{2}{e})$.
+
+    c) $f'(1) = -\frac{1}{e}$. $y = -\frac{1}{e}x + t$, $\frac{2}{e} = -\frac{1}{e} + t$, also $y = -\frac{1}{e}x + \frac{3}{e}$.
+
+    d) $F'(x) = -1 \cdot e^{-x} + (x + 2)e^{-x} = (x + 1)e^{-x} = f(x)$.
+- n: mittel
+  titel: Schar mit e-Funktion
+  lp: [12.1-2.K3]
+  text: |
+    Gegeben ist $f_a(x) = x \cdot e^{-ax}$ mit $a > 0$.
+
+    a) Bestimme den Hochpunkt in Abhängigkeit von $a$.
+
+    b) Zeige, dass alle Hochpunkte auf einer Ursprungsgeraden liegen.
+
+    c) Zeige, dass sich alle Graphen im Ursprung berühren.
+  tipps:
+  - $f_a'(x) = (1 - ax)e^{-ax}$
+  - 'Berühren heißt: gemeinsamer Punkt und gleiche Steigung.'
+  loesung: |
+    a) $f_a'(x) = 0$ für $x = \frac{1}{a}$, Wechsel von + nach −. $f_a(\frac{1}{a}) = \frac{1}{a}e^{-1}$. $H_a(\frac{1}{a} \mid \frac{1}{ae})$.
+
+    b) $x = \frac{1}{a}$ einsetzen: $y = \frac{1}{e} \cdot x$. Das ist eine Ursprungsgerade mit Steigung $\frac{1}{e}$.
+
+    c) $f_a(0) = 0$ und $f_a'(0) = 1$ für jedes $a$. Gleicher Punkt, gleiche Tangente $y = x$.
+- n: abitur
+  titel: Wirkstoff in Tablettenform
+  lp: [12.1-2.K3, 12.1-2.K4]
+  text: |
+    Die Konzentration eines Wirkstoffs im Blut wird durch $k(t) = 10t \cdot e^{-0{,}5t}$ beschrieben ($t \ge 0$ in Stunden, $k$ in mg pro Liter).
+
+    a) Berechne, wann die Konzentration am größten ist, und gib den größten Wert an. **(4 BE)**
+
+    b) Bestimme den Zeitpunkt, zu dem die Konzentration am stärksten abnimmt, und erläutere seine Bedeutung am Graphen. **(4 BE)**
+
+    c) Der Wirkstoff hilft ab 4 mg/l. Zeige durch Rechnung, dass er nach einer halben Stunde noch nicht, nach einer Stunde aber schon wirkt. **(2 BE)**
+
+    d) Ab $t = 4$ soll die Konzentration durch ihre Tangente an der Stelle 4 genähert werden. Bestimme, wann nach diesem Modell kein Wirkstoff mehr vorhanden wäre, und beurteile das Modell. **(4 BE)**
+  tipps:
+  - $k'(t) = (10 - 5t)e^{-0{,}5t}$
+  - 'Stärkste Abnahme: kleinster Wert von $k''$, also Nullstelle von $k''''$.'
+  - $k''(t) = (2{,}5t - 10)e^{-0{,}5t}$
+  loesung: |
+    a) $k'(t) = 10e^{-0{,}5t} - 5te^{-0{,}5t} = (10 - 5t)e^{-0{,}5t} = 0$ für $t = 2$, Wechsel von + nach −. $k(2) = 20e^{-1} \approx 7{,}36$ mg/l.
+
+    b) $k''(t) = -5e^{-0{,}5t} - 0{,}5(10 - 5t)e^{-0{,}5t} = (2{,}5t - 10)e^{-0{,}5t} = 0$ für $t = 4$, Wechsel von − nach +. Nach 4 Stunden nimmt die Konzentration am schnellsten ab. Am Graphen ist das die Wendestelle.
+
+    c) $k(0{,}5) = 5e^{-0{,}25} \approx 3{,}89 < 4$ und $k(1) = 10e^{-0{,}5} \approx 6{,}07 > 4$.
+
+    d) $k(4) = 40e^{-2}$, $k'(4) = -10e^{-2}$. Tangente: $y = -10e^{-2}t + 80e^{-2}$. Sie wird 0 für $t = 8$. Nach dem ursprünglichen Modell sind es dann noch $80e^{-4} \approx 1{,}47$ mg/l, und der Wert wird nie genau 0. Die Tangente passt also nur kurz nach $t = 4$, danach unterschätzt sie die Konzentration.
+- n: abitur
+  titel: Zwei Bakterienkulturen
+  lp: [12.1-2.K4]
+  text: |
+    Kultur A wächst nach $A(t) = 200 \cdot 1{,}5^t$, Kultur B nach $B(t) = 1000 \cdot e^{0{,}2t}$ ($t$ in Stunden).
+
+    a) Schreibe $A(t)$ mit der Basis $e$ und vergleiche die Verdopplungszeiten. **(4 BE)**
+
+    b) Bestimme, wann beide Kulturen gleich groß sind. **(3 BE)**
+
+    c) Jemand sagt: „Kultur A wächst nach einem Tag auf rund 3,4 Millionen Bakterien, also stimmt das Modell nicht.“ Prüfe die Rechnung und nimm Stellung zur Schlussfolgerung. **(3 BE)**
+  tipps:
+  - $\ln 1{,}5 \approx 0{,}405$
+  - $200e^{\ln(1{,}5)t} = 1000e^{0{,}2t}$ durch $200e^{0{,}2t}$ teilen.
+  loesung: |
+    a) $A(t) = 200 \cdot e^{\ln(1{,}5) \cdot t} \approx 200e^{0{,}405t}$. Verdopplungszeit A: $\frac{\ln 2}{\ln 1{,}5} \approx 1{,}71$ h. B: $\frac{\ln 2}{0{,}2} \approx 3{,}47$ h, also etwa doppelt so lang.
+
+    b) $e^{(\ln 1{,}5 - 0{,}2)t} = 5$, $t = \frac{\ln 5}{\ln 1{,}5 - 0{,}2} \approx 7{,}83$ Stunden.
+
+    c) $A(24) = 200 \cdot 1{,}5^{24} \approx 3{,}37 \cdot 10^6$. Die Rechnung stimmt. Die Zahl allein widerlegt das Modell nicht, solche Bestände kommen bei Bakterien vor. Richtig ist aber: Exponentielles Wachstum gilt nur, solange Platz und Nährstoffe reichen. Ob es nach 24 Stunden noch passt, müssen Messwerte zeigen.

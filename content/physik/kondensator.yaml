@@ -1,0 +1,283 @@
+titel: Kondensator
+kurz: Kapazität, gespeicherte Energie, Laden und Entladen
+lernbereich: '12.1'
+vis:
+- id: rcglied
+  titel: Laden und Entladen
+  lp: [12.1.K5, 12.1.I4]
+- id: kondensatorv
+  titel: Plattenkondensator verändern
+  lp: [12.1.K4, 12.1.I3]
+glossar:
+- [Kapazität, '$C = \frac{Q}{U}$, gespeicherte Ladung pro Spannung. Einheit Farad: $1\ F = 1\ \frac{C}{V}$.']
+- [Dielektrikum, Isolator zwischen den Platten eines Kondensators. Er vergrößert die Kapazität um den Faktor $\varepsilon_r$.]
+- [Dielektrizitätszahl, '$\varepsilon_r$, gibt an, wievielmal so groß die Kapazität durch das Dielektrikum wird. Vakuum: 1.']
+- [RC-Glied, 'Schaltung aus Widerstand und Kondensator. Das Produkt $R \cdot C$ bestimmt, wie schnell geladen und entladen wird.']
+- [Zeitkonstante, '$\tau = R \cdot C$. Nach dieser Zeit ist die Stromstärke auf $\frac{1}{e} \approx 37\ \%$ gesunken.']
+karten:
+- - Definition der Kapazität?
+  - $C = \frac{Q}{U}$, Einheit Farad
+- - Kapazität eines Plattenkondensators?
+  - $C = \varepsilon_0 \varepsilon_r \frac{A}{d}$
+- - Energie im Kondensator?
+  - $E_{el} = \frac{1}{2}CU^2 = \frac{1}{2}QU$
+- - Stromstärke beim Entladen?
+  - $I(t) = I_0 \cdot e^{-\frac{t}{RC}}$ mit $I_0 = \frac{U_0}{R}$
+- - Wie bestimmt man die Ladung aus dem $t$-$I$-Diagramm?
+  - Als Fläche unter dem Graphen (graphische Integration), denn $I = \dot{Q}$.
+- - Was passiert mit der Kapazität, wenn der Plattenabstand halbiert wird?
+  - Sie verdoppelt sich.
+- - Kondensator ist von der Quelle getrennt, die Platten werden auseinandergezogen. Was bleibt gleich?
+  - Die Ladung. Spannung und Energie nehmen zu, die Energie kommt aus der Arbeit beim Ziehen.
+- - Kondensator bleibt an der Quelle, die Platten werden auseinandergezogen. Was bleibt gleich?
+  - Die Spannung. Ladung und Energie nehmen ab.
+- - Halbwertszeit der Stromstärke?
+  - $T = RC \cdot \ln 2$
+- - Wozu dient der Widerstand beim Experiment?
+  - Er begrenzt den Strom und verlangsamt den Vorgang, sodass man ihn messen kann.
+- - Vorteil von Superkondensatoren gegenüber Akkus?
+  - 'Sehr schnelles Laden und Entladen, viele Ladezyklen. Nachteil: weniger Energie pro Masse.'
+- - Warum fließt beim Aufladen am Anfang der größte Strom?
+  - Der Kondensator ist noch leer, die ganze Quellenspannung liegt am Widerstand.
+quiz:
+- t: mc
+  f: Die Spannung am Kondensator wird verdreifacht. Wie ändert sich die Energie?
+  o:
+  - Sie wird neunmal so groß.
+  - Sie wird dreimal so groß.
+  - Sie bleibt gleich.
+  - Sie wird sechsmal so groß.
+  r: 0
+  e: $E_{el} \sim U^2$
+- t: eingabe
+  f: Ein Kondensator speichert bei 5,0 V die Ladung 10 mC. Gib die Kapazität in mF an.
+  antwort:
+  - '2'
+  - 2,0
+  - 2 mF
+  e: $C = \frac{Q}{U} = \frac{10\ mC}{5{,}0\ V}$
+- t: mc
+  f: Was vergrößert die Kapazität eines Plattenkondensators?
+  o:
+  - größere Plattenfläche
+  - größerer Plattenabstand
+  - höhere Spannung
+  - kleinere Dielektrizitätszahl
+  r: 0
+  e: $C = \varepsilon_0\varepsilon_r\frac{A}{d}$. Die Spannung kommt nicht vor.
+- t: eingabe
+  f: $R = 200\ k\Omega$, $C = 50\ \mu F$. Berechne die Zeitkonstante in Sekunden.
+  antwort:
+  - '10'
+  - 10 s
+  e: $2{,}0 \cdot 10^5 \cdot 5{,}0 \cdot 10^{-5} = 10$
+- t: luecke
+  f: Ergänze.
+  text: Beim Entladen über einen größeren Widerstand ist die Anfangsstromstärke {0} und die Entladung dauert {1}. Die Fläche unter der Kurve {2}.
+  luecken:
+  - o:
+    - kleiner
+    - größer
+    - gleich
+    r: 0
+  - o:
+    - länger
+    - kürzer
+    r: 0
+  - o:
+    - bleibt gleich
+    - wird größer
+    - wird kleiner
+    r: 0
+  e: Die gespeicherte Ladung hängt nicht vom Widerstand ab.
+- t: mc
+  f: Welche Größen bleiben gleich, wenn man einen geladenen, abgetrennten Kondensator mit einem Dielektrikum füllt?
+  o:
+  - Ladung
+  - Spannung
+  - Kapazität
+  - Plattenabstand
+  r: [0, 3]
+  e: Die Ladung kann nicht abfließen. Die Kapazität steigt, also sinkt die Spannung.
+- t: fehler
+  f: Berechne die Energie für $C = 100\ \mu F$, $U = 20\ V$. Wo ist der Fehler?
+  schritte:
+  - $C = 1{,}0 \cdot 10^{-4}\ F$
+  - $E = \frac{1}{2}CU^2$
+  - $E = \frac{1}{2} \cdot 1{,}0 \cdot 10^{-4} \cdot 20 = 1{,}0 \cdot 10^{-3}\ J$
+  - Die Einheit ist Joule.
+  r: 2
+  e: 'Die Spannung muss quadriert werden: $E = 2{,}0 \cdot 10^{-2}\ J$.'
+- t: sortieren
+  f: Ordne den Ablauf eines Experiments zur Hypothese „$Q$ ist proportional zu $U$“.
+  schritte:
+  - Hypothese formulieren
+  - Kapazität und Aufbau festlegen, nur $U$ verändern
+  - Für mehrere Spannungen die Ladung messen
+  - $U$-$Q$-Diagramm zeichnen
+  - Prüfen, ob eine Ursprungsgerade passt
+  e: Nur eine Größe wird verändert, alles andere bleibt konstant.
+- t: mc
+  f: Nach welcher Zeit ist die Stromstärke beim Entladen auf ein Viertel gesunken?
+  o:
+  - nach zwei Halbwertszeiten
+  - nach vier Zeitkonstanten
+  - nach einer Zeitkonstante
+  - nach vier Halbwertszeiten
+  r: 0
+  e: Halbiert und noch einmal halbiert.
+- t: mc
+  f: Warum misst man im $t$-$I$-Diagramm meist eine kleinere Ladung als berechnet?
+  o:
+  - Man bricht ab, bevor der Strom ganz null ist.
+  - Der Widerstand verbraucht Ladung.
+  - Elektronen verschwinden im Kondensator.
+  - Die Kapazität wächst beim Entladen.
+  r: 0
+  e: Der lange Rest der Kurve fehlt. Dazu kommen Leckströme und Toleranzen der Bauteile.
+aufgaben:
+- n: leicht
+  titel: Ladung und Energie
+  lp: [12.1.K4, 12.1.I3]
+  text: |
+    Ein Elektrolytkondensator hat die Kapazität $470\ \mu F$ und wird mit $12\ V$ geladen.
+
+    a) Berechne gespeicherte Ladung und Energie.
+
+    b) Wie ändern sich beide, wenn die Spannung verdoppelt wird?
+  tipps:
+  - $Q = CU$, $E_{el} = \frac{1}{2}CU^2$
+  loesung: |
+    a) $Q = 4{,}70 \cdot 10^{-4}\ F \cdot 12\ V = 5{,}6 \cdot 10^{-3}\ C$. $E_{el} = \frac{1}{2} \cdot 4{,}70 \cdot 10^{-4}\ F \cdot (12\ V)^2 = 3{,}4 \cdot 10^{-2}\ J$.
+
+    b) Die Ladung verdoppelt sich, die Energie wird viermal so groß.
+- n: leicht
+  titel: Plattenkondensator bauen
+  lp: [12.1.I3, 12.1.K4]
+  text: |
+    Zwei Metallplatten mit je $0{,}040\ m^2$ stehen sich im Abstand $1{,}0\ mm$ gegenüber.
+
+    a) Berechne die Kapazität in Luft.
+
+    b) Zwischen die Platten kommt ein Kunststoff mit $\varepsilon_r = 5{,}0$, der den Raum ganz ausfüllt. Berechne die neue Kapazität.
+
+    c) Welche Fläche wäre in Luft nötig, um $1{,}0\ F$ zu erreichen? Beurteile das Ergebnis.
+  tipps:
+  - $C = \varepsilon_0\varepsilon_r\frac{A}{d}$
+  - $\varepsilon_0 = 8{,}85 \cdot 10^{-12}\ \frac{As}{Vm}$
+  loesung: |
+    a) $C = 8{,}85 \cdot 10^{-12} \cdot \frac{0{,}040}{1{,}0 \cdot 10^{-3}}\ F = 3{,}5 \cdot 10^{-10}\ F = 0{,}35\ nF$
+
+    b) Fünfmal so viel: $1{,}8\ nF$.
+
+    c) $A = \frac{Cd}{\varepsilon_0} = 1{,}1 \cdot 10^8\ m^2$, das sind etwa $110\ km^2$. So geht es nicht. Technische Kondensatoren haben deshalb sehr dünne Schichten mit großem $\varepsilon_r$ und aufgerollte oder poröse Flächen.
+- n: mittel
+  titel: Entladung berechnen
+  lp: [12.1.K5, 12.1.I4]
+  text: |
+    Ein Kondensator ($C = 47\ \mu F$) wird mit $10\ V$ geladen und dann über $100\ k\Omega$ entladen.
+
+    a) Berechne die Anfangsstromstärke und die Zeitkonstante.
+
+    b) Gib $I(t)$ an und berechne die Stromstärke nach $10\ s$.
+
+    c) Nach welcher Zeit ist die Stromstärke halbiert?
+
+    d) Skizziere, wie sich die Kurve ändert, wenn der Widerstand verdoppelt wird.
+  tipps:
+  - $I_0 = \frac{U_0}{R}$
+  - $\ln 2 \approx 0{,}693$
+  loesung: |
+    a) $I_0 = \frac{10\ V}{1{,}0 \cdot 10^5\ \Omega} = 1{,}0 \cdot 10^{-4}\ A = 0{,}10\ mA$. $\tau = RC = 4{,}7\ s$.
+
+    b) $I(t) = 0{,}10\ mA \cdot e^{-\frac{t}{4{,}7\ s}}$, $I(10\ s) = 0{,}012\ mA$.
+
+    c) $T = \tau \ln 2 = 3{,}3\ s$.
+
+    d) Sie startet halb so hoch und fällt halb so schnell ab. Die Fläche darunter (die Ladung) bleibt gleich.
+
+    ```graph
+    x 0 20 5
+    y 0 0.11 0.02
+    achse t in s ; I in mA
+    f 0.1*e^(-x/4.7) | 100 kΩ
+    f.2 0.05*e^(-x/9.4) | 200 kΩ
+    ```
+- n: mittel
+  titel: Hypothesen prüfen
+  lp: [12.1.K4]
+  text: |
+    Eine Gruppe untersucht einen Kondensator mit unbekannter Kapazität und misst:
+
+    | $U$ in V | 2,0 | 4,0 | 6,0 | 8,0 |
+    |---|---|---|---|---|
+    | $Q$ in mC | 0,94 | 1,90 | 2,80 | 3,77 |
+
+    a) Welche Hypothese lässt sich mit den Daten prüfen? Werte sie aus.
+
+    b) Die Gruppe behauptet: „Die gespeicherte Energie ist proportional zur Spannung.“ Widerlege das mit den Messwerten.
+
+    c) Plane ein Experiment, mit dem man die Abhängigkeit der Kapazität vom Plattenabstand prüft. Was kann das Experiment zeigen und was nicht?
+  tipps:
+  - Quotient $\frac{Q}{U}$ bilden.
+  - $E_{el} = \frac{1}{2}QU$
+  - Was wird verändert, was bleibt konstant, was wird gemessen?
+  loesung: |
+    a) Hypothese: $Q \sim U$. $\frac{Q}{U}$: 0,47; 0,475; 0,467; 0,471 mF. Fast konstant, die Hypothese wird gestützt, $C \approx 0{,}47\ mF$.
+
+    b) $E = \frac{1}{2}QU$: bei 2,0 V 0,94 mJ, bei 4,0 V 3,8 mJ. Doppelte Spannung, vierfache Energie, also nicht proportional.
+
+    c) Plattenkondensator mit verstellbarem Abstand, Fläche und Spannung konstant halten, für mehrere Abstände laden und die Ladung messen, $C = \frac{Q}{U}$ berechnen, $C$ gegen $\frac{1}{d}$ auftragen und auf eine Ursprungsgerade prüfen. Ein Experiment kann die Hypothese stützen oder widerlegen, aber nicht für alle Fälle beweisen. Bei großen Abständen stört außerdem das Randfeld.
+- n: abitur
+  titel: Defibrillator
+  lp: [12.1.K4, 12.1.K5, 12.1.I3]
+  text: |
+    Ein Defibrillator speichert $200\ J$ in einem Kondensator mit $32\ \mu F$. Die Energie wird über den Körper (Widerstand etwa $50\ \Omega$) abgegeben.
+
+    a) Berechne die Ladespannung und die gespeicherte Ladung. **(4 BE)**
+
+    b) Berechne die Anfangsstromstärke und die Zeitkonstante. **(3 BE)**
+
+    c) Zeige, dass nach einer Zeitkonstante bereits rund 86 % der Energie abgegeben sind. **(4 BE)**
+
+    d) Erläutere, warum man hier einen Kondensator verwendet und nicht direkt einen Akku. **(2 BE)**
+  tipps:
+  - $U = \sqrt{\frac{2E}{C}}$
+  - Die Spannung sinkt wie die Stromstärke mit $e^{-t/\tau}$, die Energie mit dem Quadrat.
+  loesung: |
+    a) $U = \sqrt{\frac{2 \cdot 200\ J}{32 \cdot 10^{-6}\ F}} = 3{,}5 \cdot 10^3\ V$. $Q = CU = 0{,}11\ C$.
+
+    b) $I_0 = \frac{U}{R} = 71\ A$. $\tau = RC = 1{,}6 \cdot 10^{-3}\ s$.
+
+    c) $U(\tau) = U_0 e^{-1}$, $E(\tau) = \frac{1}{2}CU_0^2 \cdot e^{-2} = 0{,}135 \cdot E_0$. Abgegeben sind $1 - 0{,}135 = 86{,}5\ \%$.
+
+    d) Die Energie muss in wenigen Millisekunden abgegeben werden, das entspricht einer sehr hohen Leistung bei hoher Spannung. Ein Akku kann das nicht liefern. Er lädt den Kondensator langsam, dieser gibt die Energie schlagartig ab.
+- n: abitur
+  titel: Ladung aus dem Diagramm
+  lp: [12.1.K5, 12.1.I4]
+  text: |
+    Ein Kondensator wird mit $12\ V$ geladen und über $120\ k\Omega$ entladen. Ein Messsystem liefert:
+
+    | $t$ in s | 0 | 5 | 10 | 15 | 20 | 30 |
+    |---|---|---|---|---|---|---|
+    | $I$ in µA | 100 | 61 | 37 | 22 | 14 | 5 |
+
+    a) Zeichne ein Schaltbild oder beschreibe den Aufbau so, dass man Laden und Entladen nacheinander messen kann. **(3 BE)**
+
+    b) Prüfe rechnerisch, ob die Stromstärke exponentiell abnimmt. **(3 BE)**
+
+    c) Bestimme die geflossene Ladung näherungsweise durch graphische Integration und daraus die Kapazität. **(5 BE)**
+
+    d) Auf dem Kondensator steht $83\ \mu F$. Nenne zwei Ursachen für die Abweichung und gib an, in welche Richtung sie wirken. **(4 BE)**
+  tipps:
+  - Gleiche Zeitabstände, gleiche Quotienten?
+  - Trapeze zwischen den Messpunkten.
+  - Was passiert nach 30 s?
+  loesung: |
+    a) Quelle, Widerstand, Strommesser und Kondensator in Reihe. Ein Wechselschalter verbindet den Kreis entweder mit der Quelle (Laden) oder überbrückt sie (Entladen). Ein Computer zeichnet die Stromstärke auf.
+
+    b) Quotienten für je 5 s: $\frac{61}{100} = 0{,}61$, $\frac{37}{61} = 0{,}61$, $\frac{22}{37} = 0{,}59$, $\frac{14}{22} = 0{,}64$. Im Rahmen der Ablesegenauigkeit konstant, also exponentiell.
+
+    c) Trapeze: $5\ s \cdot (80{,}5 + 49 + 29{,}5 + 18)\ \mu A + 10\ s \cdot 9{,}5\ \mu A = 885\ \mu C + 95\ \mu C = 9{,}8 \cdot 10^{-4}\ C$. $C = \frac{Q}{U} = \frac{9{,}8 \cdot 10^{-4}\ C}{12\ V} = 82\ \mu F$.
+
+    d) Nach 30 s fließt noch etwas Strom, dieser Teil fehlt: Ergebnis zu klein. Die Trapeze liegen bei der linksgekrümmten Kurve etwas über dem Graphen: Ergebnis zu groß. Weitere mögliche Ursachen: Toleranz der Bauteile, Nullpunktfehler des Strommessers, Leckstrom im Kondensator.

@@ -1,0 +1,306 @@
+titel: 'Kleist: Der zerbrochne Krug'
+kurz: Der Richter als Täter, analytisches Lustspiel, Sprache und Macht
+lernbereich: D.2-2
+vis:
+- id: krugprozess
+  titel: Wer weiß wann was?
+  lp: [D.2-2.K3, D.2-2.K15, D.2-2.K2]
+- id: krugdialog
+  titel: Ausweichen in Zeitlupe
+  lp: [D.4-1.K3, D.2-2.K3]
+glossar:
+- [Lustspiel, 'Komödie. Komische Handlung, meist mit gutem Ausgang.']
+- [Analytisches Drama, 'Drama, in dem ein Geschehen aus der Vorgeschichte schrittweise aufgedeckt wird.']
+- [Sprechender Name, 'Figurenname, der etwas über die Figur sagt, zum Beispiel Adam, Eve und Licht.']
+- [Doppeldeutigkeit, Ein Wort oder Satz lässt zwei Bedeutungen zu. Im Drama Quelle von Komik und Verdacht.]
+- [Gerichtsrat, 'Beamter aus Utrecht, der die Gerichte auf dem Land überprüft. Im Stück Walter.']
+- [Konskription, 'Aushebung von Rekruten. Eve fürchtet, dass Ruprecht nach Ostindien geschickt wird.']
+- [Attest, 'Falsches Krankheitszeugnis für Ruprecht, mit dem Adam Eve erpresst.']
+- [Variant, 'Die längere, erste Fassung des zwölften Auftritts, die Kleist im Druck als Anhang beigab.']
+- [Stichomythie, Schneller Wechsel der Rede Zeile um Zeile.]
+- [Antilabe, Aufteilung eines Verses auf mehrere Sprecher.]
+karten:
+- - Wann und wo spielt das Stück?
+  - An einem Vormittag in der Gerichtsstube des niederländischen Dorfs Huisum bei Utrecht, Ende des 17. Jahrhunderts
+- - Wann entstand es, wann wurde es uraufgeführt?
+  - Fertig 1806, uraufgeführt 1808 in Weimar unter Goethe, ein Misserfolg. Druck 1811
+- - Was ist in der Nacht zuvor geschehen?
+  - Adam ist unter einem Vorwand in Eves Kammer eingedrungen und hat sie bedrängt. Ruprecht kommt dazu, Adam flieht durchs Fenster und stößt den Krug um.
+- - Warum schweigt Eve?
+  - Adam hat ihr eingeredet, Ruprecht müsse nach Ostindien, und besitzt das angeblich rettende Attest. Außerdem fürchtet sie um ihren Ruf.
+- - Wofür steht der Krug?
+  - Für Eves Ehre und guten Namen, für die Geschichte des Landes und für eine zerbrochene Rechtsordnung
+- - Bedeutung des Namens Adam?
+  - 'Er erinnert an den Sündenfall: Verführung, Fall, Schuld. Auch Eve, der Klumpfuß und das „Straucheln“ gehören dazu.'
+- - Bedeutung des Namens Licht?
+  - 'Der Schreiber bringt Licht ins Dunkel, verfolgt aber auch eigene Interessen: Er will das Richteramt.'
+- - Welche Indizien überführen Adam?
+  - Wunden am Kopf, fehlende Perücke, Klumpfuß und Spuren im Schnee, Perücke im Spalier, seine Widersprüche
+- - Warum ist Walter kein reiner Held?
+  - Er schützt zuerst „die Ehre des Gerichts“ und lässt Adam das Verfahren zu Ende führen, obwohl er ihn durchschaut.
+- - Wie endet das Stück für Adam?
+  - Er flieht, wird vom Amt suspendiert und soll zurückgeholt werden. Eine Strafe wird nicht gezeigt.
+- - Welche Tragödie dient als Folie?
+  - 'Sophokles’ „König Ödipus“: Der Richter sucht den Täter und ist es selbst. Ödipus weiß es nicht, Adam weiß es.'
+- - Was verlangt Eve von Ruprecht?
+  - Vertrauen, das ohne Beweise auskommt
+- - Welche Form hat das Stück?
+  - Ein Akt in dreizehn Auftritten, Blankvers, Einheit von Ort, Zeit und Handlung
+quiz:
+- t: mc
+  f: Warum wirkt der Prozess komisch?
+  o:
+  - Das Publikum ahnt früh, dass der Richter der Täter ist.
+  - Die Figuren erzählen Witze.
+  - Es gibt Slapstick mit dem Krug.
+  - Niemand nimmt das Gericht ernst.
+  r: 0
+  e: Diese dramatische Ironie macht jede Ausrede Adams doppelt hörbar.
+- t: mc
+  f: „Zum Straucheln braucht’s doch nichts, als Füße.“ Was leistet dieser Satz im ersten Auftritt?
+  o:
+  - Er erklärt den Sturz und spielt zugleich auf moralisches Fehlverhalten an.
+  - Er ist eine ärztliche Auskunft.
+  - Er zeigt Adams Frömmigkeit.
+  - Er verrät den Namen des Täters.
+  r: 0
+  e: Licht greift den Doppelsinn sofort mit dem Hinweis auf den „Ältervater“ Adam auf.
+- t: mc
+  f: Welche Aussage über Frau Marthe trifft zu?
+  o:
+  - Sie beschreibt ausführlich den Krug und sieht nicht, was ihrer Tochter angetan wurde.
+  - Sie schützt Eve von Anfang an.
+  - Sie will Adam heiraten.
+  - Sie weiß, dass Adam der Täter ist.
+  r: 0
+  e: Sie sorgt sich um Eves Ruf, hält aber den Krug und den Ruf vor der Welt für entscheidend.
+- t: luecke
+  f: Ergänze.
+  text: Walter kommt aus {0}, um das Gericht zu {1}. Er verlangt Recht nach den {2}, Adam beruft sich auf {3}.
+  luecken:
+  - o:
+    - Utrecht
+    - Amsterdam
+    r: 0
+  - o:
+    - prüfen
+    - schließen
+    r: 0
+  - o:
+    - Gesetzen
+    - Bräuchen Huisums
+    r: 0
+  - o:
+    - ungeschriebene Gewohnheit
+    - das Grundgesetz
+    r: 0
+  e: Damit stehen sich moderne und alte Rechtspraxis gegenüber.
+- t: sortieren
+  f: Ordne die Handlung.
+  schritte:
+  - Licht entdeckt Adams Verletzungen
+  - Ein Bedienter meldet den Gerichtsrat
+  - Frau Marthe klagt gegen Ruprecht
+  - Eve erklärt, dass Ruprecht den Krug nicht zerbrach
+  - Frau Brigitte bringt die Perücke
+  - Eve nennt Adam, er flieht
+  e: Die Enthüllung zieht sich durch das ganze Stück.
+- t: mc
+  f: Was gehört zur Bildwelt des Sündenfalls?
+  o:
+  - Adam und Eve
+  - das Straucheln und Fallen
+  - der Klumpfuß des Teufels
+  - die Kasse des Gerichts
+  r: [0, 1, 2]
+  e: 'Komisch gebrochen: Hier verführt Adam, und Eve widersteht.'
+- t: fehler
+  f: Welche Behauptung über den Schluss ist falsch?
+  schritte:
+  - Eve und Ruprecht versöhnen sich.
+  - Licht soll das Amt vorläufig verwalten.
+  - Adam wird auf der Bühne verurteilt.
+  - Frau Marthe will in Utrecht weiterklagen.
+  r: 2
+  e: Er läuft davon. Dass Frau Marthe weiter Recht für den Krug sucht, zeigt, dass die Ordnung nicht einfach geheilt ist.
+- t: mc
+  f: Was sagt Adams Satz „Ich kann Recht so jetzt, jetzo so erteilen“?
+  o:
+  - Recht ist für ihn beliebig und Mittel der Macht.
+  - Er kennt das neue Gesetzbuch auswendig.
+  - Er will Reformen.
+  - Er entschuldigt sich.
+  r: 0
+  e: Er meint es als Beweis seines Könnens und entlarvt sich damit.
+- t: mc
+  f: Worin unterscheidet sich Adam von Ödipus?
+  o:
+  - Adam kennt seine Schuld und verschleiert sie.
+  - Adam ist König.
+  - Ödipus lügt von Anfang an.
+  - Adam sucht ernsthaft nach der Wahrheit.
+  r: 0
+  e: Aus der tragischen Selbsterkenntnis wird eine komische Selbstentlarvung.
+- t: mc
+  f: Was kritisiert das Stück auch heute noch?
+  o:
+  - Machtmissbrauch, der durch das Schweigen der Betroffenen geschützt wird
+  - schlechtes Handwerk
+  - Reisen nach Asien
+  - die Schulpflicht
+  r: 0
+  e: Adam nutzt Amt, Wissen und Angst aus. Das erinnert an heutige Debatten über sexuelle Nötigung durch Mächtige.
+aufgaben:
+- n: leicht
+  titel: Der Einstieg
+  lp: [D.2-2.K3]
+  text: |
+    ```gedicht
+    # Der zerbrochne Krug, Erster Auftritt | Heinrich von Kleist, 1811
+    *Licht.* Ei, was zum Henker, sagt, Gevatter Adam!
+    Was ist mit Euch geschehn? Wie seht Ihr aus?
+    *Adam.* Ja, seht. Zum Straucheln braucht's doch nichts, als Füße.
+    Auf diesem glatten Boden, ist ein Strauch hier?
+    Gestrauchelt bin ich hier; denn jeder trägt
+    Den leid'gen Stein zum Anstoß in sich selbst.
+    ```
+
+    a) Was erfährt das Publikum schon in diesen Versen?
+
+    b) Erkläre den Doppelsinn von „Straucheln“ und „Stein zum Anstoß“.
+  tipps:
+  - Wörtlich und moralisch
+  loesung: |
+    a) Adam ist auffällig verletzt und weicht der Frage nach der Ursache aus. Er erklärt statt zu erzählen. Das macht ihn verdächtig. Licht ist vertraut mit ihm („Gevatter“) und neugierig.
+
+    b) Wörtlich ist er gestolpert, übertragen heißt „straucheln“ einen Fehltritt begehen. Der „Stein zum Anstoß“ ist biblisch, er bezeichnet das, was zur Sünde verführt. Dass jeder ihn „in sich selbst“ trägt, soll Adams Schuld zur allgemeinen Schwäche der Menschen machen. Zugleich gesteht er unfreiwillig, dass die Ursache bei ihm liegt.
+- n: leicht
+  titel: Figuren ordnen
+  lp: [D.2-2.K3, D.2-2.K15]
+  text: |
+    Stelle die Beziehungen der Figuren Adam, Licht, Walter, Eve, Ruprecht, Frau Marthe in einer Übersicht dar. Notiere zu jeder Figur, was sie will und was sie verschweigt.
+  tipps:
+  - 'Pfeile mit Verben: erpresst, verdächtigt, beobachtet'
+  loesung: |
+    **Adam:** will seine Tat vertuschen und das Amt behalten, verschweigt den nächtlichen Besuch. Er erpresst Eve und beschuldigt Ruprecht und andere. **Licht:** will Richter werden, deutet seinen Verdacht nur an und hilft der Enthüllung im richtigen Moment nach. **Walter:** will ordentliche Rechtspflege und den Ruf des Gerichts wahren, spricht seinen Verdacht lange nicht offen aus. **Eve:** will Ruprecht retten, verschweigt den Täter und die Erpressung. **Ruprecht:** will seine verletzte Ehre verteidigen, misstraut Eve. Er verschweigt zunächst nicht viel, gibt aber zu, den Flüchtenden mit der Türklinke geschlagen zu haben. **Frau Marthe:** will, dass der Täter bestraft und der gute Name wiederhergestellt wird. Ersatz für den Krug lehnt sie ab. Sie ahnt nicht, wen sie um Hilfe bittet.
+- n: mittel
+  titel: Recht in Huisum
+  lp: [D.2-2.K3, D.4-1.K3]
+  text: |
+    ```gedicht
+    # Der zerbrochne Krug, Siebenter Auftritt | Heinrich von Kleist, 1811
+    *Walter.* Ich befahl Euch,
+    Recht hier nach den Gesetzen zu erteilen;
+    Und hier in Huisum glaubt ich die Gesetze,
+    Wie anderswo in den vereinten Staaten.
+    *Adam.* Da muß submiß ich um Verzeihung bitten!
+    Wir haben hier, mit Euerer Erlaubnis,
+    Statuten, eigentümliche, in Huisum,
+    Nicht aufgeschriebene, muß ich gestehn, doch durch
+    Bewährte Tradition uns überliefert.
+    Von dieser Form, getrau ich mir zu hoffen,
+    Bin ich noch heut kein Jota abgewichen.
+    Doch auch in Eurer andern Form bin ich,
+    Wie sie im Reich mag üblich sein, zu Hause.
+    Verlangt Ihr den Beweis? Wohlan, befehlt!
+    Ich kann Recht so jetzt, jetzo so erteilen.
+    ```
+
+    a) Untersuche Adams Gesprächsstrategie.
+
+    b) Erläutere, welche zwei Rechtsauffassungen aufeinandertreffen.
+  tipps:
+  - Höflichkeit und Angriff zugleich
+  - Geschrieben, allgemein gegen mündlich, örtlich
+  loesung: |
+    a) Adam unterwirft sich dem Anschein nach („submiß“, „um Verzeihung bitten“, „mit Euerer Erlaubnis“) und widerspricht in der Sache. Er verwandelt seine Willkür in „bewährte Tradition“, dass die Regeln „nicht aufgeschrieben“ sind, schiebt er als kleines Geständnis ein. Damit kann niemand sie überprüfen. Dann bietet er an, auch die andere „Form“ zu bedienen, als ginge es um Mode. Der letzte Vers mit seiner Umstellung „so jetzt, jetzo so“ klingt wie ein Zaubertrick und verrät, dass Recht für ihn beliebig ist.
+
+    b) Walter vertritt ein allgemeines, geschriebenes, für alle gleiches Gesetz, wie es Aufklärung und Reformen um 1800 forderten. Adam steht für eine örtliche, persönliche Herrschaft, in der Gewohnheit und Macht des Richters entscheiden. Kleist lässt aber offen, ob Walters Seite wirklich gerecht ist: Auch er stellt „die Ehre des Gerichts“ über die offene Aufklärung.
+- n: mittel
+  titel: Vertrauen
+  lp: [D.2-2.K2, D.2-2.K3, D.1-4.K1]
+  text: |
+    ```gedicht
+    # Der zerbrochne Krug, Neunter Auftritt | Heinrich von Kleist, 1811
+    *Eve.* Und hättest du durchs Schlüsselloch mich mit
+    Dem Lebrecht aus dem Kruge trinken sehen,
+    Du hättest denken sollen: Ev ist brav,
+    Es wird sich alles ihr zum Ruhme lösen,
+    Und ist's im Leben nicht, so ist es jenseits,
+    Und wenn wir auferstehn ist auch ein Tag.
+    *Ruprecht.* Mein Seel, das dauert mir zu lange, Evchen.
+    Was ich mit Händen greife, glaub ich gern.
+    ```
+
+    a) Erläutere, was Eve und Ruprecht unter Vertrauen verstehen.
+
+    b) Schreibe einen Subtext: Was denkt Eve während Ruprechts Antwort? Verfasse etwa 80 Wörter in Ich-Form und begründe zwei deiner Entscheidungen am Text.
+  tipps:
+  - Glauben gegen Beweise
+  - Sie darf den wahren Grund vor allen nicht nennen.
+  loesung: |
+    a) Eve fordert ein Vertrauen, das sogar gegen den Augenschein gilt und notfalls bis zur Auferstehung wartet. Für sie gehört es zur Liebe. Ruprecht verlässt sich auf die Sinne, „mit Händen greife“. Seine Antwort ist komisch, weil sie Eves große Worte auf ein Zeitproblem verkürzt, und bitter, weil er sie im Stich lässt.
+
+    b) Beispiel: *Zu lange, sagt er. Als wäre Glauben eine Fuhre Heu, auf die man nicht warten will. Dort sitzt er im Ornat, der es weiß, und fragt mich mit den Augen, ob ich schweige. Ja, ich schweige, Ruprecht, und jedes Wort, das ich nicht sage, kauft dich von den Schiffen los. Sieh mich doch an! Du siehst die Scherben und meine Mutter und die Leute. Mich siehst du nicht. Wenn du mich jetzt fragtest, ohne die anderen, ich sagte dir alles.*
+
+    Begründung: Eve schweigt, um Ruprecht vor Ostindien zu retten, das wird im zwölften Auftritt klar. Dass sie ihm allein alles anvertraut hätte, sagt sie selbst im neunten Auftritt. Weitere Lösungen sind möglich, wenn sie zu Wissen und Ton der Figur passen.
+- n: abitur
+  titel: Frau Marthe beschreibt den Krug
+  lp: [D.2-2.K3, D.3-2.K5, D.2-2.K11]
+  text: |
+    ```gedicht
+    # Der zerbrochne Krug, Siebenter Auftritt | Heinrich von Kleist, 1811
+    *Frau Marthe.* Nichts seht ihr, mit Verlaub, die Scherben seht ihr;
+    Der Krüge schönster ist entzweigeschlagen.
+    Hier grade auf dem Loch, wo jetzo nichts,
+    Sind die gesamten niederländischen Provinzen
+    Dem span'schen Philipp übergeben worden.
+    Hier im Ornat stand Kaiser Karl der Fünfte:
+    Von dem seht ihr nur noch die Beine stehn.
+    Hier kniete Philipp, und empfing die Krone:
+    Der liegt im Topf, bis auf den Hinterteil,
+    Und auch noch der hat einen Stoß empfangen.
+    ```
+
+    Interpretieren Sie den Auszug. Gehen Sie dabei auf die Komik und auf die Bedeutung des Krugs für das ganze Stück ein.
+  tipps:
+  - Frau Marthe beschreibt, was nicht mehr da ist.
+  - Was ist hier außer dem Krug zerbrochen?
+  - Kaiser, Könige und „Hinterteil“
+  loesung: |
+    **Einordnung:** Frau Marthe klagt vor Adam und soll den Schaden bezeichnen. Statt nur den Wert zu nennen, erzählt sie das Bild auf dem Krug.
+
+    **Hypothese:** Die Rede ist komisch, weil die Klägerin große Geschichte und Scherben vermischt. Zugleich zeigt sie, dass mit dem Krug mehr zerbrochen ist: eine Ordnung aus Macht, Recht und Ehre.
+
+    **Komik:** Sie korrigiert Adam: „Nichts seht ihr“ und zeigt dann auf das, was fehlt. „Hier“ am Versanfang (dreimal) führt den Blick auf Löcher. Der feierliche Akt, die Übergabe der Niederlande durch Karl V. an Philipp II. (1555), wird durch den Schaden lächerlich: Vom Kaiser bleiben „nur noch die Beine“, vom König der „Hinterteil“, der auch noch „einen Stoß“ bekam. Hoher Gegenstand und niedrige Wörter prallen aufeinander, der Blankvers betont das Missverhältnis. Zudem hört ausgerechnet der Täter zu, dem die Ausführlichkeit Zeit verschafft und den Hals enger macht.
+
+    **Bedeutung:** Der Krug ist ein Beweisstück und zugleich ein Symbol. Für die Dorfgemeinschaft steht er für Eves guten Namen, Frau Marthe sagt es im sechsten Auftritt selbst: „Dein guter Name lag in diesem Topfe“. Das Bild von der Übergabe der Herrschaft zeigt Macht und Recht. Dass gerade diese Szene ein Loch hat, passt zu einem Gericht, dessen Richter das Recht bricht. Frau Marthe sieht den Verlust des Bildes, nicht das Leid ihrer Tochter. Ihre Genauigkeit am falschen Gegenstand ist auch eine Kritik an einer Gesellschaft, die den Schein schützt.
+
+    **Kontext:** Kleist wurde durch einen Kupferstich zu dem Stück angeregt. Seine Skepsis, ob Menschen die Wahrheit überhaupt erkennen, zeigt sich in einem Gericht, das um Leerstellen kreist.
+- n: abitur
+  titel: Recht und Gerechtigkeit
+  lp: [D.2-2.K2, D.2-2.K15, D.3-2.K6, D.2-2.K10]
+  text: |
+    ```gedicht
+    # Der zerbrochne Krug, Eilfter Auftritt | Heinrich von Kleist, 1811
+    *Walter.* Nichtswürd'ger! Wert, vor allem Volk ihn schmachvoll
+    Vom Tribunal zu jagen! Was Euch schützt,
+    Ist einzig nur die Ehre des Gerichts.
+    Schließt Eure Session!
+    ```
+
+    a) Erläutern Sie Walters Verhalten in dieser Situation und seine Folgen für Eve. **(etwa 40 %)**
+
+    b) Erörtern Sie, ob das Stück mit einer Wiederherstellung der Gerechtigkeit endet. Beziehen Sie ein weiteres Werk ein, in dem es um Schuld und Wahrheit geht. **(etwa 60 %)**
+  tipps:
+  - Walter weiß Bescheid und lässt Adam weiterurteilen.
+  - Wer hat die Wahrheit ans Licht gebracht?
+  - Möglich sind „Heimsuchung“, „König Ödipus“, „Woyzeck“, Kafkas „Der Proceß“
+  loesung: |
+    **a)** Walter hat Adam durchschaut. Schon vorher hat er ihn heimlich gedrängt, die Sitzung zu schließen, denn wichtiger als die Aufklärung ist ihm das Ansehen des Gerichts. Er drängt nur auf das Ende der Sitzung. Zwar verweist er Ruprecht auf die Berufung in Utrecht und verspricht: „Ihm bis dahin krümmt sich kein Haar“. Öffentlich stellt er Adam aber nicht bloß. So kann Adam noch ein falsches Urteil gegen Ruprecht sprechen. Eve muss annehmen, dass auch der hohe Beamte sie nicht schützt: „Seid Ihr auch Richter?“, fragt sie. Erst die drohende Haft Ruprechts bringt sie dazu, Adam zu nennen. Die Wahrheit kommt also nicht durch das Verfahren, sondern durch die Betroffene und gegen den Willen der Institution ans Licht.
+
+    **b)** Für die Wiederherstellung: Adam ist entlarvt und seines Amts enthoben, der gefälschte Brief aufgedeckt, Ruprecht entlastet, das Paar versöhnt, die Hochzeit in Aussicht. Das entspricht der Gattung Lustspiel. Dagegen: Adam wird nicht verurteilt. Walter will ihn sogar zurückholen, „Zur Desertion ihn zwingen will ich nicht“, sofern „die Kassen richtig“ sind. Über das, was Eve angetan wurde, wird schnell hinweggegangen, Ruprecht entschuldigt sich, die Übrigen nicht. Mit Licht rückt einer nach, der sein Wissen berechnend einsetzt. Frau Marthe hat ihr Recht nicht bekommen und zieht nach Utrecht. Der Krug bleibt zerbrochen.
+
+    Vergleich, zum Beispiel mit Jenny Erpenbecks „Heimsuchung“: Auch dort regeln Verträge und Gesetze, wem ein Haus gehört, aber sie heilen das Unrecht nicht, durch das Besitz den Besitzer wechselte. Kleist lässt Schuld in einem Vormittag aufdecken, Erpenbeck zeigt, wie sie über Generationen verschwiegen wird. In beiden Texten ist formales Recht nicht gleich Gerechtigkeit.
+
+    Ergebnis: Das Stück stellt die äußere Ordnung wieder her und lässt den Zweifel an ihr bestehen. Gerade das macht das Lustspiel modern.

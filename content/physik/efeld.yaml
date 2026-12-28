@@ -1,0 +1,274 @@
+titel: Elektrisches Feld und Potential
+kurz: Feldstärke, Feldlinien, Überlagerung, Spannung und Potential
+lernbereich: '12.1'
+vis:
+- id: feldbild
+  titel: Feldlinien zweier Ladungen
+  lp: [12.1.K3, 12.1.K1, 12.1.I1, 12.1.I2]
+- id: potential
+  titel: Potential im Plattenkondensator
+  lp: [12.1.K6, 12.1.I5]
+glossar:
+- [Elektrisches Feld, 'Zustand des Raums um Ladungen, in dem auf andere Ladungen Kräfte wirken.']
+- [Elektrische Feldstärke, '$\vec{E} = \frac{\vec{F}_{el}}{q}$, Kraft pro Probeladung. Einheit $\frac{N}{C} = \frac{V}{m}$.']
+- [Probeladung, 'Kleine positive Ladung, mit der man ein Feld untersucht, ohne es zu verändern.']
+- [Feldlinie, 'Linie, deren Tangente an jeder Stelle die Richtung der Feldstärke angibt. Sie beginnt an positiven und endet an negativen Ladungen.']
+- [Homogenes Feld, 'Feld mit überall gleicher Stärke und Richtung, zum Beispiel zwischen den Platten eines Kondensators.']
+- [Superpositionsprinzip, Die Felder mehrerer Ladungen überlagern sich. Die Feldstärken addieren sich als Vektoren.]
+- [Elektrisches Potential, '$\varphi = \frac{E_{pot}}{q}$, potentielle Energie pro Ladung bezogen auf einen Nullpunkt. Einheit Volt.']
+- [Äquipotentiallinie, Linie durch Punkte mit gleichem Potential. Sie steht senkrecht auf den Feldlinien.]
+karten:
+- - Wie ist die elektrische Feldstärke definiert?
+  - $\vec{E} = \frac{\vec{F}_{el}}{q}$. Sie zeigt in Richtung der Kraft auf eine positive Probeladung.
+- - Feldstärke einer Punktladung?
+  - $E = \frac{1}{4\pi\varepsilon_0} \cdot \frac{|Q|}{r^2}$
+- - Welche Regeln gelten für Feldlinien?
+  - Von + nach −, sie schneiden sich nie, stehen senkrecht auf Leiteroberflächen, und je dichter sie liegen, desto stärker ist das Feld.
+- - Zusammenhang von Spannung und Feldstärke im Plattenkondensator?
+  - $E = \frac{U}{d}$
+- - Was ist das elektrische Potential?
+  - 'Potentielle Energie pro Ladung: $\varphi = \frac{E_{pot}}{q}$'
+- - Was ist Spannung?
+  - 'Potentialdifferenz: $U = \varphi_2 - \varphi_1$'
+- - Welche Arbeit ist nötig, um $q$ durch die Spannung $U$ zu bewegen?
+  - $W = q \cdot U$
+- - Was entspricht dem Potential im Schwerefeld?
+  - 'Höhenenergie pro Masse: $\frac{E_{H}}{m} = g \cdot h$. Äquipotentiallinien entsprechen Höhenlinien.'
+- - Warum darf die Probeladung nur klein sein?
+  - Sonst verschiebt sie die Ladungen, die das Feld erzeugen, und verändert das Feld.
+- - Unterschied zwischen elektrischem Feld und Gravitationsfeld?
+  - Masse zieht immer an, Ladungen ziehen sich an oder stoßen sich ab. Beide Felder einer Punktquelle nehmen mit $\frac{1}{r^2}$ ab.
+- - Wie addiert man zwei Feldstärken?
+  - Als Vektoren, zeichnerisch mit dem Kräfteparallelogramm.
+- - Welche Form haben magnetische Feldlinien im Unterschied zu elektrischen?
+  - Sie sind immer geschlossen, denn es gibt keine einzelnen magnetischen Pole.
+quiz:
+- t: mc
+  f: In welche Richtung zeigt die Kraft auf ein Elektron im elektrischen Feld?
+  o:
+  - entgegen der Feldrichtung
+  - in Feldrichtung
+  - senkrecht zum Feld
+  - Es wirkt keine Kraft.
+  r: 0
+  e: Die Feldrichtung ist für positive Ladungen festgelegt. Das Elektron ist negativ.
+- t: eingabe
+  f: Zwischen zwei Platten im Abstand 5,0 cm liegen 200 V. Wie groß ist die Feldstärke in V/m?
+  antwort:
+  - '4000'
+  - 4,0·10^3
+  - 4000 V/m
+  e: $E = \frac{200\ V}{0{,}050\ m}$
+- t: mc
+  f: Der Abstand zu einer Punktladung wird verdoppelt. Was passiert mit der Feldstärke?
+  o:
+  - Sie sinkt auf ein Viertel.
+  - Sie halbiert sich.
+  - Sie verdoppelt sich.
+  - Sie bleibt gleich.
+  r: 0
+  e: $E \sim \frac{1}{r^2}$
+- t: mc
+  f: Welche Aussagen über Feldlinien stimmen?
+  o:
+  - Sie beginnen an positiven Ladungen.
+  - Sie können sich schneiden.
+  - Eine hohe Dichte bedeutet ein starkes Feld.
+  - Geladene Teilchen bewegen sich immer entlang der Feldlinien.
+  r: [0, 2]
+  e: Die Kraft zeigt entlang der Feldlinie. Die Bahn hängt aber auch von der Anfangsgeschwindigkeit ab.
+- t: fehler
+  f: Welche Zeile im Vergleich ist falsch?
+  schritte:
+  - Äquipotentiallinie entspricht Höhenlinie
+  - Potential entspricht Höhenenergie pro Masse
+  - Feldstärke entspricht der Höhe
+  - Ladung entspricht Masse
+  r: 2
+  e: Die Feldstärke entspricht dem Ortsfaktor $g$, also der Kraft pro Masse.
+- t: luecke
+  f: Ergänze.
+  text: Äquipotentiallinien stehen {0} zu den Feldlinien. Wird eine Ladung auf ihnen verschoben, ist die Arbeit {1}.
+  luecken:
+  - o:
+    - senkrecht
+    - parallel
+    r: 0
+  - o:
+    - 'null'
+    - maximal
+    - q·U
+    r: 0
+  e: Ohne Potentialdifferenz ändert sich die Energie nicht.
+- t: eingabe
+  f: Welche Energie in Joule gewinnt eine Ladung von 2,0 C beim Durchlaufen von 12 V?
+  antwort:
+  - '24'
+  - 24 J
+  e: $W = qU = 2{,}0 \cdot 12$
+- t: mc
+  f: Zwei gleich große positive Ladungen liegen 10 cm auseinander. Wie groß ist die Feldstärke genau in der Mitte?
+  o:
+  - 'null'
+  - doppelt so groß wie von einer Ladung
+  - halb so groß wie von einer Ladung
+  - nicht bestimmbar
+  r: 0
+  e: Die beiden Feldstärken sind gleich groß und entgegengesetzt.
+- t: sortieren
+  f: Wie misst man den Potentialverlauf zwischen zwei Elektroden im Wassertrog? Ordne.
+  schritte:
+  - Elektroden in leitfähiges Wasser stellen und Spannung anlegen
+  - Eine Elektrode als Nullpunkt festlegen und mit dem Voltmeter verbinden
+  - Messspitze an viele Punkte setzen und Potential ablesen
+  - Punkte gleichen Potentials verbinden
+  - Feldlinien senkrecht dazu einzeichnen
+  e: Aus den Äquipotentiallinien folgt das Feldbild.
+- t: mc
+  f: Was ist $1\ \frac{V}{m}$?
+  o:
+  - $1\ \frac{N}{C}$
+  - $1\ \frac{J}{m}$
+  - $1\ \frac{C}{N}$
+  - $1\ N \cdot C$
+  r: 0
+  e: $1\ V = 1\ \frac{J}{C} = 1\ \frac{Nm}{C}$
+aufgaben:
+- n: leicht
+  titel: Probeladung im Feld
+  lp: [12.1.K2, 12.1.I1]
+  text: |
+    Auf eine Probeladung $q = 2{,}0\ nC$ wirkt an einem Punkt eines elektrischen Felds die Kraft $6{,}0\ \mu N$ nach rechts.
+
+    a) Berechne die elektrische Feldstärke und gib ihre Richtung an.
+
+    b) Welche Kraft wirkt am selben Ort auf die Ladung $-5{,}0\ nC$?
+
+    c) Berechne die Beschleunigung, die ein Elektron dort erfährt.
+  tipps:
+  - $E = \frac{F}{q}$
+  - 'Für c): $a = \frac{F}{m_e}$ mit $F = e \cdot E$'
+  loesung: |
+    a) $E = \frac{6{,}0 \cdot 10^{-6}\ N}{2{,}0 \cdot 10^{-9}\ C} = 3{,}0 \cdot 10^3\ \frac{N}{C}$ nach rechts.
+
+    b) $F = |q| \cdot E = 15\ \mu N$, nach links.
+
+    c) $a = \frac{eE}{m_e} = \frac{1{,}60 \cdot 10^{-19}\ C \cdot 3{,}0 \cdot 10^3\ \frac{N}{C}}{9{,}11 \cdot 10^{-31}\ kg} = 5{,}3 \cdot 10^{14}\ \frac{m}{s^2}$ nach links.
+- n: leicht
+  titel: Plattenkondensator und Potential
+  lp: [12.1.K6, 12.1.I5]
+  text: |
+    Zwischen zwei parallelen Platten im Abstand $2{,}0\ cm$ liegt die Spannung $400\ V$. Die negative Platte hat das Potential 0.
+
+    a) Berechne die Feldstärke.
+
+    b) Zeichne ein $x$-$\varphi$-Diagramm und gib das Potential $0{,}50\ cm$ von der negativen Platte entfernt an.
+
+    c) Welche Arbeit ist nötig, um eine Ladung $+3{,}0\ nC$ von der negativen zur positiven Platte zu bringen? Vergleiche mit dem Heben eines Körpers.
+  tipps:
+  - $E = \frac{U}{d}$
+  - Das Potential steigt gleichmäßig an.
+  loesung: |
+    a) $E = \frac{400\ V}{0{,}020\ m} = 2{,}0 \cdot 10^4\ \frac{V}{m}$
+
+    b) $\varphi = E \cdot x = 100\ V$.
+
+    ```graph
+    x 0 2.2 0.5
+    y 0 450 100
+    achse x in cm ; φ in V
+    f 200x ; 0 2
+    punkt.2 0.5 100
+    ```
+
+    c) $W = q \cdot U = 3{,}0 \cdot 10^{-9}\ C \cdot 400\ V = 1{,}2 \cdot 10^{-6}\ J$. Die positive Ladung wird gegen die Feldkraft verschoben, ihre potentielle Energie nimmt zu. Genauso nimmt die Höhenenergie zu, wenn man einen Körper gegen die Gewichtskraft hebt.
+- n: mittel
+  titel: Wo heben sich die Felder auf?
+  lp: [12.1.K3, 12.1.I2]
+  text: |
+    Eine Ladung $Q_1 = +4{,}0\ nC$ befindet sich bei $x = 0$, eine Ladung $Q_2 = +1{,}0\ nC$ bei $x = 30\ cm$.
+
+    a) Begründe mit Pfeilen, warum es nur zwischen den Ladungen einen Punkt mit Feldstärke 0 geben kann, und berechne ihn.
+
+    b) $Q_2$ wird durch $-1{,}0\ nC$ ersetzt. Wo liegt der Punkt jetzt?
+  tipps:
+  - 'Die beiden Beträge müssen gleich sein: $\frac{Q_1}{r_1^2} = \frac{Q_2}{r_2^2}$.'
+  - Daraus folgt $r_1 = 2r_2$.
+  - Bei verschiedenen Vorzeichen zeigen die Pfeile zwischen den Ladungen in dieselbe Richtung.
+  loesung: |
+    a) Links von $Q_1$ und rechts von $Q_2$ zeigen beide Feldstärken in dieselbe Richtung, dort ist die Summe nicht 0. Dazwischen zeigen sie gegeneinander. $\frac{4{,}0}{r_1^2} = \frac{1{,}0}{r_2^2}$ ergibt $r_1 = 2r_2$ und mit $r_1 + r_2 = 30\ cm$: $r_1 = 20\ cm$. Der Punkt liegt bei $x = 20\ cm$.
+
+    b) Jetzt zeigen die Pfeile nur außerhalb gegeneinander. Der Punkt muss näher an der kleineren Ladung liegen, also rechts von $Q_2$: $r_1 = 2r_2$ und $r_1 = 30\ cm + r_2$, also $r_2 = 30\ cm$. Der Punkt liegt bei $x = 60\ cm$.
+- n: mittel
+  titel: Messreihe auswerten
+  lp: [12.1.K7, 12.1.I6]
+  text: |
+    Um eine geladene Kugel wird das Potential gemessen (Nullpunkt weit entfernt):
+
+    | $r$ in cm | 5,0 | 10 | 20 | 40 |
+    |---|---|---|---|---|
+    | $\varphi$ in V | 810 | 395 | 202 | 99 |
+
+    a) Zeige, dass die Daten zu $\varphi = \frac{k}{r}$ passen, und bestimme $k$.
+
+    b) Beschreibe, wie man mit einer Tabellenkalkulation zum selben Ergebnis kommt.
+
+    c) Beschreibe Form und Abstand der Äquipotentiallinien in Schritten von 100 V.
+  tipps:
+  - Berechne $\varphi \cdot r$.
+  - Regression mit einer Potenzfunktion.
+  loesung: |
+    a) $\varphi \cdot r$: 4050, 3950, 4040, 3960 V·cm. Das ist im Rahmen der Messunsicherheit konstant, $k \approx 4{,}0 \cdot 10^3\ V \cdot cm = 40\ V \cdot m$.
+
+    b) Werte eintragen, Punktdiagramm zeichnen, Potenzregression $\varphi = k \cdot r^n$ wählen. Der Exponent sollte nahe bei $-1$ liegen. Ergibt sich ein deutlich anderer Wert, passt die Hypothese nicht.
+
+    c) Konzentrische Kreise um die Kugel. Nahe der Kugel liegen sie dicht, außen werden die Abstände immer größer (400 V bei 10 cm, 300 V bei 13 cm, 200 V bei 20 cm, 100 V bei 40 cm).
+- n: abitur
+  titel: Elektrofilter
+  lp: [12.1.K1, 12.1.K2, 12.1.I5]
+  text: |
+    In einer Abluftanlage werden Staubteilchen aufgeladen und zwischen zwei parallelen Platten im Abstand $0{,}20\ m$ abgelenkt. An den Platten liegen $60\ kV$. Ein Teilchen hat die Masse $4{,}0 \cdot 10^{-12}\ kg$ und die Ladung $-1{,}0 \cdot 10^{-15}\ C$.
+
+    a) Berechne Feldstärke und elektrische Kraft auf das Teilchen und vergleiche sie mit der Gewichtskraft. **(5 BE)**
+
+    b) Berechne, wie lange das Teilchen aus der Ruhe für $10\ cm$ quer zur Strömung bräuchte, wenn nur die elektrische Kraft wirkte. **(3 BE)**
+
+    c) Erläutere, warum die wirkliche Zeit deutlich länger ist, und nenne eine weitere Vereinfachung des Modells. **(3 BE)**
+  tipps:
+  - $E = \frac{U}{d}$, $F = |q|E$
+  - $x = \frac{1}{2}at^2$
+  loesung: |
+    a) $E = \frac{6{,}0 \cdot 10^4\ V}{0{,}20\ m} = 3{,}0 \cdot 10^5\ \frac{V}{m}$. $F_{el} = 3{,}0 \cdot 10^{-10}\ N$. $F_G = mg = 3{,}9 \cdot 10^{-11}\ N$. Die elektrische Kraft ist knapp achtmal so groß.
+
+    b) $a = \frac{F_{el}}{m} = 75\ \frac{m}{s^2}$, $t = \sqrt{\frac{2 \cdot 0{,}10\ m}{75\ m/s^2}} = 0{,}052\ s$.
+
+    c) Die Luftreibung bremst so kleine Teilchen stark, sie bewegen sich bald mit konstanter, kleiner Geschwindigkeit. Weitere Vereinfachungen: Das Feld wird als homogen angenommen, alle Teilchen haben dieselbe Ladung, oder die Teilchen beeinflussen sich nicht gegenseitig.
+- n: abitur
+  titel: Äquipotentiallinien im Wassertrog
+  lp: [12.1.K7, 12.1.K6, 12.1.I6]
+  text: |
+    In einem flachen Wassertrog stehen zwei parallele Metallstreifen im Abstand $10\ cm$, zwischen denen $12\ V$ liegen. Auf der Mittelsenkrechten wird das Potential gemessen:
+
+    | $x$ in cm | 0 | 2,0 | 4,0 | 6,0 | 8,0 | 10 |
+    |---|---|---|---|---|---|---|
+    | $\varphi$ in V | 0 | 2,4 | 4,9 | 7,1 | 9,6 | 12,0 |
+
+    a) Beschreibe den Aufbau und die Durchführung. **(4 BE)**
+
+    b) Werte die Messung aus und bestimme die Feldstärke. **(4 BE)**
+
+    c) Eine Simulation zeigt, dass die Äquipotentiallinien am Rand der Streifen nach außen gekrümmt sind. Erkläre das mit dem Feldlinienbild. **(3 BE)**
+
+    d) In die Mitte wird ein Metallring gelegt. Im Inneren misst man überall dasselbe Potential. Welche Folgerung für die Feldstärke im Ring ergibt sich, und welche Anwendung hat das? **(3 BE)**
+  tipps:
+  - Die Steigung im $x$-$\varphi$-Diagramm hat eine Bedeutung.
+  - Äquipotentiallinien stehen senkrecht auf Feldlinien.
+  - Kein Potentialunterschied, keine Kraft.
+  loesung: |
+    a) Beide Streifen stehen im leitfähigen Wasser und sind mit einer Spannungsquelle verbunden. Das Voltmeter liegt zwischen dem negativen Streifen (Nullpunkt) und einer Messspitze. Die Spitze wird an verschiedenen Stellen eingetaucht, Ort und Potential werden notiert. Meist nimmt man Wechselspannung niedriger Frequenz, damit sich an den Streifen nichts abscheidet.
+
+    b) Die Punkte liegen auf einer Geraden durch den Ursprung. Steigung der Ausgleichsgeraden rund $1{,}2\ \frac{V}{cm}$, also $E = 1{,}2 \cdot 10^2\ \frac{V}{m}$. Das Feld ist auf der Mittelsenkrechten homogen.
+
+    c) Am Rand ist das Feld nicht mehr homogen: Die Feldlinien wölben sich nach außen. Weil die Äquipotentiallinien überall senkrecht auf ihnen stehen, biegen sie sich dort mit.
+
+    d) Ohne Potentialunterschied wirkt keine Kraft auf Ladungen, die Feldstärke im Inneren ist 0. Das nutzt der Faraday'sche Käfig, zum Beispiel das Auto bei Gewitter oder abgeschirmte Kabel.

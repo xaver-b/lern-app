@@ -1,0 +1,286 @@
+titel: Außenhandel und Währung
+kurz: Leistungsbilanz, Ungleichgewichte, Wechselkurse, Zölle
+lernbereich: 13.2-2
+vis:
+- id: devisenmarkt
+  titel: Devisenmarkt
+  lp: [13.2-2.K2, 13.2-2.I4, 13.2-2.I5]
+- id: zoll
+  titel: Wirkung eines Zolls
+  lp: [13.2-2.K3, 13.2-2.I6]
+glossar:
+- [Leistungsbilanz, 'Gegenüberstellung von Warenhandel, Dienstleistungen, Primär- und Sekundäreinkommen mit dem Ausland in einem Jahr.']
+- [Primäreinkommen, 'Grenzüberschreitende Einkommen aus Arbeit und Vermögen, etwa Löhne von Pendlern, Zinsen, Dividenden.']
+- [Sekundäreinkommen, 'Übertragungen ohne Gegenleistung, etwa Entwicklungshilfe oder Überweisungen an Verwandte im Ausland.']
+- [Wechselkurs, 'Preis einer Währung in einer anderen. Mengennotierung: 1 € = 1,10 \$.']
+- [Aufwertung, Der Euro wird im Vergleich zu einer anderen Währung mehr wert.]
+- [Abwertung, Der Euro wird im Vergleich zu einer anderen Währung weniger wert.]
+- [Devisenmarkt, 'Markt, auf dem Währungen gehandelt werden.']
+- [Importierte Inflation, Anstieg des Preisniveaus durch teurere Importe oder hohe Nachfrage aus dem Ausland.]
+- [Protektionismus, 'Schutz der heimischen Wirtschaft durch Zölle, Mengenbeschränkungen oder Vorschriften.']
+- [Zoll, 'Abgabe auf Waren, die eine Grenze überschreiten.']
+- [Freihandel, Handel ohne Zölle und andere Hindernisse.]
+- [Devisenmarktintervention, 'Kauf oder Verkauf von Währungen durch die Zentralbank, um den Kurs zu beeinflussen.']
+karten:
+- - Vier Teile der Leistungsbilanz?
+  - Warenhandel, Dienstleistungen, Primäreinkommen, Sekundäreinkommen
+- - Was bedeutet ein Leistungsbilanzüberschuss?
+  - Die Einnahmen aus dem Ausland übersteigen die Ausgaben. Das Land baut Forderungen gegenüber dem Ausland auf.
+- - Risiken eines dauerhaften Überschusses?
+  - Abhängigkeit vom Ausland, Gefahr von Forderungsausfällen, Handelskonflikte, zu wenig Konsum und Investitionen im Inland, Preisdruck
+- - Risiken eines dauerhaften Defizits?
+  - Verschuldung im Ausland, Abwertung, Verlust von Arbeitsplätzen in Branchen, die mit Importen konkurrieren
+- - Wer fragt am Devisenmarkt Euro nach?
+  - Ausländische Käufer europäischer Waren, Touristen im Euroraum, Anleger, die im Euroraum investieren
+- - Wer bietet am Devisenmarkt Euro an?
+  - Europäische Importeure, Reisende ins Ausland, Anleger, die außerhalb des Euroraums investieren
+- - Folge einer Euro-Aufwertung für Exporte?
+  - Europäische Waren werden im Ausland teurer, die Exporte sinken tendenziell.
+- - Folge einer Euro-Aufwertung für Importe?
+  - Ausländische Waren und Rohstoffe werden billiger, das dämpft die Inflation.
+- - Wie wirkt ein höherer Zins im Euroraum auf den Kurs?
+  - Anlagen in Euro werden attraktiver → Euro-Nachfrage steigt → Aufwertung
+- - Wie wirkt eine höhere Inflation im Euroraum auf den Kurs?
+  - Europäische Waren werden vergleichsweise teurer → weniger Export, mehr Import → Abwertung
+- - Wer zahlt einen Einfuhrzoll?
+  - Der Importeur im einführenden Land. Er gibt ihn meist teilweise an die Kunden weiter.
+- - Argumente für Zölle?
+  - Schutz junger oder wichtiger Industrien, Antwort auf unfaire Subventionen, Einnahmen, Umwelt- und Sozialstandards
+- - Argumente gegen Zölle?
+  - Höhere Preise, weniger Auswahl und Wettbewerb, Vergeltung, Verlust von Vorteilen der Arbeitsteilung
+quiz:
+- t: eingabe
+  f: Exporte 1500, Importe 1300, Primäreinkommen +100, Sekundäreinkommen −60, Dienstleistungen −40 (Mrd. €; Ex- und Importe sind Waren). Wie groß ist der Leistungsbilanzsaldo in Mrd. €?
+  antwort:
+  - '200'
+  - '+200'
+  - 200 Mrd. €
+  e: $200 - 40 + 100 - 60$
+- t: mc
+  f: Der Kurs steigt von 1,05 \$ auf 1,15 \$ pro Euro. Was ist passiert?
+  o:
+  - Der Euro hat aufgewertet.
+  - Der Euro hat abgewertet.
+  - Der Dollar hat aufgewertet.
+  - Nichts, nur die Schreibweise ist anders.
+  r: 0
+  e: Für einen Euro bekommt man mehr Dollar.
+- t: mc
+  f: Ein Auto kostet 40 000 €. Der Kurs steigt von 1,00 auf 1,20 \$ pro €. Wie ändert sich der Preis in den USA?
+  o:
+  - von 40 000 \$ auf 48 000 \$
+  - von 48 000 \$ auf 40 000 \$
+  - er bleibt gleich
+  - er halbiert sich
+  r: 0
+  e: Die Aufwertung verteuert Exporte.
+- t: mc
+  f: Was erhöht die Nachfrage nach Euro?
+  o:
+  - Amerikaner kaufen mehr europäische Maschinen.
+  - Zinsen im Euroraum steigen.
+  - Deutsche machen mehr Urlaub in den USA.
+  - US-Firmen bauen Fabriken in Bayern.
+  r: [0, 1, 3]
+  e: Urlauber in den USA brauchen Dollar und bieten Euro an.
+- t: luecke
+  f: Ergänze.
+  text: Wertet der Euro ab, werden Exporte im Ausland {0} und Importe im Inland {1}. Das kann {2} auslösen.
+  luecken:
+  - o:
+    - billiger
+    - teurer
+    r: 0
+  - o:
+    - teurer
+    - billiger
+    r: 0
+  - o:
+    - importierte Inflation
+    - Deflation
+    r: 0
+  e: Vor allem Öl und Gas werden oft in Dollar bezahlt.
+- t: sortieren
+  f: Ordne die Kette einer Zinserhöhung der EZB.
+  schritte:
+  - Zinsen im Euroraum steigen
+  - Anleger legen mehr in Euro an
+  - Nachfrage nach Euro steigt
+  - Euro wertet auf
+  - Exporte gehen tendenziell zurück
+  e: Vorausgesetzt, andere Zentralbanken erhöhen nicht ebenso.
+- t: fehler
+  f: Welche Buchung ist falsch?
+  schritte:
+  - 'Verkauf eines Autos nach Japan: Warenhandel'
+  - 'Urlaub von Deutschen in Italien: Dienstleistungen'
+  - 'Dividende aus US-Aktien: Sekundäreinkommen'
+  - 'Entwicklungshilfe: Sekundäreinkommen'
+  r: 2
+  e: Dividenden sind Vermögenseinkommen, also Primäreinkommen.
+- t: mc
+  f: Wer trägt einen US-Zoll auf europäischen Käse zunächst?
+  o:
+  - der Importeur in den USA
+  - die Regierung in Berlin
+  - der Käsehersteller an die EU
+  - niemand
+  r: 0
+  e: Wirtschaftlich verteilt sich die Last auf Kunden, Händler und Hersteller, je nachdem, wer ausweichen kann.
+- t: mc
+  f: Warum gilt ein großer Überschuss nicht einfach als Erfolg?
+  o:
+  - Ihm stehen Defizite und Schulden anderer Länder gegenüber.
+  - Er senkt automatisch die Löhne auf null.
+  - Er ist nach dem Grundgesetz verboten.
+  - Er führt immer zu Deflation.
+  r: 0
+  e: Weltweit müssen sich Überschüsse und Defizite ausgleichen.
+- t: mc
+  f: Was soll der CO₂-Grenzausgleich der EU (CBAM) erreichen?
+  o:
+  - Importe wie Stahl und Zement sollen einen vergleichbaren CO₂-Preis tragen wie EU-Ware.
+  - Alle Importe sollen verboten werden.
+  - Exporte sollen billiger werden.
+  - Der Euro soll abwerten.
+  r: 0
+  e: So soll Produktion nicht in Länder ohne CO₂-Preis abwandern.
+aufgaben:
+- n: leicht
+  titel: Leistungsbilanz aufstellen
+  lp: [13.2-2.I1, 13.2-2.K1]
+  text: |
+    Ordne die Vorgänge des Modelllands den Teilbilanzen zu und berechne den Saldo (Mrd. €).
+
+    Warenexporte 800, Warenimporte 720, Ausgaben eigener Touristen im Ausland 50, Einnahmen von ausländischen Touristen 20, Zinsen und Dividenden aus dem Ausland 60, Zinsen und Dividenden an das Ausland 25, Entwicklungshilfe 10.
+  tipps:
+  - Einnahmen minus Ausgaben je Teilbilanz
+  loesung: |
+    Warenhandel: $800 - 720 = +80$. Dienstleistungen: $20 - 50 = -30$. Primäreinkommen: $60 - 25 = +35$. Sekundäreinkommen: $-10$.
+
+    Saldo: $80 - 30 + 35 - 10 = +75$ Mrd. €, also ein Überschuss.
+- n: leicht
+  titel: Umrechnen
+  lp: [13.2-2.I5, 13.2-2.K2]
+  text: |
+    Der Kurs liegt bei 1,10 \$ pro Euro.
+
+    a) Eine bayerische Firma verkauft eine Maschine für 220 000 €. Wie viel Dollar zahlt die Kundin?
+
+    b) Ein Importeur kauft Öl für 88 000 \$. Wie viel Euro braucht er?
+
+    c) Der Euro wertet auf 1,00 \$ ab. Berechne beide Werte neu und beschreibe die Folgen.
+  tipps:
+  - Euro mal Kurs, Dollar durch Kurs
+  loesung: |
+    a) $220\,000 \cdot 1{,}10 = 242\,000$ \$. b) $\frac{88\,000}{1{,}10} = 80\,000$ €.
+
+    c) Maschine: 220 000 \$, also billiger, die Exportchancen steigen. Öl: 88 000 €, also 10 % teurer. Exporteure gewinnen, Importeure und Verbraucher verlieren.
+- n: mittel
+  titel: Kurs im Marktmodell
+  lp: [13.2-2.K2, 13.2-2.I4, 13.2-2.I5]
+  text: |
+    Stelle jeweils im Devisenmarkt für Euro (Preis: Dollar pro Euro) dar, welche Kurve sich wie verschiebt und was mit dem Kurs passiert.
+
+    a) Die US-Notenbank erhöht ihre Zinsen deutlich.
+
+    b) Europäische Autos werden in den USA beliebt.
+
+    c) Wie wirkt die Kursänderung aus b) auf den Außenhandel zurück?
+  tipps:
+  - Wer braucht welche Währung?
+  loesung: |
+    a) Anlagen in Dollar werden attraktiver. Anleger tauschen Euro in Dollar: Das Euro-Angebot steigt (Verschiebung nach rechts), und die Nachfrage nach Euro sinkt eher. Der Euro wertet ab.
+
+    b) US-Käufer brauchen mehr Euro: Die Nachfrage verschiebt sich nach rechts, der Euro wertet auf.
+
+    ```graph
+    x 0 10 2
+    y 0 10 2
+    ohne
+    achse Menge Euro ; $ pro €
+    f 8-0.7x ; 0 10 | Nachfrage alt
+    f.3 9.8-0.7x ; 0 10 | Nachfrage neu
+    f.2 1+0.7x ; 0 10 | Angebot
+    punkt 5 4.5
+    punkt.3 6.29 5.4
+    ```
+
+    c) Der stärkere Euro verteuert europäische Waren in den USA, die Exporte steigen dadurch weniger stark als erwartet. Importe werden billiger. Bei frei beweglichen Kursen bremst sich ein Überschuss so teilweise selbst.
+- n: mittel
+  titel: Überschuss und Defizit
+  lp: [13.2-2.K1, 13.2-2.I2, 13.2-2.I3]
+  text: |
+    | Leistungsbilanz in % des BIP | Land A | Land B |
+    |---|---|---|
+    | Vor fünf Jahren | +4 | −2 |
+    | Heute | +8 | −6 |
+
+    a) Begründe, warum das außenwirtschaftliche Gleichgewicht ein Ziel der Wirtschaftspolitik ist.
+
+    b) Leite für A und B je zwei mögliche Probleme ab.
+
+    c) Schlage für A eine Maßnahme vor, die den Überschuss verringert, ohne Exporte zu verbieten.
+  tipps:
+  - Verschuldung, Unterbeschäftigung, importierte Inflation, Abhängigkeit
+  loesung: |
+    a) Dauerhafte Ungleichgewichte machen Länder abhängig und verletzlich, führen zu Verschuldung und Konflikten und gefährden andere Ziele wie Beschäftigung und stabile Preise.
+
+    b) A: Abhängigkeit von der Nachfrage im Ausland, bei einer Krise dort droht Arbeitslosigkeit. Forderungen gegen das Ausland können ausfallen. Hohe Auslandsnachfrage und knappes Güterangebot im Inland können die Preise treiben. Handelspartner drohen mit Zöllen. B: Schulden im Ausland wachsen, Anleger können Vertrauen verlieren. Heimische Betriebe werden durch Importe verdrängt, Unterbeschäftigung. Eine mögliche Abwertung verteuert Importe (importierte Inflation).
+
+    c) Zum Beispiel öffentliche Investitionen in Schienen und Schulen oder höhere Löhne: Binnennachfrage steigt, damit auch die Importe.
+- n: abitur
+  titel: Zölle auf Autos
+  lp: [13.2-2.K3, 13.2-2.I6, 13.2-2.K2]
+  text: |
+    ```quelle
+    (Erfundener Bericht) Das große Land Westland erhebt 15 Prozent Zoll auf alle Waren aus der Union. Präsident: „Wir holen die Fabriken zurück!“ Die Union verkauft jährlich Waren für 500 Milliarden Euro nach Westland und kauft dort für 330 Milliarden. Sie prüft Gegenzölle auf Motorräder und Sojabohnen.
+    ```
+
+    a) Stelle die beabsichtigte Wirkung des Zolls in Westland in einer Kausalkette und im Marktmodell dar. **(6 BE)**
+
+    b) Erkläre, wie der Zoll den Wechselkurs beeinflussen kann und was daraus folgt. **(4 BE)**
+
+    c) Diskutiere aus Sicht der Verbraucher in Westland, der Autoindustrie der Union und der Regierung der Union, ob Gegenzölle sinnvoll sind. **(7 BE)**
+  tipps:
+  - Inländisches Angebot, Nachfrage, Weltmarktpreis und Preis mit Zoll
+  - Westland importiert weniger. Welche Währung wird dafür seltener verkauft?
+  loesung: |
+    a) Zoll → importierte Waren werden teurer → Kunden weichen auf heimische Waren aus → Produktion und Beschäftigung in Westland steigen, Importe sinken, der Staat nimmt Zoll ein. Im Marktmodell steigt der Preis vom Weltmarktpreis auf den Preis mit Zoll. Die heimische Menge wächst, die nachgefragte Menge sinkt, der Import schrumpft. Verbraucher zahlen mehr.
+
+    ```graph
+    x 0 10 2
+    y 0 10 2
+    ohne
+    achse Menge ; Preis
+    f 9-0.8x ; 0 10 | Nachfrage
+    f.2 1+0.8x ; 0 10 | heimisches Angebot
+    strecke.4 0 2.6 9 2.6 | Weltmarktpreis
+    strecke.3 0 3.8 9 3.8 | mit Zoll
+    strich.3 3.5 0 3.5 3.8
+    strich.3 6.5 0 6.5 3.8
+    ```
+
+    b) Westland kauft weniger Unionswaren und braucht weniger Währung der Union. Die Nachfrage nach ihr sinkt, sie wertet ab, die Währung Westlands wertet auf. Dadurch werden Unionswaren in Westland wieder billiger, der Zoll verliert einen Teil seiner Wirkung, und Westlands Exporte werden teurer.
+
+    c) Verbraucher in Westland: leiden schon unter höheren Preisen. Gegenzölle treffen sie nicht direkt, gefährden aber Arbeitsplätze in den betroffenen Branchen. Autoindustrie der Union: verliert Absatz, will schnell eine Lösung. Gegenzölle könnten den Streit verschärfen und Zulieferteile verteuern, deshalb eher Verhandlung. Regierung der Union: Gegenzölle zeigen Stärke und schaffen Verhandlungsmasse, vor allem bei politisch sensiblen Produkten. Sie verteuern aber Waren für die eigenen Verbraucher. Die Union verkauft mehr nach Westland als umgekehrt und hat bei einer Eskalation im Warenhandel mehr zu verlieren. Fazit zum Beispiel: Gegenzölle androhen und gezielt vorbereiten, zuerst verhandeln und zugleich neue Handelspartner suchen.
+- n: abitur
+  titel: Klimazoll und Ausgleichszoll
+  lp: [13.2-2.K3, 13.2-2.I6]
+  text: |
+    Die EU hat 2024 Ausgleichszölle auf Elektroautos aus China eingeführt, weil sie deren Subventionierung für unfair hält. Außerdem müssen Importeure für bestimmte Güter wie Stahl und Zement seit 2026 den CO₂-Ausstoß der Produktion berücksichtigen (CO₂-Grenzausgleich, CBAM).
+
+    a) Vergleiche die Ziele beider Maßnahmen. **(4 BE)**
+
+    b) Erläutere mögliche Folgen für europäische Hersteller, Verbraucher und Handelspartner. **(6 BE)**
+
+    c) Nimm Stellung zu der Aussage „Freihandel ist immer die beste Lösung“. **(5 BE)**
+  tipps:
+  - Wettbewerb oder Klima?
+  - Unterscheide kurz- und langfristig.
+  loesung: |
+    a) Ausgleichszoll: fairer Wettbewerb, Schutz der europäischen Autoindustrie vor künstlich verbilligter Ware. CBAM: Klimaschutz, gleiche CO₂-Kosten für Importe und EU-Produktion, damit Betriebe nicht abwandern. Gemeinsam: Beide wollen gleiche Bedingungen schaffen und verteuern bestimmte Importe.
+
+    b) Hersteller: weniger Preisdruck durch Importe, Zeit zum Aufholen, aber auch weniger Anreiz zu Neuerungen. Wer in China produziert oder Stahl importiert, hat höhere Kosten. Verbraucher: höhere Preise für E-Autos und Produkte aus Stahl, langsamere Verbreitung klimafreundlicher Autos, dafür sichere Arbeitsplätze. Handelspartner: geringere Verkäufe, Anreiz zu sauberer Produktion oder zu Fabriken in der EU, mögliche Gegenmaßnahmen, ärmere Länder werden besonders belastet.
+
+    c) Für Freihandel: Arbeitsteilung nutzt die Stärken jedes Landes, niedrige Preise, Auswahl, Wettbewerb, politische Verflechtung. Einschränkungen: Er unterstellt faire Bedingungen. Bei staatlichen Subventionen, fehlenden Umwelt- und Sozialstandards oder gefährlicher Abhängigkeit (Medikamente, Chips) kann Schutz begründet sein. „Immer“ ist daher zu pauschal. Ausnahmen sollten aber begründet, befristet und mit internationalen Regeln vereinbar sein, sonst wird daraus reiner Protektionismus.

@@ -1,0 +1,264 @@
+titel: Magnetfeld und geladene Teilchen
+kurz: Flussdichte, Lorentzkraft, Bahnen, schnelle Teilchen, Massenspektrometer, Hall-Sonde
+lernbereich: '12.1'
+vis:
+- id: kreisbahn
+  titel: Teilchen im Magnetfeld
+  lp: [12.1.K8, 12.1.I9]
+- id: ablenkung
+  titel: Teilchen im elektrischen Feld
+  lp: [12.1.K8, 12.1.I7]
+glossar:
+- [Magnetische Flussdichte, '$B = \frac{F}{I \cdot l}$ für einen Leiter senkrecht zum Feld. Einheit Tesla: $1\ T = 1\ \frac{N}{Am}$.']
+- [Lorentzkraft, 'Kraft auf eine bewegte Ladung im Magnetfeld, $F_L = qvB$ bei $\vec{v} \perp \vec{B}$. Sie steht senkrecht auf $\vec{v}$ und $\vec{B}$.']
+- [Längsfeld, Elektrisches Feld in oder gegen die Bewegungsrichtung. Das Teilchen wird schneller oder langsamer.]
+- [Querfeld, Elektrisches Feld senkrecht zur anfänglichen Bewegungsrichtung. Das Teilchen wird abgelenkt.]
+- [Geschwindigkeitsfilter, 'Gekreuztes elektrisches und magnetisches Feld. Nur Teilchen mit $v = \frac{E}{B}$ fliegen geradeaus.']
+- [Hall-Effekt, 'Entstehung einer Spannung quer zum Strom, wenn ein Leiter in einem Magnetfeld liegt.']
+- [Ruheenergie, '$E_0 = m c^2$, Energie, die ein Körper allein wegen seiner Masse besitzt.']
+- [Permeabilitätszahl, '$\mu_r$, gibt an, wievielmal so groß die Flussdichte in einer Spule durch Materie wird.']
+karten:
+- - Flussdichte in einer langgestreckten Spule?
+  - $B = \mu_0 \mu_r \frac{N}{l} I$
+- - Lorentzkraft bei $\vec{v} \perp \vec{B}$?
+  - $F_L = q \cdot v \cdot B$
+- - Warum ändert die Lorentzkraft den Betrag der Geschwindigkeit nicht?
+  - Sie steht immer senkrecht auf der Bewegungsrichtung und verrichtet keine Arbeit.
+- - Radius der Kreisbahn im Magnetfeld?
+  - $r = \frac{mv}{qB}$, aus $qvB = \frac{mv^2}{r}$
+- - Geschwindigkeit nach Durchlaufen der Spannung $U$ (klassisch)?
+  - $v = \sqrt{\frac{2qU}{m}}$, aus $qU = \frac{1}{2}mv^2$
+- - Welche Bahn hat ein Teilchen im homogenen Querfeld?
+  - Eine Parabel, wie beim waagrechten Wurf.
+- - Bedingung im Geschwindigkeitsfilter?
+  - $qE = qvB$, also $v = \frac{E}{B}$
+- - Relativistischer Impuls?
+  - $p = \gamma m v$ mit $\gamma = \frac{1}{\sqrt{1 - \frac{v^2}{c^2}}}$
+- - Relativistische Gesamtenergie?
+  - $E = \gamma m c^2 = E_{kin} + mc^2$
+- - Energie-Impuls-Beziehung?
+  - $E^2 = (pc)^2 + (mc^2)^2$
+- - Ab wann rechnet man relativistisch?
+  - Als Faustregel ab etwa 10 % der Lichtgeschwindigkeit, oder wenn die kinetische Energie nicht mehr klein gegen $mc^2$ ist.
+- - Hall-Spannung?
+  - $U_H = v \cdot B \cdot b$ mit der Breite $b$ des Leiters quer zu Strom und Feld
+- - Ruheenergie des Elektrons?
+  - 511 keV
+- - Was macht ein Elektronenvolt aus?
+  - 'Energie, die eine Elementarladung beim Durchlaufen von 1 V gewinnt: $1{,}60 \cdot 10^{-19}\ J$'
+quiz:
+- t: mc
+  f: Ein Proton fliegt parallel zu den Feldlinien eines Magnetfelds. Was passiert?
+  o:
+  - Es fliegt geradlinig gleichförmig weiter.
+  - Es bewegt sich auf einem Kreis.
+  - Es wird schneller.
+  - Es wird abgebremst.
+  r: 0
+  e: Bei Bewegung parallel zum Feld ist die Lorentzkraft 0.
+- t: eingabe
+  f: Ein Leiterstück von 0,10 m Länge wird von 2,0 A durchflossen und erfährt senkrecht zum Feld 0,040 N. Gib B in Tesla an.
+  antwort:
+  - 0,2
+  - 0,20
+  - 0,2 T
+  - 0,20 T
+  e: $B = \frac{F}{Il} = \frac{0{,}040}{0{,}20}$
+- t: mc
+  f: Die Geschwindigkeit eines Teilchens im Magnetfeld verdoppelt sich. Wie ändert sich der Bahnradius (klassisch)?
+  o:
+  - Er verdoppelt sich.
+  - Er vervierfacht sich.
+  - Er halbiert sich.
+  - Er bleibt gleich.
+  r: 0
+  e: $r = \frac{mv}{qB} \sim v$
+- t: mc
+  f: Im Massenspektrometer fliegen zwei einfach geladene Ionen gleich schnell ins Magnetfeld. Welches hat die Bahn mit dem größeren Radius?
+  o:
+  - das schwerere
+  - das leichtere
+  - beide gleich
+  - das mit größerer Ladung
+  r: 0
+  e: $r \sim m$ bei gleichem $q$, $v$ und $B$.
+- t: luecke
+  f: Ergänze.
+  text: Im Längsfeld ändert sich {0}. Im homogenen Magnetfeld ändert sich bei senkrechtem Einschuss {1}.
+  luecken:
+  - o:
+    - der Betrag der Geschwindigkeit
+    - nur die Richtung
+    r: 0
+  - o:
+    - nur die Richtung
+    - der Betrag der Geschwindigkeit
+    r: 0
+  e: Das elektrische Längsfeld verrichtet Arbeit, das Magnetfeld nicht.
+- t: fehler
+  f: Elektron, Beschleunigungsspannung 1,0 MV, gesucht ist die Geschwindigkeit. Wo ist der Fehler?
+  schritte:
+  - $E_{kin} = 1{,}0\ MeV$
+  - 'Ruheenergie: $0{,}511\ MeV$'
+  - $v = \sqrt{\frac{2eU}{m}} = 1{,}98c$
+  - Das Ergebnis muss kleiner als $c$ sein.
+  r: 2
+  e: Hier muss relativistisch gerechnet werden, denn die kinetische Energie ist größer als die Ruheenergie.
+- t: mc
+  f: Was erhöht die Flussdichte in einer langgestreckten Spule?
+  o:
+  - größere Stromstärke
+  - mehr Windungen bei gleicher Länge
+  - Eisenkern
+  - größerer Querschnitt
+  r: [0, 1, 2]
+  e: $B = \mu_0\mu_r\frac{N}{l}I$, der Querschnitt kommt nicht vor.
+- t: sortieren
+  f: Ordne die Stationen eines Massenspektrometers.
+  schritte:
+  - Atome ionisieren
+  - Ionen im elektrischen Längsfeld beschleunigen
+  - Geschwindigkeitsfilter
+  - Ablenkung im Magnetfeld
+  - Nachweis am Detektor
+  e: Der Auftreffort hängt von $\frac{m}{q}$ ab.
+- t: eingabe
+  f: Im Geschwindigkeitsfilter ist E = 20 000 V/m und B = 0,10 T. Welche Geschwindigkeit in m/s fliegt geradeaus?
+  antwort:
+  - '200000'
+  - 200 000
+  - 2,0·10^5
+  - 2*10^5
+  e: $v = \frac{E}{B} = 2{,}0 \cdot 10^5\ \frac{m}{s}$
+- t: mc
+  f: Wozu dient eine Hall-Sonde?
+  o:
+  - zum Messen der magnetischen Flussdichte
+  - zum Messen der Temperatur
+  - zum Beschleunigen von Teilchen
+  - zum Trennen von Isotopen
+  r: 0
+  e: Die Hall-Spannung ist bei festem Strom proportional zu $B$.
+aufgaben:
+- n: leicht
+  titel: Elektronen beschleunigen
+  lp: [12.1.K8, 12.1.I7]
+  text: |
+    Elektronen durchlaufen aus der Ruhe die Spannung $500\ V$.
+
+    a) Gib die kinetische Energie in eV und in Joule an.
+
+    b) Berechne die Geschwindigkeit und zeige, dass die klassische Rechnung hier genügt.
+
+    c) Protonen durchlaufen dieselbe Spannung. Vergleiche Energie und Geschwindigkeit.
+  tipps:
+  - $eU = \frac{1}{2}mv^2$
+  - Vergleiche mit $c = 3{,}00 \cdot 10^8\ \frac{m}{s}$.
+  loesung: |
+    a) $500\ eV = 8{,}00 \cdot 10^{-17}\ J$
+
+    b) $v = \sqrt{\frac{2 \cdot 1{,}60 \cdot 10^{-19} \cdot 500}{9{,}11 \cdot 10^{-31}}}\ \frac{m}{s} = 1{,}33 \cdot 10^7\ \frac{m}{s}$. Das sind 4,4 % der Lichtgeschwindigkeit, also deutlich unter 10 %. Auch $500\ eV \ll 511\ keV$.
+
+    c) Gleiche Energie, weil Betrag der Ladung und Spannung gleich sind. Die Protonenmasse ist rund 1836-mal so groß, die Geschwindigkeit deshalb um den Faktor $\sqrt{1836} \approx 43$ kleiner. Die Spannung muss außerdem umgepolt werden.
+- n: leicht
+  titel: Kraft auf Leiter und Feld einer Spule
+  lp: [12.1.K2, 12.1.I8]
+  text: |
+    a) Ein $4{,}0\ cm$ langes Leiterstück wird senkrecht zum Magnetfeld von $5{,}0\ A$ durchflossen und erfährt $12\ mN$. Berechne $B$.
+
+    b) Eine $50\ cm$ lange Spule hat 600 Windungen und wird von $2{,}0\ A$ durchflossen. Berechne die Flussdichte im Inneren ohne Kern und erkläre, was ein Eisenkern bewirkt.
+  tipps:
+  - $B = \frac{F}{Il}$
+  - $\mu_0 = 4\pi \cdot 10^{-7}\ \frac{Vs}{Am}$
+  loesung: |
+    a) $B = \frac{0{,}012\ N}{5{,}0\ A \cdot 0{,}040\ m} = 0{,}060\ T$
+
+    b) $B = \mu_0 \frac{N}{l}I = 4\pi \cdot 10^{-7} \cdot \frac{600}{0{,}50} \cdot 2{,}0\ T = 3{,}0\ mT$. Im Eisen richten sich kleine magnetische Bereiche im Feld der Spule aus und verstärken es, oft um einen Faktor von einigen Hundert ($\mu_r$).
+- n: mittel
+  titel: Elektronen auf der Kreisbahn
+  lp: [12.1.K8, 12.1.I9]
+  text: |
+    Elektronen mit $v = 1{,}33 \cdot 10^7\ \frac{m}{s}$ treten senkrecht in ein homogenes Magnetfeld mit $B = 1{,}2\ mT$ ein.
+
+    a) Erkläre, warum sie sich auf einer Kreisbahn bewegen.
+
+    b) Berechne den Radius.
+
+    c) Zeige: Aus der Beschleunigungsspannung $U$, $B$ und $r$ folgt $\frac{e}{m} = \frac{2U}{B^2r^2}$.
+  tipps:
+  - Welche Richtung hat die Kraft zu jedem Zeitpunkt?
+  - $evB = \frac{mv^2}{r}$
+  - $eU = \frac{1}{2}mv^2$ und $v = \frac{eBr}{m}$ kombinieren.
+  loesung: |
+    a) Die Lorentzkraft steht immer senkrecht auf der Geschwindigkeit. Sie ändert nur die Richtung, nicht den Betrag. Weil $v$, $B$ und damit die Kraft konstanten Betrag haben, wirkt sie als Zentripetalkraft einer gleichförmigen Kreisbewegung.
+
+    b) $r = \frac{mv}{eB} = \frac{9{,}11 \cdot 10^{-31} \cdot 1{,}33 \cdot 10^7}{1{,}60 \cdot 10^{-19} \cdot 1{,}2 \cdot 10^{-3}}\ m = 6{,}3 \cdot 10^{-2}\ m = 6{,}3\ cm$
+
+    c) Aus $evB = \frac{mv^2}{r}$ folgt $v = \frac{eBr}{m}$. Einsetzen: $eU = \frac{1}{2}m \cdot \frac{e^2B^2r^2}{m^2}$, also $U = \frac{e}{m} \cdot \frac{B^2r^2}{2}$ und $\frac{e}{m} = \frac{2U}{B^2r^2}$. So kann man die spezifische Ladung des Elektrons messen.
+- n: mittel
+  titel: Neon-Isotope trennen
+  lp: [12.1.K9, 12.1.I10]
+  text: |
+    Einfach positiv geladene Neon-Ionen ($20\ u$ und $22\ u$) fliegen durch einen Geschwindigkeitsfilter mit $E = 6{,}0 \cdot 10^4\ \frac{V}{m}$ und $B_1 = 0{,}30\ T$ und dann in ein Magnetfeld mit $B_2 = 0{,}50\ T$.
+
+    a) Erkläre, warum der Filter nur eine Geschwindigkeit durchlässt, und berechne sie.
+
+    b) Berechne die Bahnradien beider Isotope und den Abstand ihrer Auftreffpunkte nach einem Halbkreis.
+
+    c) Was passiert mit zweifach geladenen Ionen?
+  tipps:
+  - Kräftegleichgewicht $qE = qvB_1$
+  - $1\ u = 1{,}66 \cdot 10^{-27}\ kg$
+  - Nach einem Halbkreis ist der Abstand vom Eintritt $2r$.
+  loesung: |
+    a) Elektrische Kraft und Lorentzkraft wirken in entgegengesetzte Richtungen. Nur bei $qE = qvB_1$ heben sie sich auf. Schnellere Ionen werden zur einen, langsamere zur anderen Seite abgelenkt. $v = \frac{E}{B_1} = 2{,}0 \cdot 10^5\ \frac{m}{s}$, unabhängig von Masse und Ladung.
+
+    b) $r = \frac{mv}{eB_2}$: $r_{20} = 8{,}3\ cm$, $r_{22} = 9{,}1\ cm$. Abstand $2(r_{22} - r_{20}) = 1{,}7\ cm$.
+
+    c) Sie passieren den Filter bei derselben Geschwindigkeit, der Radius ist aber nur halb so groß.
+- n: abitur
+  titel: Schnelle Elektronen
+  lp: [12.1.K8, 12.1.I7]
+  text: |
+    In einem Linearbeschleuniger für die Strahlentherapie erhalten Elektronen die kinetische Energie $1{,}0\ MeV$.
+
+    a) Zeige, dass die klassische Rechnung zu einem Widerspruch führt. **(3 BE)**
+
+    b) Berechne $\gamma$ und die Geschwindigkeit relativistisch. **(4 BE)**
+
+    c) Berechne den Impuls mit der Energie-Impuls-Beziehung in $\frac{MeV}{c}$. **(3 BE)**
+
+    d) Die Energie wird verdoppelt. Begründe ohne genaue Rechnung, warum die Geschwindigkeit kaum noch zunimmt, der Impuls aber schon. **(3 BE)**
+  tipps:
+  - $E = E_{kin} + mc^2 = \gamma mc^2$
+  - $v = c\sqrt{1 - \frac{1}{\gamma^2}}$
+  - $pc = \sqrt{E^2 - (mc^2)^2}$
+  loesung: |
+    a) $v = \sqrt{\frac{2E_{kin}}{m}} = c \cdot \sqrt{\frac{2 \cdot 1{,}0\ MeV}{0{,}511\ MeV}} \approx 2{,}0c$. Kein Körper kann schneller als das Licht sein, die Newton'sche Mechanik gilt hier nicht.
+
+    b) $\gamma = \frac{1{,}0 + 0{,}511}{0{,}511} = 2{,}96$. $v = c\sqrt{1 - \frac{1}{2{,}96^2}} = 0{,}94c$.
+
+    c) $pc = \sqrt{1{,}511^2 - 0{,}511^2}\ MeV = 1{,}42\ MeV$, $p = 1{,}42\ \frac{MeV}{c}$.
+
+    d) Die Geschwindigkeit ist schon nahe an $c$ und kann diesen Wert nicht überschreiten. Mehr Energie vergrößert $\gamma$. In $p = \gamma mv$ wächst deshalb der Faktor $\gamma$ weiter und mit ihm der Impuls.
+- n: abitur
+  titel: Hall-Sonde
+  lp: [12.1.K9, 12.1.I10]
+  text: |
+    Durch ein Halbleiterplättchen der Breite $b = 5{,}0\ mm$ fließt ein Strom. Die Ladungsträger bewegen sich im Mittel mit $v = 0{,}50\ \frac{m}{s}$. Senkrecht zum Plättchen wirkt ein Magnetfeld mit $B = 0{,}20\ T$.
+
+    a) Erkläre in einer lückenlosen Ursache-Wirkungs-Kette, wie die Hall-Spannung entsteht und warum sie nicht immer weiter wächst. **(5 BE)**
+
+    b) Leite $U_H = vBb$ her und berechne die Hall-Spannung. **(4 BE)**
+
+    c) Begründe, warum man Halbleiter statt Kupfer verwendet. In Kupfer sind bei gleicher Stromstärke und gleichem Querschnitt viel mehr bewegliche Ladungsträger vorhanden. **(3 BE)**
+  tipps:
+  - Beginne mit der Lorentzkraft auf die bewegten Ladungen.
+  - 'Im Gleichgewicht: $qvB = qE$ mit $E = \frac{U_H}{b}$'
+  - 'Gleicher Strom mit mehr Ladungsträgern: Was gilt für $v$?'
+  loesung: |
+    a) Ladungsträger bewegen sich im Magnetfeld, also wirkt die Lorentzkraft quer zur Stromrichtung. Sie werden zu einer Seite abgelenkt, dort entsteht ein Überschuss, auf der anderen Seite ein Mangel an Ladung. Dadurch baut sich ein elektrisches Querfeld auf, das der weiteren Ablenkung entgegenwirkt. Sind elektrische Kraft und Lorentzkraft gleich groß, wächst die Spannung nicht weiter.
+
+    b) $qvB = q\frac{U_H}{b}$, also $U_H = vBb = 0{,}50 \cdot 0{,}20 \cdot 5{,}0 \cdot 10^{-3}\ V = 0{,}50\ mV$.
+
+    c) Bei gleichem Strom und viel mehr Ladungsträgern ist jeder einzelne viel langsamer. Weil $U_H \sim v$ ist, wäre die Hall-Spannung in Kupfer winzig. Halbleiter haben wenige, dafür schnelle Ladungsträger.

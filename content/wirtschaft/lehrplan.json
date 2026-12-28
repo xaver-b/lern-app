@@ -1,0 +1,404 @@
+[
+ {
+  "id": "12.1",
+  "titel": "BWL",
+  "stunden": "ca. 16 Std.",
+  "punkte": [
+   {
+    "id": "12.1.K1",
+    "text": "stellen die Wechselwirkungen unternehmerischer Zielsetzungen vor dem Hintergrund der Interessen verschiedener Gruppen dar. Dabei sind sie sich der Bedeutung einer langfristigen Zielorientierung bewusst."
+   },
+   {
+    "id": "12.1.K2",
+    "text": "vollziehen unternehmerische Entscheidungen in den Bereichen Beschaffung und Absatz mit Blick auf Kundeninteressen nach. Dabei haben sie auch die Bedeutung ökologischer, sozialer und ethischer Aspekte im Blick."
+   },
+   {
+    "id": "12.1.K3",
+    "text": "analysieren mithilfe einer Break-even-Analyse Auswirkungen von Veränderungen der Erlös- und Kostenstruktur auf die Gewinnsituation eines Unternehmens."
+   },
+   {
+    "id": "12.1.K4",
+    "text": "beurteilen Investitionsalternativen mithilfe eines statischen Verfahrens und wägen grundlegende Arten der Finanzierung ab. Dabei ist ihnen die Bedeutung weiterer Einflussfaktoren auf eine Investitionsentscheidung bewusst."
+   },
+   {
+    "id": "12.1.K5",
+    "text": "analysieren Unternehmen mithilfe ausgewählter Erfolgskennzahlen."
+   },
+   {
+    "id": "12.1.I1",
+    "text": "grundlegende unternehmerische Zielsetzungen im ökonomischen, ökologischen, sozialen, ethischen Bereich"
+   },
+   {
+    "id": "12.1.I2",
+    "text": "Wechselwirkungen unternehmerischer Zielsetzungen, kurz- und langfristige Perspektive"
+   },
+   {
+    "id": "12.1.I3",
+    "text": "Interessengruppen (Stakeholder) eines Unternehmens"
+   },
+   {
+    "id": "12.1.I4",
+    "text": "ausgewählte unternehmerische Entscheidungen in den Bereichen Beschaffung und Absatz, z. B. Bezug nachhaltig gewonnener Rohstoffe, Erschließung neuer Kundengruppen"
+   },
+   {
+    "id": "12.1.I5",
+    "text": "Break-even-Analyse: Gewinnschwelle und maximaler Gewinn bei linearem Gesamtkosten- und Erlösverlauf, fixe und variable Kosten und deren Veränderungen"
+   },
+   {
+    "id": "12.1.I6",
+    "text": "statisches Verfahren, z. B. Gewinnvergleichsrechnung, Amortisationsrechnung"
+   },
+   {
+    "id": "12.1.I7",
+    "text": "grundlegende Arten der Finanzierung: Eigen- versus Fremdfinanzierung"
+   },
+   {
+    "id": "12.1.I8",
+    "text": "Eigenkapital- und Umsatzrentabilität, Aussagekraft dieser Kennzahlen"
+   }
+  ]
+ },
+ {
+  "id": "12.2-1",
+  "titel": "Gesamtwirtschaftliche Lage und volkswirtschaftliche Ziele",
+  "stunden": "ca. 6 Std.",
+  "punkte": [
+   {
+    "id": "12.2-1.K1",
+    "text": "analysieren die gesamtwirtschaftliche Lage vor dem Hintergrund der Ziele des magischen Vierecks."
+   },
+   {
+    "id": "12.2-1.I1",
+    "text": "Ziele des magischen Vierecks: stetiges und angemessenes Wirtschaftswachstum, hoher Beschäftigungsstand, Preisniveaustabilität, außenwirtschaftliches Gleichgewicht"
+   },
+   {
+    "id": "12.2-1.I2",
+    "text": "Modell des mittelfristigen Konjunkturzyklus"
+   },
+   {
+    "id": "12.2-1.I3",
+    "text": "Konjunkturindikatoren"
+   },
+   {
+    "id": "12.2-1.I4",
+    "text": "Zielbeziehungen"
+   }
+  ]
+ },
+ {
+  "id": "12.2-2",
+  "titel": "Wachstum und Beschäftigung",
+  "stunden": "ca. 12 Std.",
+  "punkte": [
+   {
+    "id": "12.2-2.K1",
+    "text": "stellen die intendierte Wirkungsweise konkreter wirtschaftspolitischer Maßnahmen auf Wachstum und Beschäftigung dar. Dabei setzen sie ihre Kompetenzen zu volkswirtschaftlichen Modellen ein."
+   },
+   {
+    "id": "12.2-2.K2",
+    "text": "bewerten wirtschaftspolitische Maßnahmen aus unterschiedlichen Perspektiven. Dabei ordnen sie diese der nachfrage- bzw. angebotsorientierten Wirtschaftspolitik zu und berücksichtigen mögliche Auswirkungen auf den Staatshaushalt und eine lebenswerte Umwelt."
+   },
+   {
+    "id": "12.2-2.I1",
+    "text": "Begründung der Ziele: stetiges und angemessenes Wirtschaftswachstum, hoher Beschäftigungsstand"
+   },
+   {
+    "id": "12.2-2.I2",
+    "text": "konkrete wirtschaftspolitische Maßnahmen, z. B. aus den Bereichen Konjunktur-, Wachstums-, Beschäftigungspolitik"
+   },
+   {
+    "id": "12.2-2.I3",
+    "text": "Kennziffern zur Analyse des Arbeitsmarktes, z. B. Arbeitslosenquote, Anteil an atypischen Beschäftigungsverhältnissen"
+   },
+   {
+    "id": "12.2-2.I4",
+    "text": "konjunkturelle und strukturelle Arbeitslosigkeit"
+   },
+   {
+    "id": "12.2-2.I5",
+    "text": "Verwendungsrechnung des Bruttoinlandsprodukts"
+   },
+   {
+    "id": "12.2-2.I6",
+    "text": "expansive und kontraktive Effekte"
+   },
+   {
+    "id": "12.2-2.I7",
+    "text": "grundlegende Konzepte der Wirtschaftspolitik: Nachfragetheorie, Angebotstheorie"
+   },
+   {
+    "id": "12.2-2.I8",
+    "text": "Auswirkungen und Beschränkungen von Staatsverschuldung"
+   },
+   {
+    "id": "12.2-2.I9",
+    "text": "lebenswerte Umwelt, u. a. Klimaschutz"
+   }
+  ]
+ },
+ {
+  "id": "12.2-3",
+  "titel": "Einkommen und soziale Sicherung",
+  "stunden": "ca. 8 Std.",
+  "punkte": [
+   {
+    "id": "12.2-3.K1",
+    "text": "beurteilen Forderungen der Tarifpartner bei aktuellen Tarifverhandlungen im Hinblick auf ihre möglichen Auswirkungen auf Wachstum und Beschäftigung."
+   },
+   {
+    "id": "12.2-3.K2",
+    "text": "bewerten ausgewählte Zweige der gesetzlichen Sozialversicherung hinsichtlich der Fähigkeit, aktuellen und zukünftigen Herausforderungen begegnen zu können. Dabei berücksichtigen sie insbesondere den Aspekt der Finanzierbarkeit."
+   },
+   {
+    "id": "12.2-3.I1",
+    "text": "Positionen der Tarifpartner"
+   },
+   {
+    "id": "12.2-3.I2",
+    "text": "Auswirkungen von Tarifabschlüssen auf Wachstum und Beschäftigung"
+   },
+   {
+    "id": "12.2-3.I3",
+    "text": "aktuelle und zukünftige Herausforderungen, u. a. demographischer Wandel, Wandel in der Arbeitswelt durch Digitalisierung und Automatisierung"
+   },
+   {
+    "id": "12.2-3.I4",
+    "text": "Überblick über die Zweige der gesetzlichen Sozialversicherung"
+   },
+   {
+    "id": "12.2-3.I5",
+    "text": "ausgewählte Zweige der gesetzlichen Sozialversicherung: Kranken- und Rentenversicherung"
+   },
+   {
+    "id": "12.2-3.I6",
+    "text": "Finanzierung: Steuern und Beiträge, Umlage- und Kapitaldeckungsverfahren"
+   },
+   {
+    "id": "12.2-3.I7",
+    "text": "Ursachen für Probleme der Finanzierung auf Einnahmen- und Ausgabenseite"
+   }
+  ]
+ },
+ {
+  "id": "12.3-1",
+  "titel": "Rechtstechnische Grundlagen",
+  "stunden": "ca. 6 Std.",
+  "punkte": [
+   {
+    "id": "12.3-1.K1",
+    "text": "wenden bei der Klärung rechtlicher Fragestellungen, insbesondere im Bereich der Kaufhandlung, grundlegende juristische Arbeitstechniken an. Dabei bringen sie auch ihre Kenntnisse über die Systematik des Bürgerlichen Gesetzbuches mit ein."
+   },
+   {
+    "id": "12.3-1.I1",
+    "text": "Systematik des Bürgerlichen Gesetzbuches"
+   },
+   {
+    "id": "12.3-1.I2",
+    "text": "Kaufhandlung"
+   },
+   {
+    "id": "12.3-1.I3",
+    "text": "Trennungsprinzip"
+   },
+   {
+    "id": "12.3-1.I4",
+    "text": "grundlegende juristische Arbeitstechniken: Zitierweise, Normenanalyse, Normenverknüpfung, Subsumtionstechnik, Gutachtenstil"
+   }
+  ]
+ },
+ {
+  "id": "12.3-2",
+  "titel": "Zivilrecht – Interessenausgleich bei gesetzlichen Schuldverhältnissen",
+  "stunden": "ca. 8 Std.",
+  "punkte": [
+   {
+    "id": "12.3-2.K1",
+    "text": "begründen gesetzliche Ansprüche in konkreten Fallbeispielen. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche."
+   },
+   {
+    "id": "12.3-2.K2",
+    "text": "diskutieren die Möglichkeiten eines gerechten Interessenausgleichs anhand praxisnaher Fallbeispiele vor dem Hintergrund der einschlägigen gesetzlichen Regelungen."
+   },
+   {
+    "id": "12.3-2.I1",
+    "text": "Herausgabeanspruch des Eigentümers"
+   },
+   {
+    "id": "12.3-2.I2",
+    "text": "Ansprüche bei Verfügung Nichtberechtigter im Rahmen des gutgläubigen Eigentumserwerbs"
+   },
+   {
+    "id": "12.3-2.I3",
+    "text": "Schadensersatzanspruch aus § 823 I BGB"
+   }
+  ]
+ },
+ {
+  "id": "13.1-1",
+  "titel": "Zivilrecht – Interessenausgleich beim Kauf",
+  "stunden": "ca. 18 Std.",
+  "punkte": [
+   {
+    "id": "13.1-1.K1",
+    "text": "vollziehen anhand konkreter Fälle die grundlegende Systematik des Rechts der Leistungsstörungen nach. Dabei ist ihnen die Intention des Gesetzgebers, einen gerechten Interessenausgleich herbeizuführen, bewusst."
+   },
+   {
+    "id": "13.1-1.K2",
+    "text": "begründen in konkreten Fällen den Anspruch auf Schadensersatz neben der Leistung bei einer Nebenpflichtverletzung beim Kauf. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche."
+   },
+   {
+    "id": "13.1-1.K3",
+    "text": "begründen in konkreten Fällen Ansprüche bzw. Rechte zur verspäteten Leistung beim Kauf. Dabei greifen sie auf ihre rechtstechnischen Kompetenzen zurück und formulieren Texte juristisch fundiert zur Durchsetzung der Ansprüche bzw. Rechte."
+   },
+   {
+    "id": "13.1-1.K4",
+    "text": "identifizieren in konkreten Fällen mangelhafte Leistungen beim Kauf. Dabei greifen sie auf die Systematik der Definition von Mangelfreiheit zurück."
+   },
+   {
+    "id": "13.1-1.K5",
+    "text": "wählen bei Vorliegen eines Mangels beim Verbrauchsgüterkauf situationsgerecht Ansprüche bzw. Rechte aus. Dabei berücksichtigen sie die besondere Systematik des Gewährleistungsrechts beim Kauf."
+   },
+   {
+    "id": "13.1-1.K6",
+    "text": "wenden ausgewählte Regelungen des Verbraucherschutzes auf konkrete Fallbeispiele an. Dabei sind sie sich der Intentionen des Gesetzgebers bewusst."
+   },
+   {
+    "id": "13.1-1.I1",
+    "text": "Übersicht über mögliche Leistungsstörungen"
+   },
+   {
+    "id": "13.1-1.I2",
+    "text": "Systematik des Rechts der Leistungsstörungen: grundlegende Tatbestandsvoraussetzungen (Schuldverhältnis, Pflichtverletzung, Fristsetzung, Vertretenmüssen) und grundlegende Rechtsfolgen (Rücktritt, Schadensersatz neben und statt der Leistung)"
+   },
+   {
+    "id": "13.1-1.I3",
+    "text": "Nebenpflichtverletzung: Tatbestandsvoraussetzungen für Schadensersatz neben der Leistung"
+   },
+   {
+    "id": "13.1-1.I4",
+    "text": "verspätete Leistung: Tatbestandsvoraussetzungen und Rechtsfolgen"
+   },
+   {
+    "id": "13.1-1.I5",
+    "text": "Systematik der Definition von Mangelfreiheit: subjektive und objektive Anforderungen, Montage-, Installations- und Integrationsanforderungen, Aktualisierungspflicht, Aliud-Lieferung"
+   },
+   {
+    "id": "13.1-1.I6",
+    "text": "besondere Systematik des Gewährleistungsrechts beim Verbrauchsgüterkauf: grundlegende Tatbestandsvoraussetzungen und Rechtsfolgen (Nacherfüllung, Rücktritt bzw. Vertragsbeendigung, Minderung, Schadensersatz neben und statt der Leistung) im Überblick]"
+   },
+   {
+    "id": "13.1-1.I7",
+    "text": "ausgewählte Regelungen zum Verbraucherschutz: Verbrauchsgüterkauf (Beweislastumkehr, Gefahrübergang beim Versendungskauf, Sonderregelungen bei der Fristsetzung), Widerrufsrecht bei Fernabsatzverträgen"
+   }
+  ]
+ },
+ {
+  "id": "13.1-2",
+  "titel": "Strafrecht",
+  "stunden": "ca. 6 Std.",
+  "punkte": [
+   {
+    "id": "13.1-2.K1",
+    "text": "begründen anhand des Aufbaus einer Straftat die Strafbarkeit einer Handlung. Dabei prüfen sie das Vorliegen der objektiven und subjektiven Tatbestandsmerkmale."
+   },
+   {
+    "id": "13.1-2.K2",
+    "text": "beurteilen Rechtsfolgen von Straftaten im Hinblick auf verschiedene Strafzwecktheorien und Grundsätze der Strafzumessung."
+   },
+   {
+    "id": "13.1-2.I1",
+    "text": "grundsätzlicher Aufbau einer Straftat: objektive und subjektive Tatbestandsmäßigkeit, Rechtswidrigkeit, Schuld"
+   },
+   {
+    "id": "13.1-2.I2",
+    "text": "Überblick über Strafzwecktheorien"
+   },
+   {
+    "id": "13.1-2.I3",
+    "text": "Grundsätze der Strafzumessung"
+   }
+  ]
+ },
+ {
+  "id": "13.2-1",
+  "titel": "Geld und Preisniveau",
+  "stunden": "ca. 10 Std.",
+  "punkte": [
+   {
+    "id": "13.2-1.K1",
+    "text": "stellen Auswirkungen von Entwicklungen des Preis- und Zinsniveaus auf private Haushalte, Unternehmen und den Staat dar. Dabei setzen sie auch ihre Kompetenzen zu volkswirtschaftlichen Modellen ein."
+   },
+   {
+    "id": "13.2-1.K2",
+    "text": "beschreiben die intendierte Wirkungsweise konkreter expansiver oder kontraktiver geldpolitischer Maßnahmen. Dabei sind sie sich der Grenzen der Geldpolitik bewusst."
+   },
+   {
+    "id": "13.2-1.K3",
+    "text": "vollziehen auf Grundlage monetärer und realwirtschaftlicher Größen geldpolitische Entscheidungen der Europäischen Zentralbank (EZB) nach, insbesondere mit Blick auf ihr Mandat."
+   },
+   {
+    "id": "13.2-1.I1",
+    "text": "Messung und Begründung des Ziels Preisniveaustabilität"
+   },
+   {
+    "id": "13.2-1.I2",
+    "text": "Funktionsweise aktueller geldpolitischer Maßnahmen: Zins- und Geldmengensteuerung, Transmissionsmechanismus"
+   },
+   {
+    "id": "13.2-1.I3",
+    "text": "Wirkungsgrenzen geldpolitischer Maßnahmen"
+   },
+   {
+    "id": "13.2-1.I4",
+    "text": "monetäre und realwirtschaftliche Größen zur Beurteilung der Preisentwicklung"
+   },
+   {
+    "id": "13.2-1.I5",
+    "text": "EZB: Mandat, Unabhängigkeit"
+   }
+  ]
+ },
+ {
+  "id": "13.2-2",
+  "titel": "Außenhandel und Währung",
+  "stunden": "ca. 8 Std.",
+  "punkte": [
+   {
+    "id": "13.2-2.K1",
+    "text": "interpretieren die Leistungsbilanz vor dem Hintergrund des Ziels eines außenwirtschaftlichen Gleichgewichts. Dabei leiten sie ggf. mögliche volkswirtschaftliche Probleme ab."
+   },
+   {
+    "id": "13.2-2.K2",
+    "text": "stellen anhand konkreter Beispiele die gegenseitigen Wechselwirkungen zwischen Außenhandel und Wechselkursen dar. Dabei setzen sie auch ihre Kompetenzen zum Marktmodell ein."
+   },
+   {
+    "id": "13.2-2.K3",
+    "text": "diskutieren aus unterschiedlichen Perspektiven außenhandels- und währungspolitische Maßnahmen."
+   },
+   {
+    "id": "13.2-2.I1",
+    "text": "Leistungsbilanz"
+   },
+   {
+    "id": "13.2-2.I2",
+    "text": "Begründung des Ziels eines außenwirtschaftlichen Gleichgewichts"
+   },
+   {
+    "id": "13.2-2.I3",
+    "text": "mögliche Probleme außenwirtschaftlicher Ungleichgewichte, u. a. Unterbeschäftigung, Verschuldung, importierte Inflation"
+   },
+   {
+    "id": "13.2-2.I4",
+    "text": "Wechselkursbildung im Marktmodell"
+   },
+   {
+    "id": "13.2-2.I5",
+    "text": "Ursachen und Folgen von Wechselkursschwankungen"
+   },
+   {
+    "id": "13.2-2.I6",
+    "text": "aktuelle Beispiele außenhandels- und währungspolitischer Maßnahmen"
+   }
+  ]
+ }
+]

@@ -1,0 +1,56 @@
+id: p1-01
+satz: 1
+bereich: Felder
+gruppe: alle
+titel: Elektronen im Beschleuniger und an der Spule
+einleitung: |
+  In einem Schulversuch werden Elektronen aus der Ruhe durch eine Spannung beschleunigt und treten dann in das homogene Magnetfeld eines Spulenpaars ein. Die Anordnung ist evakuiert.
+teile:
+- nr: a
+  text: |
+    Die Beschleunigungsspannung beträgt $250\ V$. Berechne die Geschwindigkeit der Elektronen und begründe, dass eine klassische Rechnung genügt.
+  be: 5
+  loesung: |
+    Energieansatz $eU = \frac{1}{2}mv^2$ (1 BE), $v = \sqrt{\frac{2eU}{m}}$ (1 BE) $= 9{,}38 \cdot 10^6\ \frac{m}{s}$ (1 BE). Das sind 3,1 % der Lichtgeschwindigkeit (1 BE), also weit unter 10 %, relativistische Abweichungen sind vernachlässigbar (1 BE).
+- nr: b
+  text: |
+    Die Elektronen treten senkrecht in das Magnetfeld ein und bewegen sich auf einem Kreis mit $5{,}0\ cm$ Radius. Erkläre das Zustandekommen der Kreisbahn und berechne die Flussdichte.
+  be: 6
+  loesung: |
+    Die Lorentzkraft wirkt senkrecht zur Bewegungsrichtung (1 BE), ändert also nur die Richtung, nicht den Betrag der Geschwindigkeit (1 BE). Weil ihr Betrag konstant ist, wirkt sie als Zentripetalkraft (1 BE). $evB = \frac{mv^2}{r}$ (1 BE), $B = \frac{mv}{er}$ (1 BE) $= 1{,}07\ mT$ (1 BE).
+- nr: c
+  text: |
+    Nun soll ein elektrisches Feld zugeschaltet werden, sodass die Elektronen geradeaus fliegen. Beschreibe seine Richtung im Vergleich zu Magnetfeld und Flugrichtung, berechne die nötige Spannung an zwei Platten im Abstand $4{,}0\ cm$ und erkläre, was mit schnelleren Elektronen geschieht.
+  be: 7
+  loesung: |
+    Das elektrische Feld steht senkrecht auf Flugrichtung und Magnetfeld (1 BE), die elektrische Kraft wirkt der Lorentzkraft entgegen (1 BE). $eE = evB$, $E = vB$ (1 BE) $= 1{,}0 \cdot 10^4\ \frac{V}{m}$ (1 BE). $U = Ed = 4{,}0 \cdot 10^2\ V$ (1 BE). Bei größerem $v$ überwiegt die Lorentzkraft, die elektrische Kraft bleibt gleich (1 BE). Diese Elektronen werden in Richtung der Lorentzkraft abgelenkt (1 BE).
+- nr: d
+  text: |
+    Die Windungsfläche einer kleinen Messspule ($N = 500$, $A = 4{,}0\ cm^2$) steht senkrecht zu den Feldlinien eines Magnetfelds, dessen Flussdichte sich wie im Diagramm ändert. Berechne die Induktionsspannung in den drei Abschnitten und zeichne das $t$-$U$-Diagramm.
+
+    ```graph
+    x 0 90 10
+    y 0 1.3 0.2
+    achse t in ms ; B in mT
+    strecke 0 0 20 1
+    strecke 20 1 60 1
+    strecke 60 1 70 0
+    ```
+  be: 7
+  loesung: |
+    $U = -N \cdot A \cdot \frac{\Delta B}{\Delta t}$ (1 BE), $N \cdot A = 0{,}20\ m^2$ (1 BE). 0 bis 20 ms: $-0{,}20 \cdot \frac{1{,}0 \cdot 10^{-3}}{0{,}020}\ V = -10\ mV$ (1 BE). 20 bis 60 ms: $0$ (1 BE). 60 bis 70 ms: $+20\ mV$ (1 BE). Diagramm mit drei waagrechten Abschnitten und richtiger Achsenbeschriftung (2 BE).
+
+    ```graph
+    x 0 90 10
+    y -15 25 5
+    achse t in ms ; U in mV
+    strecke.2 0 -10 20 -10
+    strecke.2 20 0 60 0
+    strecke.2 60 20 70 20
+    ```
+- nr: e
+  text: |
+    Beim Abschalten des Spulenpaars entsteht am Schalter ein Funke. Erkläre das in einer kausalen Kette und nenne eine Schutzmaßnahme.
+  be: 5
+  loesung: |
+    Beim Öffnen sinkt die Stromstärke sehr schnell (1 BE), damit auch der magnetische Fluss durch die Spulen (1 BE). Die schnelle Flussänderung induziert eine hohe Spannung (1 BE), die nach Lenz den Strom aufrechterhalten will und die Luftstrecke im Schalter überbrückt (1 BE). Schutz: Diode parallel zur Spule oder Strom langsam herunterregeln (1 BE).

@@ -1,0 +1,267 @@
+titel: Strafrecht
+kurz: Aufbau einer Straftat, Strafzwecke, Strafzumessung
+lernbereich: 13.1-2
+vis:
+- id: straftat
+  titel: Ist das strafbar?
+  lp: [13.1-2.K1, 13.1-2.I1]
+- id: tagessatz
+  titel: Geldstrafe in Tagessätzen
+  lp: [13.1-2.K2, 13.1-2.I3]
+glossar:
+- [Objektiver Tatbestand, 'Äußere Merkmale der Tat, zum Beispiel fremde bewegliche Sache und Wegnahme beim Diebstahl.']
+- [Subjektiver Tatbestand, 'Innere Merkmale: Vorsatz und besondere Absichten.']
+- [Rechtswidrigkeit, Widerspruch zur Rechtsordnung. Sie fehlt bei Rechtfertigungsgründen wie Notwehr.]
+- [Schuld, Persönliche Vorwerfbarkeit der Tat. Sie fehlt etwa bei Kindern unter 14.]
+- [Notwehr, Erforderliche Verteidigung gegen einen gegenwärtigen rechtswidrigen Angriff (§ 32 StGB).]
+- [Wegnahme, Bruch fremden und Begründung neuen Gewahrsams.]
+- [Generalprävention, 'Straftaten der Allgemeinheit verhindern: durch Abschreckung (negativ) und durch Vertrauen in das Recht (positiv).']
+- [Spezialprävention, 'Weitere Taten des Täters verhindern: durch Abschreckung und Sicherung (negativ) und durch Resozialisierung (positiv).']
+- [Vergeltungstheorie, 'Strafe als gerechter Ausgleich für begangenes Unrecht, unabhängig vom Nutzen.']
+- [Tagessatz, 'Einheit der Geldstrafe. Die Zahl richtet sich nach der Schuld, die Höhe nach dem Einkommen (§ 40 StGB).']
+karten:
+- - Aufbau einer Straftat?
+  - Tatbestandsmäßigkeit (objektiv, subjektiv), Rechtswidrigkeit, Schuld
+- - '„Keine Strafe ohne Gesetz“: wo steht das?'
+  - Art. 103 II GG und § 1 StGB
+- - Objektiver Tatbestand des Diebstahls?
+  - Fremde bewegliche Sache, Wegnahme (§ 242 I StGB)
+- - Subjektiver Tatbestand des Diebstahls?
+  - Vorsatz und die Absicht, sich oder einem Dritten die Sache rechtswidrig zuzueignen
+- - Objektiver Tatbestand der Körperverletzung?
+  - Eine andere Person körperlich misshandeln oder an der Gesundheit schädigen (§ 223 I StGB)
+- - Wann ist fahrlässiges Handeln strafbar?
+  - Nur wenn das Gesetz es ausdrücklich sagt (§ 15 StGB), etwa bei fahrlässiger Körperverletzung (§ 229 StGB)
+- - Rechtfertigungsgründe?
+  - Zum Beispiel Notwehr (§ 32 StGB), rechtfertigender Notstand (§ 34 StGB), Einwilligung
+- - Gründe für fehlende Schuld?
+  - Unter 14 Jahre (§ 19), schwere seelische Störung (§ 20), unvermeidbarer Verbotsirrtum (§ 17), entschuldigender Notstand (§ 35)
+- - Absolute und relative Straftheorien?
+  - 'Absolut: Strafe als Vergeltung für die Vergangenheit. Relativ: Strafe zur Verhinderung künftiger Taten.'
+- - Was sagt die Vereinigungstheorie?
+  - Sie verbindet Schuldausgleich und Prävention. So geht das deutsche Recht vor (§ 46 StGB).
+- - Grundlage der Strafzumessung?
+  - Die Schuld des Täters (§ 46 I 1 StGB). Auch die Wirkungen auf sein künftiges Leben zählen.
+- - Wann kann Freiheitsstrafe zur Bewährung ausgesetzt werden?
+  - Bis zu einem Jahr bei günstiger Prognose, bis zu zwei Jahren bei besonderen Umständen (§ 56 StGB)
+- - Was gilt für Jugendliche?
+  - Von 14 bis 17 gilt das Jugendgerichtsgesetz mit dem Erziehungsgedanken, von 18 bis 20 kann es angewendet werden.
+quiz:
+- t: mc
+  f: Nina nimmt versehentlich eine fremde, gleich aussehende Jacke mit. Warum ist das kein Diebstahl?
+  o:
+  - Der Vorsatz fehlt.
+  - Die Jacke ist nicht beweglich.
+  - Sie ist nicht schuldfähig.
+  - Es war Notwehr.
+  r: 0
+  e: Sie weiß nicht, dass die Jacke fremd ist (§ 16 StGB).
+- t: mc
+  f: Ein 13-Jähriger stiehlt ein Spiel. Woran scheitert die Strafbarkeit?
+  o:
+  - an der Schuld
+  - am objektiven Tatbestand
+  - am Vorsatz
+  - an der Rechtswidrigkeit
+  r: 0
+  e: Nach § 19 StGB ist er schuldunfähig. Die Tat bleibt trotzdem verboten.
+- t: sortieren
+  f: Ordne die Prüfung.
+  schritte:
+  - objektiver Tatbestand
+  - subjektiver Tatbestand
+  - Rechtswidrigkeit
+  - Schuld
+  - Ergebnis zur Strafbarkeit
+  e: Fehlt eine Stufe, endet die Prüfung.
+- t: luecke
+  f: Ergänze.
+  text: Resozialisierung gehört zur {0}. „Damit andere es nicht nachmachen“ gehört zur {1}.
+  luecken:
+  - o:
+    - Spezialprävention
+    - Generalprävention
+    - Vergeltung
+    r: 0
+  - o:
+    - Generalprävention
+    - Spezialprävention
+    - Vergeltung
+    r: 0
+  e: Frag dich, auf wen die Strafe wirken soll.
+- t: mc
+  f: Welche Merkmale gehören zum objektiven Tatbestand des Diebstahls?
+  o:
+  - fremd
+  - beweglich
+  - Wegnahme
+  - Zueignungsabsicht
+  r: [0, 1, 2]
+  e: Die Absicht ist ein subjektives Merkmal.
+- t: eingabe
+  f: 40 Tagessätze zu je 30 €. Wie hoch ist die Geldstrafe in Euro?
+  antwort:
+  - '1200'
+  - 1200 €
+  - '1.200'
+  e: $40 \cdot 30$
+- t: mc
+  f: Warum gibt es die Geldstrafe in Tagessätzen?
+  o:
+  - Arm und Reich sollen gleich spürbar getroffen werden.
+  - Weil Gerichte täglich tagen.
+  - Damit man in Raten zahlen muss.
+  - Weil es so im Grundgesetz steht.
+  r: 0
+  e: Ein Tagessatz entspricht in der Regel dem Nettoeinkommen eines Tages.
+- t: fehler
+  f: Prüfung von Notwehr. Wo ist der Fehler?
+  schritte:
+  - Der Angriff ist gegenwärtig.
+  - Der Angriff ist rechtswidrig.
+  - Der Angriff war gestern, heute schlägt das Opfer zurück.
+  - Die Verteidigung muss erforderlich sein.
+  r: 2
+  e: Ein vergangener Angriff ist nicht gegenwärtig. Rache ist keine Notwehr.
+- t: mc
+  f: Welche Kritik trifft die reine Vergeltungstheorie?
+  o:
+  - Sie fragt nicht, ob die Strafe künftige Taten verhindert.
+  - Sie orientiert sich nicht an der Schuld.
+  - Sie will nur Täter erziehen.
+  - Sie schreckt zu viele Menschen ab.
+  r: 0
+  e: Dafür begrenzt sie die Strafe durch die Schuld, das ist ihre Stärke.
+- t: mc
+  f: Was wirkt sich nach § 46 StGB strafmildernd aus?
+  o:
+  - Wiedergutmachung des Schadens
+  - besondere Brutalität
+  - mehrere einschlägige Vorstrafen
+  - lange Planung
+  r: 0
+  e: Auch ein Geständnis und Reue können mildern.
+aufgaben:
+- n: leicht
+  titel: Stufe finden
+  lp: [13.1-2.I1, 13.1-2.K1]
+  text: |
+    An welcher Stufe scheitert die Strafbarkeit?
+
+    a) Eine Zwölfjährige besprüht eine Hauswand.
+
+    b) Ein Mann wehrt einen Messerangriff mit einem Faustschlag ab.
+
+    c) Eine Frau lässt aus Versehen ein fremdes Smartphone fallen.
+
+    d) Ein Mann nimmt seinen eigenen, verliehenen Rasenmäher aus dem offenen Garten des Nachbarn mit.
+  tipps:
+  - Objektiv, subjektiv, Rechtswidrigkeit, Schuld
+  loesung: |
+    a) Schuld, § 19 StGB. b) Rechtswidrigkeit, Notwehr nach § 32 StGB. c) Subjektiver Tatbestand: kein Vorsatz, fahrlässige Sachbeschädigung ist nicht strafbar (§§ 15, 303 StGB). Zivilrechtlich haftet sie. d) Objektiver Tatbestand des Diebstahls: Die Sache ist nicht fremd.
+- n: leicht
+  titel: Strafzwecke zuordnen
+  lp: [13.1-2.I2]
+  text: |
+    Welche Strafzwecktheorie steckt dahinter?
+
+    a) „Wer so etwas tut, hat eine Strafe verdient.“
+
+    b) „Ohne harte Urteile macht bald jeder, was er will.“
+
+    c) „Im Vollzug kann er seinen Schulabschluss nachholen.“
+
+    d) „Solange er sitzt, kann er niemandem etwas tun.“
+
+    e) „Die Menschen müssen darauf vertrauen, dass das Recht gilt.“
+  tipps:
+  - Blick zurück oder nach vorn? Täter oder Allgemeinheit?
+  loesung: |
+    a) Vergeltung (absolut). b) Negative Generalprävention. c) Positive Spezialprävention. d) Negative Spezialprävention (Sicherung). e) Positive Generalprävention.
+- n: mittel
+  titel: Der eingesteckte Kopfhörer
+  lp: [13.1-2.K1, 13.1-2.I1]
+  text: |
+    Der 19-jährige Leon steckt im Elektromarkt einen Kopfhörer (70 €) in seine Jackentasche, um ihn zu behalten, und geht ohne zu zahlen Richtung Ausgang. Ein Detektiv hält ihn an. Prüfe die Strafbarkeit nach § 242 I StGB.
+
+    *§ 242 I StGB: Wer eine fremde bewegliche Sache einem anderen in der Absicht wegnimmt, die Sache sich oder einem Dritten rechtswidrig zuzueignen, wird … bestraft.*
+  tipps:
+  - 'Wegnahme: Bruch fremden und Begründung neuen Gewahrsams'
+  - Was in der Jackentasche steckt, liegt in der persönlichen Sphäre.
+  loesung: |
+    Leon könnte sich wegen Diebstahls nach § 242 I StGB strafbar gemacht haben, indem er den Kopfhörer einsteckte.
+
+    **Objektiver Tatbestand:** Der Kopfhörer ist eine bewegliche Sache und gehört dem Markt, ist für Leon also fremd. Er müsste ihn weggenommen haben. Wegnahme ist der Bruch fremden und die Begründung neuen Gewahrsams. Gewahrsam ist die tatsächliche Sachherrschaft mit Herrschaftswillen. Zunächst hatte sie der Markt. Mit dem Einstecken in die Jacke gelangt der Kopfhörer in Leons persönliche Sphäre, der Markt kann ohne Weiteres nicht mehr zugreifen. Das geschah gegen den Willen des Markts. Schon im Laden ist neuer Gewahrsam entstanden, dass ein Detektiv zusieht, ändert daran nach herrschender Meinung nichts.
+
+    **Subjektiver Tatbestand:** Leon wusste, dass der Kopfhörer fremd ist, und wollte ihn mitnehmen: Vorsatz. Er wollte ihn dauerhaft behalten, ohne Anspruch darauf zu haben: Absicht rechtswidriger Zueignung.
+
+    **Rechtswidrigkeit:** Rechtfertigungsgründe liegen nicht vor.
+
+    **Schuld:** Leon ist 19 und damit grundsätzlich schuldfähig, Gegenteiliges ist nicht erkennbar.
+
+    Leon hat sich wegen Diebstahls strafbar gemacht. Ob Jugendstrafrecht angewendet wird, entscheidet das Gericht nach § 105 JGG.
+- n: mittel
+  titel: Tagessätze
+  lp: [13.1-2.K2, 13.1-2.I3]
+  text: |
+    Zwei Täter ohne Vorstrafen begehen unabhängig voneinander einen vergleichbaren Betrug. A verdient netto 1500 € im Monat, B 6000 €. Beide werden zu 60 Tagessätzen verurteilt.
+
+    a) Berechne die Geldstrafen mit einem Dreißigstel des monatlichen Nettoeinkommens pro Tagessatz.
+
+    b) Erkläre, warum das gerecht sein soll, und nenne einen Einwand.
+
+    c) Nenne drei Umstände, die das Gericht bei der Zahl der Tagessätze berücksichtigen darf.
+  tipps:
+  - '§ 40 II StGB: in der Regel das Nettoeinkommen eines Tages'
+  loesung: |
+    a) A: Tagessatz 50 €, Strafe 3000 €. B: Tagessatz 200 €, Strafe 12 000 €.
+
+    b) Beide verlieren rechnerisch gleich viele Tageseinkommen, das Übel ist vergleichbar spürbar. Einwand: Wer wenig verdient, hat kaum Rücklagen und wird trotzdem härter getroffen. Kann er nicht zahlen, droht Ersatzfreiheitsstrafe.
+
+    c) Zum Beispiel Höhe des Schadens, Beweggründe, Art der Ausführung, Vorleben, Verhalten nach der Tat (Geständnis, Wiedergutmachung).
+- n: abitur
+  titel: Schlag auf dem Volksfest
+  lp: [13.1-2.K1, 13.1-2.I1]
+  text: |
+    Auf einem Volksfest rempelt der betrunkene Olaf (25) die 22-jährige Tina an, holt mit der Faust aus und will zuschlagen. Tina stößt ihn mit beiden Händen kräftig weg. Olaf fällt und verstaucht sich das Handgelenk.
+
+    a) Prüfe Tinas Strafbarkeit nach § 223 I StGB. **(8 BE)**
+
+    b) Wie ändert sich das Ergebnis, wenn Olaf bereits weggeht und Tina ihn eine Minute später aus Wut von hinten umstößt und er sich dabei das Handgelenk verstaucht? **(4 BE)**
+
+    *§ 32 StGB: (1) Wer eine Tat begeht, die durch Notwehr geboten ist, handelt nicht rechtswidrig. (2) Notwehr ist die Verteidigung, die erforderlich ist, um einen gegenwärtigen rechtswidrigen Angriff von sich oder einem anderen abzuwenden.*
+  tipps:
+  - Tatbestand liegt vor. Wo liegt das Problem?
+  - 'Erforderlich: geeignet und das mildeste gleich wirksame Mittel'
+  loesung: |
+    a) Tina könnte sich wegen Körperverletzung strafbar gemacht haben, indem sie Olaf wegstieß.
+
+    Objektiver Tatbestand: Die Verstauchung ist ein krankhafter Zustand, also eine Gesundheitsschädigung. Sie beruht auf dem Stoß. Subjektiver Tatbestand: Tina stieß bewusst und kräftig. Sie nahm zumindest in Kauf, dass Olaf stürzt und sich verletzt. Vorsatz liegt vor.
+
+    Rechtswidrigkeit: Tina könnte durch Notwehr gerechtfertigt sein (§ 32). Ein Angriff ist jede durch einen Menschen drohende Verletzung rechtlich geschützter Interessen. Olaf holt zum Schlag aus, ihre körperliche Unversehrtheit ist bedroht. Der Angriff steht unmittelbar bevor, ist also gegenwärtig, und Olaf hat kein Recht dazu. Die Verteidigung müsste erforderlich sein. Das Wegstoßen ist geeignet und ein mildes Mittel, ein gleich wirksames milderes ist in der Eile nicht erkennbar. Tina handelte auch, um sich zu verteidigen. Dass Olaf betrunken ist, kann das Notwehrrecht einschränken, ein bloßes Wegstoßen bleibt aber zulässig. Notwehr liegt vor.
+
+    Tina handelte nicht rechtswidrig und ist nicht strafbar.
+
+    b) Objektiver und subjektiver Tatbestand liegen wie in a) vor: Der Stoß verletzt Olaf, Tina nimmt das zumindest in Kauf. Der Angriff ist beendet, also nicht mehr gegenwärtig. Notwehr scheidet aus. Tina handelt aus Wut, nicht zur Verteidigung. Rechtswidrigkeit und Schuld liegen vor, sie ist nach § 223 I StGB strafbar. Die vorherige Provokation kann bei der Strafzumessung mildernd wirken.
+- n: abitur
+  titel: Welche Strafe ist richtig?
+  lp: [13.1-2.K2, 13.1-2.I2, 13.1-2.I3]
+  text: |
+    ```quelle
+    (Erfundener Fall) Die 24-jährige Kassiererin Vera hat über ein Jahr hinweg insgesamt 6000 € aus der Kasse genommen, um Spielschulden zu bezahlen. Sie ist nicht vorbestraft, hat gestanden, eine Therapie begonnen und zahlt monatlich 200 € zurück. Das Gericht verurteilt sie zu zehn Monaten Freiheitsstrafe auf Bewährung mit der Auflage, die Therapie fortzusetzen und den Schaden zu ersetzen.
+    ```
+
+    a) Erläutere, welche Strafzwecke das Urteil verfolgt. **(5 BE)**
+
+    b) Nenne je zwei Umstände für und gegen Vera. **(4 BE)**
+
+    c) Ein Leserbrief fordert: „Zehn Monate ohne Bewährung, sonst lachen sich alle Diebe ins Fäustchen!“ Beurteile die Forderung. **(6 BE)**
+  tipps:
+  - Auflagen, Freiheitsstrafe, Bewährung einzeln betrachten
+  - § 46 und § 56 StGB
+  loesung: |
+    a) Die Freiheitsstrafe gleicht die Schuld aus (Vergeltung) und zeigt der Allgemeinheit, dass solche Taten Folgen haben (Generalprävention). Die drohende Vollstreckung schreckt Vera von weiteren Taten ab (negative Spezialprävention). Bewährung und Therapie sollen die Ursache beseitigen und ihr ein straffreies Leben ermöglichen (positive Spezialprävention). Die Auflage zum Schadensersatz dient der Wiedergutmachung für das Opfer. Es ist ein Urteil im Sinn der Vereinigungstheorie.
+
+    b) Für sie: nicht vorbestraft, Geständnis, Therapie, Rückzahlung (zwei davon). Gegen sie: hoher Schaden, langer Zeitraum mit wiederholten Taten, Missbrauch des Vertrauens am Arbeitsplatz (zwei davon).
+
+    c) Der Leserbrief argumentiert mit negativer Generalprävention. Dafür spricht, dass milde Urteile das Vertrauen in das Recht schwächen können. Dagegen: Grundlage ist die persönliche Schuld (§ 46 I), niemand darf nur als abschreckendes Beispiel benutzt werden, das widerspräche der Menschenwürde (Art. 1 I GG). Bis zu einem Jahr ist Bewährung bei günstiger Prognose der Regelfall (§ 56 I). Die Prognose ist wegen Therapie und Rückzahlung gut. Im Gefängnis verlöre sie die Möglichkeit zur Rückzahlung und die Therapie würde unterbrochen, das schadet auch dem Opfer. Untersuchungen legen nahe, dass eher das Entdeckungsrisiko als die Strafhöhe abschreckt. Ergebnis: Die Forderung überzeugt hier nicht.

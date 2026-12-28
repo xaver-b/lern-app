@@ -1,0 +1,30 @@
+id: m1-07
+satz: 1
+bereich: Stochastik
+gruppe: A2
+titel: Glockenkurve deuten
+einleitung: |
+  Die Zufallsgröße $X$ ist normalverteilt mit dem Erwartungswert 10. Es gilt $P(X \le 8) = 0{,}2$.
+teile:
+- nr: a
+  text: |
+    Bestimme $P(8 \le X \le 12)$ und veranschauliche deine Überlegung mit einer Skizze.
+  be: 2
+  loesung: |
+    Die Glockenkurve ist symmetrisch zu $x = 10$, also $P(X \ge 12) = 0{,}2$ (1 BE mit Skizze). $P(8 \le X \le 12) = 1 - 0{,}2 - 0{,}2 = 0{,}6$ (1 BE).
+
+    ```graph
+    x 2 18 2
+    y 0 0.2 0.05
+    achse x ; φ
+    f 0.167833*e^(-(x-10)^2/11.3) | φ
+    flaeche.2 0.167833*e^(-(x-10)^2/11.3) ; 2 8
+    flaeche.2 0.167833*e^(-(x-10)^2/11.3) ; 12 18
+    flaeche 0.167833*e^(-(x-10)^2/11.3) ; 8 12
+    ```
+- nr: b
+  text: |
+    Es werden fünf Werte von $X$ unabhängig voneinander gemessen. Berechne die Wahrscheinlichkeit dafür, dass genau zwei davon größer als 12 sind.
+  be: 3
+  loesung: |
+    Bernoulli-Kette mit $n = 5$, $p = 0{,}2$ (1 BE): $\binom{5}{2} \cdot 0{,}2^2 \cdot 0{,}8^3$ (1 BE) $= 10 \cdot 0{,}04 \cdot 0{,}512 = 0{,}2048$ (1 BE).

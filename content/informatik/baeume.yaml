@@ -1,0 +1,245 @@
+titel: Bäume
+kurz: Geordnete Binärbäume, Traversierung und Bäume für Kompression, Flächen und Integrität.
+lernbereich: '12.3'
+vis:
+  - { id: baum, titel: Binärbaum, lp: [12.3.K1, 12.3.K2, 12.3.K4, 12.3.I3, 12.3.I5, 12.3.I6] }
+  - { id: huffman, titel: Huffman-Baum, lp: [12.3.K6] }
+visCode: [heft/baum/Baum.java#baum, heft/baum/Knoten.java#verwalten, heft/baum/Knoten.java#durchlaufen, heft/baum/Abschluss.java#abschluss]
+glossar:
+  - [Baum, 'Struktur aus Knoten und Kanten mit genau einer Wurzel, bei der zu jedem Knoten genau ein Weg führt.']
+  - [Wurzel, Einziger Knoten eines Baums ohne Vorgänger.]
+  - [Blatt, Knoten ohne Nachfolger.]
+  - [Pfad, 'Folge von Knoten, die durch Kanten verbunden sind.']
+  - [Höhe eines Baums, 'Anzahl der Kanten auf dem längsten Pfad von der Wurzel zu einem Blatt. Manchmal werden stattdessen Ebenen gezählt.']
+  - [Ebene, 'Alle Knoten eines Baums, die gleich weit von der Wurzel entfernt sind.']
+  - [Binärbaum, 'Baum, in dem jeder Knoten höchstens zwei Nachfolger hat.']
+  - [Geordneter Binärbaum, 'Binärbaum, in dem links von jedem Knoten nur kleinere und rechts nur größere Schlüssel stehen.']
+  - [Vollständiger Binärbaum, Binärbaum mit voll besetzten Ebenen.]
+  - [Balancierter Binärbaum, 'Binärbaum, bei dem sich die Höhen der beiden Teilbäume an jedem Knoten höchstens um 1 unterscheiden.']
+  - [Entarteter Binärbaum, 'Binärbaum, der wie eine Liste aussieht, weil jeder Knoten höchstens einen Nachfolger hat.']
+  - [Schlüssel, 'Attributwert, nach dem geordnet und gesucht wird und der ein Element eindeutig bestimmt.']
+  - [Preorder, 'Traversierung in der Reihenfolge Knoten, links, rechts.']
+  - [Inorder, 'Traversierung in der Reihenfolge links, Knoten, rechts.']
+  - [Postorder, 'Traversierung in der Reihenfolge links, rechts, Knoten.']
+  - [Huffman-Baum, 'Binärbaum zur Textkompression. Häufige Zeichen liegen nah an der Wurzel und bekommen kurze Codewörter.']
+  - [Quadtree, 'Baum, dessen innere Knoten vier Nachfolger haben, einen je Viertel einer Fläche.']
+  - [Hash-Baum, 'Baum aus Prüfwerten, mit dem sich Veränderungen an Daten schnell finden lassen.']
+karten:
+  - [Wann ist ein Binärbaum geordnet?, 'Wenn an jedem Knoten alle Schlüssel im linken Teilbaum kleiner und alle im rechten Teilbaum größer sind.']
+  - ['Reihenfolge bei Preorder, Inorder, Postorder?', 'Pre: Knoten, links, rechts. In: links, Knoten, rechts. Post: links, rechts, Knoten.']
+  - [Welche Traversierung gibt einen geordneten Binärbaum sortiert aus?, Inorder]
+  - [Was ist ein entarteter Baum und wie entsteht er?, 'Jeder Knoten hat höchstens einen Nachfolger. Er entsteht zum Beispiel, wenn man sortierte Werte der Reihe nach einfügt.']
+  - ['Wie viele Knoten hat ein vollständiger Binärbaum der Höhe $h$ (Kanten gezählt)?', '$2^{h+1} - 1$']
+  - [Wie viele Vergleiche braucht die Suche unter 1000 Elementen höchstens in Liste und optimalem Baum?, 'Liste: 1000. Optimaler geordneter Binärbaum: 10, denn $2^{10} - 1 = 1023$.']
+  - [An welcher Stelle landet ein neues Element im geordneten Binärbaum?, Immer als neues Blatt an der Stelle eines Abschlusses.]
+  - [Was unterscheidet das Kompositum beim Baum von dem bei der Liste?, 'Der Knoten hat zwei Referenzen auf Baumelemente, `links` und `rechts`, statt einer.']
+  - ['Wann ist ein Binärbaum balanciert?', 'Wenn sich an jedem Knoten die Höhen von linkem und rechtem Teilbaum höchstens um 1 unterscheiden.']
+  - [Grundidee der Huffman-Codierung?, 'Häufige Zeichen bekommen kurze, seltene Zeichen lange Codewörter. Dazu werden immer die zwei seltensten Knoten zusammengefasst.']
+  - [Warum braucht der Huffman-Code kein Trennzeichen?, 'Zeichen stehen nur in Blättern, also ist kein Codewort der Anfang eines anderen.']
+  - [Wozu dient ein Quadtree?, 'Zum Einteilen von Flächen: Jeder innere Knoten teilt sein Quadrat in vier Viertel.']
+  - [Wie erkennt ein Hash-Baum eine Änderung an den Daten?, 'Der Hashwert des Blocks ändert sich und damit alle Werte bis zur Wurzel.']
+  - ['Wer kennt beim Baum die Struktur, wer die Daten?', 'Struktur: Baum, Knoten, Abschluss. Daten: die Klasse, die das Interface Datenelement implementiert, z. B. Wort. So bleibt der Baum bei neuen Daten unverändert.']
+quiz:
+  - { t: eingabe, f: 'In einen leeren geordneten Binärbaum werden 50, 30, 70, 20, 40, 60 eingefügt. Gib die Preorder-Folge an (mit Leerzeichen).', antwort: ['50 30 20 40 70 60'], e: 'Knoten zuerst, dann der ganze linke Teilbaum (30 20 40), dann der rechte (70 60).' }
+  - { t: eingabe, f: 'Gleicher Baum (50, 30, 70, 20, 40, 60): Gib die Postorder-Folge an (mit Leerzeichen).', antwort: ['20 40 30 60 70 50'], e: 'Links 20 40 30, rechts 60 70, zuletzt die Wurzel 50.' }
+  - t: mc
+    f: Ist dieser Binärbaum geordnet?
+    vorher: "```baum\n20(10(5,25),30)\n```\n"
+    o: ['Ja', 'Nein, weil 25 im linken Teilbaum von 20 steht', 'Nein, weil 30 keine Nachfolger hat', 'Nein, weil 5 kleiner als 10 ist']
+    r: 1
+    e: '25 ist zwar größer als 10, muss aber auch kleiner als 20 sein, denn es liegt links von 20.'
+  - { t: eingabe, f: 'Wie viele Ebenen hat ein geordneter Binärbaum mit 100 Knoten mindestens?', antwort: ['7'], e: '6 volle Ebenen fassen nur 63 Knoten, 7 Ebenen fassen 127.' }
+  - { t: mc, f: 'Welche Einfügereihenfolge ergibt einen entarteten Baum?', o: ['4, 2, 6, 1, 3', '1, 6, 2, 5, 3', '5, 3, 8, 7, 9', '3, 1, 5, 2, 4'], r: 1, e: '1, dann 6 rechts, 2 links von 6, 5 rechts von 2, 3 links von 5. Jeder Knoten hat nur einen Nachfolger, auch wenn die Kette im Zickzack läuft.' }
+  - t: fehler
+    f: Diese Methode im Knoten soll einfügen. In welcher Zeile steckt der Fehler?
+    schritte: ['`public Baumelement einfuegen(Datenelement neu) {`', '`  if (neu.istKleinerAls(inhalt)) {`', '`    links = rechts.einfuegen(neu);`', '`  } else if (inhalt.istKleinerAls(neu)) {`', '`    rechts = rechts.einfuegen(neu);`', '`  }`', '`  return this;`', '`}`']
+    r: 2
+    e: 'Kleinere Elemente gehören in den linken Teilbaum: `links = links.einfuegen(neu);`'
+  - t: sortieren
+    f: Bringe die Schritte der Huffman-Codierung in die richtige Reihenfolge.
+    schritte: [Häufigkeit jedes Zeichens zählen, Für jedes Zeichen ein Blatt anlegen, Die zwei Knoten mit der kleinsten Häufigkeit immer wieder zusammenfassen, 'Kanten mit 0 und 1 beschriften', Codewörter von der Wurzel zu den Blättern ablesen]
+    e: Der Baum wächst von den Blättern zur Wurzel, abgelesen wird von der Wurzel zu den Blättern.
+  - { t: mc, f: 'Der Baum hat als Schlüssel die Kundennummer. Gesucht sind alle Kunden aus Hof. Was stimmt?', o: ['Es genügt ein Weg von der Wurzel zu einem Blatt.', 'Alle Knoten müssen besucht werden.', 'Man muss nur die Blätter ansehen.', 'Inorder findet sie schneller als Preorder.'], r: 1, e: 'Der Baum ist nicht nach dem Wohnort geordnet, also kann man keinen Teilbaum ausschließen.' }
+  - { t: mc, f: 'Welche Aussagen stimmen?', o: ['Jeder vollständige Binärbaum ist balanciert.', 'Jeder balancierte Binärbaum ist vollständig.', 'Jeder geordnete Binärbaum ist balanciert.', 'In einem geordneten Binärbaum steht das kleinste Element ganz links.'], r: [0, 3], e: 'Balanciert erlaubt Höhenunterschiede von 1. Geordnet sagt nichts über die Form aus.' }
+  - { t: eingabe, f: 'Ein Huffman-Code hat A = 0, N = 10, S = 110, B = 111. Welches Wort steckt hinter 1110100?', antwort: ['BANA', 'bana'], e: '111 = B, 0 = A, 10 = N, 0 = A.' }
+  - t: luecke
+    f: Ergänze den Text zum Hash-Baum.
+    text: 'In den {0} stehen die Hashwerte der Datenblöcke. Ein innerer Knoten enthält den Hashwert seiner {1}. Vergleicht man nur die {2}, erkennt man jede Änderung.'
+    luecken: [{ o: [Blättern, Kanten, Wurzeln], r: 0 }, { o: [Nachfolger, Vorgänger, Nachbarn], r: 0 }, { o: [Wurzel, Blätter, Höhe], r: 0 }]
+    e: Eine Änderung in einem Block setzt sich über alle Knoten auf dem Pfad bis zur Wurzel fort.
+aufgaben:
+  - n: leicht
+    titel: Baum aufbauen und durchlaufen
+    lp: [12.3.K2, 12.3.I3, 12.3.I6]
+    text: |
+      Füge in einen leeren geordneten Binärbaum nacheinander Mai, Juli, Elch, Rabe, Kuh, Zug, Nest ein (alphabetisch geordnet).
+
+      a) Zeichne den Baum. b) Gib Preorder, Inorder und Postorder an. c) Gib ein Wort an, das die Höhe des Baums vergrößert.
+    tipps: ['Mai ist die Wurzel. Juli steht im Alphabet davor, also links.', 'Kuh ist kleiner als Mai und größer als Juli.']
+    loesung: |
+      a)
+
+      ```baum
+      Mai(Juli(Elch,Kuh),Rabe(Nest,Zug))
+      ```
+
+      b) Preorder: Mai, Juli, Elch, Kuh, Rabe, Nest, Zug. Inorder: Elch, Juli, Kuh, Mai, Nest, Rabe, Zug. Postorder: Elch, Kuh, Juli, Nest, Zug, Rabe, Mai.
+
+      c) Alle drei Ebenen sind voll. Jedes neue Wort vergrößert die Höhe, zum Beispiel „Affe“.
+  - n: leicht
+    titel: Suchwege zählen
+    lp: [12.3.K4, 12.3.I2]
+    text: |
+      Die Zahlen 1 bis 7 werden einmal in der Reihenfolge 4, 2, 6, 1, 3, 5, 7 und einmal in der Reihenfolge 1, 2, 3, 4, 5, 6, 7 eingefügt.
+
+      Bestimme jeweils, mit wie vielen Schlüsseln man bei der Suche nach 7 vergleichen muss, und benenne die Form beider Bäume.
+    tipps: ['Zähle die Knoten auf dem Weg zur 7, die 7 selbst mitgezählt.']
+    loesung: |
+      Erste Reihenfolge: 4, 6, 7, also **3** Vergleiche. Der Baum ist vollständig (und damit balanciert).
+
+      Zweite Reihenfolge: 1, 2, 3, 4, 5, 6, 7, also **7** Vergleiche. Der Baum ist entartet und verhält sich wie eine Liste.
+  - n: mittel
+    titel: Digitales Wörterbuch
+    lp: [12.3.K1, 12.3.K3]
+    text: |
+      Ein Wörterbuch speichert zu jedem deutschen Wort eine englische Übersetzung. Es soll schnell nach dem deutschen Wort gesucht und oft ein neues Wort ergänzt werden.
+
+      a) Begründe, warum ein geordneter Binärbaum geeignet ist, und nenne den Schlüssel.
+
+      b) Zeichne ein Klassendiagramm mit dem Entwurfsmuster Kompositum. Struktur und Daten sollen getrennt sein.
+
+      c) Später kommen Vokabeln mit Lautschrift dazu. Gib an, welche Klassen sich ändern und welche nicht.
+
+      d) Beurteile, ob der Baum auch die Suche nach dem englischen Wort beschleunigt.
+    tipps: ['Welche Klassen kümmern sich um den Aufbau, welche um den Inhalt?', 'Der Knoten hat zwei Beziehungen zu Baumelement und eine zum Inhalt.', 'Wonach ist der Baum geordnet?']
+    loesung: |
+      a) Suchen und Einfügen brauchen bei einem annähernd ausgeglichenen Baum nur einen Weg nach unten, bei 10 000 Wörtern also rund 14 Vergleiche statt bis zu 10 000. Schlüssel ist das deutsche Wort.
+
+      b)
+
+      ```bild
+      titel Klassendiagramm des Wörterbuchs
+      kasten b 0 0 Woerterbuch | --- | einfuegen(neu) | suchen(schluessel)
+      kasten e 3.4 0 «abstract» Baumelement | --- | einfuegen(neu) | suchen(schluessel)
+      kasten k 1.8 2.2 Knoten
+      kasten a 5 2.2 Abschluss
+      kasten d 1.8 3.7 «interface» Datenelement
+      kasten v 1.8 5.4 Vokabel | --- | deutsch | englisch
+      pfeil b e wurzel 1
+      vererbung k e
+      vererbung a e
+      pfeil~-80 k e links, rechts 2
+      pfeil k d inhalt 1
+      vererbung v d
+      ```
+
+      c) Nur die Klasse `Vokabel` bekommt ein Attribut `lautschrift`, oder es entsteht eine Unterklasse davon. `Woerterbuch`, `Baumelement`, `Knoten` und `Abschluss` bleiben gleich.
+
+      d) Nein. Der Baum ist nach dem deutschen Wort geordnet. Für ein englisches Wort müssen beide Teilbäume durchsucht werden. Abhilfe wäre ein zweiter Baum mit dem englischen Wort als Schlüssel, der dieselben Vokabel-Objekte verwendet.
+  - n: mittel
+    titel: Huffman von Hand
+    lp: [12.3.K6]
+    text: |
+      Ein Text enthält E 9-mal, N 5-mal, R 4-mal, T 3-mal, S 2-mal und X 1-mal.
+
+      a) Erstelle einen Huffman-Baum und gib die Codewörter an. b) Berechne die Länge des codierten Textes und vergleiche mit einem Code fester Länge.
+    tipps: ['Zuerst werden X (1) und S (2) zu 3 zusammengefasst.', 'Danach: 3 und T (3) zu 6, dann R (4) und N (5) zu 9.', 'Für sechs verschiedene Zeichen braucht ein Code fester Länge 3 Bit.']
+    loesung: |
+      a) Zusammenfassen: 1 + 2 = 3, 3 + 3 = 6, 4 + 5 = 9, 6 + 9 = 15, 9 + 15 = 24.
+
+      ```bild
+      titel Huffman-Baum mit 24 Zeichen
+      kreis w 2 0 24
+      kreis a 0.8 1 9
+      kreis b 3.4 1 15
+      kreis.neu r 0.2 2 R:4
+      kreis.neu n 1.4 2 N:5
+      kreis c 2.6 2 6
+      kreis.neu e 4.2 2 E:9
+      kreis d 1.9 3 3
+      kreis.neu t 3.3 3 T:3
+      kreis.neu x 1.3 4 X:1
+      kreis.neu s 2.5 4 S:2
+      linie w a 0
+      linie w b 1
+      linie a r 0
+      linie a n 1
+      linie b c 0
+      linie b e 1
+      linie c d 0
+      linie c t 1
+      linie d x 0
+      linie d s 1
+      ```
+
+      R = 00, N = 01, E = 11, T = 101, X = 1000, S = 1001. Links und rechts dürfen vertauscht sein. Weil bei 6, 9 und 9 zwei gleich große Knoten zur Wahl stehen, kann auch ein anders geformter Baum entstehen. Die Gesamtlänge bleibt dieselbe.
+
+      b) $4 \cdot 2 + 5 \cdot 2 + 9 \cdot 2 + 3 \cdot 3 + 1 \cdot 4 + 2 \cdot 4 = 57$ Bit. Fester Code: $24 \cdot 3 = 72$ Bit. Ersparnis: 15 Bit, das sind rund 21 %.
+  - n: mittel
+    titel: Quadtree einer Landkarte
+    lp: [12.3.K6]
+    text: |
+      Eine Karte mit 8 mal 8 Feldern ist komplett Land, nur das Feld ganz links oben ist Wasser. Die Karte wird als Quadtree gespeichert.
+
+      a) Bestimme die Zahl der Blätter und die Höhe des Baums. b) Vergleiche mit der Speicherung aller Felder einzeln. c) Beschreibe eine Karte, bei der der Quadtree keinen Vorteil bringt.
+    tipps: ['Drei von vier Vierteln sind einheitlich Land und werden nicht weiter geteilt.', '8 mal 8, dann 4 mal 4, dann 2 mal 2, dann 1 mal 1.']
+    loesung: |
+      a) In jeder Teilung bleiben drei einheitliche Viertel als Blätter, das vierte wird weiter geteilt: 3 + 3 + 3 + 1 = **10 Blätter** (das Wasserfeld ist das letzte). Die Höhe ist **3**.
+
+      b) Einzeln wären es 64 Felder. Der Quadtree braucht 10 Blätter und 3 innere Knoten, also 13 Knoten.
+
+      c) Ein Schachbrettmuster aus Wasser und Land: Kein Viertel ist je einheitlich, also muss bis zu allen 64 Einzelfeldern geteilt werden, dazu kommen noch die inneren Knoten.
+  - n: abitur
+    titel: Museumsarchiv
+    lp: [12.3.K1, 12.3.K3, 12.3.K4, 12.3.K5]
+    text: |
+      Ein Museum verwaltet Fundstücke in einem geordneten Binärbaum mit Kompositum (`Archiv`, `Baumelement`, `Knoten`, `Abschluss`, `Fund`). Schlüssel ist die Inventarnummer, ein Fund hat außerdem die Methode `jahrGeben()`.
+
+      a) Begründe, warum das Jahr als Schlüssel ungeeignet ist. **(1 BE)**
+
+      b) Implementiere in Java für alle nötigen Klassen die Methode `anzahlVor(int jahr)`, die die Funde zählt, die älter als das angegebene Jahr sind. **(5 BE)**
+
+      c) Ein Schüler will in b) wie bei der Suche immer nur in einen Teilbaum gehen. Beurteile den Vorschlag. **(2 BE)**
+
+      d) Das Museum trägt 800 Funde ein, die nach Inventarnummer sortiert vorliegen. Erläutere das Problem beim Einfügen der Reihe nach, schlage eine bessere Reihenfolge vor und vergleiche die maximale Zahl der Schlüsselvergleiche beim Suchen. **(5 BE)**
+    tipps: ['Der Baum ist nach Nummern geordnet, nicht nach Jahren.', 'Zähle links und rechts und addiere 1, wenn der eigene Inhalt passt.', 'Für d): Welches Element sollte die Wurzel werden, damit links und rechts gleich viele stehen?', '$2^9 - 1 = 511$ und $2^{10} - 1 = 1023$.']
+    loesung: |
+      a) Mehrere Funde können aus demselben Jahr stammen, das Jahr bestimmt einen Fund also nicht eindeutig.
+
+      b)
+
+      ```java
+      heft/balance/Archiv.java#archiv
+      heft/balance/Archiv.java#knoten
+      heft/balance/Archiv.java#abschluss
+      ```
+
+      In `Baumelement` kommt `public abstract int anzahlVor(int jahr);` dazu.
+
+      c) Der Vorschlag ist falsch. Der Baum ist nach Inventarnummern geordnet, alte Funde können in beiden Teilbäumen stehen. Man würde sonst Treffer übersehen.
+
+      d) Jeder neue Fund ist größer als alle vorhandenen und wird rechts angehängt. Der Baum entartet, die Suche braucht bis zu 800 Vergleiche. Besser: zuerst den mittleren Fund einfügen, dann rekursiv die Mitten der linken und der rechten Hälfte. So sind alle Ebenen bis auf die letzte voll. Wegen $511 < 800 \le 1023$ hat der Baum 10 Ebenen, es sind also höchstens 10 Vergleiche nötig.
+
+      Bewertung: b) Aufruf in `Archiv` und abstrakte Methode 1 BE, Knoten 3 BE, Abschluss 1 BE. c) Urteil 1 BE, Begründung 1 BE. d) Entartung 1 BE, Reihenfolge 2 BE, Vergleich mit Rechnung 2 BE.
+  - n: abitur
+    titel: Integrität eines Backups
+    lp: [12.3.K6, 12.3.I1]
+    text: |
+      Ein Backup ist in 8 Blöcke geteilt. Darüber liegt ein Hash-Baum als vollständiger Binärbaum. Original und Kopie liegen auf verschiedenen Servern, verglichen werden nur Hashwerte.
+
+      a) Gib an, wie viele Knoten der Baum hat und welche Höhe. **(1 BE)**
+
+      b) Höchstens ein Block der Kopie ist beschädigt. Beschreibe, wie man das feststellt und den Block findet. Gib an, wie viele Paare von Hashwerten man vergleicht, wenn man bei der Wurzel beginnt und danach an jedem Knoten nur den linken Nachfolger prüft. **(4 BE)**
+
+      c) Vergleiche den Aufwand mit einem Verfahren ohne Baum für $n = 1\,048\,576$ Blöcke. Begründe, warum die Zahl der Vergleiche beim Verdoppeln der Blockzahl nur um 1 wächst. **(3 BE)**
+    tipps: ['8 Blätter, darüber 4, 2 und 1 Knoten.', 'Stimmt der linke Nachfolger überein, liegt der Fehler sicher rechts, weil genau ein Block beschädigt ist.', '$1\,048\,576 = 2^{20}$']
+    loesung: |
+      a) $8 + 4 + 2 + 1 = 15$ Knoten, Höhe 3.
+
+      b) Zuerst die Wurzeln vergleichen. Sind sie gleich, ist kein Block beschädigt. Sonst an jedem Knoten wird der linke Nachfolger verglichen. Weicht er ab, geht es links weiter, sonst rechts. Nach 3 Schritten ist das Blatt erreicht. Mit der Wurzel sind das **4 Vergleiche**.
+
+      c) Ohne Baum müsste man bis zu $1\,048\,576$ Hashwerte vergleichen. Mit Baum genügen $1 + 20 = 21$ Vergleiche. Doppelt so viele Blöcke bedeuten genau eine Ebene mehr, und auf jeder Ebene unter der Wurzel gibt es nur einen Vergleich.
+programme:
+  - { id: baumeinfuegen, n: leicht, lp: [12.3.K3, 12.3.K2], datei: Knoten, titel: 'Einfügen, Suchen, sortiert ausgeben', text: 'Vervollständige die Klasse `Knoten` eines geordneten Binärbaums mit ganzen Zahlen.', tipps: ['Beim Einfügen: `links = links.einfuegen(zahl);` für kleinere Zahlen.', 'Beim Suchen genügt es, in einen der beiden Teilbäume zu gehen.', '`links.sortiert() + inhalt + " " + rechts.sortiert()`'] }
+  - { id: baumzaehlen, n: mittel, lp: [12.3.K5, 12.3.K2], datei: Knoten, titel: Blätter und Höhe, text: 'Implementiere drei Auswertungen für den Baum. Bei `anzahlZwischen` sollst du Teilbäume überspringen, in denen nichts zu finden ist.', tipps: ['Ein Knoten ist ein Blatt, wenn beide Teilbäume zusammen 0 Blätter haben.', 'Die Höhe ist `1 + Math.max(...)`. Für den Abschluss gilt -1.', 'Links lohnt sich nur, wenn `inhalt > von`, rechts nur, wenn `inhalt < bis`.'] }
+  - { id: huffman, n: abitur, lp: [12.3.K6], datei: Huffman, titel: Huffman-Code lesen, text: 'Implementiere das Decodieren eines Bitstroms und die rekursive Suche nach einem Codewort.', tipps: ['Bei 0 geht es nach links, bei 1 nach rechts.', 'Am Blatt: Zeichen anhängen und wieder bei der Wurzel beginnen.', 'Für das Codewort: links suchen und „0“ davorsetzen, sonst rechts suchen und „1“ davorsetzen. Achte auf `null`.'] }

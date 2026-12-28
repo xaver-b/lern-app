@@ -1,0 +1,24 @@
+public class Warteschlange {
+  private Knoten anfang;
+
+  public void einfuegen(Patient neu) {
+    // Sonderfall leere Warteschlange nicht vergessen
+  }
+
+  public Patient entfernen() {
+    // Den vordersten Patienten zurückgeben und aus der Warteschlange nehmen.
+    // Ist die Warteschlange leer, null zurückgeben.
+    return null;
+  }
+
+  public int laengeGeben() {
+    return 0;
+  }
+
+  public Patient suchen(String name) {
+    if (anfang == null) {
+      return null;
+    }
+    return anfang.suchen(name);
+  }
+}

@@ -1,0 +1,280 @@
+titel: Quantenobjekte und ihr Weltbild
+kurz: Elektronenbeugung, Doppelspalt, de Broglie, Photon, Wellenfunktion, Messprozess
+lernbereich: 13.1-1
+vis:
+- id: einzelelektronen
+  titel: Einzelne Quantenobjekte am Doppelspalt
+  lp: [13.1-1.K2, 13.1-1.K4, 13.1-2.K1, 13.1-2.K3]
+glossar:
+- [Quantenobjekt, 'Objekt wie Elektron oder Photon, das je nach Experiment wellenartiges und teilchenartiges Verhalten zeigt und dessen Einzelereignisse zufällig sind.']
+- [De-Broglie-Wellenlänge, '$\lambda = \frac{h}{p}$, Wellenlänge, die einem Quantenobjekt mit Impuls $p$ zugeordnet wird.']
+- [Planck'sches Wirkungsquantum, 'Naturkonstante $h = 6{,}63 \cdot 10^{-34}\ Js$.']
+- [Photon, 'Quantenobjekt des Lichts mit Energie $E = hf$ und Impuls $p = \frac{h}{\lambda}$.']
+- [Wellenfunktion, 'Funktion $\psi$, die den Zustand eines Quantenobjekts beschreibt. $|\psi|^2$ gibt die Nachweiswahrscheinlichkeit an.']
+- [Komplementarität, 'Zwei Eigenschaften oder Beschreibungen, die beide nötig sind, sich aber nicht gleichzeitig zeigen lassen, zum Beispiel Weginformation und Interferenzmuster.']
+- [Nicht-Lokalität, Ein quantenphysikalischer Zustand kann mehrere entfernte Orte gemeinsam betreffen. Eine Messung an einem Ort legt den ganzen Zustand fest.]
+karten:
+- - De-Broglie-Beziehung?
+  - $\lambda = \frac{h}{p}$
+- - Energie eines Photons?
+  - $E = hf = \frac{hc}{\lambda}$
+- - Impuls eines Photons?
+  - $p = \frac{E}{c} = \frac{h}{\lambda}$
+- - Wie folgt der Photonenimpuls aus der Relativitätstheorie?
+  - $E^2 = (pc)^2 + (mc^2)^2$ mit $m = 0$ ergibt $E = pc$.
+- - Was sieht man auf dem Schirm der Elektronenbeugungsröhre?
+  - Helle konzentrische Ringe um einen hellen Fleck in der Mitte
+- - Was passiert mit den Ringen, wenn die Spannung steigt?
+  - 'Sie werden kleiner: größerer Impuls, kleinere Wellenlänge, kleinere Beugungswinkel.'
+- - Was zeigt das Doppelspaltexperiment mit einzelnen Elektronen?
+  - Jedes Elektron trifft an einem einzigen, zufälligen Ort auf. Viele zusammen ergeben ein Interferenzmuster.
+- - Was bedeutet $|\psi|^2$?
+  - Dichte der Nachweiswahrscheinlichkeit an diesem Ort
+- - Was ist bei Quantenobjekten determiniert, was zufällig?
+  - Determiniert ist die zeitliche Entwicklung der Wellenfunktion, zufällig das einzelne Messergebnis.
+- - Was passiert, wenn man am Doppelspalt den Weg misst?
+  - Das Interferenzmuster verschwindet.
+- - Was geschieht bei der Messung mit der Wellenfunktion?
+  - Von den möglichen Zuständen wird zufällig einer Realität, danach gilt eine neue Wellenfunktion (Kollaps).
+- - Warum zeigt ein Fußball keine Interferenz?
+  - Seine Wellenlänge ist mit rund $10^{-34}\ m$ unmessbar klein.
+quiz:
+- t: mc
+  f: Elektronen werden einzeln durch einen Doppelspalt geschickt. Was sieht man nach sehr vielen Elektronen?
+  o:
+  - ein Interferenzmuster
+  - zwei Streifen hinter den Spalten
+  - eine gleichmäßige Verteilung
+  - nichts
+  r: 0
+  e: Das Muster entsteht nicht durch Wechselwirkung der Elektronen untereinander, denn sie sind einzeln unterwegs.
+- t: mc
+  f: Die Geschwindigkeit eines (langsamen) Elektrons verdoppelt sich. Wie ändert sich seine Wellenlänge?
+  o:
+  - Sie halbiert sich.
+  - Sie verdoppelt sich.
+  - Sie bleibt gleich.
+  - Sie viertelt sich.
+  r: 0
+  e: $\lambda = \frac{h}{mv}$
+- t: mc
+  f: Welche Aussagen gelten für Elektronen **und** Photonen?
+  o:
+  - Sie zeigen Interferenz.
+  - Sie werden als Ganzes an einem Ort nachgewiesen.
+  - Sie haben eine Ruhemasse größer als 0.
+  - Das einzelne Ergebnis ist nicht vorhersagbar.
+  r: [0, 1, 3]
+  e: Photonen haben keine Ruhemasse.
+- t: luecke
+  f: Ergänze.
+  text: Die Wellenfunktion entwickelt sich {0}. Welcher Messwert auftritt, ist {1}.
+  luecken:
+  - o:
+    - determiniert
+    - zufällig
+    r: 0
+  - o:
+    - zufällig
+    - determiniert
+    r: 0
+  e: Vorhersagen lassen sich nur Wahrscheinlichkeiten.
+- t: fehler
+  f: Welche Formulierung ist physikalisch falsch?
+  schritte:
+  - Das Elektron wird an genau einem Ort nachgewiesen.
+  - Die Wahrscheinlichkeit folgt aus $|\psi|^2$.
+  - Das Elektron teilt sich, eine Hälfte geht durch jeden Spalt.
+  - Ohne Weginformation entsteht Interferenz.
+  r: 2
+  e: Halbe Elektronen wurden nie nachgewiesen. Der Zustand ist eine Überlagerung beider Möglichkeiten.
+- t: eingabe
+  f: Ein Photon hat die Energie 4,0 eV. Wie groß ist die Energie eines Photons mit doppelter Wellenlänge in eV?
+  antwort:
+  - '2'
+  - 2,0
+  - 2 eV
+  - 2,0 eV
+  e: $E \sim \frac{1}{\lambda}$
+- t: sortieren
+  f: Ordne den Erkenntnisweg bei der Elektronenbeugung.
+  schritte:
+  - Ringe auf dem Schirm beobachten
+  - 'Hypothese: Elektronen haben Welleneigenschaften'
+  - 'Vorhersage: höhere Spannung, kleinere Ringe'
+  - Experiment mit verschiedenen Spannungen
+  - Vergleich der Messwerte mit $\lambda = \frac{h}{p}$
+  e: Eine gute Hypothese macht prüfbare Vorhersagen.
+- t: mc
+  f: Wie zeigt man, dass die Ringe von Elektronen und nicht von Licht oder Röntgenstrahlung stammen?
+  o:
+  - 'Man hält einen Magneten an die Röhre: Die Ringe verschieben sich.'
+  - Man dunkelt den Raum ab.
+  - Man vergrößert den Schirm.
+  - Man kühlt die Röhre.
+  r: 0
+  e: Auf Photonen wirkt keine Lorentzkraft.
+- t: mc
+  f: Was bedeutet Superposition beim Doppelspalt?
+  o:
+  - Die Wellenfunktion ist die Summe der Wellenfunktionen für beide Wege.
+  - Zwei Elektronen stoßen zusammen.
+  - Das Elektron fliegt abwechselnd durch die Spalte.
+  - Die Intensitäten beider Spalte werden addiert.
+  r: 0
+  e: Addiert werden Wellenfunktionen, nicht Wahrscheinlichkeiten. Deshalb gibt es Auslöschung.
+- t: mc
+  f: Eine Messung an einem von zwei verschränkten Photonen legt sofort fest, was am anderen gemessen wird. Kann man damit Nachrichten schneller als Licht senden?
+  o:
+  - Nein, das einzelne Ergebnis ist zufällig und nicht steuerbar.
+  - Ja, sofort.
+  - Ja, aber nur im Vakuum.
+  - Nein, weil die Photonen zu langsam sind.
+  r: 0
+  e: Erst beim Vergleich der Ergebnisse sieht man den Zusammenhang, und dafür braucht man eine normale Verbindung.
+aufgaben:
+- n: leicht
+  titel: Wellenlänge von Elektron und Fußball
+  lp: [13.1-1.K3, 13.1-1.I3]
+  text: |
+    a) Elektronen werden mit $4{,}0\ kV$ beschleunigt. Berechne Impuls und de-Broglie-Wellenlänge (klassisch).
+
+    b) Berechne die Wellenlänge eines Fußballs ($0{,}43\ kg$) bei $20\ \frac{m}{s}$ und erkläre, warum man ihn als klassisches Objekt behandeln kann.
+  tipps:
+  - $p = \sqrt{2meU}$
+  - Vergleiche mit der Größe eines Atomkerns.
+  loesung: |
+    a) $p = \sqrt{2 \cdot 9{,}11 \cdot 10^{-31} \cdot 1{,}60 \cdot 10^{-19} \cdot 4{,}0 \cdot 10^3}\ Ns = 3{,}4 \cdot 10^{-23}\ Ns$. $\lambda = \frac{h}{p} = 1{,}9 \cdot 10^{-11}\ m = 19\ pm$.
+
+    b) $\lambda = \frac{6{,}63 \cdot 10^{-34}}{0{,}43 \cdot 20}\ m = 7{,}7 \cdot 10^{-35}\ m$. Das ist um viele Größenordnungen kleiner als ein Atomkern ($10^{-15}\ m$). Es gibt keine Spalte, an denen Interferenz sichtbar würde.
+- n: leicht
+  titel: Photonen eines Laserpointers
+  lp: [13.1-1.K5, 13.1-1.I5]
+  text: |
+    Ein Laserpointer sendet Licht der Wellenlänge $500\ nm$ mit einer Leistung von $1{,}0\ mW$ aus.
+
+    a) Berechne Energie und Impuls eines Photons.
+
+    b) Wie viele Photonen verlassen den Laser pro Sekunde?
+
+    c) Leite $p = \frac{h}{\lambda}$ aus der Energie-Impuls-Beziehung her.
+  tipps:
+  - $E = \frac{hc}{\lambda}$
+  - Leistung ist Energie pro Zeit.
+  - Die Ruhemasse des Photons ist 0.
+  loesung: |
+    a) $E = \frac{6{,}63 \cdot 10^{-34} \cdot 3{,}00 \cdot 10^8}{5{,}00 \cdot 10^{-7}}\ J = 4{,}0 \cdot 10^{-19}\ J = 2{,}5\ eV$. $p = \frac{h}{\lambda} = 1{,}3 \cdot 10^{-27}\ Ns$.
+
+    b) $\frac{1{,}0 \cdot 10^{-3}\ J}{4{,}0 \cdot 10^{-19}\ J} = 2{,}5 \cdot 10^{15}$ pro Sekunde
+
+    c) $E^2 = (pc)^2 + (mc^2)^2$ mit $m = 0$: $E = pc$. Mit $E = hf$ und $c = \lambda f$: $p = \frac{hf}{c} = \frac{h}{\lambda}$.
+- n: mittel
+  titel: h aus Elektronendaten
+  lp: [13.1-1.K3, 13.1-1.I3]
+  text: |
+    Aus Beugungsexperimenten erhält man:
+
+    | $p$ in $10^{-23}\ Ns$ | 2,4 | 3,0 | 3,4 | 3,8 |
+    |---|---|---|---|---|
+    | $\lambda$ in pm | 27,4 | 22,3 | 19,3 | 17,6 |
+
+    a) Zeige, dass $\lambda$ und $p$ indirekt proportional sind.
+
+    b) Bestimme $h$ als Mittelwert und gib die Abweichung vom Literaturwert an.
+
+    c) Beschreibe eine graphische Auswertung.
+  tipps:
+  - Produkte bilden
+  - Trage $\lambda$ gegen $\frac{1}{p}$ auf.
+  loesung: |
+    a) $\lambda \cdot p$ in $10^{-34}\ Js$: 6,58; 6,69; 6,56; 6,69. Die Produkte sind im Rahmen der Messunsicherheit konstant.
+
+    b) Mittelwert $6{,}63 \cdot 10^{-34}\ Js$. Die Einzelwerte streuen um etwa $\pm 0{,}07$, also rund 1 %. Der Literaturwert $6{,}63 \cdot 10^{-34}\ Js$ liegt in diesem Bereich.
+
+    c) $\lambda$ gegen $\frac{1}{p}$ auftragen. Es ergibt sich eine Ursprungsgerade, ihre Steigung ist $h$.
+- n: mittel
+  titel: h aus dem Röntgenspektrum
+  lp: [13.1-1.K5, 13.1-1.I5]
+  text: |
+    Bei einer Röntgenröhre misst man die Grenzwellenlänge:
+
+    | $U$ in kV | 20 | 30 | 40 | 50 |
+    |---|---|---|---|---|
+    | $\lambda_{min}$ in pm | 62,0 | 41,5 | 31,0 | 24,8 |
+
+    a) Berechne die Grenzfrequenzen und die maximalen Photonenenergien.
+
+    b) Bestimme daraus $h$.
+
+    c) Warum ist es bemerkenswert, dass sich derselbe Wert ergibt wie bei der Elektronenbeugung?
+  tipps:
+  - $f = \frac{c}{\lambda}$, $E = eU$
+  loesung: |
+    a) $f$ in $10^{18}\ Hz$: 4,84; 7,23; 9,68; 12,1. $E = eU$ in $10^{-15}\ J$: 3,20; 4,81; 6,41; 8,01.
+
+    b) $h = \frac{E}{f}$ in $10^{-34}\ Js$: 6,62; 6,65; 6,62; 6,62. Mittelwert $6{,}63 \cdot 10^{-34}\ Js$.
+
+    c) Einmal verbindet $h$ Energie und Frequenz von Photonen, einmal Impuls und Wellenlänge von Elektronen. Dass dieselbe Konstante auftritt, zeigt: $h$ ist universell und gilt für alle Quantenobjekte.
+- n: abitur
+  titel: Elektronenbeugungsröhre
+  lp: [13.1-1.K1, 13.1-1.K3, 13.1-1.I1]
+  text: |
+    In einer evakuierten Röhre werden Elektronen beschleunigt und treffen auf eine dünne Graphitschicht. Auf dem Leuchtschirm erscheinen helle Ringe.
+
+    a) Beschreibe den Aufbau und die Aufgabe der einzelnen Teile. **(4 BE)**
+
+    b) Jemand meint: „Die Ringe entstehen, weil die Elektronen an den Atomen abprallen wie kleine Kugeln.“ Formuliere eine Gegenhypothese und plane ein Experiment, das zwischen beiden entscheidet. **(5 BE)**
+
+    c) Die Beschleunigungsspannung wird vervierfacht. Bestimme, wie sich die Wellenlänge und (bei kleinen Winkeln) die Ringradien ändern. **(4 BE)**
+  tipps:
+  - Vergleiche mit Licht an einem Gitter.
+  - Welche Vorhersage macht jede Hypothese, wenn man die Spannung ändert?
+  - $\lambda = \frac{h}{\sqrt{2meU}}$
+  loesung: |
+    a) Glühkathode: gibt Elektronen ab. Beschleunigungsspannung zwischen Kathode und Anode: gibt ihnen kinetische Energie. Graphitfolie: regelmäßige Atomabstände wirken wie ein Gitter, wegen der vielen verschieden gedrehten Kristalle entstehen Ringe. Leuchtschirm: macht auftreffende Elektronen sichtbar. Das Vakuum verhindert Stöße mit Luft.
+
+    b) Gegenhypothese: Elektronen haben Welleneigenschaften, die Ringe sind Interferenzmaxima. Experiment: Spannung schrittweise erhöhen und Ringradien messen. Bei Welleneigenschaften müssen die Radien nach $\lambda = \frac{h}{p}$ gesetzmäßig kleiner werden, und zwischen den Ringen muss es Minima geben. Wie Kugeln abprallende Elektronen ergäben eine verwaschene Verteilung ohne scharfe Ringe. Zusätzlich zeigt ein Magnet, dass wirklich Elektronen und kein Licht die Ringe erzeugen.
+
+    c) $\lambda \sim \frac{1}{\sqrt{U}}$, also halbiert sich die Wellenlänge. Bei kleinen Winkeln sind die Radien proportional zu $\lambda$ und halbieren sich ebenfalls.
+- n: abitur
+  titel: Doppelspalt mit einzelnen Elektronen
+  lp: [13.1-1.K2, 13.1-2.K1, 13.1-2.K2, 13.1-2.K3, 13.1-1.I2, 13.1-2.I1, 13.1-2.I2, 13.1-2.I3]
+  text: |
+    Elektronen mit $v = 7{,}0 \cdot 10^6\ \frac{m}{s}$ treffen einzeln auf einen Doppelspalt mit $b = 1{,}0\ \mu m$. Der Detektor steht $1{,}0\ m$ dahinter.
+
+    a) Berechne den Abstand benachbarter Maxima. **(4 BE)**
+
+    b) Beschreibe, was der Detektor nach 10, nach 1000 und nach 100 000 Elektronen zeigt, und deute es mit wellenartigem, teilchenartigem und stochastischem Verhalten. **(5 BE)**
+
+    c) Erkläre mithilfe der Wellenfunktion, warum es Stellen gibt, an denen mit zwei offenen Spalten **weniger** Elektronen ankommen als mit einem. **(3 BE)**
+
+    d) An einem Spalt wird ein Gerät angebracht, das den Weg jedes Elektrons registriert. Beschreibe und begründe die Änderung. **(3 BE)**
+  tipps:
+  - $\lambda = \frac{h}{mv}$, $\Delta d = \frac{\lambda a}{b}$
+  - Wahrscheinlichkeit ist $|\psi_1 + \psi_2|^2$.
+  loesung: |
+    a) $\lambda = \frac{6{,}63 \cdot 10^{-34}}{9{,}11 \cdot 10^{-31} \cdot 7{,}0 \cdot 10^6}\ m = 1{,}0 \cdot 10^{-10}\ m$. $\Delta d = \frac{1{,}0 \cdot 10^{-10} \cdot 1{,}0}{1{,}0 \cdot 10^{-6}}\ m = 0{,}10\ mm$.
+
+    b) Nach 10: einzelne, scheinbar regellose Punkte. Nach 1000: Häufungen werden erkennbar. Nach 100 000: deutliches Streifenmuster. Teilchenartig: Jedes Elektron wird als Ganzes an einem Punkt nachgewiesen. Stochastisch: Der Ort des einzelnen Elektrons ist nicht vorhersagbar. Wellenartig: Die Häufigkeitsverteilung ist ein Interferenzmuster.
+
+    c) Der Zustand ist die Überlagerung $\psi_1 + \psi_2$. Dort, wo beide Anteile entgegengesetzt gleich sind, ist die Summe 0 und damit auch $|\psi_1 + \psi_2|^2$. Mit nur einem Spalt ist $|\psi_1|^2$ an dieser Stelle größer als 0.
+
+    d) Das Interferenzmuster verschwindet, es bleibt die Summe der Verteilungen beider Einzelspalte. Durch die Messung wird einer der beiden Wege Realität, die Überlagerung ist zerstört. Weginformation und Interferenz sind komplementär.
+- n: abitur
+  titel: Weltbild
+  lp: [13.1-2.K3, 13.1-2.K2, 13.1-2.I3, 13.1-2.I2]
+  text: |
+    a) Vergleiche eine klassische Messung (Position einer Billardkugel fotografieren) mit einer quantenphysikalischen Messung (Ort eines Elektrons am Schirm). **(4 BE)**
+
+    b) Eine Quelle erzeugt Photonenpaare in einem gemeinsamen Zustand: Misst man bei beiden dieselbe Polarisationsrichtung, sind die Ergebnisse immer gleich, einzeln aber zufällig. Erläutere daran den Begriff Nicht-Lokalität und warum keine Information schneller als Licht übertragen wird. **(5 BE)**
+
+    c) „Ein Elektron ist manchmal eine Welle und manchmal ein Teilchen.“ Nimm Stellung. **(3 BE)**
+  tipps:
+  - War die Eigenschaft vor der Messung schon da?
+  - Was kann die Person bei Photon 1 steuern?
+  loesung: |
+    a) Klassisch: Die Kugel hat vor der Messung einen Ort, die Messung liest ihn nur ab, stört kaum und lässt sich wiederholen. Quantenphysikalisch: Vor der Messung ist der Ort nicht festgelegt, es gibt nur Wahrscheinlichkeiten. Die Messung wählt zufällig einen möglichen Zustand aus und verändert das Objekt unvermeidlich.
+
+    b) Beide Photonen haben einen gemeinsamen Zustand, der nicht in zwei einzelne zerlegt werden kann, auch wenn sie weit voneinander entfernt sind. Wird an einem gemessen, ist damit der gesamte Zustand festgelegt, also auch das Ergebnis am anderen Ort. Das nennt man Nicht-Lokalität. Weil aber jedes einzelne Ergebnis zufällig ist, kann niemand es wählen und so eine Nachricht verschicken. Den Zusammenhang erkennt man erst, wenn man die Listen auf normalem Weg vergleicht.
+
+    c) Die Aussage überträgt Begriffe aus der Anschauungswelt. Das Elektron wechselt nicht sein Wesen. Es ist ein Quantenobjekt, das wir je nach Experiment mit dem Wellen- oder dem Teilchenmodell beschreiben. Beide Beschreibungen sind nötig und ergänzen sich (Komplementarität), keine ist allein vollständig.

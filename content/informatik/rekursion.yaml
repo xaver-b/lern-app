@@ -1,0 +1,228 @@
+titel: Rekursion
+kurz: Methoden, die sich selbst aufrufen, und die Tiefensuche in Graphen.
+lernbereich: '12.1'
+vis:
+  - { id: rekursion, titel: Aufrufe auf- und abbauen, lp: [12.1.K1, 12.1.I1] }
+  - { id: hanoi, titel: Türme von Hanoi, lp: [12.1.K2] }
+  - { id: tiefensuche, titel: Tiefensuche, lp: [12.1.K3, 12.1.I2] }
+visCode: [heft/rekursion/Rekursion.java#fakultaet, heft/rekursion/Rekursion.java#ggt, heft/rekursion/Rekursion.java#fib, heft/rekursion/Rekursion.java#hanoi, heft/rekursion/Graph.java#graph]
+glossar:
+  - [Rekursion, Ein Problem wird auf ein kleineres Problem derselben Art zurückgeführt. Eine rekursive Methode ruft sich selbst auf.]
+  - [Abbruchbedingung, 'Bedingung, bei der eine rekursive Methode ohne weiteren Selbstaufruf endet.']
+  - [Aufrufstapel, 'Speicherbereich, auf dem für jeden laufenden Methodenaufruf ein Rahmen mit Parametern und lokalen Variablen liegt.']
+  - [Lineare Rekursion, Jeder Aufruf löst höchstens einen weiteren Aufruf aus.]
+  - [Verzweigte Rekursion, 'Ein Aufruf löst mehrere weitere Aufrufe aus, es entsteht ein Aufrufbaum.']
+  - [Iteration, Wiederholung von Anweisungen mit einer Schleife.]
+  - [Tiefensuche, 'Verfahren, das einen Graphen durchläuft und dabei zuerst in die Tiefe geht. Englisch: depth-first search.']
+  - [Adjazenzmatrix, 'Zweidimensionales Feld, das angibt, zwischen welchen Knoten eines Graphen Kanten liegen.']
+karten:
+  - [Was macht eine Methode rekursiv?, Sie ruft sich in ihrem Rumpf selbst auf.]
+  - [Welche zwei Bausteine braucht jede rekursive Methode?, 'Eine Abbruchbedingung und einen rekursiven Aufruf, der dem Abbruchfall näher kommt.']
+  - [Was liegt auf dem Aufrufstapel?, 'Für jeden noch nicht beendeten Aufruf ein Rahmen mit eigenen Parametern und lokalen Variablen.']
+  - [Was passiert bei einer Rekursion ohne erreichbaren Abbruchfall?, 'Der Aufrufstapel läuft voll, Java meldet einen `StackOverflowError`.']
+  - ['Unterschied zwischen linearer und verzweigter Rekursion?', 'Linear: höchstens ein weiterer Aufruf, es entsteht eine Kette. Verzweigt: mehrere weitere Aufrufe, es entsteht ein Baum.']
+  - [Nenne je ein Beispiel für lineare und verzweigte Rekursion., 'Linear: Fakultät, ggT. Verzweigt: Fibonacci, Türme von Hanoi.']
+  - [Wie lautet die rekursive Idee beim ggT?, '`ggt(a, b)` ist gleich `ggt(b, a % b)`, und `ggt(a, 0)` ist `a`.']
+  - [Wie viele Züge braucht Hanoi mit $n$ Scheiben?, $2^n - 1$]
+  - [Ein Vorteil und ein Nachteil der Rekursion gegenüber der Iteration?, 'Vorteil: kurz und nah an rekursiven Strukturen wie Bäumen. Nachteil: Jeder offene Aufruf braucht Speicher auf dem Stapel.']
+  - [Beschreibe die Tiefensuche in drei Schritten., 'Aktuellen Knoten markieren. Nachbarn durchgehen. Bei jedem unbesuchten Nachbarn die Tiefensuche rekursiv starten.']
+  - [Warum muss die Tiefensuche Knoten markieren?, Sonst läuft sie in Kreisen des Graphen endlos.]
+  - [Wie prüfst du mit der Tiefensuche in einem ungerichteten Graphen den Zusammenhang?, 'Tiefensuche von einem beliebigen Knoten starten. Sind danach alle Knoten markiert, ist der Graph zusammenhängend.']
+quiz:
+  - { t: eingabe, f: 'Welchen Wert liefert `ggt(48, 18)` mit dem Verfahren von Euklid?', antwort: ['6'], e: 'ggt(48,18) = ggt(18,12) = ggt(12,6) = ggt(6,0) = 6.' }
+  - { t: mc, f: 'Welche Methode ist verzweigt rekursiv?', o: ['`fakultaet(n)` mit `n * fakultaet(n-1)`', '`fib(n)` mit `fib(n-1) + fib(n-2)`', '`ggt(a, b)` mit `ggt(b, a % b)`', 'Eine Methode mit zwei `for`-Schleifen'], r: 1, e: 'Ein Aufruf von `fib` löst zwei weitere aus. Die anderen Beispiele rufen sich höchstens einmal auf oder gar nicht.' }
+  - { t: eingabe, f: 'Wie viele Züge braucht man für die Türme von Hanoi mit 6 Scheiben mindestens?', antwort: ['63'], e: '$2^6 - 1 = 63$.' }
+  - { t: eingabe, f: 'Wie oft wird `fib` insgesamt aufgerufen, wenn man `fib(4)` startet? Zähle den ersten Aufruf mit.', antwort: ['9'], e: 'fib(4) braucht 1 + Aufrufe(3) + Aufrufe(2) = 1 + 5 + 3 = 9 Aufrufe.' }
+  - t: fehler
+    f: In dieser Methode steckt ein Fehler, der zu endloser Rekursion führt.
+    schritte: ['`int summe(int n) {`', '`  if (n == 0) { return 0; }`', '`  return n + summe(n);`', '`}`']
+    r: 2
+    e: 'Der Parameter wird nicht kleiner. Richtig ist `n + summe(n - 1)`.'
+  - t: sortieren
+    f: Bringe die Schritte der Tiefensuche für einen Knoten in die richtige Reihenfolge.
+    schritte: [Aktuellen Knoten als besucht markieren, Nächsten Nachbarn in der Adjazenzmatrix suchen, Prüfen ob der Nachbar noch unbesucht ist, Tiefensuche beim Nachbarn rekursiv starten]
+    e: 'Zuerst wird markiert, sonst könnte ein Nachbar über einen Kreis sofort wieder zurückkehren.'
+  - { t: mc, f: 'Was liefert `f(4)` für `int f(int n) { if (n <= 1) return 1; return f(n - 2) + n; }`?', o: ['4', '6', '7', '10'], r: 2, e: 'f(4) = f(2) + 4 = (f(0) + 2) + 4 = 1 + 2 + 4 = 7.' }
+  - { t: mc, f: 'Welche Aussagen zur Rekursion stimmen?', o: ['Jeder Aufruf hat eigene lokale Variablen.', 'Rekursion ist immer schneller als Iteration.', 'Jeder rekursive Algorithmus lässt sich auch iterativ formulieren.', 'Eine rekursive Methode braucht genau eine Abbruchbedingung.'], r: [0, 2], e: 'Rekursion ist wegen der Aufrufe oft sogar langsamer. Es kann auch mehrere Abbruchfälle geben.' }
+  - t: luecke
+    f: Ergänze den Text zum Aufrufstapel.
+    text: 'Beim rekursiven Abstieg wächst der Stapel mit jedem {0}. Zuerst beendet wird immer der {1} Aufruf.'
+    luecken: [{ o: [Aufruf, Rückgabewert, Attribut], r: 0 }, { o: [zuletzt gestartete, zuerst gestartete, größte], r: 0 }]
+    e: Der Aufrufstapel arbeitet wie jeder Stapel nach dem LIFO-Prinzip. Der zuletzt gestartete Aufruf endet zuerst.
+  - { t: mc, f: 'Ein ungerichteter Graph hat 8 Knoten. Eine Tiefensuche von Knoten 0 markiert 6 Knoten. Was folgt daraus?', o: ['Der Graph enthält einen Kreis.', 'Der Graph ist nicht zusammenhängend.', 'Zwei Knoten haben keine Kanten.', 'Der Algorithmus ist fehlerhaft.'], r: 1, e: 'Zwei Knoten sind von 0 aus nicht erreichbar. Diese beiden könnten untereinander trotzdem verbunden sein.' }
+  - { t: mc, f: 'Was gibt `void g(int n) { if (n > 0) { g(n - 1); System.out.print(n); } }` bei `g(3)` aus?', o: ['`321`', '`123`', '`333`', 'nichts'], r: 1, e: 'Ausgegeben wird erst nach dem rekursiven Aufruf, also beim Abbau des Stapels: erst 1, dann 2, dann 3.' }
+aufgaben:
+  - n: leicht
+    titel: Aufrufe aufschreiben
+    lp: [12.1.K1, 12.1.I1]
+    text: |
+      Gegeben ist diese Methode:
+
+      ```pseudo
+      Methode q(n)
+        wenn n kleiner 10 dann
+          gib n zurück
+        endeWenn
+        gib (n mod 10) + q(n / 10) zurück
+      endeMethode
+      ```
+
+      a) Gib `q(3728)` als Folge von Methodenaufrufen und den Rückgabewert an.
+
+      b) Beschreibe, was die Methode berechnet.
+
+      c) Entscheide begründet, ob die Rekursion linear oder verzweigt ist.
+    tipps: ['„mod 10“ liefert die letzte Ziffer, die ganzzahlige Division durch 10 schneidet sie ab.', 'Der erste Schritt lautet 8 + q(372).']
+    loesung: |
+      a) q(3728) = 8 + q(372) = 8 + (2 + q(37)) = 8 + (2 + (7 + q(3))) = 8 + (2 + (7 + 3)) = **20**
+
+      b) Sie berechnet die Quersumme von $n$.
+
+      c) Linear, denn jeder Aufruf löst höchstens einen weiteren Aufruf aus.
+  - n: leicht
+    titel: Rekursiv in iterativ umwandeln
+    lp: [12.1.K1]
+    text: Formuliere das Verfahren von Euklid für den ggT zweier natürlicher Zahlen iterativ in Pseudocode. Vergleiche den Speicherbedarf mit der rekursiven Fassung.
+    tipps: ['Wiederhole, solange b nicht 0 ist.', 'Du brauchst eine Hilfsvariable für den Rest, sonst überschreibst du einen Wert zu früh.']
+    loesung: |
+      ```pseudo
+      Methode ggt(a, b)
+        wiederhole solange b ungleich 0
+          rest = a mod b
+          a = b
+          b = rest
+        endeWiederhole
+        gib a zurück
+      endeMethode
+      ```
+
+      Die iterative Fassung braucht immer nur drei Variablen. Die rekursive legt für jeden offenen Aufruf einen Rahmen auf den Aufrufstapel.
+  - n: mittel
+    titel: Tiefensuche von Hand
+    lp: [12.1.K3, 12.1.I2]
+    text: |
+      Der Graph hat die Knoten A bis G und die ungerichteten Kanten A-B, A-C, B-D, C-D, D-E, F-G. Nachbarn werden alphabetisch geprüft.
+
+      a) Gib die Besuchsreihenfolge der Tiefensuche ab A an.
+
+      b) Gib an, wie viele Aufrufe der rekursiven Methode höchstens gleichzeitig auf dem Stapel liegen.
+
+      c) Begründe, ob der Graph zusammenhängend ist.
+
+      d) Formuliere den Algorithmus der Tiefensuche in Pseudocode.
+    tipps: ['Zeichne den Graphen zuerst auf.', 'Von B aus geht es zu D. Dort ist B schon besucht, C und E noch nicht.']
+    loesung: |
+      a) **A, B, D, C, E**. Von D aus kommt alphabetisch zuerst C, dann E.
+
+      b) **4**. Der Stapel enthält zum Beispiel A, B, D, C. C ist fertig, bevor E startet.
+
+      c) Nein. F und G werden von A aus nie besucht.
+
+      d)
+
+      ```pseudo
+      Methode tiefensuche(v)
+        markiere v als besucht
+        wiederhole für alle Nachbarn n von v
+          wenn n nicht besucht ist dann
+            tiefensuche(n)
+          endeWenn
+        endeWiederhole
+      endeMethode
+      ```
+  - n: mittel
+    titel: Figur aus Quadraten
+    lp: [12.1.K2, 12.1.I1]
+    text: |
+      Eine Figur besteht aus einem Quadrat der Seite 40. An jedes Quadrat werden zwei Quadrate mit halber Seitenlänge gesetzt, solange deren Seite mindestens 10 ist.
+
+      a) Skizziere die Figur und begründe, warum sie selbstähnlich ist.
+
+      b) Gib die Zahl der Quadrate an.
+
+      c) Implementiere eine rekursive Methode, die zur Seite des ersten Quadrats die Gesamtfläche liefert, und gib ihr Ergebnis für 40 an.
+    tipps: ['Die Seiten sind 40, 20 und 10.', 'Der Abbruchfall ist eine Seite unter 10, dann ist die Fläche 0.', 'Beide angesetzten Teilfiguren haben dieselbe Fläche.']
+    loesung: |
+      a) Die Figur steht im Heft bei „Selbstähnliche Figuren“. Rechts und unter dem großen Quadrat sitzt jeweils dieselbe Figur noch einmal, nur halb so groß und eine Stufe kürzer.
+
+      b) $1 + 2 + 4 = 7$
+
+      c) $1600 + 2 \cdot 400 + 4 \cdot 100 = 2800$
+
+      ```java
+      heft/rekursion/Rekursion.java#flaeche
+      ```
+  - n: mittel
+    titel: Hanoi-Züge zählen
+    lp: [12.1.K2, 12.1.I1]
+    text: |
+      Die Methode `hanoi(n, …)` ruft sich für $n > 0$ zweimal mit $n - 1$ auf und macht dazwischen einen Zug. Für $n = 0$ tut sie nichts.
+
+      a) Bestimme die Anzahl der Züge für $n = 1, 2, 3, 4$.
+
+      b) Begründe die Formel $z(n) = 2^n - 1$.
+
+      c) Ein Roboter schafft einen Zug pro Sekunde. Berechne, wie viele Tage er für 25 Scheiben braucht.
+    tipps: ['Es gilt $z(n) = 2 \cdot z(n-1) + 1$ mit $z(0) = 0$.', 'Setze die Formel für $n-1$ in die rekursive Gleichung ein.', 'Ein Tag hat 86 400 Sekunden.']
+    loesung: |
+      a) 1, 3, 7, 15
+
+      b) Für $n = 0$ stimmt es, denn $2^0 - 1 = 0$. Gilt $z(n-1) = 2^{n-1} - 1$, dann ist $z(n) = 2 \cdot (2^{n-1} - 1) + 1 = 2^n - 1$. Mit jeder zusätzlichen Scheibe bleibt die Formel also gültig.
+
+      c) $2^{25} - 1 = 33\,554\,431$ Sekunden, geteilt durch 86 400 sind das rund **388 Tage**.
+  - n: abitur
+    titel: Evakuierungsplan
+    lp: [12.1.K4, 12.1.I2]
+    text: |
+      Ein Schulhaus wird als gerichteter Graph modelliert. Knoten sind Räume, eine Kante führt von Raum `v` nach Raum `n`, wenn man im Brandfall von `v` direkt nach `n` gehen darf. Die Klasse `Gebaeude` hat die Attribute `String[] raum`, `boolean[][] matrix`, `boolean[] istAusgang` und `boolean[] besucht`.
+
+      a) Implementiere eine Methode `ausgangErreichbar(int start)`, die mit Rekursion prüft, ob man von `start` aus einen Ausgang erreicht. **(6 BE)**
+
+      b) Implementiere damit eine Methode `gefahrAusgeben()`, die die Namen aller Räume ausgibt, von denen aus kein Ausgang erreichbar ist. **(3 BE)**
+
+      c) Erläutere, warum das Feld `besucht` zwischen zwei Suchen neu angelegt werden muss. **(2 BE)**
+
+      d) Implementiere eine Methode `ausgaengeAusgeben(int start)`, die die Namen aller von `start` aus erreichbaren Ausgänge ausgibt. **(4 BE)**
+    tipps: ['Trenne die Startmethode von der rekursiven Methode.', 'Es gibt zwei Abbruchfälle: Der Raum ist ein Ausgang, oder alle Nachbarn sind ohne Erfolg geprüft.', 'Ein Erfolg muss durch alle Aufrufe nach oben gereicht werden: `if (suche(n)) return true;`', 'Bei d) darf die Suche nach dem ersten Treffer nicht aufhören.']
+    loesung: |
+      a) und b)
+
+      ```java
+      heft/rekursion/Gebaeude.java#loesung
+      ```
+
+      c) Sonst wären bei der zweiten Suche noch Räume aus der ersten Suche markiert. Sie würden übersprungen, obwohl der Weg zum Ausgang vielleicht genau durch sie führt. Das Ergebnis wäre dann falsch.
+
+      d) Hier gibt es kein vorzeitiges `return`, weil alle Ausgänge gefunden werden sollen.
+
+      ```java
+      heft/rekursion/Gebaeude.java#ausgaenge
+      ```
+  - n: abitur
+    titel: Zwei Wege zur Potenz
+    lp: [12.1.K1, 12.1.I1]
+    text: |
+      `p(x, n)` berechnet $x^n$ über $x \cdot x^{n-1}$. `s(x, n)` berechnet zuerst `h = s(x, n / 2)` und gibt für gerades $n$ den Wert `h * h`, sonst `x * h * h` zurück. Beide liefern für $n = 0$ den Wert 1.
+
+      a) Zeige für $n = 13$, welche Aufrufe `s` auslöst. **(2 BE)**
+
+      b) Gib für beide Methoden die Anzahl der Aufrufe bei $n = 1$, $n = 8$ und $n = 1000$ an. **(4 BE)**
+
+      c) Eine Schülerin ersetzt `h * h` durch `s(x, n/2) * s(x, n/2)`. Beurteile die Folgen für die Zahl der Aufrufe. **(3 BE)**
+    tipps: ['13, 6, 3, 1, 0', 'Halbiere 1000 so lange ganzzahlig, bis 0 herauskommt, und zähle mit.', 'Bei der Änderung wird aus linearer Rekursion verzweigte.']
+    loesung: |
+      a) s(13), s(6), s(3), s(1), s(0), also 5 Aufrufe.
+
+      b)
+
+      | n | p | s |
+      |---|---|---|
+      | 1 | 2 | 2 |
+      | 8 | 9 | 5 |
+      | 1000 | 1001 | 11 |
+
+      c) Das Ergebnis bleibt richtig, aber jeder Aufruf löst jetzt zwei weitere aus. Bei jeder Verdopplung von $n$ verdoppelt sich damit ungefähr auch die Zahl der Aufrufe, sie wächst also linear mit $n$ statt logarithmisch. Der Vorteil gegenüber `p` ist weg: Für $n = 1000$ sind es sogar 2047 Aufrufe statt 1001.
+programme:
+  - { id: ggt, n: leicht, lp: [12.1.K2], datei: Rechner, titel: ggT und Quersumme, text: 'Implementiere beide Methoden rekursiv und ohne Schleife.', tipps: ['Beim ggT ist der Abbruchfall `b == 0`.', 'Der Rest geht mit `return ggt(b, a % b);` weiter.', 'Bei der Quersumme ist jede einstellige Zahl ihr eigenes Ergebnis.'] }
+  - { id: pfadsuche, n: mittel, lp: [12.1.K4], datei: Netz, titel: Erreichbarkeit mit Tiefensuche, text: 'Vervollständige die Methode `suche`. Sie soll genau dann `true` liefern, wenn es von `v` einen Weg nach `ziel` gibt.', tipps: ['Der erste Abbruchfall ist `v == ziel`.', 'Markiere `v`, bevor du die Nachbarn durchgehst.', 'Gib `true` sofort weiter, wenn ein rekursiver Aufruf `true` liefert. Erst nach der Schleife ist die Antwort `false`.'] }
+  - { id: potenz, n: mittel, lp: [12.1.K1, 12.1.K2], datei: Potenz, titel: Schnelle Potenz, text: 'Verbessere `hoch(x, n)` so, dass für $n = 1000$ höchstens 11 Aufrufe nötig sind.', tipps: ['Es gilt $x^{10} = x^5 \cdot x^5$.', 'Speichere das Ergebnis für `n / 2` in einer Variablen, statt die Methode zweimal aufzurufen.', 'Bei ungeradem `n` fehlt noch ein Faktor `x`.'] }

@@ -1,0 +1,21 @@
+public class Puffer {
+  private int[] plaetze = new int[2];
+  private int anzahl = 0;
+  private int lesen = 0;      // nächster Platz zum Holen
+  private int schreiben = 0;  // nächster Platz zum Ablegen
+
+  public void ablegen(int ware) throws InterruptedException {
+    // Es fehlt: Zugriff schützen, bei vollem Puffer warten, andere wecken
+    plaetze[schreiben] = ware;
+    schreiben = (schreiben + 1) % plaetze.length;
+    anzahl++;
+  }
+
+  public int holen() throws InterruptedException {
+    // Es fehlt: Zugriff schützen, bei leerem Puffer warten, andere wecken
+    int ware = plaetze[lesen];
+    lesen = (lesen + 1) % plaetze.length;
+    anzahl--;
+    return ware;
+  }
+}

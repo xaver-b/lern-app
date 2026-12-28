@@ -1,0 +1,109 @@
+id: a1
+bereich: I
+satz: 1
+titel: Musikfestival
+einleitung: Ein Musikfestival nutzt eine Software für Einlass, Bandverwaltung und Geländeplan.
+teile:
+  - nr: 1a
+    vor: |
+      Am Einlass warten Besuchergruppen. Eine Gruppe hat einen Namen und eine Anzahl an Personen. Die Warteschlange ist als einfach verkettete Liste mit dem Entwurfsmuster Kompositum umgesetzt (Klassen `Einlass`, `Listenelement`, `Knoten`, `Abschluss`, `Gruppe`).
+    text: Zeichne ein Klassendiagramm mit allen Beziehungen, Bezeichnern und Kardinalitäten. Methoden sind nicht verlangt.
+    be: 5
+    loesung: |
+      ```bild
+      titel Klassendiagramm Einlass
+      kasten l 0 0 Einlass
+      kasten e 2.8 0 «abstract» Listenelement
+      kasten k 1.5 1.9 Knoten
+      kasten a 4.1 1.9 Abschluss
+      kasten g 1.5 3.6 Gruppe | --- | name | anzahl
+      pfeil l e anfang 1
+      vererbung k e
+      vererbung a e
+      pfeil~-70 k e naechster 1
+      pfeil k g inhalt 1
+      ```
+
+      Klassen mit Attributen der Gruppe 1 BE, Vererbung mit abstrakter Oberklasse 2 BE, Beziehungen mit Bezeichner und Kardinalität 2 BE.
+  - nr: 1b
+    text: Implementiere in Java für alle nötigen Klassen die Methoden `einfuegen(Gruppe neu)`, die eine Gruppe hinten anstellt, und `personenGeben()`, die die Zahl aller wartenden Personen liefert. `Gruppe` besitzt die Methode `anzahlGeben()`. Attribute und Konstruktoren sind bereits vorhanden, zum Beispiel `Knoten(Gruppe inhalt, Listenelement naechster)`.
+    be: 8
+    loesung: |
+      ```java
+      heft/abi1/Festival.java#einlass
+      heft/abi1/Festival.java#element
+      heft/abi1/Festival.java#knoten
+      heft/abi1/Festival.java#abschluss
+      ```
+
+      Je Methode: Aufruf in `Einlass` 1 BE, Knoten 2 BE, Abschluss 1 BE.
+  - nr: 1c
+    text: Es warten zwei Gruppen mit 4 und 2 Personen. Stelle den Ablauf von `personenGeben()` in einem Sequenzdiagramm mit allen Rückgabewerten dar.
+    be: 4
+    loesung: |
+      ```sequenz
+      Aufrufer, einlass, k1: Knoten, g1: Gruppe, k2: Knoten, g2: Gruppe, a: Abschluss
+      1 -> 2 personenGeben()
+      2 -> 3 personenGeben()
+      3 -> 4 anzahlGeben()
+      4 --> 3 4
+      3 -> 5 personenGeben()
+      5 -> 6 anzahlGeben()
+      6 --> 5 2
+      5 -> 7 personenGeben()
+      7 --> 5 0
+      5 --> 3 2
+      3 --> 2 6
+      2 --> 1 6
+      ```
+
+      Objekte 1 BE, Aufrufe in richtiger Reihenfolge 2 BE, Rückgabewerte 1 BE.
+  - nr: 2a
+    vor: Die Bands werden in einem geordneten Binärbaum gespeichert. Schlüssel ist die Startnummer.
+    text: Füge in einen leeren Baum nacheinander die Startnummern 40, 20, 60, 10, 30, 50, 70, 35 ein. Zeichne den Baum und gib die Preorder-Folge an.
+    be: 4
+    loesung: |
+      ```baum
+      40(20(10,30(-,35)),60(50,70))
+      ```
+
+      Preorder: 40, 20, 10, 30, 35, 60, 50, 70
+
+      Baum 2 BE, Folge 2 BE.
+  - nr: 2b
+    text: Der Baum ist mit Kompositum umgesetzt. Eine Band hat die Methode `nummerGeben()`. Implementiere für `Knoten` und `Abschluss` die Methode `anzahlZwischen(int von, int bis)`, die alle Bands mit einer Startnummer von `von` bis `bis` (beide eingeschlossen) zählt. Teilbäume, in denen es sicher keine passenden Bands gibt, sollen nicht besucht werden. Attribute und Konstruktoren sind vorhanden. Begründe, wann ein Teilbaum übersprungen werden darf.
+    be: 6
+    loesung: |
+      ```java
+      heft/abi1/Festival.java#bknoten
+      heft/abi1/Festival.java#babschluss
+      ```
+
+      Links stehen nur kleinere Nummern als im Knoten selbst. Ist die eigene Nummer schon höchstens so groß wie `von`, sind links alle zu klein. Rechts stehen nur größere. Ist die eigene Nummer mindestens `bis`, sind rechts alle zu groß.
+
+      Implementierung 4 BE, Begründung 2 BE.
+  - nr: 2c
+    text: Es gibt 500 Bands. Bestimme, wie viele Schlüsselvergleiche bei der Suche nach einer Startnummer höchstens nötig sind, wenn der Baum die kleinstmögliche Höhe hat, und wie viele, wenn er entartet ist. Gib eine Einfügereihenfolge an, bei der er entartet.
+    be: 4
+    loesung: |
+      Kleinstmögliche Höhe: 8 Ebenen fassen $2^8 - 1 = 255$, 9 Ebenen $2^9 - 1 = 511$ Knoten. Also höchstens **9** Vergleiche. Entartet: bis zu **500** Vergleiche. Das passiert zum Beispiel, wenn die Startnummern aufsteigend sortiert eingefügt werden.
+
+      9 Vergleiche mit Begründung 2 BE, 500 Vergleiche 1 BE, Reihenfolge 1 BE.
+  - nr: 3a
+    vor: |
+      Das Gelände hat die Orte A bis G. Zwischen diesen Orten gibt es Wege in beide Richtungen: A–B, A–C, B–D, C–D, C–E, F–G.
+    text: Gib die Reihenfolge an, in der eine Tiefensuche ab A die Orte besucht. Benachbarte Orte werden in alphabetischer Reihenfolge betrachtet. Deute das Ergebnis für F und G.
+    be: 4
+    loesung: |
+      A, B, D, C, E. Von B geht es zu D, von D zu C (B ist schon besucht), von C zu E. F und G werden nicht erreicht, der Graph ist nicht zusammenhängend. Von A aus kommt man auf den vorhandenen Wegen nicht dorthin.
+
+      Reihenfolge 3 BE, Deutung 1 BE.
+  - nr: 3b
+    text: Die Orte sind von 0 an durchnummeriert (A = 0, B = 1, …). Die Wege sind in einer Adjazenzmatrix `boolean[][] weg` gespeichert. Implementiere in Java eine Methode `erreichbareOrte(int start)`, die mit rekursiver Tiefensuche zählt, wie viele Orte vom Startort aus erreichbar sind, ihn selbst mitgezählt.
+    be: 5
+    loesung: |
+      ```java
+      heft/abi1/Festival.java#graph
+      ```
+
+      Feld für besuchte Orte 1 BE, Startaufruf 1 BE, Markieren 1 BE, Schleife mit Bedingung und Rekursion 1 BE, Aufsummieren 1 BE.

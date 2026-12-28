@@ -1,0 +1,50 @@
+id: m1-12
+satz: 1
+bereich: Stochastik
+gruppe: B
+titel: Rücksendungen im Onlineshop
+einleitung: |
+  Ein Onlineshop für Schuhe weiß aus Erfahrung, dass 30 % der Bestellungen zurückgeschickt werden. Die Anzahl der Rücksendungen unter $n$ Bestellungen wird als binomialverteilt angenommen.
+teile:
+- nr: 1a
+  text: |
+    Berechne für 50 Bestellungen die Wahrscheinlichkeit dafür, dass genau 15, und die dafür, dass mindestens 20 zurückgeschickt werden.
+  be: 4
+  loesung: |
+    $P(X = 15) = \binom{50}{15} \cdot 0{,}3^{15} \cdot 0{,}7^{35} \approx 12{,}2\ \%$ (2 BE). $P(X \ge 20) = 1 - P(X \le 19) \approx 1 - 0{,}9152 = 8{,}5\ \%$ (2 BE).
+- nr: 1b
+  text: |
+    Bestimme, wie viele Bestellungen mindestens eingehen müssen, damit mit mehr als 99 % Wahrscheinlichkeit mindestens eine zurückgeschickt wird.
+  be: 3
+  loesung: |
+    $1 - 0{,}7^n > 0{,}99$ (1 BE), $n > \frac{\ln 0{,}01}{\ln 0{,}7} \approx 12{,}9$ (1 BE), also mindestens 13 (1 BE).
+- nr: 2a
+  vor: |
+    Der Shop führt eine Größenberatung ein und hofft, dass die Quote der Rücksendungen sinkt. Das soll mit 150 Bestellungen auf einem Signifikanzniveau von 5 % getestet werden.
+
+    Für $n = 150$ und $p = 0{,}3$: $P(X \le 34) \approx 0{,}0283$, $P(X \le 35) \approx 0{,}0429$, $P(X \le 36) \approx 0{,}0627$. Für $p = 0{,}2$: $P(X \le 35) \approx 0{,}8683$.
+  text: |
+    Gib eine geeignete Nullhypothese an, begründe deine Wahl und bestimme den Ablehnungsbereich.
+  be: 5
+  loesung: |
+    $H_0: p \ge 0{,}3$ (1 BE). Belegen möchte man, dass die Quote gesunken ist, also ist das Gegenteil die Nullhypothese. Der Fehler, an eine Wirkung zu glauben, die es nicht gibt, wird so begrenzt (2 BE). Größtes $k$ mit $P(X \le k) \le 0{,}05$ ist 35, $\overline{A} = \{0; …; 35\}$ (2 BE).
+- nr: 2b
+  text: |
+    Die Quote ist in Wahrheit auf 20 % gesunken. Bestimme die Wahrscheinlichkeit, dass der Test das nicht erkennt, und benenne diesen Fehler.
+  be: 3
+  loesung: |
+    $P_{0{,}2}(X \ge 36) = 1 - 0{,}8683 \approx 13{,}2\ \%$ (2 BE). Fehler zweiter Art (1 BE).
+- nr: 3a
+  vor: |
+    Die Lieferzeit ist näherungsweise normalverteilt mit dem Erwartungswert 48 Stunden und der Standardabweichung 6 Stunden.
+  text: |
+    Bestimme mit einer Sigma-Regel die Wahrscheinlichkeit dafür, dass eine Lieferung länger als 60 Stunden dauert.
+  be: 2
+  loesung: |
+    $60 = \mu + 2\sigma$ (1 BE), $\frac{1 - 0{,}954}{2} = 2{,}3\ \%$ (1 BE).
+- nr: 3b
+  text: |
+    Bestimme ein um den Erwartungswert symmetrisches Intervall, in dem die Lieferzeit mit einer Wahrscheinlichkeit von 90 % liegt, und nenne einen Grund, warum die Normalverteilung hier nur eine Näherung ist.
+  be: 3
+  loesung: |
+    $48 \pm 1{,}64 \cdot 6$, also rund $[38{,}2; 57{,}8]$ (2 BE). Zum Beispiel sind negative Lieferzeiten unmöglich, oder es wird nur tagsüber zugestellt, sodass bestimmte Zeiten häufiger sind (1 BE).

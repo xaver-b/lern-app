@@ -1,0 +1,247 @@
+titel: Koordinatengeometrie im Raum
+kurz: Punkte, Vektoren, Skalarprodukt und Vektorprodukt
+lernbereich: '12.5'
+vis:
+- id: raum
+  titel: Vektoren im Raum
+  lp: [12.5.K1, 12.5.K2, 12.5.K4]
+glossar:
+- [Vektor, 'Verschiebung im Raum, beschrieben durch drei Koordinaten. Alle parallelen, gleich langen und gleich gerichteten Pfeile gehören zum selben Vektor.']
+- [Ortsvektor, Vektor vom Ursprung zu einem Punkt.]
+- [Skalarprodukt, '$\vec{a} \circ \vec{b} = a_1b_1 + a_2b_2 + a_3b_3$, eine Zahl. Null genau dann, wenn die Vektoren senkrecht sind (beide ungleich Nullvektor).']
+- [Vektorprodukt, '$\vec{a} \times \vec{b}$, ein Vektor senkrecht zu beiden. Seine Länge ist der Flächeninhalt des aufgespannten Parallelogramms.']
+- [Spatprodukt, '$\vec{a} \circ (\vec{b} \times \vec{c})$. Der Betrag ist das Volumen des aufgespannten Spats.']
+- [Einheitsvektor, Vektor der Länge 1.]
+karten:
+- - Wie berechnet man $\overrightarrow{AB}$?
+  - '„Spitze minus Fuß“: $\overrightarrow{AB} = \vec{B} - \vec{A}$'
+- - Länge von $\vec{a}$?
+  - $|\vec{a}| = \sqrt{a_1^2 + a_2^2 + a_3^2}$
+- - Winkel zwischen $\vec{a}$ und $\vec{b}$?
+  - $\cos\varphi = \frac{\vec{a} \circ \vec{b}}{|\vec{a}| \cdot |\vec{b}|}$
+- - Woran erkennt man rechte Winkel?
+  - $\vec{a} \circ \vec{b} = 0$
+- - Was bedeutet das Vorzeichen des Skalarprodukts?
+  - 'Positiv: spitzer Winkel, negativ: stumpfer Winkel.'
+- - Mittelpunkt der Strecke $[AB]$?
+  - $\vec{M} = \frac{1}{2}(\vec{A} + \vec{B})$
+- - Schwerpunkt des Dreiecks $ABC$?
+  - $\vec{S} = \frac{1}{3}(\vec{A} + \vec{B} + \vec{C})$
+- - Flächeninhalt des Dreiecks aus $\vec{a}$ und $\vec{b}$?
+  - $\frac{1}{2}|\vec{a} \times \vec{b}|$
+- - Volumen der dreiseitigen Pyramide aus $\vec{a}, \vec{b}, \vec{c}$?
+  - $\frac{1}{6}|\vec{a} \circ (\vec{b} \times \vec{c})|$
+- - Spiegeln an der $x_1x_2$-Ebene?
+  - Vorzeichen von $x_3$ ändern.
+- - Spiegeln an der $x_1$-Achse?
+  - Vorzeichen von $x_2$ und $x_3$ ändern.
+- - Wann ist das Viereck $ABCD$ ein Parallelogramm?
+  - Wenn $\overrightarrow{AB} = \overrightarrow{DC}$ gilt (und $A$, $B$, $C$ nicht auf einer Geraden liegen).
+- - Zwei Vektoren sind parallel, wenn ...?
+  - '... einer ein Vielfaches des anderen ist. Dann ist auch das Vektorprodukt der Nullvektor.'
+quiz:
+- t: mc
+  f: Gegeben sind $A(1 \mid 2 \mid 3)$ und $B(4 \mid 0 \mid 3)$. Welcher Vektor ist $\overrightarrow{AB}$?
+  o:
+  - $\begin{pmatrix}3\\-2\\0\end{pmatrix}$
+  - $\begin{pmatrix}-3\\2\\0\end{pmatrix}$
+  - $\begin{pmatrix}5\\2\\6\end{pmatrix}$
+  - $\begin{pmatrix}4\\0\\9\end{pmatrix}$
+  r: 0
+  e: 'Spitze minus Fuß: $4-1$, $0-2$, $3-3$.'
+- t: eingabe
+  f: Berechne die Länge von $\begin{pmatrix}2\\-1\\2\end{pmatrix}$.
+  antwort:
+  - '3'
+  e: $\sqrt{4 + 1 + 4} = 3$
+- t: eingabe
+  f: Berechne $\begin{pmatrix}1\\2\\3\end{pmatrix} \circ \begin{pmatrix}4\\-5\\2\end{pmatrix}$.
+  antwort:
+  - '0'
+  e: $4 - 10 + 6 = 0$. Die Vektoren stehen senkrecht aufeinander.
+- t: mc
+  f: Wo liegt der Punkt $P(3 \mid 0 \mid -2)$?
+  o:
+  - in der $x_1x_3$-Ebene
+  - in der $x_1x_2$-Ebene
+  - auf der $x_2$-Achse
+  - in der $x_2x_3$-Ebene
+  r: 0
+  e: Die $x_2$-Koordinate ist 0.
+- t: mc
+  f: $Q$ entsteht aus $P(2 \mid -1 \mid 5)$ durch Spiegeln am Ursprung. Welche Koordinaten hat $Q$?
+  o:
+  - $(-2 \mid 1 \mid -5)$
+  - $(2 \mid -1 \mid -5)$
+  - $(-2 \mid 1 \mid 5)$
+  - $(5 \mid -1 \mid 2)$
+  r: 0
+  e: Alle drei Vorzeichen ändern sich.
+- t: mc
+  f: Welche Aussagen über $\vec{a} \times \vec{b}$ stimmen?
+  o:
+  - Es steht senkrecht auf $\vec{a}$ und $\vec{b}$.
+  - $\vec{b} \times \vec{a} = -(\vec{a} \times \vec{b})$
+  - Es ist eine Zahl.
+  - Bei parallelen Vektoren ist es der Nullvektor.
+  r: [0, 1, 3]
+  e: Das Skalarprodukt ist die Zahl, das Vektorprodukt ist ein Vektor.
+- t: fehler
+  f: Berechnet wird $\begin{pmatrix}1\\2\\0\end{pmatrix} \times \begin{pmatrix}3\\0\\1\end{pmatrix}$. Welche Zeile ist falsch?
+  schritte:
+  - 'erste Koordinate: $2 \cdot 1 - 0 \cdot 0 = 2$'
+  - 'zweite Koordinate: $1 \cdot 1 - 0 \cdot 3 = 1$'
+  - 'dritte Koordinate: $1 \cdot 0 - 2 \cdot 3 = -6$'
+  r: 1
+  e: 'Zweite Koordinate: $a_3b_1 - a_1b_3 = 0 \cdot 3 - 1 \cdot 1 = -1$.'
+- t: luecke
+  f: Ergänze.
+  text: Ist $\vec{a} \circ \vec{b} < 0$, dann ist der Winkel {0}. Das Volumen einer dreiseitigen Pyramide ist {1} des Volumens des aufgespannten Spats.
+  luecken:
+  - o:
+    - stumpf
+    - spitz
+    - ein rechter
+    r: 0
+  - o:
+    - ein Sechstel
+    - ein Drittel
+    - die Hälfte
+    r: 0
+  e: 'Pyramide: ein Drittel Grundfläche mal Höhe, und die Dreiecksfläche ist die Hälfte des Parallelogramms.'
+- t: eingabe
+  f: Das Dreieck $ABC$ wird von $\overrightarrow{AB}$ und $\overrightarrow{AC}$ aufgespannt, und es ist $|\overrightarrow{AB} \times \overrightarrow{AC}| = 14$. Welchen Flächeninhalt hat es?
+  antwort:
+  - '7'
+  e: Die Hälfte des Parallelogramms.
+- t: sortieren
+  f: Wie weist man nach, dass $ABCD$ ein Quadrat ist? Ordne.
+  schritte:
+  - $\overrightarrow{AB} = \overrightarrow{DC}$ zeigen (Parallelogramm)
+  - $\overrightarrow{AB} \circ \overrightarrow{AD} = 0$ zeigen (Rechteck)
+  - $|\overrightarrow{AB}| = |\overrightarrow{AD}|$ zeigen (Quadrat)
+  e: Jeder Schritt macht die Figur spezieller.
+aufgaben:
+- n: leicht
+  titel: Punkte im Koordinatensystem
+  lp: [12.5.K1]
+  text: |
+    Gegeben sind $A(4 \mid 0 \mid 0)$, $B(4 \mid 3 \mid 0)$, $C(0 \mid 3 \mid 0)$ und $O(0 \mid 0 \mid 0)$. Die Punkte $A', B', C', O'$ liegen jeweils 2 Einheiten senkrecht darüber.
+
+    a) Gib die Koordinaten der oberen Punkte an und zeichne ein Schrägbild.
+
+    b) Beschreibe die besondere Lage des Rechtecks $ABB'A'$.
+
+    c) Gib die Bilder von $B'$ beim Spiegeln an der $x_1x_2$-Ebene, an der $x_3$-Achse und am Ursprung an.
+  tipps:
+  - '„Darüber“ bedeutet: Die $x_3$-Koordinate ändert sich.'
+  - Welche Koordinate haben $A$, $B$, $A'$, $B'$ gemeinsam?
+  loesung: |
+    a) $A'(4 \mid 0 \mid 2)$, $B'(4 \mid 3 \mid 2)$, $C'(0 \mid 3 \mid 2)$, $O'(0 \mid 0 \mid 2)$. Es ist ein Quader mit den Kanten 4, 3 und 2.
+
+    b) Alle Punkte haben $x_1 = 4$. Das Rechteck liegt parallel zur $x_2x_3$-Ebene im Abstand 4.
+
+    c) $(4 \mid 3 \mid -2)$, $(-4 \mid -3 \mid 2)$, $(-4 \mid -3 \mid -2)$.
+- n: leicht
+  titel: Rechnen mit Vektoren
+  lp: [12.5.K2, 12.5.K3]
+  text: |
+    Gegeben sind $\vec{a} = \begin{pmatrix}2\\1\\-2\end{pmatrix}$ und $\vec{b} = \begin{pmatrix}0\\3\\4\end{pmatrix}$.
+
+    a) Berechne $\vec{a} + \vec{b}$, $2\vec{a} - \vec{b}$ und den Einheitsvektor in Richtung $\vec{a}$.
+
+    b) Berechne den Winkel zwischen $\vec{a}$ und $\vec{b}$.
+
+    c) Zeichne $\vec{a}$ und $\vec{b}$ vom Ursprung aus in ein Schrägbild und konstruiere $\vec{a} + \vec{b}$ und $\vec{a} - \vec{b}$ durch Aneinanderhängen.
+  tipps:
+  - $|\vec{a}| = 3$, $|\vec{b}| = 5$
+  - $\vec{a} \circ \vec{b} = 3 - 8$
+  loesung: |
+    a) $\begin{pmatrix}2\\4\\2\end{pmatrix}$, $\begin{pmatrix}4\\-1\\-8\end{pmatrix}$, $\frac{1}{3}\begin{pmatrix}2\\1\\-2\end{pmatrix}$
+
+    b) $\cos\varphi = \frac{-5}{3 \cdot 5} = -\frac{1}{3}$, $\varphi \approx 109{,}5°$.
+
+    c) $\vec{b}$ an die Spitze von $\vec{a}$ hängen: Ende bei $(2 \mid 4 \mid 2)$. Für die Differenz den Gegenvektor $-\vec{b}$ anhängen: Ende bei $(2 \mid -2 \mid -6)$.
+- n: mittel
+  titel: Dreieck untersuchen
+  lp: [12.5.K3, 12.5.K4, 12.5.K5]
+  text: |
+    Gegeben sind $A(1 \mid 1 \mid 0)$, $B(3 \mid 3 \mid 1)$ und $C(0 \mid 3 \mid -2)$.
+
+    a) Zeige, dass das Dreieck $ABC$ rechtwinklig und gleichschenklig ist.
+
+    b) Berechne den Flächeninhalt auf zwei verschiedene Arten.
+
+    c) Bestimme den Punkt $D$ so, dass $ABDC$ ein Quadrat ist.
+  tipps:
+  - Berechne $\overrightarrow{AB}$ und $\overrightarrow{AC}$.
+  - Bei einem rechten Winkel genügt $\frac{1}{2} \cdot$ Kathete $\cdot$ Kathete.
+  - $\vec{D} = \vec{B} + \overrightarrow{AC}$
+  loesung: |
+    a) $\overrightarrow{AB} = \begin{pmatrix}2\\2\\1\end{pmatrix}$, $\overrightarrow{AC} = \begin{pmatrix}-1\\2\\-2\end{pmatrix}$. Skalarprodukt $-2 + 4 - 2 = 0$, rechter Winkel bei $A$. Beide Längen sind 3.
+
+    b) Katheten: $\frac{1}{2} \cdot 3 \cdot 3 = 4{,}5$. Vektorprodukt: $\overrightarrow{AB} \times \overrightarrow{AC} = \begin{pmatrix}2 \cdot (-2) - 1 \cdot 2\\1 \cdot (-1) - 2 \cdot (-2)\\2 \cdot 2 - 2 \cdot (-1)\end{pmatrix} = \begin{pmatrix}-6\\3\\6\end{pmatrix}$, Länge 9, halbiert 4,5. Der erste Weg ist hier kürzer, der zweite klappt auch ohne rechten Winkel.
+
+    c) $\vec{D} = \begin{pmatrix}3\\3\\1\end{pmatrix} + \begin{pmatrix}-1\\2\\-2\end{pmatrix}$, also $D(2 \mid 5 \mid -1)$.
+- n: mittel
+  titel: Pyramide
+  lp: [12.5.K4, 12.5.K5]
+  text: |
+    Die Punkte $A(4 \mid 0 \mid 0)$, $B(0 \mid 4 \mid 0)$, $C(-4 \mid 0 \mid 0)$, $D(0 \mid -4 \mid 0)$ bilden die Grundfläche einer Pyramide mit Spitze $S(0 \mid 0 \mid 6)$.
+
+    a) Zeige, dass $ABCD$ ein Quadrat ist, und berechne das Volumen der Pyramide.
+
+    b) Berechne den Flächeninhalt der Seitenfläche $ABS$.
+
+    c) Berechne das Volumen der Pyramide $ABDS$ mit dem Spatprodukt und erkläre den Zusammenhang mit a).
+  tipps:
+  - $\overrightarrow{AB} = \begin{pmatrix}-4\\4\\0\end{pmatrix}$
+  - $\overrightarrow{AB} \times \overrightarrow{AS}$ mit $\overrightarrow{AS} = \begin{pmatrix}-4\\0\\6\end{pmatrix}$
+  loesung: |
+    a) $\overrightarrow{AB} = \begin{pmatrix}-4\\4\\0\end{pmatrix} = \overrightarrow{DC}$, $\overrightarrow{AD} = \begin{pmatrix}-4\\-4\\0\end{pmatrix}$, Skalarprodukt $16 - 16 = 0$, beide Längen $\sqrt{32}$. Quadrat mit Inhalt 32. $V = \frac{1}{3} \cdot 32 \cdot 6 = 64$.
+
+    b) $\overrightarrow{AB} \times \overrightarrow{AS} = \begin{pmatrix}24\\24\\16\end{pmatrix}$, Länge $\sqrt{576 + 576 + 256} = \sqrt{1408} = 8\sqrt{22}$. Flächeninhalt $4\sqrt{22} \approx 18{,}8$.
+
+    c) $\overrightarrow{AD} \circ (\overrightarrow{AB} \times \overrightarrow{AS}) = -96 - 96 + 0 = -192$. $V = \frac{1}{6} \cdot 192 = 32$. Das ist die Hälfte von a), weil das Dreieck $ABD$ das halbe Quadrat ist und die Höhe gleich bleibt.
+- n: abitur
+  titel: Sonnensegel
+  lp: [12.5.K3, 12.5.K4, 12.5.K5]
+  text: |
+    Ein dreieckiges Sonnensegel ist an den Punkten $P(0 \mid 0 \mid 3)$, $Q(6 \mid 0 \mid 4)$ und $R(2 \mid 5 \mid 2)$ befestigt (Einheiten in Metern, der Boden ist die $x_1x_2$-Ebene).
+
+    a) Berechne den Winkel an der Ecke $P$ und den Flächeninhalt des Segels. **(5 BE)**
+
+    b) Die Sonne steht senkrecht über dem Platz. Berechne den Flächeninhalt des Schattens und begründe ohne weitere Rechnung, warum er kleiner ist als das Segel. **(4 BE)**
+
+    c) Regenwasser läuft vom höchsten zum tiefsten Befestigungspunkt am Rand entlang. Berechne den Winkel, den diese Kante mit dem Boden einschließt. **(3 BE)**
+  tipps:
+  - $\overrightarrow{PQ} = \begin{pmatrix}6\\0\\1\end{pmatrix}$, $\overrightarrow{PR} = \begin{pmatrix}2\\5\\-1\end{pmatrix}$
+  - 'Senkrechte Projektion auf den Boden: $x_3 = 0$ setzen.'
+  - Höhenunterschied und Länge der Kante bilden ein rechtwinkliges Dreieck.
+  loesung: |
+    a) $\cos\varphi = \frac{12 + 0 - 1}{\sqrt{37} \cdot \sqrt{30}} \approx 0{,}330$, $\varphi \approx 70{,}7°$. $\overrightarrow{PQ} \times \overrightarrow{PR} = \begin{pmatrix}-5\\8\\30\end{pmatrix}$, Länge $\sqrt{25 + 64 + 900} = \sqrt{989}$. Flächeninhalt $\frac{1}{2}\sqrt{989} \approx 15{,}7\ m^2$.
+
+    b) Schattenecken $(0 \mid 0 \mid 0)$, $(6 \mid 0 \mid 0)$, $(2 \mid 5 \mid 0)$: $\frac{1}{2} \cdot 6 \cdot 5 = 15\ m^2$. Das Segel ist gegen den Boden geneigt. Bei senkrechter Projektion werden geneigte Strecken verkürzt, also ist der Schatten kleiner.
+
+    c) Höchster Punkt $Q$, tiefster $R$. $\overrightarrow{QR} = \begin{pmatrix}-4\\5\\-2\end{pmatrix}$, Länge $\sqrt{45}$. $\sin\alpha = \frac{2}{\sqrt{45}}$, $\alpha \approx 17{,}3°$.
+- n: abitur
+  titel: Würfel und Diagonalen
+  lp: [12.5.K1, 12.5.K3, 12.5.K5]
+  text: |
+    Ein Würfel mit Kantenlänge $a > 0$ hat eine Ecke im Ursprung $O$ und Kanten auf den positiven Koordinatenachsen.
+
+    a) Zeige, dass sich zwei Raumdiagonalen unter einem Winkel von rund 70,5° schneiden, unabhängig von $a$. **(4 BE)**
+
+    b) Zeige, dass die Raumdiagonale von $O$ nach $G(a \mid a \mid a)$ senkrecht auf dem Dreieck mit den Ecken $(a \mid 0 \mid 0)$, $(0 \mid a \mid 0)$, $(0 \mid 0 \mid a)$ steht. **(3 BE)**
+
+    c) Vergleiche zwei Wege, das Volumen der Pyramide aus $O$ und diesem Dreieck zu berechnen, und gib es an. **(4 BE)**
+  tipps:
+  - Raumdiagonalen zum Beispiel $\begin{pmatrix}a\\a\\a\end{pmatrix}$ und $\begin{pmatrix}-a\\a\\a\end{pmatrix}$.
+  - 'Senkrecht auf einer Fläche heißt: senkrecht zu zwei nicht parallelen Vektoren in der Fläche.'
+  - Welche Grundfläche macht die Rechnung einfach?
+  loesung: |
+    a) $\cos\varphi = \frac{-a^2 + a^2 + a^2}{\sqrt{3}a \cdot \sqrt{3}a} = \frac{1}{3}$, $\varphi \approx 70{,}5°$. $a$ kürzt sich.
+
+    b) $\begin{pmatrix}a\\a\\a\end{pmatrix} \circ \begin{pmatrix}-a\\a\\0\end{pmatrix} = 0$ und $\begin{pmatrix}a\\a\\a\end{pmatrix} \circ \begin{pmatrix}-a\\0\\a\end{pmatrix} = 0$.
+
+    c) Weg 1: Grundfläche ist das rechtwinklige Dreieck in der $x_1x_2$-Ebene, $G = \frac{1}{2}a^2$, Höhe $a$: $V = \frac{1}{6}a^3$. Weg 2: Spatprodukt der drei Kanten, $\frac{1}{6} \cdot a^3$. Mit dem gleichseitigen Dreieck als Grundfläche müsste man erst die Höhe bestimmen, das ist umständlicher. Weg 1 nutzt die rechten Winkel aus und braucht keine Vektoren, Weg 2 klappt auch bei schiefen Pyramiden.

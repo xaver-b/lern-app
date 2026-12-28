@@ -1,0 +1,44 @@
+id: m2-13
+satz: 2
+bereich: Geometrie
+gruppe: B
+titel: Zwei Flugzeuge
+einleitung: |
+  Zwei Flugzeuge werden als Punkte betrachtet, die sich geradlinig und mit konstanter Geschwindigkeit bewegen. $t$ Minuten nach Beobachtungsbeginn befindet sich Flugzeug 1 im Punkt $P_t$ mit $\vec{P_t} = \begin{pmatrix}-20\\-10\\8\end{pmatrix} + t\begin{pmatrix}8\\4\\-1\end{pmatrix}$ und Flugzeug 2 im Punkt $Q_t$ mit $\vec{Q_t} = \begin{pmatrix}10\\-20\\5\end{pmatrix} + t\begin{pmatrix}-4\\8\\1\end{pmatrix}$. Eine Einheit entspricht 1 km, der Boden liegt in der $x_1x_2$-Ebene.
+teile:
+- nr: a
+  text: |
+    Zeige, dass beide Flugzeuge gleich schnell sind, und gib die Geschwindigkeit in km/h an.
+  be: 2
+  loesung: |
+    Beide Richtungsvektoren haben die Länge $\sqrt{64 + 16 + 1} = 9$ (1 BE). 9 km pro Minute sind 540 km/h (1 BE).
+- nr: b
+  text: |
+    Berechne den Winkel, unter dem Flugzeug 2 steigt.
+  be: 2
+  loesung: |
+    $\sin\alpha = \frac{1}{9}$ (1 BE), $\alpha \approx 6{,}4°$ (1 BE).
+- nr: c
+  text: |
+    Zeige, dass die beiden Flugbahnen windschief sind.
+  be: 4
+  loesung: |
+    Die Richtungsvektoren sind keine Vielfachen (1 BE). Gleichsetzen mit verschiedenen Parametern: $-20 + 8s = 10 - 4t$ und $-10 + 4s = -20 + 8t$ (1 BE) ergibt $s = t = 2{,}5$ (1 BE). Dritte Koordinate: $5{,}5 \ne 7{,}5$, also kein Schnittpunkt (1 BE).
+- nr: d
+  text: |
+    Zeige, dass für den Abstand $d(t)$ der Flugzeuge $d(t)^2 = 160(t - 2{,}5)^2 + 4(t - 1{,}5)^2$ gilt. Bestimme den kleinsten Abstand und beurteile, ob ein Mindestabstand von 1,5 km eingehalten wird.
+  be: 5
+  loesung: |
+    $\overrightarrow{P_tQ_t} = \begin{pmatrix}30 - 12t\\-10 + 4t\\-3 + 2t\end{pmatrix}$ (1 BE). $144(2{,}5 - t)^2 + 16(t - 2{,}5)^2 + 4(t - 1{,}5)^2$, zusammengefasst der angegebene Term (1 BE). Ableitung $320(t - 2{,}5) + 8(t - 1{,}5) = 0$, $t = \frac{812}{328} \approx 2{,}48$ (nach oben geöffnete Parabel, also Minimum) (2 BE). $d \approx 1{,}98$ km, der Mindestabstand wird eingehalten (1 BE).
+- nr: e
+  text: |
+    Eine Radarstation im Ursprung erfasst alles im Umkreis von 15 km. Berechne, wann Flugzeug 1 in diesen Bereich eintritt und wie lange es darin bleibt.
+  be: 4
+  loesung: |
+    $(-20 + 8t)^2 + (-10 + 4t)^2 + (8 - t)^2 = 225$ (1 BE) führt auf $81t^2 - 416t + 339 = 0$ (1 BE), $t_1 \approx 1{,}02$, $t_2 \approx 4{,}12$ (1 BE). Eintritt nach etwa einer Minute, Dauer rund 3,1 Minuten (1 BE).
+- nr: f
+  text: |
+    Die Wolkendecke liegt in der Ebene $x_3 = 6$. Bestimme den Punkt, in dem Flugzeug 1 in die Wolkendecke eintaucht, und gib an, ob Flugzeug 2 zu diesem Zeitpunkt über oder unter den Wolken ist.
+  be: 3
+  loesung: |
+    $8 - t = 6$, $t = 2$ (1 BE), Punkt $(-4 \mid -2 \mid 6)$ (1 BE). Flugzeug 2 ist dann in $5 + 2 = 7$ km Höhe, also darüber (1 BE).

@@ -1,0 +1,30 @@
+public class Pruefautomat {
+  private int zustand;
+
+  private boolean istZiffer(char c) {
+    return c >= '0' && c <= '9';
+  }
+
+  private void schalten(char c) {
+    switch (zustand) {
+      case 0: // Start
+        if (c == '-') zustand = 1;
+        else if (istZiffer(c)) zustand = 2;
+        else zustand = 5;
+        break;
+      // Ergänze:
+      // case 1: nach dem Minuszeichen
+      // case 2: Ziffern vor dem Komma
+      // case 3: direkt nach dem Komma
+      // case 4: Ziffern nach dem Komma
+      default: // Fangzustand
+        break;
+    }
+  }
+
+  public boolean pruefen(String wort) {
+    zustand = 0;
+    // Alle Zeichen nacheinander verarbeiten
+    return zustand == 4;
+  }
+}

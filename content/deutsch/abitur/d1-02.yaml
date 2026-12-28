@@ -1,0 +1,62 @@
+id: d1-02
+satz: 1
+bereich: Interpretieren
+gruppe: alle
+titel: 'Aufgabe II: Moral von oben'
+einleitung: |
+  Franz Woyzeck ist ein einfacher Soldat. Er lebt mit Marie und ihrem gemeinsamen Kind zusammen, ohne verheiratet zu sein, weil ihm das Geld fehlt. Er verdient sich etwas dazu, indem er den Hauptmann rasiert.
+
+  ```quelle
+  **Georg Büchner: Woyzeck (entstanden 1836/37), Auszug aus der Szene „Der Hauptmann. Woyzeck“**
+
+  HAUPTMANN. […] Woyzeck, Er ist ein guter Mensch, ein guter Mensch – aber *(Mit Würde.)* Woyzeck, Er hat keine Moral! Moral das ist wenn man moralisch ist, versteht Er. Es ist ein gutes Wort. Er hat ein Kind, ohne den Segen der Kirche, wie unser hochehrwürdiger Herr Garnisonsprediger sagt, ohne den Segen der Kirche, es ist nicht von mir.
+
+  WOYZECK. Herr Hauptmann, der liebe Gott wird den armen Wurm nicht drum ansehn, ob das Amen drüber gesagt ist, eh' er gemacht wurde. Der Herr sprach: Lasset die Kindlein zu mir kommen.
+
+  HAUPTMANN. Was sagt Er da? Was ist das für n'e kuriose Antwort? Er macht mich ganz confus mit seiner Antwort. Wenn ich sag: Er, so mein ich Ihn, Ihn.
+
+  WOYZECK. Wir arme Leut. Sehn Sie, Herr Hauptmann, Geld, Geld. Wer kein Geld hat. Da setz eimal einer seinsgleichen auf die Moral in die Welt. Man hat auch sein Fleisch und Blut. Unseins ist doch einmal unseelig in der und der andern Welt, ich glaub' wenn wir in Himmel kämen so müßten wir donnern helfen.
+
+  HAUPTMANN. Woyzeck Er hat keine Tugend, Er ist kein tugendhafter Mensch. Fleisch und Blut? Wenn ich am Fenster lieg, wenn's geregnet hat und den weißen Strümpfen so nachsehe wie sie über die Gassen springen, – verdammt Woyzeck, – da kommt mir die Liebe. Ich hab auch Fleisch und Blut. Aber Woyzeck, die Tugend, die Tugend! Wie sollte ich dann die Zeit herumbringen? ich sag' mir immer: Du bist ein tugendhafter Mensch, *(Gerührt.)* ein guter Mensch, ein guter Mensch.
+
+  WOYZECK. Ja Herr Hauptmann, die Tugend! ich hab's noch nicht so aus. Sehn Sie, wir gemeine Leut, das hat keine Tugend, es kommt einem nur so die Natur, aber wenn ich ein Herr wär und hätt ein Hut und eine Uhr und eine anglaise und könnt vornehm reden, ich wollt schon tugendhaft seyn. Es muß was Schöns seyn um die Tugend, Herr Hauptmann. Aber ich bin ein armer Kerl.
+
+  HAUPTMANN. Gut Woyzeck. Du bist ein guter Mensch, ein guter Mensch. Aber du denkst zuviel, das zehrt, du siehst immer so verhetzt aus. Der Diskurs hat mich ganz angegriffen. Geh' jezt und renn nicht so; langsam hübsch langsam die Straße hinunter.
+  ```
+
+  *Schreibung nach der Handschrift. anglaise: vornehmer Gehrock.*
+teile:
+- nr: a
+  text: |
+    Interpretieren Sie den Szenenauszug. Berücksichtigen Sie besonders das Gesprächsverhalten der beiden Figuren.
+  be: 65
+  loesung: |
+    **Verstehen und Deuten (etwa 42 BE)**
+
+    *Einordnung und Hypothese (6 BE):* Offenes Drama, Vormärz, Fragment. Hypothese: Der Auszug entlarvt eine Moral, die sich nur leisten kann, wer Geld und Zeit hat. Der scheinbar Dumme denkt schärfer als sein Vorgesetzter.
+
+    *Gesprächsverlauf (8 BE):* Lob und Vorwurf durch den Hauptmann, Woyzecks religiöse Antwort, Verwirrung, Woyzecks erste lange Rede über Armut, Selbstbespiegelung des Hauptmanns, Woyzecks zweite Rede, herablassendes Ende. Woyzecks Anteil wächst, obwohl der andere das Gespräch führt.
+
+    *Der Hauptmann (12 BE):* Er spricht Woyzeck in der dritten Person („Er“) an, bestimmt Thema und Ende. Am Schluss wechselt er zum „du“: scheinbar vertraulich, aber ebenso von oben herab. Seine Moral ist leer: „Moral das ist wenn man moralisch ist“ ist ein Zirkelschluss, „Es ist ein gutes Wort“ zeigt, dass es ihm um den Klang geht. Er beruft sich auf Autorität (Prediger). Er wiederholt sich („ein guter Mensch, ein guter Mensch“) und redet sich Tugend ein. Die eigene Lüsternheit (weiße Strümpfe) gibt er zu und verurteilt sie nur beim anderen. „Wie sollte ich dann die Zeit herumbringen?“: Tugend ist für ihn Zeitvertreib. Regieanweisungen „Mit Würde“ und „Gerührt“ wirken komisch, Rührung gilt ihm selbst.
+
+    *Woyzeck (12 BE):* Höflich („Sehn Sie, Herr Hauptmann“), aber inhaltlich selbstständig. Er widerlegt den Prediger mit der Bibel. „Geld, Geld. Wer kein Geld hat.“: Der abgebrochene Satz sagt alles. „Wir arme Leut“ macht den Einzelfall zum gesellschaftlichen. Das bittere Bild, noch im Himmel „donnern helfen“ zu müssen, dehnt die Ausbeutung auf das Jenseits aus. Hut, Uhr, Gehrock zeigen Tugend als Kostüm der Besitzenden. Konjunktive („wär“, „hätt“) markieren die Unerreichbarkeit. Volkssprache und Ellipsen wirken nicht dumm, sondern dicht.
+
+    *Kontext (4 BE):* Idealismus-Kritik, Determinismus („die Natur“), soziale Frage. Büchner stellt einen Armen in den Mittelpunkt.
+
+    **Darstellung (etwa 23 BE):** Aufbau, Belege, Fachsprache, Richtigkeit.
+- nr: b
+  text: |
+    Vergleichen Sie, wie Sprache als Mittel der Macht hier und in Heinrich von Kleists „Der zerbrochne Krug“ eingesetzt und durchbrochen wird.
+  be: 35
+  loesung: |
+    **Inhaltliche Leistung (etwa 24 BE)**
+
+    *Knappe Einordnung (3 BE):* Dorfrichter Adam richtet über seine eigene Tat, Eve schweigt wegen einer Erpressung.
+
+    *Sprache als Macht (9 BE):* Beide Mächtigen bestimmen das Rederecht und benutzen große Wörter: „Moral“ und „Tugend“ beim Hauptmann, „Tradition“ und Gericht bei Adam. Der Hauptmann glaubt an seine leeren Worte, Adam setzt Sprache bewusst zur Täuschung ein. Adam droht, lenkt ab und deutet um, der Hauptmann belehrt und bedauert. Auch Walter nutzt Macht, wenn er Eve „Schweig!“ befiehlt.
+
+    *Durchbrechen (9 BE):* Woyzeck widerspricht höflich und sachlich, ohne etwas zu ändern: Der Hauptmann beendet das Gespräch. Eve bricht am Ende ihr Schweigen, ihr Satz „Der Richter Adam hat den Krug zerbrochen!“ verändert die Lage. Komödie und offenes soziales Drama erlauben unterschiedliche Ausgänge.
+
+    *Ergebnis (3 BE):* Beide Dramen zeigen, dass Wahrheit eher bei den Schwächeren liegt. Kleist lässt sie wirksam werden, Büchner zeigt, dass Einsicht ohne Macht und Geld folgenlos bleibt.
+
+    **Darstellung (etwa 11 BE):** kriteriengeleiteter Vergleich, passende Belege, Sprache.

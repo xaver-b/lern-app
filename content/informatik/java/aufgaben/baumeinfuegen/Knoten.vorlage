@@ -1,0 +1,23 @@
+public class Knoten extends Baumelement {
+  private int inhalt;
+  private Baumelement links = new Abschluss();
+  private Baumelement rechts = new Abschluss();
+
+  public Knoten(int inhalt) {
+    this.inhalt = inhalt;
+  }
+
+  public Baumelement einfuegen(int zahl) {
+    // Kleinere Zahlen nach links, größere nach rechts, doppelte ignorieren
+    return this;
+  }
+
+  public boolean enthaelt(int zahl) {
+    return false;
+  }
+
+  public String sortiert() {
+    // Inorder: links, selbst, rechts
+    return "";
+  }
+}

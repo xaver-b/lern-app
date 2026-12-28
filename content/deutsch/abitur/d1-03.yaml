@@ -1,0 +1,59 @@
+id: d1-03
+satz: 1
+bereich: Materialgestützt schreiben
+gruppe: alle
+titel: 'Aufgabe III: Wörter machen Politik'
+einleitung: |
+  Die Schulen Ihrer Stadt veranstalten eine Projektwoche „Demokratie braucht Sprache“. Für das Programmheft (Leser: Jugendliche ab 15 Jahren und interessierte Erwachsene) wird ein Beitrag gesucht. Alle Materialien sind für diese App geschrieben, Personen und Zeitungen sind erfunden.
+
+  ```quelle
+  **M 1: Aus einem Einführungsbuch**
+
+  Wer politisch spricht, wählt aus. Dieselbe Abgabe kann „Belastung“ heißen oder „Beitrag“, dieselbe Maßnahme „Reform“ oder „Kürzung“. Solche Wörter öffnen einen Rahmen, einen Frame. Er legt nahe, wer Täter, wer Opfer ist und welche Lösung vernünftig erscheint. Frames sind unvermeidlich, denn völlig ungerahmt kann niemand sprechen.
+  ```
+
+  ```quelle
+  **M 2: Aus einem Interview mit einer Redenschreiberin**
+
+  „Ich manipuliere nicht, ich mache verständlich. Ein Haushalt hat 600 Seiten. Wenn mein Chef sagt: ‚Das ist ein Haushalt für Kinder‘, dann stimmt das hoffentlich, und es bleibt hängen. Unredlich wird es, wenn das Bild den Inhalt ersetzt.“
+  ```
+
+  ```quelle
+  **M 3: Leserbrief, „Neuhausener Tagblatt“**
+
+  Ich kann das Wort „alternativlos“ nicht mehr hören. In einer Demokratie gibt es immer Alternativen, sonst bräuchten wir nicht zu wählen. Wer so redet, will nicht überzeugen. Er will, dass wir aufhören zu fragen.
+  ```
+
+  ```quelle
+  **M 4: Übersicht für den Unterricht**
+
+  | Mittel | Beispiel | mögliche Wirkung |
+  |---|---|---|
+  | Metapher | „Flut von Anträgen“ | Bedrohung |
+  | Euphemismus | „Preisanpassung“ | Erhöhung wird verdeckt |
+  | Wir-Formel | „Wir packen das an“ | Zugehörigkeit, unklare Verantwortung |
+  | Schlagwort | „Freiheit“, „Sicherheit“ | Zustimmung ohne genaue Klärung |
+  ```
+
+  ```quelle
+  **M 5: Notiz aus einer 10. Klasse**
+
+  Wir haben zwei Tage lang Nachrichten auf dem Handy gesammelt. Streit gab es darüber, ob „Klimakleber“ ein lustiges Wort ist oder ein unfaires. Am Ende haben wir gemerkt: Wer das Wort benutzt, hat meistens schon entschieden.
+  ```
+teile:
+- nr: '1'
+  text: |
+    Verfassen Sie einen informierenden Beitrag, der den Leserinnen und Lesern erklärt, wie Sprache in der Politik wirkt und wie man bewusst damit umgehen kann. Nutzen Sie die Materialien und eigenes Wissen. Formulieren Sie eine passende Überschrift. Umfang etwa 1000 Wörter.
+  be: 100
+  loesung: |
+    **Inhalt und Verarbeitung (etwa 50 BE)**
+
+    *Mögliche Gliederung:* 1 Einstieg mit einem Beispiel (M 5 oder ein eigenes). 2 Warum es keine ungerahmte Sprache gibt: Erklärung von **Framing** in verständlichen Worten (M 1), Denotation und Konnotation aus eigenem Wissen. 3 Werkzeuge: Metapher, Euphemismus, Wir-Formel, Schlagwort mit erklärten Beispielen (M 4, ausgewählt und nicht aufgezählt). 4 Vereinfachen oder verfälschen? Sicht der Redenschreiberin (M 2) und Kritik an „alternativlos“ (M 3) als Grenzfälle. 5 Eigenes Wissen: Agenda-Setting, Beschleunigung in sozialen Medien, eventuell Sprachlenkung in Diktaturen als Gegenbild. 6 Was tun: nach anderen Wörtern suchen, fragen, wer handelt und wer zahlt, verschiedene Quellen vergleichen, eigene Sprache prüfen. 7 Schluss: Einladung zur Projektwoche.
+
+    *Erwartete Leistung:* Kernaussagen richtig wiedergegeben, miteinander verbunden (M 1 und M 2 stützen: Vereinfachung ist nötig; M 3 und M 5: Sie kann Fragen beenden), durch eigenes Wissen erweitert (mindestens zwei eigene Gesichtspunkte). Der Text informiert, eine Wertung bleibt zurückhaltend und begründet.
+
+    **Adressat und Textsorte (etwa 15 BE):** treffende Überschrift, zum Beispiel „Wer das Wort hat“, anschaulicher Einstieg, Fachbegriffe erklärt, Leserführung, keine Verweise wie „M 3“, sondern Quelle im Satz.
+
+    **Aufbau und Sprache (etwa 35 BE):** roter Faden, Verknüpfungen, eigenständige Formulierung, abwechslungsreicher Satzbau, Richtigkeit.
+
+    *Beispiel für den Anfang:* „Eine zehnte Klasse sammelt zwei Tage lang Nachrichten und streitet am Ende über ein einziges Wort. Lustig, sagen die einen. Unfair, sagen die anderen. Beide haben etwas gemerkt: In manchen Wörtern steckt ein Urteil, bevor das erste Argument gefallen ist.“

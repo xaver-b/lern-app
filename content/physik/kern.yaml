@@ -1,0 +1,284 @@
+titel: Kernmodell der Quantenphysik
+kurz: Bindungsenergie, Potentialtopf des Kerns, Alpha-, Beta- und Gammazerfall, Energiebilanzen
+lernbereich: 13.4-1
+vis:
+- id: bindung
+  titel: Bindungsenergie je Nukleon
+  lp: [13.4-1.K1, 13.4-1.I1]
+glossar:
+- [Nukleon, 'Baustein des Atomkerns, also Proton oder Neutron.']
+- [Massendefekt, Differenz zwischen der Masse der einzelnen Nukleonen und der Masse des Kerns.]
+- [Bindungsenergie, 'Energie, die beim Zusammenbau des Kerns frei wird und die man zum Zerlegen braucht: $E_B = \Delta m \cdot c^2$.']
+- [Pauli-Prinzip, Zwei gleichartige Quantenobjekte wie Protonen können nicht im selben Zustand sein. Jedes Niveau fasst höchstens zwei Protonen und zwei Neutronen.]
+- [Isotope, Atomkerne mit gleicher Protonenzahl und verschiedener Neutronenzahl.]
+- [Neutrino, 'Fast masseloses, ungeladenes Lepton, das beim Betazerfall Energie und Impuls mitnimmt.']
+- [Q-Wert, 'Energie, die bei einem Zerfall oder einer Kernreaktion frei wird: $Q = (m_{vorher} - m_{nachher}) \cdot c^2$.']
+karten:
+- - Formel für den Massendefekt?
+  - $\Delta m = Z \cdot m_p + N \cdot m_n - m_{Kern}$
+- - Umrechnung von u in MeV?
+  - $1\ u \cdot c^2 = 931{,}5\ MeV$
+- - Wo ist die mittlere Bindungsenergie pro Nukleon am größten?
+  - Bei etwa $A = 60$ (Eisen, Nickel), rund 8,8 MeV
+- - Warum setzen Spaltung schwerer und Fusion leichter Kerne Energie frei?
+  - In beiden Fällen sind die Produkte stärker gebunden, die Bindungsenergie pro Nukleon steigt.
+- - Was passiert beim $\alpha$-Zerfall?
+  - 'Der Kern sendet einen Heliumkern aus: $A$ sinkt um 4, $Z$ um 2.'
+- - Was passiert beim $\beta^-$-Zerfall?
+  - $n \to p + e^- + \overline{\nu}_e$. $A$ bleibt gleich, $Z$ steigt um 1.
+- - Was passiert beim $\beta^+$-Zerfall?
+  - $p \to n + e^+ + \nu_e$. $A$ bleibt gleich, $Z$ sinkt um 1.
+- - Was passiert beim $\gamma$-Zerfall?
+  - Ein angeregter Kern sendet ein Photon aus. $A$ und $Z$ bleiben gleich.
+- - Warum hat das $\beta$-Spektrum ein Kontinuum?
+  - Die Energie verteilt sich zufällig auf Elektron und Antineutrino.
+- - Warum hat das $\alpha$-Spektrum Linien?
+  - 'Zwei Produkte und diskrete Kernniveaus: Energie- und Impulssatz legen die Energie des $\alpha$-Teilchens fest.'
+- - Wie kommt ein $\alpha$-Teilchen aus dem Kern?
+  - Durch den Tunneleffekt. Seine Energie ist kleiner als der Coulombwall.
+- - Warum ist der Neutronentopf tiefer als der Protonentopf?
+  - Protonen stoßen sich zusätzlich elektrisch ab, das hebt ihre Energien an.
+- - Warum haben schwere stabile Kerne mehr Neutronen als Protonen?
+  - Weil die Protonenniveaus höher liegen. Bei gleicher Füllhöhe passen mehr Neutronen hinein.
+quiz:
+- t: mc
+  f: Welcher Kern entsteht beim $\alpha$-Zerfall von $^{238}_{92}U$?
+  o:
+  - $^{234}_{90}Th$
+  - $^{234}_{92}U$
+  - $^{238}_{93}Np$
+  - $^{236}_{88}Ra$
+  r: 0
+  e: $A - 4$, $Z - 2$
+- t: mc
+  f: $^{14}_{6}C$ zerfällt unter $\beta^-$-Strahlung. Welcher Kern entsteht?
+  o:
+  - $^{14}_{7}N$
+  - $^{14}_{5}B$
+  - $^{13}_{6}C$
+  - $^{10}_{4}Be$
+  r: 0
+  e: Ein Neutron wird zum Proton.
+- t: eingabe
+  f: Ein Massendefekt beträgt 0,020 u. Wie groß ist die Bindungsenergie in MeV, auf ganze MeV gerundet?
+  antwort:
+  - '19'
+  - 19 MeV
+  e: $0{,}020 \cdot 931{,}5 = 18{,}6$
+- t: luecke
+  f: Ergänze.
+  text: Bei der Fusion von Deuterium und Tritium {0} die Bindungsenergie pro Nukleon. Die Masse der Produkte ist {1} als die der Ausgangskerne.
+  luecken:
+  - o:
+    - steigt
+    - sinkt
+    r: 0
+  - o:
+    - kleiner
+    - größer
+    r: 0
+  e: Die Differenz wird als Energie frei.
+- t: mc
+  f: Welche Aussagen gelten für die starke Wechselwirkung im Kern?
+  o:
+  - Sie wirkt nur zwischen sehr nahen Nukleonen.
+  - Sie wirkt zwischen zwei Protonen, zwei Neutronen oder Proton und Neutron etwa gleich stark.
+  - Sie wirkt auf Elektronen.
+  - Sie ist bei kleinem Abstand stärker als die elektrische Abstoßung.
+  r: [0, 1, 3]
+  e: Elektronen sind Leptonen und spüren sie nicht.
+- t: fehler
+  f: Zerfall $^{22}_{11}Na \to {}^{22}_{10}Ne + …$ Welche Aussage ist falsch?
+  schritte:
+  - Es ist ein $\beta^+$-Zerfall.
+  - Ein Proton wird zum Neutron.
+  - Es entsteht ein Antineutrino.
+  - Die Nukleonenzahl bleibt gleich.
+  r: 2
+  e: Mit dem Positron (Leptonenzahl $-1$) entsteht ein Neutrino ($+1$).
+- t: sortieren
+  f: Ordne die Schritte einer Energiebilanz.
+  schritte:
+  - Reaktionsgleichung aufstellen
+  - Massen vor und nach der Reaktion addieren
+  - Differenz bilden
+  - Mit 931,5 MeV pro u umrechnen
+  - Ergebnis auf die Produkte verteilen (Impulssatz)
+  e: Ist die Differenz negativ, muss Energie zugeführt werden.
+- t: mc
+  f: Ein Kern hat viel zu viele Neutronen. Welcher Zerfall ist zu erwarten?
+  o:
+  - $\beta^-$
+  - $\beta^+$
+  - $\gamma$
+  - keiner
+  r: 0
+  e: Ein Neutron wandelt sich in ein Proton um, das auf einem tieferen Niveau Platz findet.
+- t: mc
+  f: Warum fliegt beim $\alpha$-Zerfall der größte Teil der Energie mit dem $\alpha$-Teilchen weg?
+  o:
+  - Beide Teilchen haben gleich große Impulse, das leichtere hat dann mehr kinetische Energie.
+  - Der Tochterkern hat keine Ladung.
+  - Das $\alpha$-Teilchen ist schwerer.
+  - Der Rest wird als Neutrino abgegeben.
+  r: 0
+  e: $E_{kin} = \frac{p^2}{2m}$
+- t: mc
+  f: Was ist am Modell des unendlich hohen Potentialtopfs für den Kern unpassend?
+  o:
+  - Es kann nicht erklären, dass Teilchen den Kern verlassen.
+  - Es liefert diskrete Energien.
+  - Die Energien liegen im MeV-Bereich.
+  - Es sperrt Nukleonen auf kleinem Raum ein.
+  r: 0
+  e: Die anderen drei Aussagen passen gut zum Kern.
+aufgaben:
+- n: leicht
+  titel: Bindungsenergie von Helium
+  lp: [13.4-1.K1, 13.4-1.I1]
+  text: |
+    Gegeben sind die Atommassen $m(^1H) = 1{,}007825\ u$, $m(^4He) = 4{,}002602\ u$ und die Neutronenmasse $m_n = 1{,}008665\ u$.
+
+    a) Berechne den Massendefekt von $^4He$. Warum darf man mit Atommassen rechnen?
+
+    b) Berechne die Bindungsenergie und die mittlere Bindungsenergie pro Nukleon.
+  tipps:
+  - $\Delta m = 2m(^1H) + 2m_n - m(^4He)$
+  - $1\ u$ entspricht $931{,}5\ MeV$.
+  loesung: |
+    a) $\Delta m = 2 \cdot 1{,}007825\ u + 2 \cdot 1{,}008665\ u - 4{,}002602\ u = 0{,}030378\ u$. Die Massen der zwei Elektronen stecken in beiden Wasserstoffatomen und im Heliumatom, sie heben sich auf. (Die Bindungsenergie der Elektronen ist vernachlässigbar.)
+
+    b) $E_B = 0{,}030378 \cdot 931{,}5\ MeV = 28{,}3\ MeV$, pro Nukleon $7{,}07\ MeV$.
+- n: leicht
+  titel: Zerfallsgleichungen
+  lp: [13.4-1.K3, 13.4-1.I3]
+  text: |
+    Stelle die Zerfallsgleichung auf.
+
+    a) $^{210}_{84}Po$ ist ein $\alpha$-Strahler (Tochterelement Blei, Pb).
+
+    b) $^{14}_{6}C$ ist ein $\beta^-$-Strahler (Stickstoff, N).
+
+    c) $^{22}_{11}Na$ ist ein $\beta^+$-Strahler (Neon, Ne).
+
+    d) Der Tochterkern aus c) entsteht in einem angeregten Zustand. Was folgt?
+  tipps:
+  - Summe der oberen und der unteren Zahlen muss links und rechts gleich sein.
+  loesung: |
+    a) $^{210}_{84}Po \to {}^{206}_{82}Pb + {}^{4}_{2}He$
+
+    b) $^{14}_{6}C \to {}^{14}_{7}N + {}^{0}_{-1}e + \overline{\nu}_e$
+
+    c) $^{22}_{11}Na \to {}^{22}_{10}Ne^* + {}^{0}_{1}e + \nu_e$
+
+    d) $^{22}_{10}Ne^* \to {}^{22}_{10}Ne + \gamma$: Der Kern gibt die überschüssige Energie als Photon ab.
+- n: mittel
+  titel: Energie beim Alphazerfall
+  lp: [13.4-1.K1, 13.4-1.K3, 13.4-1.I4]
+  text: |
+    Atommassen: $m(^{210}Po) = 209{,}982874\ u$, $m(^{206}Pb) = 205{,}974465\ u$, $m(^4He) = 4{,}002602\ u$.
+
+    a) Berechne den Q-Wert des $\alpha$-Zerfalls von $^{210}Po$.
+
+    b) Begründe mit dem Impulssatz, warum die gemessene Energie des $\alpha$-Teilchens etwas kleiner ist, und berechne sie.
+
+    c) Der Coulombwall ist mehr als 20 MeV hoch. Warum kann das $\alpha$-Teilchen den Kern trotzdem verlassen?
+  tipps:
+  - Der Kern ruht vorher, also sind beide Impulse danach gleich groß.
+  - $\frac{E_\alpha}{E_{Pb}} = \frac{m_{Pb}}{m_\alpha}$
+  loesung: |
+    a) $\Delta m = 0{,}005807\ u$, $Q = 5{,}41\ MeV$.
+
+    b) Der Bleikern erhält einen gleich großen, entgegengesetzten Impuls (Rückstoß) und damit einen kleinen Teil der Energie. Wegen $E_{kin} = \frac{p^2}{2m}$ verteilen sich die Energien umgekehrt wie die Massen: $E_\alpha = Q \cdot \frac{206}{210} = 5{,}31\ MeV$.
+
+    c) Tunneleffekt: Die Wellenfunktion des $\alpha$-Teilchens ist hinter dem Wall nicht ganz null. Mit sehr kleiner Wahrscheinlichkeit wird es außerhalb nachgewiesen. Je höher seine Energie, desto dünner ist der Wall an dieser Stelle und desto kürzer die Halbwertszeit.
+- n: mittel
+  titel: Eisen und Uran
+  lp: [13.4-1.K1, 13.4-1.I1]
+  text: |
+    Atommassen: $m(^{56}_{26}Fe) = 55{,}934936\ u$, $m(^{235}_{92}U) = 235{,}043930\ u$, $m(^1H) = 1{,}007825\ u$, $m_n = 1{,}008665\ u$.
+
+    a) Berechne für beide Kerne die mittlere Bindungsenergie pro Nukleon.
+
+    b) Skizziere die mittlere Bindungsenergie in Abhängigkeit von $A$ und erkläre damit, wie Sterne Energie gewinnen und warum das bei Eisen endet.
+  tipps:
+  - Rechne erst den Massendefekt aus, dann $\cdot 931{,}5\ MeV$, dann durch $A$ teilen.
+  - Bei $^{235}U$ sind es 92 Protonen und 143 Neutronen.
+  loesung: |
+    a) $^{56}Fe$: $\Delta m = 26 \cdot 1{,}007825\ u + 30 \cdot 1{,}008665\ u - 55{,}934936\ u = 0{,}528464\ u$, $E_B = 492{,}3\ MeV$, pro Nukleon $8{,}79\ MeV$. $^{235}U$: $\Delta m = 1{,}915065\ u$, $E_B = 1784\ MeV$, pro Nukleon $7{,}59\ MeV$.
+
+    b) Steiler Anstieg bis etwa $A = 20$, breites Maximum bei etwa 60, danach langsamer Abfall. Sterne verschmelzen leichte Kerne zu schwereren. Dabei steigt die Bindungsenergie pro Nukleon, Energie wird frei. Bei Eisen ist das Maximum fast erreicht. Weitere Fusion würde Energie kosten statt liefern.
+- n: mittel
+  titel: Linien von Alpha und Gamma
+  lp: [13.4-1.K3, 13.4-1.I4]
+  text: |
+    Nach dem $\beta^-$-Zerfall von $^{60}Co$ ist der Tochterkern $^{60}Ni$ angeregt. Im $\gamma$-Spektrum findet man zwei scharfe Linien bei $1{,}17\ MeV$ und $1{,}33\ MeV$. Beide Photonen werden nacheinander ausgesendet, zuerst das mit $1{,}17\ MeV$.
+
+    a) Zeichne ein Niveauschema von $^{60}Ni$.
+
+    b) Erkläre, was die scharfen Linien über den Kern aussagen.
+
+    c) Ein $\alpha$-Strahler zeigt zwei Linien bei $4{,}78\ MeV$ und $4{,}60\ MeV$, dazu eine $\gamma$-Linie bei $0{,}19\ MeV$. Deute das.
+  tipps:
+  - Der Grundzustand liegt bei 0. Rechne von unten nach oben.
+  - 'Bei c): Was passt zur Differenz der beiden $\alpha$-Energien?'
+  loesung: |
+    a) Niveaus bei 0, $1{,}33\ MeV$ und $2{,}50\ MeV$. Pfeile von 2,50 nach 1,33 ($1{,}17\ MeV$) und von 1,33 nach 0 ($1{,}33\ MeV$).
+
+    b) Der Kern kann nur bestimmte Energien haben, wie ein Elektron im Potentialtopf. Bei jedem Übergang geht genau die Differenz auf ein Photon über. Die Abstände liegen bei MeV statt eV, weil der Kern viel kleiner ist als die Atomhülle.
+
+    c) Der $\alpha$-Zerfall führt entweder in den Grundzustand des Tochterkerns ($4{,}78\ MeV$) oder in einen angeregten Zustand ($4{,}60\ MeV$). Die Differenz von $0{,}18\ MeV$ passt zur $\gamma$-Linie, mit der dieser Zustand danach in den Grundzustand übergeht. Der kleine Unterschied kommt vom Rückstoß des Tochterkerns und vom Runden. (Das Beispiel ist $^{226}Ra$.)
+- n: abitur
+  titel: Spaltung und Fusion im Vergleich
+  lp: [13.4-1.K1, 13.4-1.I4]
+  text: |
+    Massen in u: $^{235}U$ 235,043930; $^{141}Ba$ 140,914411; $^{92}Kr$ 91,926156; $n$ 1,008665; $^2H$ 2,014102; $^3H$ 3,016049; $^4He$ 4,002602.
+
+    a) Ein Neutron spaltet $^{235}U$ in $^{141}Ba$, $^{92}Kr$ und Neutronen. Stelle die Gleichung auf und berechne die frei werdende Energie. **(5 BE)**
+
+    b) Berechne die Energie bei $^2H + {}^3H \to {}^4He + n$. **(3 BE)**
+
+    c) Vergleiche die Energie pro Nukleon und erkläre das Ergebnis mit der Kurve der mittleren Bindungsenergie. **(4 BE)**
+
+    d) Warum braucht man für die Fusion sehr hohe Temperaturen, für die Spaltung aber nicht? **(3 BE)**
+  tipps:
+  - Wie viele Neutronen fehlen in der Bilanz?
+  - Bei der Spaltung sind 236, bei der Fusion 5 Nukleonen beteiligt.
+  loesung: |
+    a) $n + {}^{235}_{92}U \to {}^{141}_{56}Ba + {}^{92}_{36}Kr + 3n$. $\Delta m = 235{,}043930\ u - 140{,}914411\ u - 91{,}926156\ u - 2 \cdot 1{,}008665\ u = 0{,}186033\ u$, $Q = 173\ MeV$. Der oft genannte Wert von rund 200 MeV enthält zusätzlich die Energie aus den anschließenden Zerfällen der Spaltprodukte.
+
+    b) $\Delta m = 0{,}018884\ u$, $Q = 17{,}6\ MeV$.
+
+    c) Spaltung: $\frac{173}{236} = 0{,}73\ MeV$, Fusion: $\frac{17{,}6}{5} = 3{,}5\ MeV$ pro Nukleon. Die Kurve steigt bei leichten Kernen viel steiler, als sie bei schweren abfällt. Der Gewinn an Bindungsenergie pro Nukleon ist bei der Fusion deshalb größer.
+
+    d) Bei der Fusion müssen sich zwei positiv geladene Kerne so nahe kommen, dass die starke Wechselwirkung greift. Dafür müssen sie die elektrische Abstoßung überwinden (oder den Rest durchtunneln), also sehr schnell sein. Das Neutron bei der Spaltung ist ungeladen und wird nicht abgestoßen.
+- n: abitur
+  titel: Ein Modell für den Kern
+  lp: [13.4-1.K2, 13.4-1.K3, 13.4-1.I2, 13.4-1.I3, 13.4-1.I4]
+  text: |
+    a) Schätze mit einem eindimensionalen, unendlich hohen Potentialtopf der Breite $1{,}0 \cdot 10^{-14}\ m$ die kleinste Energie eines Nukleons ab ($m = 1{,}67 \cdot 10^{-27}\ kg$) und vergleiche mit typischen Kernenergien. **(4 BE)**
+
+    b) Erläutere, wie man das Modell verändern muss, damit es den Unterschied zwischen Protonen und Neutronen, die Stabilität und den $\alpha$-Zerfall erklärt. **(6 BE)**
+
+    c) Das Bild zeigt das Spektrum der Elektronen beim Zerfall von $^{14}C$. Erkläre, warum es kontinuierlich ist und eine obere Grenze hat, und welche Rolle es bei der Entdeckung des Neutrinos spielte. **(4 BE)**
+
+    ```graph
+    x 0 180 40
+    y 0 1.2 0.5
+    ohne
+    achse E ; Häufigkeit
+    f (156-x)^2*sqrt(x+2)/170000 ; 0 156
+    ```
+
+    d) Beurteile an diesem Beispiel, was Analogien in der Physik leisten und was nicht. **(3 BE)**
+  tipps:
+  - $E_1 = \frac{h^2}{8mL^2}$
+  - Pauli-Prinzip, Coulomb-Abstoßung, endliche Wände
+  loesung: |
+    a) $E_1 = \frac{(6{,}63 \cdot 10^{-34})^2}{8 \cdot 1{,}67 \cdot 10^{-27} \cdot (1{,}0 \cdot 10^{-14})^2}\ J = 3{,}3 \cdot 10^{-13}\ J = 2{,}1\ MeV$. Kernenergien liegen im MeV-Bereich, die Größenordnung stimmt also.
+
+    b) Endliche Tiefe: Die starke Wechselwirkung hat eine kurze Reichweite, außerhalb des Kerns wirkt sie nicht. Zwei Töpfe: Protonen stoßen sich elektrisch ab, ihr Topf liegt höher und hat außen einen Coulombwall. Pauli-Prinzip: Jedes Niveau fasst zwei Protonen beziehungsweise zwei Neutronen. Stabil ist ein Kern, wenn beide Töpfe etwa gleich hoch gefüllt sind. Ist einer höher gefüllt, wandeln sich Nukleonen durch $\beta$-Zerfall um. $\alpha$-Zerfall: Ein $\alpha$-Teilchen mit positiver Energie durchtunnelt den endlich breiten Coulombwall.
+
+    c) Die Zerfallsenergie von rund 156 keV verteilt sich zufällig auf Elektron und Antineutrino. Die obere Grenze gehört zum Fall, dass das Antineutrino fast nichts bekommt. Ohne ein drittes Teilchen müsste das Elektron immer dieselbe Energie haben. Weil das nicht so ist, schlug Pauli 1930 ein unbekanntes, ungeladenes Teilchen vor.
+
+    d) Die Analogie zum Elektron im Topf liefert schnell diskrete Niveaus, die richtige Größenordnung und prüfbare Vorhersagen (Linien im $\gamma$- und $\alpha$-Spektrum). Sie beweist aber nichts, sondern muss am Experiment geprüft werden. Im Kern gibt es kein festes Zentrum, das Potential entsteht durch die Nukleonen selbst, und sie beeinflussen sich gegenseitig stark.

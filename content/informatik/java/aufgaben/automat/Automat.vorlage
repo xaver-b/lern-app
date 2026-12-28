@@ -1,0 +1,21 @@
+public class Automat {
+  private String alphabet;
+  private int[][] tabelle; // tabelle[zustand][Nummer des Zeichens] = Folgezustand
+  private boolean[] endzustand;
+
+  public Automat(String alphabet, int[][] tabelle, boolean[] endzustand) {
+    this.alphabet = alphabet;
+    this.tabelle = tabelle;
+    this.endzustand = endzustand;
+  }
+
+  /** Startzustand ist 0. Zeichen außerhalb des Alphabets führen zu false. */
+  public boolean akzeptiert(String wort) {
+    return false;
+  }
+
+  /** Zählt alle Wörter genau dieser Länge, die akzeptiert werden. */
+  public int anzahlWoerter(int laenge) {
+    return -1;
+  }
+}

@@ -1,0 +1,54 @@
+id: d1-04
+satz: 1
+bereich: Erörtern
+gruppe: alle
+titel: 'Aufgabe IV: Wenn die Maschine dichtet'
+einleitung: |
+  ```quelle
+  **Mira Feld: Der Dichter ohne Zahnschmerzen**
+
+  (1) Letzte Woche las mir ein Freund ein Gedicht vor. Es war über den Herbst, es hatte vier Strophen, und bei der dritten musste ich schlucken. Dann sagte er, von wem es war. Von niemandem. Ein Programm hatte es in vier Sekunden geschrieben. Ich habe den Kloß im Hals wieder zurückgegeben.
+
+  (2) War das gerecht? Der Text hatte sich nicht verändert. Kein Komma war verrutscht. Nur stand auf einmal niemand mehr hinter ihm. Wer sagt, dass allein die Wörter zählen, muss auch diesen Herbst schön finden. Ich kann es nicht.
+
+  (3) Literatur ist nämlich eine Verabredung. Jemand hat etwas gesehen, verloren, nicht verstanden, und setzt es so zusammen, dass ein anderer es findet. Ein Programm hat nichts verloren. Es hat noch nie Zahnschmerzen gehabt. Es weiß, welche Wörter gern nebeneinanderstehen, so wie ein Kellner weiß, welche Gäste sich vertragen. Von ihren Sorgen weiß er deshalb nichts.
+
+  (4) Man wird einwenden, dass auch Dichter abschreiben, mischen, Muster benutzen. Gewiss. Niemand schreibt im leeren Raum. Aber ein Mensch stößt sich an den Mustern. Aus diesem Stoßen entsteht das Neue. Die Maschine stößt sich nie, sie gleitet.
+
+  (5) Ich will nichts verbieten. Wer sich von einem Programm Reime für die Geburtstagskarte machen lässt, soll glücklich werden. Aber auf Bücher gehört ein Hinweis, so wie auf Erdbeerjoghurt, der keine Erdbeere gesehen hat. Und an Schulen gehört weiterhin das leere Blatt. Nicht weil es bequem wäre. Sondern weil man vor ihm merkt, dass man etwas zu sagen hat. Oder eben nicht. Auch das sollte man einmal erlebt haben.
+
+  *(Der Text und die Autorin sind erfunden, geschrieben für diese App. Erscheinungsort: Wochenzeitung, Kulturteil)*
+  ```
+teile:
+- nr: a
+  text: |
+    **1.** Analysieren Sie Inhalt, gedanklichen Aufbau und Intention des Textes.
+  be: 40
+  loesung: |
+    **Inhaltliche Leistung (etwa 26 BE)**
+
+    *Einordnung und Position (4 BE):* persönlich gefärbter Kommentar mit essayistischen Zügen. These: Literatur lebt davon, dass ein Mensch mit eigener Erfahrung spricht, maschinelle Texte sind deshalb kein gleichwertiger Ersatz und sollen gekennzeichnet werden.
+
+    *Gedankengang und Argumente (14 BE):* (1) Anekdote. (2) Selbstprüfung: Der Text ist gleich, die Wirkung nicht, damit Zuspitzung des Problems. (3) Definition von Literatur als „Verabredung“ als Kernargument, gestützt durch Analogie mit dem Kellner. (4) Einwand und Entkräftung (indirektes Argument): Muster ja, aber der Mensch reibt sich daran. (5) Einräumung, zwei Forderungen (Kennzeichnung, leeres Blatt) und offene Schlusswendung. Belege im engeren Sinn fehlen, tragend sind Erfahrung, Definition und Vergleich.
+
+    *Intention und Adressaten (5 BE):* Die Autorin will ein lesendes Zeitungspublikum nachdenklich machen, nicht gegen Technik aufbringen. Sie wirbt für Kennzeichnung und für das eigene Schreiben an Schulen. Mit „Ich will nichts verbieten“ nimmt sie Skeptikern den Wind aus den Segeln.
+
+    *Sprache, nur soweit sie die Intention stützt (3 BE), zum Beispiel:* Titel und „Zahnschmerzen“ stehen für körperliche Erfahrung und mischen Ernst und Komik. Ellipse „Von niemandem.“ als Pointe. „Den Kloß im Hals wieder zurückgegeben“ behandelt Rührung wie eine Ware. Rhetorische Frage („War das gerecht?“) zeigt Zweifel. Metaphern „stoßen“ und „gleiten“ verdichten den Gegensatz von Mensch und Maschine. Vergleich mit Erdbeerjoghurt macht die Forderung anschaulich und wertet ab. Kurze Sätze, direkte Ich-Form, Ironie gegenüber der Geburtstagskarte.
+
+    **Darstellung (etwa 14 BE)**
+- nr: b
+  text: |
+    **2.** Erörtern Sie, ausgehend vom Text, ob es für den Wert von Literatur darauf ankommt, wer sie geschrieben hat. Beziehen Sie eigene Leseerfahrungen und Ihr literarisches Wissen ein.
+  be: 60
+  loesung: |
+    **Inhaltliche Leistung (etwa 39 BE)**
+
+    *Zustimmung zum Text (12 BE):* Lesen ist auch Begegnung, Zeugnisse wie Texte aus Exil und Verfolgung verlieren ohne wirkliche Erfahrung ihre Grundlage. Trakls „Grodek“ liest man anders, wenn man weiß, dass er die Schlacht erlebte. Verantwortung: Ein Mensch kann für seinen Text einstehen, befragt und kritisiert werden.
+
+    *Einwände (12 BE):* Interpretation trennt mit gutem Grund Autor und lyrisches Ich. Viele alte Texte sind anonym überliefert, Volkslieder und Märchen berühren trotzdem. Wirkung entsteht beim Lesen, die Offenheit von Kafkas Texten lebt nicht von biografischen Auskünften. Auch Fiktion erfindet Nichterlebtes: Kleist war kein Dorfrichter. Die Autorin setzt voraus, was sie beweisen will, wenn sie Literatur als Verabredung zwischen Menschen definiert.
+
+    *Differenzierung (10 BE):* zwei Fragen trennen: ob ein Text schön oder klug ist und ob er etwas bezeugt. Für das Erste zählt der Text, für das Zweite der Urheber. Kriterien literarischer Qualität (Stimmigkeit, Originalität, Vielschichtigkeit) lassen sich unabhängig prüfen. Anonyme Märchen haben immerhin menschliche Erzähler, das unterscheidet sie. Außerdem Mischformen: Mensch wählt aus und überarbeitet.
+
+    *Eigenes Urteil (5 BE):* zum Beispiel: Kennzeichnung ist sinnvoll, weil sie den Lesern die Entscheidung überlässt. Ein generelles Werturteil über Texte ohne Kenntnis des Textes ist es nicht.
+
+    **Darstellung (etwa 21 BE):** folgerichtiger Aufbau, Bezug zum Text, genaue Beispiele, abwägender Ton, Richtigkeit.

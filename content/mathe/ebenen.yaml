@@ -1,0 +1,272 @@
+titel: Geraden, Ebenen und Kugeln
+kurz: Gleichungen aufstellen, Lage und Schnitt, Winkel, Abstände
+lernbereich: '13.3'
+vis:
+- id: lage
+  titel: Gerade und Ebene
+  lp: [13.3.K3]
+- id: kugelebene
+  titel: Kugel und Ebene
+  lp: [13.3.K5]
+glossar:
+- [Richtungsvektor, 'Vektor, der die Richtung einer Geraden angibt.']
+- [Normalenvektor, 'Vektor, der senkrecht auf einer Ebene steht.']
+- [Windschief, 'Zwei Geraden, die weder parallel sind noch sich schneiden.']
+- [Lotfußpunkt, 'Punkt auf einer Geraden oder Ebene, der einem gegebenen Punkt am nächsten liegt.']
+- [Hesse'sche Normalform, 'Koordinatenform der Ebene, geteilt durch die Länge des Normalenvektors. Einsetzen eines Punkts liefert (bis auf das Vorzeichen) seinen Abstand.']
+- [Linear abhängig, 'Einer der Vektoren lässt sich als Linearkombination der anderen darstellen. Zwei Vektoren: parallel. Drei Vektoren: in einer Ebene.']
+karten:
+- - Parameterform einer Geraden?
+  - $\vec{X} = \vec{A} + \lambda \cdot \vec{u}$ mit $\lambda \in \mathbb{R}$
+- - Parameterform einer Ebene?
+  - $\vec{X} = \vec{A} + \lambda \cdot \vec{u} + \mu \cdot \vec{v}$ mit nicht parallelen $\vec{u}$, $\vec{v}$
+- - Normalenform einer Ebene?
+  - $\vec{n} \circ (\vec{X} - \vec{A}) = 0$
+- - Wie kommt man von der Parameterform zur Koordinatenform?
+  - $\vec{n} = \vec{u} \times \vec{v}$ berechnen, einen Punkt einsetzen.
+- - Was liest man aus $n_1x_1 + n_2x_2 + n_3x_3 + c = 0$ ab?
+  - Den Normalenvektor $\begin{pmatrix}n_1\\n_2\\n_3\end{pmatrix}$
+- - In der Ebenengleichung fehlt $x_3$. Was bedeutet das?
+  - Die Ebene ist parallel zur $x_3$-Achse.
+- - Gerade und Ebene sind parallel, wenn ...?
+  - '... $\vec{u} \circ \vec{n} = 0$ gilt.'
+- - Zwei Geraden schneiden sich nicht und sind nicht parallel. Wie heißen sie?
+  - Windschief
+- - Winkel zwischen zwei Ebenen?
+  - $\cos\varphi = \frac{|\vec{n_1} \circ \vec{n_2}|}{|\vec{n_1}| \cdot |\vec{n_2}|}$
+- - Winkel zwischen Gerade und Ebene?
+  - $\sin\varphi = \frac{|\vec{u} \circ \vec{n}|}{|\vec{u}| \cdot |\vec{n}|}$
+- - Abstand Punkt–Ebene?
+  - Punkt in die Hesse'sche Normalform einsetzen, Betrag bilden.
+- - Abstand Punkt–Gerade?
+  - Lotfußpunkt $F$ mit $\overrightarrow{PF} \circ \vec{u} = 0$, dann $|\overrightarrow{PF}|$.
+- - Abstand windschiefer Geraden?
+  - Ebene durch die eine Gerade parallel zur anderen, dann Abstand eines Punkts der anderen Geraden von dieser Ebene.
+- - Wie prüfst du die Lage von Kugel und Gerade?
+  - 'Gerade in die Kugelgleichung einsetzen. Zwei Lösungen für $\lambda$: Sekante, eine: Tangente, keine: Die Gerade geht vorbei.'
+- - Kugelgleichung?
+  - $(x_1 - m_1)^2 + (x_2 - m_2)^2 + (x_3 - m_3)^2 = r^2$
+- - Lage Kugel–Ebene?
+  - '$d$ = Abstand von $M$ zur Ebene. $d < r$: Schnittkreis, $d = r$: Tangentialebene, $d > r$: kein gemeinsamer Punkt.'
+- - Radius des Schnittkreises?
+  - $r' = \sqrt{r^2 - d^2}$
+quiz:
+- t: mc
+  f: 'Welche besondere Lage hat die Ebene $E: 2x_1 + 3x_2 - 6 = 0$?'
+  o:
+  - parallel zur $x_3$-Achse
+  - parallel zur $x_1x_2$-Ebene
+  - enthält den Ursprung
+  - parallel zur $x_1$-Achse
+  r: 0
+  e: $x_3$ fehlt, also ist $\vec{n}$ senkrecht zur $x_3$-Achse.
+- t: mc
+  f: 'Welcher Vektor ist ein Normalenvektor von $E: x_1 - 2x_3 + 4 = 0$?'
+  o:
+  - $\begin{pmatrix}1\\0\\-2\end{pmatrix}$
+  - $\begin{pmatrix}1\\-2\\4\end{pmatrix}$
+  - $\begin{pmatrix}1\\-2\\0\end{pmatrix}$
+  - $\begin{pmatrix}2\\0\\1\end{pmatrix}$
+  r: 0
+  e: Fehlende Koordinate bedeutet 0.
+- t: eingabe
+  f: 'Berechne den Abstand des Ursprungs von $E: 2x_1 - x_2 + 2x_3 - 9 = 0$.'
+  antwort:
+  - '3'
+  e: $\frac{|-9|}{\sqrt{4+1+4}} = \frac{9}{3} = 3$
+- t: eingabe
+  f: Welchen Radius hat die Kugel $(x_1 - 1)^2 + x_2^2 + (x_3 + 2)^2 = 49$?
+  antwort:
+  - '7'
+  e: $\sqrt{49} = 7$, Mittelpunkt $(1 \mid 0 \mid -2)$.
+- t: mc
+  f: Richtungsvektor $\vec{u}$ einer Geraden $g$ und Normalenvektor $\vec{n}$ von $E$ erfüllen $\vec{u} \circ \vec{n} = 0$. Ein Punkt von $g$ liegt in $E$. Was gilt?
+  o:
+  - $g$ liegt in $E$.
+  - $g$ ist echt parallel zu $E$.
+  - $g$ steht senkrecht auf $E$.
+  - $g$ schneidet $E$ in genau einem Punkt.
+  r: 0
+  e: 'Parallel und ein gemeinsamer Punkt bedeutet: enthalten.'
+- t: mc
+  f: Wann stehen zwei Ebenen senkrecht aufeinander?
+  o:
+  - Wenn $\vec{n_1} \circ \vec{n_2} = 0$ gilt.
+  - Wenn eine Ebene einen Normalenvektor der anderen als Richtungsvektor enthält.
+  - Wenn $\vec{n_1}$ ein Vielfaches von $\vec{n_2}$ ist.
+  - Wenn $\vec{n_1} \times \vec{n_2} = \vec{0}$ ist.
+  r: [0, 1]
+  e: Vielfache Normalenvektoren bedeuten parallele Ebenen.
+- t: luecke
+  f: Ergänze.
+  text: Eine Kugel mit $r = 5$ und eine Ebene mit Abstand 3 vom Mittelpunkt schneiden sich in einem Kreis mit Radius {0}. Bei Abstand 5 {1} sie sich.
+  luecken:
+  - o:
+    - '4'
+    - '2'
+    - '8'
+    r: 0
+  - o:
+    - berühren
+    - schneiden
+    - verfehlen
+    r: 0
+  e: $\sqrt{25 - 9} = 4$
+- t: fehler
+  f: 'Schnitt von $g: \vec{X} = \begin{pmatrix}1\\0\\2\end{pmatrix} + \lambda\begin{pmatrix}1\\1\\-1\end{pmatrix}$ mit $E: x_1 + x_2 + x_3 - 5 = 0$. Wo ist der Fehler?'
+  schritte:
+  - $(1 + \lambda) + \lambda + (2 - \lambda) - 5 = 0$
+  - $\lambda - 2 = 0$
+  - $\lambda = 2$
+  - $S(3 \mid 2 \mid 4)$
+  r: 3
+  e: 'Dritte Koordinate: $2 - 2 = 0$, also $S(3 \mid 2 \mid 0)$.'
+- t: sortieren
+  f: Lage zweier Geraden bestimmen. Ordne die Schritte.
+  schritte:
+  - Sind die Richtungsvektoren Vielfache voneinander?
+  - 'Wenn nein: Geradengleichungen gleichsetzen'
+  - Zwei Gleichungen nach $\lambda$ und $\mu$ lösen
+  - Dritte Gleichung prüfen
+  - 'Stimmt sie: Schnittpunkt, sonst windschief'
+  e: Bei Vielfachen prüft man stattdessen, ob ein Punkt der einen auf der anderen liegt.
+- t: eingabe
+  f: Berechne den Winkel (in Grad) zwischen den Ebenen $x_1 + x_2 = 1$ und $x_1 = 4$.
+  antwort:
+  - '45'
+  - 45°
+  e: $\cos\varphi = \frac{1}{\sqrt{2}}$
+- t: mc
+  f: Drei Vektoren sind linear abhängig. Was heißt das anschaulich?
+  o:
+  - Sie lassen sich so verschieben, dass sie in einer Ebene liegen.
+  - Sie sind alle gleich lang.
+  - Sie stehen senkrecht aufeinander.
+  - Sie spannen einen Spat mit positivem Volumen auf.
+  r: 0
+  e: Das Volumen des Spats ist dann 0.
+aufgaben:
+- n: leicht
+  titel: Gleichungen aufstellen
+  lp: [13.3.K1, 13.3.K2]
+  text: |
+    Gegeben sind $A(1 \mid 0 \mid 2)$, $B(3 \mid 1 \mid 1)$ und $C(0 \mid 2 \mid 3)$.
+
+    a) Stelle eine Gleichung der Geraden $AB$ auf und prüfe, ob $P(7 \mid 3 \mid -1)$ darauf liegt.
+
+    b) Stelle die Ebene $E$ durch $A$, $B$, $C$ in Parameterform und in Koordinatenform auf.
+
+    c) Beschreibe die besondere Lage von $F: x_1 + x_3 = 4$.
+  tipps:
+  - $\overrightarrow{AB} = \begin{pmatrix}2\\1\\-1\end{pmatrix}$, $\overrightarrow{AC} = \begin{pmatrix}-1\\2\\1\end{pmatrix}$
+  - $\vec{n} = \overrightarrow{AB} \times \overrightarrow{AC}$
+  loesung: |
+    a) $\vec{X} = \begin{pmatrix}1\\0\\2\end{pmatrix} + \lambda\begin{pmatrix}2\\1\\-1\end{pmatrix}$. Für $\lambda = 3$ ergibt sich $(7 \mid 3 \mid -1)$, also liegt $P$ auf der Geraden.
+
+    b) $E: \vec{X} = \begin{pmatrix}1\\0\\2\end{pmatrix} + \lambda\begin{pmatrix}2\\1\\-1\end{pmatrix} + \mu\begin{pmatrix}-1\\2\\1\end{pmatrix}$. $\vec{n} = \begin{pmatrix}1 + 2\\1 - 2\\4 + 1\end{pmatrix} = \begin{pmatrix}3\\-1\\5\end{pmatrix}$. $A$ einsetzen: $3 + 10 = 13$. $E: 3x_1 - x_2 + 5x_3 - 13 = 0$. Kontrolle mit $B$: $9 - 1 + 5 = 13$.
+
+    c) $x_2$ fehlt: $F$ ist parallel zur $x_2$-Achse und schneidet die $x_1$- und die $x_3$-Achse jeweils bei 4.
+- n: leicht
+  titel: Lineare Abhängigkeit
+  lp: [13.3.K1]
+  text: |
+    Untersuche auf lineare Abhängigkeit und stelle, falls möglich, $\vec{c}$ als Linearkombination von $\vec{a}$ und $\vec{b}$ dar.
+
+    a) $\vec{a} = \begin{pmatrix}1\\2\\0\end{pmatrix}$, $\vec{b} = \begin{pmatrix}0\\1\\1\end{pmatrix}$, $\vec{c} = \begin{pmatrix}2\\1\\-3\end{pmatrix}$
+
+    b) $\vec{a}$, $\vec{b}$ wie oben, $\vec{c} = \begin{pmatrix}1\\0\\1\end{pmatrix}$
+  tipps:
+  - $r\vec{a} + s\vec{b} = \vec{c}$ liefert drei Gleichungen.
+  - Aus der ersten Zeile folgt sofort $r$.
+  loesung: |
+    a) $r = 2$, $s = -3$, zweite Zeile: $4 - 3 = 1$ stimmt. $\vec{c} = 2\vec{a} - 3\vec{b}$, linear abhängig. Die drei Vektoren liegen in einer Ebene.
+
+    b) $r = 1$, $s = 1$, zweite Zeile: $2 + 1 = 3 \ne 0$. Keine Darstellung möglich. Weil $\vec{a}$ und $\vec{b}$ nicht parallel sind, sind alle drei linear unabhängig.
+- n: mittel
+  titel: Lage zweier Geraden
+  lp: [13.3.K3, 13.3.K4]
+  text: |
+    $g: \vec{X} = \begin{pmatrix}1\\2\\0\end{pmatrix} + \lambda\begin{pmatrix}1\\-1\\2\end{pmatrix}$ und $h: \vec{X} = \begin{pmatrix}2\\3\\6\end{pmatrix} + \mu\begin{pmatrix}2\\1\\1\end{pmatrix}$
+
+    a) Zeige, dass $g$ und $h$ windschief sind.
+
+    b) Berechne ihren Abstand.
+  tipps:
+  - Die Richtungsvektoren sind keine Vielfachen. Gleichsetzen.
+  - $\vec{n} = \begin{pmatrix}1\\-1\\2\end{pmatrix} \times \begin{pmatrix}2\\1\\1\end{pmatrix}$
+  - Hilfsebene durch $g$ parallel zu $h$.
+  loesung: |
+    a) Nicht parallel, da $\begin{pmatrix}2\\1\\1\end{pmatrix}$ kein Vielfaches von $\begin{pmatrix}1\\-1\\2\end{pmatrix}$ ist. Gleichsetzen: $1 + \lambda = 2 + 2\mu$ und $2 - \lambda = 3 + \mu$. Addieren: $3 = 5 + 3\mu$, $\mu = -\frac{2}{3}$, $\lambda = -\frac{1}{3}$. Dritte Zeile: $-\frac{2}{3}$ gegen $6 - \frac{2}{3} = \frac{16}{3}$. Widerspruch, also windschief.
+
+    b) $\vec{n} = \begin{pmatrix}-1 - 2\\4 - 1\\1 + 2\end{pmatrix} = \begin{pmatrix}-3\\3\\3\end{pmatrix}$, einfacher $\begin{pmatrix}-1\\1\\1\end{pmatrix}$. Hilfsebene durch $(1 \mid 2 \mid 0)$: $-x_1 + x_2 + x_3 - 1 = 0$. $(2 \mid 3 \mid 6)$ einsetzen: $\frac{|-2 + 3 + 6 - 1|}{\sqrt{3}} = \frac{6}{\sqrt{3}} = 2\sqrt{3} \approx 3{,}46$.
+- n: mittel
+  titel: Spiegelpunkt und Schnittwinkel
+  lp: [13.3.K3, 13.3.K4]
+  text: |
+    Gegeben sind $E: x_1 + 2x_2 - 2x_3 + 3 = 0$ und $P(4 \mid 3 \mid -2)$.
+
+    a) Berechne den Abstand von $P$ zu $E$.
+
+    b) Bestimme den Lotfußpunkt und den Spiegelpunkt $P'$ von $P$ bezüglich $E$.
+
+    c) Bestimme die Schnittgerade von $E$ mit $F: x_1 - x_3 = 0$ und den Schnittwinkel.
+  tipps:
+  - 'Lotgerade: Richtungsvektor ist der Normalenvektor.'
+  - $\overrightarrow{PP'} = 2\overrightarrow{PF}$
+  - Bei der Schnittgeraden eine Koordinate als Parameter wählen, zum Beispiel $x_3 = \lambda$.
+  loesung: |
+    a) $\frac{|4 + 6 + 4 + 3|}{3} = \frac{17}{3}$.
+
+    b) $(4 + \lambda) + 2(3 + 2\lambda) - 2(-2 - 2\lambda) + 3 = 17 + 9\lambda = 0$, $\lambda = -\frac{17}{9}$. $F(\frac{19}{9} \mid -\frac{7}{9} \mid \frac{16}{9})$. $P'$ mit $\lambda = -\frac{34}{9}$: $P'(\frac{2}{9} \mid -\frac{41}{9} \mid \frac{50}{9})$.
+
+    c) $x_1 = x_3 = \lambda$: $\lambda + 2x_2 - 2\lambda + 3 = 0$, $x_2 = \frac{\lambda - 3}{2}$. $s: \vec{X} = \begin{pmatrix}0\\-1{,}5\\0\end{pmatrix} + \lambda\begin{pmatrix}1\\0{,}5\\1\end{pmatrix}$. $\cos\varphi = \frac{|1 + 2|}{3 \cdot \sqrt{2}} = \frac{1}{\sqrt{2}}$, $\varphi = 45°$.
+- n: abitur
+  titel: Solarpanel und Baum
+  lp: [13.3.K2, 13.3.K3, 13.3.K4, 13.3.K6]
+  text: |
+    Ein rechteckiges Solarfeld hat die Eckpunkte $A(0 \mid 0 \mid 1)$, $B(6 \mid 0 \mid 1)$, $C(6 \mid 4 \mid 4)$ und $D(0 \mid 4 \mid 4)$ (in Metern, Boden: $x_3 = 0$).
+
+    a) Bestimme eine Gleichung der Ebene $E$, in der das Feld liegt, in Koordinatenform und beschreibe ihre besondere Lage. **(4 BE)**
+
+    b) Berechne den Neigungswinkel gegen den Boden und den Flächeninhalt des Felds. **(4 BE)**
+
+    c) Das Sonnenlicht fällt in Richtung $\vec{s} = \begin{pmatrix}1\\2\\-3\end{pmatrix}$ ein. Berechne, wo der Schatten der Baumspitze $S(1 \mid -1 \mid 8)$ auf die Ebene $E$ trifft, und entscheide, ob er auf dem Solarfeld liegt. **(5 BE)**
+
+    d) Eine Wartungsdrohne fliegt parallel zum Solarfeld im Abstand 2 m darüber. Gib eine Gleichung der Ebene an, in der sie fliegt. **(3 BE)**
+  tipps:
+  - $\overrightarrow{AB} = \begin{pmatrix}6\\0\\0\end{pmatrix}$, $\overrightarrow{AD} = \begin{pmatrix}0\\4\\3\end{pmatrix}$
+  - 'Neigungswinkel: Winkel zwischen den Normalenvektoren.'
+  - $|\vec{n}| = 5$. Beim Verschieben ändert sich nur die Konstante.
+  loesung: |
+    a) $\vec{n} = \begin{pmatrix}0\\-18\\24\end{pmatrix}$, einfacher $\begin{pmatrix}0\\-3\\4\end{pmatrix}$. $A$ einsetzen: $E: -3x_2 + 4x_3 - 4 = 0$. Parallel zur $x_1$-Achse.
+
+    b) $\cos\alpha = \frac{4}{5}$, $\alpha \approx 36{,}9°$. $|\overrightarrow{AB}| \cdot |\overrightarrow{AD}| = 6 \cdot 5 = 30\ m^2$.
+
+    c) $\vec{X} = \begin{pmatrix}1\\-1\\8\end{pmatrix} + \lambda\begin{pmatrix}1\\2\\-3\end{pmatrix}$ in $E$: $-3(-1 + 2\lambda) + 4(8 - 3\lambda) - 4 = 31 - 18\lambda = 0$, $\lambda = \frac{31}{18}$. Punkt $(\frac{49}{18} \mid \frac{22}{9} \mid \frac{17}{6}) \approx (2{,}72 \mid 2{,}44 \mid 2{,}83)$. Es ist $0 \le 2{,}72 \le 6$ und $0 \le 2{,}44 \le 4$, also liegt der Schatten auf dem Feld.
+
+    d) $\frac{-3x_2 + 4x_3 - 4}{5} = 2$ (oben, weil $n_3 > 0$ ist): $-3x_2 + 4x_3 - 14 = 0$.
+- n: abitur
+  titel: Kugel im Raum
+  lp: [13.3.K5, 13.3.K3, 13.3.K6]
+  text: |
+    Gegeben sind die Kugel $K$ mit Mittelpunkt $M(1 \mid 2 \mid 3)$ und Radius 6 sowie die Ebene $E: 2x_1 + x_2 + 2x_3 + 2 = 0$.
+
+    a) Gib eine Gleichung von $K$ an und prüfe die Lage von $Q(5 \mid 6 \mid 1)$ zur Kugel. **(3 BE)**
+
+    b) Zeige, dass $E$ die Kugel in einem Kreis schneidet, und berechne Mittelpunkt und Radius des Schnittkreises. **(6 BE)**
+
+    c) Bestimme die Tangentialebene an $K$ im Punkt $Q$. **(3 BE)**
+
+    d) Eine zweite Kugel um $M$ soll $E$ genau berühren. Gib ihren Radius an und begründe. **(2 BE)**
+  tipps:
+  - $|\overrightarrow{MQ}|$ mit dem Radius vergleichen.
+  - $d(M; E) = \frac{|2 + 2 + 6 + 2|}{3}$
+  - Der Radius $\overrightarrow{MQ}$ steht senkrecht auf der Tangentialebene.
+  loesung: |
+    a) $(x_1 - 1)^2 + (x_2 - 2)^2 + (x_3 - 3)^2 = 36$. $Q$: $16 + 16 + 4 = 36$, $Q$ liegt auf der Kugel.
+
+    b) $d = \frac{12}{3} = 4 < 6$, also Schnittkreis mit $r' = \sqrt{36 - 16} = 2\sqrt{5}$. Mittelpunkt: Lot $\vec{X} = \begin{pmatrix}1\\2\\3\end{pmatrix} + \lambda\begin{pmatrix}2\\1\\2\end{pmatrix}$ in $E$: $12 + 9\lambda = 0$, $\lambda = -\frac{4}{3}$, $M'(-\frac{5}{3} \mid \frac{2}{3} \mid \frac{1}{3})$.
+
+    c) $\overrightarrow{MQ} = \begin{pmatrix}4\\4\\-2\end{pmatrix}$, Normalenvektor $\begin{pmatrix}2\\2\\-1\end{pmatrix}$. $Q$ einsetzen: $10 + 12 - 1 = 21$. $T: 2x_1 + 2x_2 - x_3 - 21 = 0$.
+
+    d) $r = 4$. Bei Berührung ist der Radius gleich dem Abstand von $M$ zur Ebene.

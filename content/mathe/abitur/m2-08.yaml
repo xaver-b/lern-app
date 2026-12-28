@@ -1,0 +1,20 @@
+id: m2-08
+satz: 2
+bereich: Stochastik
+gruppe: A2
+titel: Zufälliges Team
+einleitung: |
+  In einer Gruppe von acht Personen spielen drei ein Instrument. Vier Personen werden zufällig ausgewählt.
+teile:
+- nr: a
+  text: |
+    Berechne die Wahrscheinlichkeit dafür, dass genau zwei der ausgewählten Personen ein Instrument spielen.
+  be: 3
+  loesung: |
+    $\frac{\binom{3}{2} \cdot \binom{5}{2}}{\binom{8}{4}}$ (1 BE) $= \frac{3 \cdot 10}{70}$ (1 BE) $= \frac{3}{7}$ (1 BE).
+- nr: b
+  text: |
+    Gib im Sachzusammenhang ein Ereignis an, dessen Wahrscheinlichkeit mit $1 - \frac{\binom{5}{4}}{\binom{8}{4}}$ berechnet werden kann.
+  be: 2
+  loesung: |
+    Der Bruch ist die Wahrscheinlichkeit, dass niemand ein Instrument spielt (1 BE). Das Ereignis lautet: „Mindestens eine der ausgewählten Personen spielt ein Instrument.“ (1 BE)

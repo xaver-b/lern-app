@@ -1,0 +1,212 @@
+titel: Künstliche Intelligenz
+kurz: Wissensbasierte Systeme mit Prolog, neuronale Netze, k-Means und Verantwortung.
+lernbereich: '13.2'
+vis:
+  - { id: kmeans, titel: k-Means, lp: [13.2.K6, 13.2.K7, 13.2.K9, 13.2.I3] }
+  - { id: netz, titel: Neuronales Netz, lp: [13.2.K4, 13.2.K5, 13.2.I2] }
+  - { id: inferenz, titel: Inferenzmaschine, lp: [13.2.K3, 13.2.K2, 13.2.I1] }
+glossar:
+  - [Wissensbasis, 'Sammlung von Fakten und Regeln über einen Ausschnitt der Welt.']
+  - [Inferenzmaschine, 'Programm, das aus einer Wissensbasis neue Aussagen ableitet.']
+  - [Prädikat, 'Eigenschaft oder Beziehung, über die Fakten und Regeln etwas aussagen.']
+  - [Fakt, Aussage in der Wissensbasis ohne Bedingung.]
+  - [Regel, 'Aussage in der Wissensbasis, die nur unter Bedingungen gilt.']
+  - [Backtracking, 'Zurückgehen zur letzten Entscheidung, wenn ein Weg nicht zum Ziel führt.']
+  - [Überwachtes Lernen, 'Lernen aus Beispielen mit bekannter richtiger Antwort.']
+  - [Unüberwachtes Lernen, 'Finden von Strukturen in Daten ohne vorgegebene Antworten.']
+  - [Bestärkendes Lernen, 'Lernen durch Belohnung und Strafe beim Handeln in einer Umgebung.']
+  - [Clustering, 'Einteilen ähnlicher Datenpunkte in Gruppen.']
+  - [k-Means, 'Verfahren, das Punkte abwechselnd dem nächsten Zentrum zuordnet und die Zentren in den Schwerpunkt verschiebt.']
+  - [Neuron, 'Baustein eines Netzes: bildet die gewichtete Summe und wendet eine Aktivierungsfunktion an.']
+  - [Aktivierungsfunktion, 'Funktion, die aus der gewichteten Summe die Ausgabe eines Neurons macht.']
+  - [Forward Propagation, 'Berechnung der Ausgabe eines Netzes Schicht für Schicht von vorne nach hinten.']
+  - [Kostenfunktion, 'Maß für die Abweichung zwischen Ausgabe und Sollwert.']
+  - [Fehlerrückführung, 'Verfahren, das von der Ausgabe rückwärts bestimmt, wie Gewichte zu ändern sind. Englisch: Backpropagation.']
+  - [Hyperparameter, 'Vor dem Training festgelegte Einstellung, zum Beispiel Zahl der Schichten oder Lernrate.']
+  - [Überanpassung, 'Ein Modell hat die Trainingsdaten auswendig gelernt und versagt bei neuen Daten.']
+karten:
+  - [Woraus besteht ein wissensbasiertes System?, Aus Wissensbasis und Inferenzmaschine.]
+  - [Unterschied zwischen Fakt und Regel in Prolog?, 'Ein Fakt gilt immer. Eine Regel gilt nur, wenn die Bedingungen hinter `:-` erfüllt sind.']
+  - [Wie erkennst du in Prolog eine Variable?, Sie beginnt mit einem Großbuchstaben.]
+  - [Was ist Backtracking?, 'Scheitert ein Teilziel, geht die Inferenzmaschine zur letzten Entscheidung zurück und probiert die nächste Möglichkeit.']
+  - [Unterschied zwischen überwachtem und unüberwachtem Lernen?, 'Überwacht: Daten mit richtiger Antwort. Unüberwacht: Daten ohne, es werden Strukturen gesucht.']
+  - [Was ist bestärkendes Lernen?, 'Ein System probiert Handlungen aus und bekommt Belohnung oder Strafe.']
+  - [Nenne die zwei Schritte in jedem Durchlauf von k-Means., 'Punkte dem nächsten Zentrum zuordnen, dann Zentren in den Schwerpunkt verschieben.']
+  - [Wozu dient die Ellbogenmethode?, 'Zum Finden eines passenden k: Ab dem Ellbogen sinkt die Summe der quadrierten Abstände nur noch wenig.']
+  - [Was berechnet ein Neuron?, Die gewichtete Summe seiner Eingaben und darauf die Aktivierungsfunktion.]
+  - [Was macht die Heaviside-Funktion mit Schwellenwert?, 'Sie liefert 1, wenn die Summe den Schwellenwert erreicht, sonst 0.']
+  - [Wozu dient die Kostenfunktion?, 'Sie misst, wie stark die Ausgabe vom Sollwert abweicht. Training macht sie möglichst klein.']
+  - [Was ist das Ziel der Fehlerrückführung?, 'Alle Gewichte so anzupassen, dass die Kosten sinken.']
+  - [Unterschied zwischen Parameter und Hyperparameter?, 'Parameter wie Gewichte werden gelernt. Hyperparameter wie die Zahl der Schichten legt man vorher fest.']
+  - [Woran erkennst du Überanpassung?, 'Sehr gutes Ergebnis bei Trainingsdaten, deutlich schlechteres bei Testdaten.']
+  - [Warum können Lernverfahren unfair sein?, 'Sie übernehmen Verzerrungen aus den Trainingsdaten.']
+quiz:
+  - { t: eingabe, f: 'Ein Neuron mit Identität hat die Gewichte 0,5 und −2, die Eingaben sind 4 und 1. Wie lautet die Ausgabe?', antwort: ['0'], e: '$0{,}5 \cdot 4 - 2 \cdot 1 = 0$.' }
+  - { t: mc, f: 'Welche logische Funktion berechnet ein Neuron mit Heaviside, Gewichten 1 und 1 und Schwellenwert 1,5?', o: [AND, OR, XOR, NAND], r: 0, e: 'Nur bei 1 und 1 erreicht die Summe 2 den Schwellenwert.' }
+  - { t: mc, f: 'Welche Anfrage liefert alle Kinder von Ida?', o: ['`?- elternteil(ida, X).`', '`?- elternteil(X, ida).`', '`?- elternteil(Ida, x).`', '`?- vorfahr(ida, X).`'], r: 0, e: 'Der erste Platz ist der Elternteil. `vorfahr` würde auch Enkel liefern, `Ida` großgeschrieben wäre eine Variable.' }
+  - t: sortieren
+    f: Bringe die Schritte von k-Means in die richtige Reihenfolge.
+    schritte: [k festlegen, Startzentren wählen, Punkte dem nächsten Zentrum zuordnen, Zentren in den Schwerpunkt verschieben, 'Zuordnen und Verschieben wiederholen, bis sich nichts mehr ändert']
+    e: Zuordnen und Verschieben wechseln sich ab.
+  - { t: eingabe, f: 'Ein Cluster enthält (2|1), (4|5) und (6|3). Wie lautet der Schwerpunkt? Schreibe x|y.', antwort: ['4|3', '(4|3)'], e: 'x: (2 + 4 + 6) : 3 = 4, y: (1 + 5 + 3) : 3 = 3.' }
+  - { t: mc, f: 'Ein Netz erkennt 99 % der Trainingsbilder, aber nur 61 % der Testbilder. Was hilft am ehesten?', o: ['Noch länger mit denselben Bildern trainieren', 'Mehr Schichten einbauen', 'Mehr und vielfältigere Trainingsbilder verwenden', 'Die Testbilder mittrainieren'], r: 2, e: 'Das ist Überanpassung. Testdaten mitzutrainieren würde nur das Messergebnis schönen.' }
+  - t: fehler
+    f: Welche Zeile dieser Wissensbasis ist falsch?
+    schritte: ['`strecke(ahof, birk).`', '`strecke(birk, cella).`', '`erreichbar(X, Y) :- strecke(X, Y).`', '`erreichbar(X, Y) :- strecke(X, Z), erreichbar(X, Y).`']
+    r: 3
+    e: 'Es muss mit `erreichbar(Z, Y)` weitergehen. So fragt die Regel immer wieder dasselbe und endet nicht.'
+  - { t: mc, f: 'Welche Lernart passt? Ein Programm lernt Schach, indem es gegen sich selbst spielt und nur erfährt, wer gewonnen hat.', o: ['überwacht', 'unüberwacht', 'bestärkend'], r: 2, e: 'Das Spielergebnis wirkt als Belohnung.' }
+  - { t: mc, f: 'Was passiert bei k-Means mit k gleich der Anzahl aller verschiedenen Punkte im besten Fall?', o: ['Die Summe der quadrierten Abstände ist 0.', 'Das Verfahren endet nie.', 'Alle Punkte landen in einem Cluster.', 'Die Einteilung ist besonders aussagekräftig.'], r: 0, e: 'Jeder Punkt ist sein eigenes Zentrum. Das sagt über Gruppen nichts mehr aus.' }
+  - t: luecke
+    f: Ergänze den Text zum Training.
+    text: 'Bei der {0} wird die Ausgabe berechnet. Die {1} misst den Fehler. Danach passt die {2} die Gewichte an.'
+    luecken: [{ o: [Forward Propagation, Fehlerrückführung, Inferenz], r: 0 }, { o: [Kostenfunktion, Aktivierungsfunktion, Heaviside-Funktion], r: 0 }, { o: [Fehlerrückführung, Forward Propagation, Eingabeschicht], r: 0 }]
+    e: Diese drei Schritte wiederholen sich beim Training viele Male.
+  - { t: mc, f: 'Welche Größen sind Hyperparameter?', o: [Lernrate, Gewichte, Zahl der verdeckten Schichten, Ausgabe des Netzes], r: [0, 2], e: 'Gewichte werden gelernt, die Ausgabe ist das Ergebnis.' }
+  - { t: eingabe, f: 'Die Ausgaben eines Netzes sind 0,8 und 0,1, die Sollwerte 1 und 0. Berechne die Summe der quadrierten Abweichungen.', antwort: ['0,05', '0.05'], e: '$(-0{,}2)^2 + 0{,}1^2 = 0{,}04 + 0{,}01 = 0{,}05$.' }
+aufgaben:
+  - n: leicht
+    titel: Bahnstrecken als Wissensbasis
+    lp: [13.2.K1, 13.2.K2, 13.2.I1]
+    text: |
+      Auf einer Nebenstrecke fahren Züge nur in eine Richtung: von Ahof nach Birk, von Birk nach Cella, von Cella nach Dorn und von Birk nach Eich.
+
+      a) Schreibe die Wissensbasis in Prolog. b) Ergänze ein Prädikat `erreichbar(X, Y)`, das auch Fahrten über mehrere Stationen findet. c) Formuliere die Anfrage „Welche Orte erreicht man von Ahof aus?“ und gib das Ergebnis an.
+    tipps: ['Namen beginnen klein: `strecke(ahof, birk).`', 'Du brauchst eine direkte und eine rekursive Regel.']
+    loesung: |
+      ```prolog
+      @bahn
+      ```
+
+      c) `?- erreichbar(ahof, X).` liefert birk, cella, eich, dorn.
+  - n: leicht
+    titel: Forward Propagation
+    lp: [13.2.K4, 13.2.I2]
+    text: |
+      Ein Netz hat zwei Eingaben, zwei verdeckte Neuronen und eine Ausgabe. Verdeckte Neuronen und Ausgabe nutzen Heaviside. Das Neuron $h_1$ hat die Gewichte 1 und 1 und den Schwellenwert 0,5, $h_2$ hat die Gewichte 1 und 1 und den Schwellenwert 1,5. Die Ausgabe hat die Gewichte 1 (von $h_1$) und −1 (von $h_2$) und den Schwellenwert 0,5.
+
+      Berechne die Ausgabe für alle vier Eingaben aus 0 und 1 und benenne die logische Funktion.
+    tipps: ['Rechne zuerst beide verdeckten Neuronen aus.', 'Lege eine Tabelle an.']
+    loesung: |
+      | $x_1$ | $x_2$ | $h_1$ | $h_2$ | Summe | Ausgabe |
+      |---|---|---|---|---|---|
+      | 0 | 0 | 0 | 0 | 0 | 0 |
+      | 0 | 1 | 1 | 0 | 1 | 1 |
+      | 1 | 0 | 1 | 0 | 1 | 1 |
+      | 1 | 1 | 1 | 1 | 0 | 0 |
+
+      Das Netz berechnet XOR.
+  - n: mittel
+    titel: k-Means mit schlechtem Start
+    lp: [13.2.K6, 13.2.K7, 13.2.I3]
+    text: |
+      Punkte: A (1|1), B (1|5), C (3|3), D (7|3), E (9|1), F (9|5). Es ist $k = 2$.
+
+      a) Führe k-Means mit den Startzentren A und B durch. Bei gleichem Abstand gehört ein Punkt zum ersten Zentrum. b) Berechne die Summe der quadrierten Abstände zum jeweiligen Zentrum. c) Vergleiche mit der Einteilung {A, B, C} und {D, E, F} und erläutere, was man daraus für die Praxis lernt.
+
+      d) Bei einem anderen Datensatz sind die kleinsten Summen für $k = 1, 2, 3, 4$: 195,4; 71,7; 11,3; 7,3. Begründe, welches $k$ du wählst.
+    tipps: ['C und D sind von beiden Startzentren gleich weit entfernt.', 'Neue Zentren nach dem ersten Durchlauf: (5|2) und (5|5).', 'Zentren der anderen Einteilung: $(\frac{5}{3}|3)$ und $(\frac{25}{3}|3)$.']
+    loesung: |
+      a) Durchlauf 1: E liegt näher an A (64 gegen 80), F näher an B. C und D sind gleich weit entfernt und kommen zu A. Cluster 1: A, C, D, E, Cluster 2: B, F. Neue Zentren: (5|2) und (5|5). Durchlauf 2: Die Zuordnung ändert sich nicht (zum Beispiel C: 5 gegen 8). Das Verfahren endet.
+
+      b) Cluster 1: 17 + 5 + 5 + 17 = 44. Cluster 2: 16 + 16 = 32. Zusammen **76**.
+
+      c) Dort hat jedes Cluster die Summe $\frac{32}{3} \approx 10{,}67$, zusammen rund **21,3**. Diese Einteilung ist deutlich besser. k-Means endet also manchmal in einer schlechten Lösung. In der Praxis startet man mehrmals mit verschiedenen Zentren und nimmt das Ergebnis mit der kleinsten Summe.
+
+      d) $k = 3$. Von 1 bis 3 sinkt die Summe jeweils stark, der Schritt zu 4 bringt nur noch 4,0. Der Ellbogen liegt bei 3.
+  - n: mittel
+    titel: Rohdaten aufbereiten und gruppieren
+    lp: [13.2.K9, 13.2.K6, 13.2.K8]
+    text: |
+      Ein Fahrradverleih hat zu vier Kunden die Zahl der Fahrten pro Jahr und die mittlere Strecke in Metern notiert:
+
+      | | Anna | Ben | Cem | Dana |
+      |---|---|---|---|---|
+      | Fahrten | 10 | 50 | 12 | 48 |
+      | Strecke in m | 2000 | 2400 | 6000 | 5600 |
+
+      a) Berechne ohne Aufbereitung die quadrierten Abstände von Anna zu Ben und zu Cem und erläutere das Problem.
+
+      b) Skaliere beide Merkmale auf 0 bis 1.
+
+      c) Führe mit den skalierten Werten k-Means mit $k = 2$ und den Startzentren Anna und Ben durch. Deute das Ergebnis und nenne die Lernart.
+    tipps: ['$x'' = \frac{x - min}{max - min}$, für jedes Merkmal einzeln.', 'Fahrten: min 10, max 50. Strecke: min 2000, max 6000.', 'Runde auf zwei Nachkommastellen.']
+    loesung: |
+      a) Anna–Ben: $40^2 + 400^2 = 161\,600$. Anna–Cem: $2^2 + 4000^2 = 16\,000\,004$. Die Strecke in Metern bestimmt den Abstand fast allein, die Zahl der Fahrten spielt keine Rolle.
+
+      b)
+
+      | | Anna | Ben | Cem | Dana |
+      |---|---|---|---|---|
+      | Fahrten | 0 | 1 | 0,05 | 0,95 |
+      | Strecke | 0 | 0,1 | 1 | 0,9 |
+
+      c) Durchlauf 1: Cem hat zu Anna den quadrierten Abstand $0{,}05^2 + 1^2 \approx 1{,}00$ und zu Ben $0{,}95^2 + 0{,}9^2 \approx 1{,}71$, gehört also zu Anna. Dana hat zu Anna $0{,}95^2 + 0{,}9^2 \approx 1{,}71$ und zu Ben $0{,}05^2 + 0{,}8^2 \approx 0{,}64$, gehört also zu Ben. Neue Zentren: (0,025|0,5) und (0,975|0,5). Durchlauf 2: Die Zuordnung bleibt gleich, das Verfahren endet.
+
+      Deutung: Anna und Cem fahren selten, Ben und Dana oft. Es ist unüberwachtes Lernen, denn es gibt keine vorgegebenen Gruppen. Mit anderen Startzentren könnte auch die Einteilung nach Strecke herauskommen, deshalb sollte man mehrmals starten.
+  - n: mittel
+    titel: Rätsel mit Backtracking
+    lp: [13.2.K2, 13.2.K3]
+    text: |
+      Ada, Bea und Cem haben je ein anderes Haustier: Hund, Katze oder Vogel. Ada hat keinen Hund. Bea hat weder Hund noch Vogel.
+
+      a) Schreibe das Rätsel als Prolog-Regel `loesung(Ada, Bea, Cem)`. b) Gib die Lösung an. c) Beschreibe, wie die Inferenzmaschine mit der ersten Belegung Ada = hund umgeht.
+    tipps: ['Drei Fakten `tier(…)`, dann alle Bedingungen mit Komma verbinden.', '`\=` bedeutet verschieden.']
+    loesung: |
+      a)
+
+      ```prolog
+      @raetsel
+      ```
+
+      b) Ada hat den Vogel, Bea die Katze, Cem den Hund.
+
+      c) Zuerst werden alle drei Variablen mit hund belegt. `Ada \= Bea` scheitert, also geht die Maschine zur letzten Entscheidung zurück und probiert andere Werte für Cem, dann für Bea. Auch bei verschiedenen Tieren scheitert später `Ada \= hund`. Erst wenn alle Möglichkeiten mit Ada = hund erschöpft sind, wird Ada = katze probiert.
+  - n: abitur
+    titel: Obst sortieren
+    lp: [13.2.K4, 13.2.K5, 13.2.K8, 13.2.K9, 13.2.I2]
+    text: |
+      Ein Netz mit Identität als Aktivierung soll anhand von zwei Messwerten den Reifegrad von Äpfeln schätzen. Es hat zwei Eingaben, zwei verdeckte Neuronen $h_1$ (Gewichte 2 und −1) und $h_2$ (Gewichte 1 und 4) und eine Ausgabe $o$ (Gewicht 3 von $h_1$ und −0,5 von $h_2$).
+
+      a) Berechne die Ausgabe für die Eingabe (1; 0,5) und die Kosten $K = (o - t)^2$ bei Sollwert $t = 2$. **(3 BE)**
+
+      b) Untersuche durch Rechnung, ob die Kosten sinken, wenn das Gewicht 3 auf 2,4 geändert wird, und erläutere damit die Zielsetzung der Fehlerrückführung. **(4 BE)**
+
+      c) Beim Training wurden diese Kosten gemessen. Deute den Verlauf und schlage zwei Maßnahmen vor. **(5 BE)**
+
+      | Epoche | 10 | 50 | 100 | 200 | 400 |
+      |---|---|---|---|---|---|
+      | Trainingsdaten | 0,90 | 0,40 | 0,22 | 0,09 | 0,01 |
+      | Testdaten | 0,95 | 0,47 | 0,31 | 0,38 | 0,66 |
+
+      d) Begründe, zu welcher Lernart das Verfahren gehört, und erläutere einen Schritt, mit dem man die Messwerte vor dem Training aufbereiten sollte. **(3 BE)**
+    tipps: ['$h_1 = 2 \cdot 1 - 1 \cdot 0{,}5$', 'Vergleiche bei c) die beiden Zeilen ab Epoche 100.', 'Sind Sollwerte vorhanden?']
+    loesung: |
+      a) $h_1 = 2 - 0{,}5 = 1{,}5$, $h_2 = 1 + 4 \cdot 0{,}5 = 3$, $o = 3 \cdot 1{,}5 - 0{,}5 \cdot 3 = 3$, $K = (3 - 2)^2 = 1$.
+
+      b) $o = 2{,}4 \cdot 1{,}5 - 1{,}5 = 2{,}1$, $K = 0{,}1^2 = 0{,}01$. Die Kosten sinken. Die Fehlerrückführung bestimmt für jedes Gewicht, in welche Richtung und wie stark es geändert werden muss, damit genau das passiert.
+
+      c) Bis etwa Epoche 100 sinken beide Werte, das Netz lernt. Danach sinken die Kosten nur noch bei den Trainingsdaten, bei den Testdaten steigen sie. Das ist Überanpassung: Das Netz lernt Einzelheiten der Trainingsbeispiele auswendig. Maßnahmen: Training bei etwa 100 Epochen beenden, mehr und vielfältigere Trainingsdaten sammeln. Auch ein kleineres Netz wäre möglich.
+
+      d) Überwachtes Lernen, weil zu jedem Apfel ein Sollwert vorliegt. Beide Messwerte sollten auf eine ähnliche Größenordnung skaliert werden, damit nicht einer allein die Summe bestimmt.
+
+      Bewertung: a) verdeckte Neuronen 1 BE, Ausgabe 1 BE, Kosten 1 BE. b) Rechnung 2 BE, Zielsetzung 2 BE. c) Deutung 3 BE, Maßnahmen 2 BE. d) Lernart mit Begründung 2 BE, Aufbereitung 1 BE.
+  - n: abitur
+    titel: 'Stellungnahme: Gesichtserkennung am Schultor'
+    lp: [13.2.K10, 13.2.I5]
+    text: Eine Schule möchte mit Gesichtserkennung prüfen, ob nur Schulangehörige das Gebäude betreten. Das System stuft bei Tests 1 von 200 Schulangehörigen fälschlich als fremd ein. Täglich kommen 1000 Schulangehörige. Nimm Stellung und berücksichtige individuelle und gesellschaftliche Verantwortung. **(8 BE)**
+    tipps: ['Wie viele falsche Alarme gibt es pro Tag?', 'Kann man ein Gesicht ändern wie ein Passwort?', 'Gibt es mildere Mittel?']
+    loesung: |
+      **Chancen:** Fremde fallen schneller auf, der Zugang geht ohne Ausweis, das Sekretariat wird entlastet.
+
+      **Risiken:** Bei 1000 Personen gibt es im Schnitt 5 falsche Alarme pro Tag. Trifft es immer dieselben, zum Beispiel weil sie in den Trainingsdaten selten vorkommen, ist das diskriminierend. Gesichtsdaten sind besonders schützenswert und lassen sich nach einem Datenleck nicht ändern. Außerdem entsteht ein Bewegungsprofil von Minderjährigen.
+
+      **Individuelle Verantwortung:** Die Schulleitung muss informieren, um Einwilligung bitten, eine Alternative anbieten und Daten schnell löschen. Weil man von der Schule abhängig ist, bleibt fraglich, ob die Einwilligung wirklich freiwillig ist. **Gesellschaftliche Verantwortung:** Wer in der Schule ständig erkannt wird, gewöhnt sich an Überwachung. Das kann das Verhalten und das Freiheitsgefühl verändern.
+
+      **Urteil (Beispiel):** Der Nutzen steht in keinem guten Verhältnis zum Eingriff. Ein Schülerausweis oder eine Aufsicht am Eingang erreicht dasselbe Ziel mit weniger Daten. Ein anderes Urteil ist möglich, wenn es begründet ist.
+
+      Bewertung: Chancen 2 BE, Risiken mit Rechnung 3 BE, Verantwortung 2 BE, Urteil 1 BE.
+programme:
+  - { id: neuron, n: leicht, lp: [13.2.K4], datei: Neuron, titel: Ein Neuron, text: 'Berechne die gewichtete Summe und wende die Heaviside-Funktion mit Schwellenwert an.', tipps: ['Schleife über alle Gewichte, `gewichte[i] * eingabe[i]` aufsummieren.', 'Das Neuron feuert auch, wenn die Summe genau gleich dem Schwellenwert ist.'] }
+  - { id: netz, n: mittel, lp: [13.2.K4, 13.2.I2], datei: Netz, titel: Forward Propagation, text: 'Rechne ein ganzes Netz durch. `gewichte[j][i]` ist das Gewicht von Neuron i zu Neuron j der nächsten Schicht.', tipps: ['In `schicht`: außen j über die neuen Neuronen, innen i über die Eingaben.', 'In `forward` ist die Ausgabe einer Schicht die Eingabe der nächsten.', 'Kosten: Abweichung quadrieren und aufsummieren.'] }
+  - { id: kmeans, n: abitur, lp: [13.2.K6, 13.2.I3], datei: KMeans, titel: k-Means, text: 'Implementiere beide Schritte von k-Means und die Wiederholung.', tipps: ['Für jeden Punkt das Zentrum mit dem kleinsten `abstandQuadrat` suchen.', 'Für jedes Zentrum: x- und y-Werte seiner Punkte addieren und durch die Anzahl teilen. Leere Cluster überspringen.', '`while (verschieben(…)) { cluster = zuordnen(…); }`'] }

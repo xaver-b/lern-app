@@ -1,0 +1,149 @@
+titel: Informationssicherheit
+kurz: Schutzziele, Gefährdungen, Maßnahmen und die Frage, wie man mit Schwachstellen umgeht.
+lernbereich: '12.6'
+vis:
+  - { id: angriff, titel: Nachricht unter Angriff, lp: [12.6.K1, 12.6.K2, 12.6.I1] }
+  - { id: passwort, titel: Passwort durchprobieren, lp: [12.6.K3] }
+glossar:
+  - [Vertraulichkeit, Schutzziel. Nur Berechtigte können Daten lesen.]
+  - [Integrität, 'Schutzziel: Daten sind unverändert und vollständig.']
+  - [Verfügbarkeit, 'Schutzziel: Systeme und Daten sind nutzbar, wenn sie gebraucht werden.']
+  - [Authentizität, 'Schutzziel: Daten oder Personen sind echt, der angegebene Urheber stimmt.']
+  - [Phishing, 'Betrugsversuch mit gefälschten Nachrichten oder Webseiten, um Zugangsdaten zu bekommen.']
+  - [DDoS, 'Distributed Denial of Service: Viele Geräte überlasten gemeinsam einen Dienst.']
+  - [Schadprogramm, 'Software, die absichtlich Schaden anrichtet, zum Beispiel Virus, Wurm, Trojaner oder Ransomware.']
+  - [Firewall, 'Sicherheitssystem, das Netzwerkverkehr nach festgelegten Regeln zulässt oder blockiert.']
+  - [Sandbox, 'Abgeschotteter Bereich, in dem ein Programm ohne Zugriff auf das übrige System läuft.']
+  - [Brute-Force, Alle Möglichkeiten werden systematisch durchprobiert.]
+  - [Man in the Middle, 'Angriff, bei dem sich jemand unbemerkt zwischen zwei Kommunikationspartner schaltet.']
+  - [Responsible Disclosure, 'Abgestimmte Offenlegung: Der Hersteller erfährt eine Schwachstelle zuerst und bekommt eine Frist, dann wird sie veröffentlicht.']
+karten:
+  - [Nenne die vier Schutzziele der Informationssicherheit., 'Vertraulichkeit, Integrität, Verfügbarkeit, Authentizität (VIVA).']
+  - [Nenne die fünf Gefährdungskategorien., 'Höhere Gewalt, organisatorische Mängel, menschliche Fehlhandlungen, technisches Versagen, vorsätzliche Handlungen.']
+  - [Welche drei Arten von Sicherheitsmaßnahmen gibt es? Je ein Beispiel., 'Organisatorisch: Passwortregel. Technisch: Firewall. Physisch: abgeschlossener Serverraum.']
+  - [Unterschied zwischen Integrität und Authentizität?, 'Integrität: Die Daten sind unverändert. Authentizität: Sie stammen wirklich vom angegebenen Absender.']
+  - [Welches Schutzziel verletzt ein DDoS-Angriff?, Die Verfügbarkeit.]
+  - [Was macht eine Firewall?, 'Sie prüft Netzwerkverkehr nach Regeln und blockiert unerwünschte Verbindungen.']
+  - [Was ist eine Sandbox?, 'Ein abgeschotteter Bereich, in dem ein Programm läuft, ohne auf das übrige System zugreifen zu können.']
+  - [Unterschied zwischen Virus und Wurm?, 'Ein Virus braucht eine Wirtsdatei, die jemand ausführt. Ein Wurm verbreitet sich selbstständig über Netze.']
+  - [Wie viele Passwörter der Länge $n$ gibt es bei $z$ Zeichen?, $z^n$]
+  - [Was bedeutet Responsible Disclosure?, 'Die Lücke wird erst dem Hersteller gemeldet und nach einer Frist veröffentlicht.']
+  - [Nenne eine technische und eine wirtschaftliche Grenze der Sicherheit., 'Technisch: Software enthält fast immer unbekannte Fehler. Wirtschaftlich: Der Aufwand muss zum möglichen Schaden passen.']
+  - [In welchen Schritten beschreibst du ein Angriffsszenario?, 'Angreifer und Motiv, Schwachstelle, Ablauf Schritt für Schritt, verletzte Schutzziele.']
+quiz:
+  - { t: mc, f: 'Ein Angreifer ändert die Kontonummer in einer Überweisung. Welches Schutzziel ist in erster Linie verletzt?', o: [Vertraulichkeit, Integrität, Verfügbarkeit], r: 1, e: 'Die Daten wurden verändert, also ist die Integrität verletzt.' }
+  - { t: mc, f: 'Ein Admin vergisst, das Konto eines ausgeschiedenen Mitarbeiters zu sperren, weil es dafür keine Regel gibt. Welche Kategorie passt am besten?', o: ['Höhere Gewalt', 'Organisatorischer Mangel', 'Technisches Versagen', 'Vorsätzliche Handlung'], r: 1, e: 'Die Ursache ist die fehlende Regelung.' }
+  - { t: mc, f: 'Welche Maßnahmen sind technisch?', o: ['Firewall', 'Passwortrichtlinie', 'Festplattenverschlüsselung', 'Schloss am Serverraum'], r: [0, 2], e: 'Eine Richtlinie ist organisatorisch, ein Schloss physisch.' }
+  - { t: mc, f: 'Ransomware hat alle Dateien einer Praxis verschlüsselt. Welche Maßnahme hilft jetzt noch am meisten?', o: ['Virenschutz einschalten', 'Passwörter ändern', 'Ein aktuelles Backup, das nicht am Netz hing', 'Firewall verschärfen'], r: 2, e: 'Die anderen Maßnahmen wirken vorbeugend. Ein getrenntes Backup stellt die Daten wieder her.' }
+  - { t: eingabe, f: 'Eine PIN besteht aus 4 Ziffern. Wie viele PINs gibt es?', antwort: ['10000', '10 000', '10.000'], e: '$10^4 = 10\,000$.' }
+  - { t: mc, f: 'Ein Passwort aus Kleinbuchstaben (26 Zeichen) wird von 8 auf 10 Zeichen verlängert. Um welchen Faktor steigt der Aufwand für Brute-Force?', o: ['2', '52', '676', '20'], r: 2, e: '$26^{10} : 26^8 = 26^2 = 676$.' }
+  - t: luecke
+    f: Ordne die Schadprogramme richtig zu.
+    text: 'Ein {0} tarnt sich als nützliches Programm. Ein {1} verbreitet sich selbst über das Netz. {2} verschlüsselt Daten und fordert Geld.'
+    luecken: [{ o: [Trojaner, Wurm, Hashwert], r: 0 }, { o: [Wurm, Trojaner, Backup], r: 0 }, { o: [Ransomware, Phishing, Eine Firewall], r: 0 }]
+    e: Trojaner täuschen, Würmer verbreiten sich selbst, Ransomware erpresst.
+  - t: sortieren
+    f: Bringe den Ablauf einer abgestimmten Offenlegung in die richtige Reihenfolge.
+    schritte: [Schwachstelle entdecken, Hersteller vertraulich informieren, Frist zur Behebung vereinbaren, Hersteller verteilt ein Update, Einzelheiten veröffentlichen]
+    e: Die Öffentlichkeit erfährt Einzelheiten erst, wenn sich die Nutzer schützen können oder die Frist abgelaufen ist.
+  - { t: mc, f: 'Eine E-Mail ist unterwegs nicht verändert worden, stammt aber nicht vom angegebenen Absender. Was gilt?', o: ['Integrität verletzt, Authentizität erfüllt', 'Integrität erfüllt, Authentizität verletzt', 'Beide verletzt', 'Beide erfüllt'], r: 1, e: 'Unverändert heißt integer. Der falsche Absender verletzt die Authentizität.' }
+  - { t: mc, f: 'Was spricht dagegen, nach drei Fehlversuchen ein Konto dauerhaft zu sperren?', o: ['Brute-Force wird dadurch leichter.', 'Angreifer können gezielt fremde Konten sperren.', 'Passwörter werden dadurch lesbar.', 'Es verletzt die Vertraulichkeit.'], r: 1, e: 'Die Sperre schützt die Vertraulichkeit, gefährdet aber die Verfügbarkeit.' }
+  - { t: mc, f: 'Welche Aussage zur Datensicherheit stimmt?', o: ['Mit genug Geld ist ein System vollständig sicher.', 'Verschlüsselung schützt vor Datenverlust.', 'Der Aufwand soll zum möglichen Schaden passen.', 'Nur große Firmen werden angegriffen.'], r: 2, e: 'Absolute Sicherheit gibt es nicht. Verschlüsselte Daten können trotzdem verloren gehen.' }
+aufgaben:
+  - n: leicht
+    titel: Vorfälle einordnen
+    lp: [12.6.I1, 12.6.I2]
+    text: |
+      Nenne zu jedem Vorfall die Gefährdungskategorie und das hauptsächlich verletzte Schutzziel.
+
+      1. Ein Hochwasser legt den Serverraum lahm.
+      2. Eine Sekretärin schickt eine Notenliste an den falschen Verteiler.
+      3. Ein Schüler verändert mit einem gestohlenen Passwort seine Note.
+      4. Durch einen Defekt der Festplatte sind Dateien unlesbar.
+      5. Niemand ist für Backups zuständig. Als ein Rechner ausfällt, fehlen die Daten.
+    tipps: ['War Absicht im Spiel?', 'Frage dich: Wurde gelesen, verändert oder fehlt der Zugriff?']
+    loesung: |
+      | | Kategorie | Schutzziel |
+      |---|---|---|
+      | 1 | höhere Gewalt | Verfügbarkeit |
+      | 2 | menschliche Fehlhandlung | Vertraulichkeit |
+      | 3 | vorsätzliche Handlung | Integrität (daneben Authentizität) |
+      | 4 | technisches Versagen | Verfügbarkeit |
+      | 5 | organisatorischer Mangel | Verfügbarkeit |
+  - n: leicht
+    titel: Passende Maßnahmen
+    lp: [12.6.K3, 12.6.I3]
+    text: Ein Sportverein speichert die Bankdaten seiner Mitglieder auf einem Laptop im Vereinsheim. Nenne je eine organisatorische, technische und physische Maßnahme und gib an, wovor sie schützt. Beurteile außerdem, ob sich für den Verein ein eigener Serverraum mit Zugangskontrolle lohnt.
+    tipps: ['Was passiert, wenn der Laptop gestohlen wird?', 'Wer braucht die Daten wirklich?']
+    loesung: |
+      - **Organisatorisch:** Der Verein legt schriftlich fest, dass nur Kassenwart und Vorstand die Daten einsehen dürfen. Das schützt vor unbefugtem Lesen durch andere Mitglieder.
+      - **Technisch:** Die Festplatte wird verschlüsselt. Nach einem Diebstahl bleiben die Daten unlesbar.
+      - **Physisch:** Der Laptop kommt in einen verschlossenen Schrank. Das erschwert den Diebstahl.
+
+      Ein eigener Serverraum lohnt sich nicht: Die Kosten stehen in keinem Verhältnis zum möglichen Schaden. Verschlüsselung und ein abgeschlossener Schrank senken das Risiko fast ohne Kosten.
+  - n: mittel
+    titel: Passwortlänge berechnen
+    lp: [12.6.K3]
+    text: |
+      Ein Angreifer hat eine Datei mit einfach gehashten Passwörtern gestohlen und probiert 10 Milliarden ($10^{10}$) Passwörter pro Sekunde.
+
+      a) Berechne, wie lange er höchstens für 8 Zeichen aus Klein- und Großbuchstaben und Ziffern braucht.
+
+      b) Vergleiche: Bringt es mehr, bei 8 Zeichen 10 Sonderzeichen zuzulassen, oder bei 62 Zeichen die Länge auf 10 zu erhöhen?
+
+      c) Erläutere, warum ein Online-Dienst auch mit einer kurzen PIN sicher sein kann.
+    tipps: ['26 + 26 + 10 = 62 Zeichen', 'Vergleiche $72^8$ mit $62^{10}$.', 'Bei einem Online-Dienst entscheidet der Server, wie viele Versuche erlaubt sind.']
+    loesung: |
+      a) $62^8 \approx 2{,}18 \cdot 10^{14}$. Geteilt durch $10^{10}$ ergibt rund 21 800 Sekunden, also etwa **6 Stunden**.
+
+      b) $72^8 \approx 7{,}2 \cdot 10^{14}$, das ist etwa 3,3-mal so viel wie vorher. $62^{10} \approx 8{,}4 \cdot 10^{17}$, das ist 3844-mal so viel. Die **größere Länge** bringt deutlich mehr.
+
+      c) Der Server kann Versuche begrenzen oder verzögern, zum Beispiel nach drei Fehlern sperren. Der Angreifer kann dann nicht mehr beliebig schnell probieren.
+  - n: mittel
+    titel: Angriff auf die Schul-App
+    lp: [12.6.K1, 12.6.K2]
+    text: Eine Schul-App zeigt Vertretungsplan, Noten und einen Chat. Die Anmeldung nutzt Vorname.Nachname und ein sechsstelliges Zahlenpasswort, das die Schule vergibt. Noten können nur von Lehrkräften an Rechnern im Schulverwaltungsnetz geändert werden. Die Daten werden jede Nacht gesichert, bei einem Ausfall übernimmt ein zweiter Server. Beschreibe ein realistisches Angriffsszenario in vier Schritten und bewerte danach, welche Schutzziele die App gut und welche sie schlecht erreicht.
+    tipps: ['Der Benutzername ist leicht zu erraten.', 'Wie viele sechsstellige Zahlen gibt es?', 'Bewerte jedes Schutzziel einzeln.']
+    loesung: |
+      **Szenario:** (1) Ein Mitschüler möchte fremde Noten lesen. (2) Schwachstelle: Der Benutzername ist bekannt, das Passwort hat nur $10^6$ Möglichkeiten. (3) Ein Skript probiert die Zahlen automatisch durch. Ohne Begrenzung sind bei 100 Versuchen pro Sekunde nach knapp 3 Stunden alle geprüft. Danach meldet er sich an und liest Noten und Chat. (4) Verletzt ist die Vertraulichkeit. Schreibt er im Chat unter fremdem Namen, ist auch die Authentizität verletzt.
+
+      **Bewertung:** Vertraulichkeit und Authentizität sind schlecht geschützt, weil die Anmeldung schwach ist. Die Integrität der Noten ist gut geschützt, weil ein geknacktes Schülerkonto zum Ändern nicht reicht. Auch die Verfügbarkeit ist durch Sicherung und zweiten Server gut, gegen DDoS hilft beides aber nur begrenzt. Verbessern lässt sich die App mit selbst gewählten längeren Passwörtern, einer Begrenzung der Versuche und Zwei-Faktor-Anmeldung für Lehrkräfte.
+  - n: abitur
+    titel: Smarthome-Türschloss
+    lp: [12.6.K1, 12.6.K2, 12.6.K3, 12.6.I3]
+    text: |
+      Ein Türschloss lässt sich per App öffnen. Die App schickt den Befehl über das Internet an den Server des Herstellers, dieser leitet ihn an das Schloss weiter. Jede Öffnung wird mit Uhrzeit auf dem Server gespeichert.
+
+      a) Erläutere zu jedem der vier Schutzziele eine mögliche Gefährdung und eine passende Maßnahme. Beurteile anschließend, welches Schutzziel hier am wichtigsten ist. **(10 BE)**
+
+      b) Der Hersteller stellt nach zwei Jahren den Betrieb ein. Erläutere die Folgen und schlage eine Maßnahme vor. **(3 BE)**
+
+      c) Nimm Stellung zur Aussage: „Ein mechanisches Schloss ist sicherer.“ **(3 BE)**
+    tipps: ['Zu jedem Schutzziel: Was könnte schiefgehen, und was hilft dagegen?', 'Was verrät die Liste der Öffnungszeiten?', 'Überlege bei c), wovor welches Schloss schützt, und welche Spuren bleiben.']
+    loesung: |
+      a) **Vertraulichkeit:** Die Öffnungszeiten verraten, wann niemand zu Hause ist. Nötig sind verschlüsselte Übertragung und sparsames Speichern, zum Beispiel automatisches Löschen nach wenigen Tagen. **Integrität:** Ein Angreifer darf aus „schließen“ kein „öffnen“ machen können. Befehle müssen gegen Veränderung geschützt sein. **Verfügbarkeit:** Fällt Internet, Strom oder Server aus, bleibt die Tür zu. Nötig ist ein zweiter Weg, etwa ein Schlüssel oder eine direkte Funkverbindung. **Authentizität:** Das Schloss muss prüfen, dass der Befehl wirklich von einer berechtigten Person kommt, zum Beispiel mit Signatur und Zwei-Faktor-Anmeldung. Auch alte, aufgezeichnete Befehle dürfen nicht erneut gelten.
+
+      Am wichtigsten ist hier die Authentizität: Ist sie verletzt, kann eine fremde Person die Tür öffnen, und es drohen Einbruch und Gefahr für die Bewohner. Eine andere Wahl ist mit guter Begründung gleichwertig.
+
+      Je Schutzziel 2 BE (Gefährdung 1, Maßnahme 1), Urteil 2 BE.
+
+      b) Ohne Server kommen keine Befehle mehr an, außerdem gibt es keine Updates mehr und neue Lücken bleiben offen. Maßnahme: Das Schloss funktioniert auch ohne Server im lokalen Netz, oder der Hersteller legt Schnittstelle und Software offen.
+
+      c) Ein mechanisches Schloss kann nicht aus der Ferne und nicht massenhaft angegriffen werden und fällt nicht durch Stromausfall aus. Dafür lassen sich Schlüssel verlieren oder nachmachen, und man kann sie nicht sperren. Welches Schloss sicherer ist, hängt also von der Gefährdung ab. Begründetes Urteil nötig, zum Beispiel: Für eine Privatwohnung ist die Kombination aus mechanischem Schloss und gut gesicherter Elektronik sinnvoll.
+  - n: abitur
+    titel: 'Erörterung: Staatlich genutzte Schwachstellen'
+    lp: [12.6.K4]
+    text: Eine Behörde kennt eine Schwachstelle in einem weit verbreiteten Betriebssystem. Sie möchte sie geheim halten, um Geräte von Verdächtigen zu überwachen. Erörtere diese Position aus mindestens drei Perspektiven. Berücksichtige Folgen für Einzelne und für die Gesellschaft und schließe mit einem begründeten Urteil. **(10 BE)**
+    tipps: ['Mögliche Perspektiven: Ermittler, Nutzer, Hersteller, Krankenhäuser.', 'Was passiert, wenn auch Kriminelle die Lücke finden?', 'Ein Urteil kann auch Bedingungen nennen.']
+    loesung: |
+      **Ermittlungsbehörden:** Verschlüsselte Kommunikation ist sonst kaum zugänglich. Bei schweren Straftaten kann die Lücke Leben retten.
+
+      **Nutzer:** Ihre Geräte bleiben angreifbar, obwohl jemand die Gefahr kennt. Gerät die Lücke in falsche Hände, sind private Daten, Bankzugänge und Bilder bedroht.
+
+      **Hersteller:** Er kann die Lücke nicht schließen, haftet aber mit seinem Ruf. Das Vertrauen in sein Produkt sinkt.
+
+      **Gesellschaft:** Auch Krankenhäuser, Energieversorger und Behörden nutzen das System. Findet eine kriminelle Gruppe dieselbe Lücke, trifft der Schaden alle. Dazu kommt die Gefahr, dass Überwachung über den ursprünglichen Zweck hinaus ausgeweitet wird.
+
+      **Urteil (Beispiel):** Der mögliche Schaden für viele überwiegt den Nutzen in einzelnen Ermittlungen. Vertretbar wäre höchstens eine kurze, von einem Gericht erlaubte Nutzung mit fester Frist, danach muss die Lücke gemeldet werden.
+
+      Bewertung: Perspektiven mit Argumenten 6 BE, Einzelne und Gesellschaft 2 BE, begründetes Urteil 2 BE. Ein anderes Urteil ist gleichwertig, wenn es begründet ist.

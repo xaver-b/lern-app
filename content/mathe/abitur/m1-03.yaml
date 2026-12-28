@@ -1,0 +1,20 @@
+id: m1-03
+satz: 1
+bereich: Stochastik
+gruppe: A1
+titel: Rote und blaue Kugeln
+einleitung: |
+  In einer Urne liegen vier rote und sechs blaue Kugeln.
+teile:
+- nr: a
+  text: |
+    Zwei Kugeln werden ohne Zurücklegen gezogen. Berechne die Wahrscheinlichkeit dafür, dass beide dieselbe Farbe haben.
+  be: 2
+  loesung: |
+    $\frac{4}{10} \cdot \frac{3}{9} + \frac{6}{10} \cdot \frac{5}{9} = \frac{42}{90} = \frac{7}{15}$ (Ansatz 1 BE, Ergebnis 1 BE).
+- nr: b
+  text: |
+    Nun wird $n$-mal mit Zurücklegen gezogen. $X$ ist die Anzahl der roten Kugeln, ihre Varianz beträgt 4,8. Bestimme $n$ und den Erwartungswert von $X$.
+  be: 3
+  loesung: |
+    $X$ ist binomialverteilt mit $p = 0{,}4$ (1 BE). $n \cdot 0{,}4 \cdot 0{,}6 = 4{,}8$, also $n = 20$ (1 BE). $E(X) = 8$ (1 BE).

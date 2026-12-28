@@ -1,0 +1,259 @@
+titel: Elektromagnetische Schwingungen
+kurz: Schwingkreis, Energieaustausch, Vergleich mit dem Federpendel, Thomson-Gleichung
+lernbereich: '12.2'
+vis:
+- id: schwing
+  titel: Schwingkreis und Federpendel
+  lp: [12.2.K4, 12.2.K5, 12.2.I4, 12.2.I5]
+glossar:
+- [Schwingkreis, 'Stromkreis aus Kondensator und Spule, in dem die Energie zwischen elektrischem und magnetischem Feld hin- und herwechselt.']
+- [Thomson-Gleichung, '$T = 2\pi\sqrt{LC}$, Schwingungsdauer des ungedämpften Schwingkreises.']
+- [Dämpfung, 'Abnahme der Amplitude, weil Energie nach und nach in innere Energie übergeht.']
+- [Eigenfrequenz, 'Frequenz, mit der ein System nach einmaligem Anstoßen frei schwingt.']
+karten:
+- - Thomson-Gleichung?
+  - $T = 2\pi\sqrt{LC}$, also $f = \frac{1}{2\pi\sqrt{LC}}$
+- - Energie im Schwingkreis (ungedämpft)?
+  - $\frac{1}{2}CU^2 + \frac{1}{2}LI^2$ = konstant
+- - Wann ist der Strom im Schwingkreis maximal?
+  - Wenn der Kondensator gerade leer ist, die ganze Energie steckt dann im Magnetfeld.
+- - Warum hört der Strom nicht auf, wenn der Kondensator leer ist?
+  - 'Selbstinduktion: Die Spule hält den Strom aufrecht und lädt den Kondensator umgekehrt auf.'
+- - Was entspricht der Masse beim Federpendel?
+  - Die Induktivität $L$. Beide sorgen für Trägheit.
+- - Was entspricht der Auslenkung?
+  - Die Ladung $Q$ (und mit ihr die Spannung $U = \frac{Q}{C}$).
+- - Was entspricht der Geschwindigkeit?
+  - Die Stromstärke $I = \dot{Q}$
+- - Was entspricht der Federhärte $D$?
+  - Der Kehrwert der Kapazität $\frac{1}{C}$
+- - Maximale Stromstärke?
+  - $\hat{I} = \hat{U}\sqrt{\frac{C}{L}}$, aus $\frac{1}{2}C\hat{U}^2 = \frac{1}{2}L\hat{I}^2$
+- - Wie groß ist die Periode der Energien?
+  - Halb so groß wie die der Schwingung, denn die Energie ist pro Periode zweimal im Kondensator.
+- - Warum ist ein realer Schwingkreis gedämpft?
+  - Leitungen und Spule haben einen Widerstand, elektrische Energie wird zu innerer Energie.
+quiz:
+- t: mc
+  f: Die Kapazität wird vervierfacht. Was passiert mit der Schwingungsdauer?
+  o:
+  - Sie verdoppelt sich.
+  - Sie vervierfacht sich.
+  - Sie halbiert sich.
+  - Sie bleibt gleich.
+  r: 0
+  e: $T \sim \sqrt{C}$
+- t: mc
+  f: Zu welchem Zeitpunkt steckt erstmals die ganze Energie in der Spule, wenn der Kondensator bei $t = 0$ voll geladen ist?
+  o:
+  - $\frac{T}{4}$
+  - $\frac{T}{2}$
+  - $T$
+  - $\frac{T}{8}$
+  r: 0
+  e: Nach einer Viertelperiode ist der Kondensator leer und der Strom maximal.
+- t: luecke
+  f: Ergänze die Analogie.
+  text: Spannenergie der Feder entspricht der {0} Energie, kinetische Energie der {1} Energie.
+  luecken:
+  - o:
+    - elektrischen
+    - magnetischen
+    r: 0
+  - o:
+    - magnetischen
+    - elektrischen
+    r: 0
+  e: Auslenkung gehört zur Ladung, Geschwindigkeit zur Stromstärke.
+- t: eingabe
+  f: Ein Schwingkreis hat T = 0,020 s. Wie groß ist die Frequenz in Hz?
+  antwort:
+  - '50'
+  - 50 Hz
+  e: $f = \frac{1}{T}$
+- t: sortieren
+  f: Ordne den Ablauf einer halben Schwingung.
+  schritte:
+  - Kondensator ist voll geladen, kein Strom
+  - Kondensator entlädt sich, Strom steigt
+  - Kondensator ist leer, Strom ist maximal
+  - Spule hält den Strom aufrecht, Strom sinkt
+  - Kondensator ist umgekehrt geladen, kein Strom
+  e: Danach läuft alles in der anderen Richtung.
+- t: fehler
+  f: $L = 40\ mH$, $C = 10\ \mu F$. Wo ist der Fehler?
+  schritte:
+  - $LC = 0{,}040 \cdot 1{,}0 \cdot 10^{-5} = 4{,}0 \cdot 10^{-7}$
+  - $\sqrt{LC} = 6{,}3 \cdot 10^{-4}$
+  - $T = 6{,}3 \cdot 10^{-4}\ s$
+  - $f = \frac{1}{T}$
+  r: 2
+  e: 'Der Faktor $2\pi$ fehlt: $T = 4{,}0\ ms$.'
+- t: mc
+  f: Was verkürzt die Schwingungsdauer?
+  o:
+  - Eisenkern aus der Spule ziehen
+  - kleinere Kapazität
+  - höhere Ladespannung
+  - größere Induktivität
+  r: [0, 1]
+  e: $T$ hängt nur von $L$ und $C$ ab, nicht von der Spannung.
+- t: mc
+  f: Welche Größe bleibt bei der ungedämpften Schwingung konstant?
+  o:
+  - Summe aus elektrischer und magnetischer Energie
+  - Spannung am Kondensator
+  - Stromstärke
+  - Ladung einer Platte
+  r: 0
+  e: Energieerhaltung
+- t: mc
+  f: Im Experiment sinkt die Amplitude von Schwingung zu Schwingung. Was ist die Ursache?
+  o:
+  - der ohmsche Widerstand
+  - eine zu kleine Kapazität
+  - die Selbstinduktion
+  - das Messsystem zählt falsch
+  r: 0
+  e: Im Widerstand wird elektrische Energie in innere Energie umgewandelt.
+- t: eingabe
+  f: Der Kondensator enthält bei der Schwingung gerade 3,0 mJ, insgesamt sind es 5,0 mJ. Wie viel mJ stecken in der Spule?
+  antwort:
+  - '2'
+  - 2,0
+  - 2 mJ
+  - 2,0 mJ
+  e: Energieerhaltung
+aufgaben:
+- n: leicht
+  titel: Schwingungsdauer berechnen
+  lp: [12.2.K4, 12.2.I5]
+  text: |
+    Ein Schwingkreis besteht aus $L = 0{,}50\ H$ und $C = 20\ \mu F$.
+
+    a) Berechne Schwingungsdauer und Frequenz.
+
+    b) Mit welcher Kapazität würde die Frequenz verdoppelt?
+  tipps:
+  - $T = 2\pi\sqrt{LC}$
+  - $f \sim \frac{1}{\sqrt{C}}$
+  loesung: |
+    a) $T = 2\pi\sqrt{0{,}50 \cdot 2{,}0 \cdot 10^{-5}}\ s = 2{,}0 \cdot 10^{-2}\ s$, $f = 50\ Hz$.
+
+    b) Mit einem Viertel, also $5{,}0\ \mu F$.
+- n: leicht
+  titel: Analogie zum Federpendel
+  lp: [12.2.K4, 12.2.I4]
+  text: |
+    Ein Federpendel wird ausgelenkt und losgelassen. Beschreibe die vier Zustände bei $t = 0$, $\frac{T}{4}$, $\frac{T}{2}$ und $\frac{3T}{4}$ und gib jeweils den entsprechenden Zustand im Schwingkreis an.
+  tipps:
+  - Auslenkung entspricht Ladung, Geschwindigkeit entspricht Stromstärke.
+  loesung: |
+    | Zeit | Federpendel | Schwingkreis |
+    |---|---|---|
+    | $0$ | größte Auslenkung, in Ruhe, nur Spannenergie | Kondensator voll, kein Strom, nur elektrische Energie |
+    | $\frac{T}{4}$ | Ruhelage, größte Geschwindigkeit, nur kinetische Energie | Kondensator leer, größter Strom, nur magnetische Energie |
+    | $\frac{T}{2}$ | größte Auslenkung auf der anderen Seite, in Ruhe | Kondensator umgekehrt voll geladen, kein Strom |
+    | $\frac{3T}{4}$ | Ruhelage, größte Geschwindigkeit zurück | Kondensator leer, größter Strom in Gegenrichtung |
+- n: mittel
+  titel: Energie im Schwingkreis
+  lp: [12.2.K4, 12.2.I4]
+  text: |
+    Ein Kondensator ($10\ \mu F$) wird auf $20\ V$ geladen und mit einer Spule ($40\ mH$) verbunden. Die Dämpfung wird vernachlässigt.
+
+    a) Berechne die Gesamtenergie und die maximale Stromstärke.
+
+    b) Wie groß ist die Stromstärke, wenn die Spannung am Kondensator $10\ V$ beträgt?
+  tipps:
+  - $\frac{1}{2}C\hat{U}^2 = \frac{1}{2}L\hat{I}^2$
+  - Halbe Spannung bedeutet ein Viertel der elektrischen Energie.
+  loesung: |
+    a) $E = \frac{1}{2} \cdot 1{,}0 \cdot 10^{-5} \cdot 20^2\ J = 2{,}0\ mJ$. $\hat{I} = \sqrt{\frac{2E}{L}} = \sqrt{\frac{4{,}0 \cdot 10^{-3}}{0{,}040}}\ A = 0{,}32\ A$.
+
+    b) $E_{el} = 0{,}50\ mJ$, also $E_{mag} = 1{,}5\ mJ$. $I = \sqrt{\frac{2 \cdot 1{,}5 \cdot 10^{-3}}{0{,}040}}\ A = 0{,}27\ A$.
+- n: mittel
+  titel: Schwingung als Funktion
+  lp: [12.2.K4, 12.2.K1]
+  text: |
+    Für den Schwingkreis mit $L = 40\ mH$, $C = 10\ \mu F$ und $\hat{U} = 20\ V$ beginnt die Schwingung bei $t = 0$ mit voll geladenem Kondensator.
+
+    a) Stelle Terme für $U(t)$ und für die Stromstärke $I(t) = \dot{Q}(t)$ auf.
+
+    b) Zeichne beide Graphen für eine Periode.
+
+    c) Zeichne in ein zweites Diagramm die elektrische und die magnetische Energie und beschreibe ihre Periode.
+  tipps:
+  - $U(t) = \hat{U}\cos(\omega t)$ mit $\omega = \frac{1}{\sqrt{LC}}$
+  - $Q = CU$, dann ableiten
+  loesung: |
+    a) $\omega = \frac{1}{\sqrt{4{,}0 \cdot 10^{-7}}}\ \frac{1}{s} = 1{,}6 \cdot 10^3\ \frac{1}{s}$, $T = 4{,}0\ ms$. $U(t) = 20\ V \cdot \cos(\omega t)$. $I(t) = C\dot{U}(t) = -C\hat{U}\omega\sin(\omega t) = -0{,}32\ A \cdot \sin(\omega t)$.
+
+    b)
+
+    ```graph
+    x 0 4.4 1
+    y -1.3 1.3 0.5
+    ohne
+    achse t ; U, I
+    f cos(1.5811x) ; 0 3.974 | U
+    f.2 -sin(1.5811x) ; 0 3.974 | I
+    ```
+
+    c)
+
+    ```graph
+    x 0 4.4 1
+    y 0 2.4 1
+    achse t in ms ; E in mJ
+    f 2cos(1.5811x)^2 ; 0 3.974 | elektrisch
+    f.2 2sin(1.5811x)^2 ; 0 3.974 | magnetisch
+    strich.4 0 2 4 2
+    ```
+
+    Beide Energien haben die Periode $\frac{T}{2}$, ihre Summe ist immer $2{,}0\ mJ$.
+- n: abitur
+  titel: Schwingungsdauer untersuchen
+  lp: [12.2.K5, 12.2.I5]
+  text: |
+    Mit einem Messsystem wird für eine Spule und verschiedene Kondensatoren die Schwingungsdauer bestimmt:
+
+    | $C$ in µF | 1,0 | 2,0 | 4,0 | 8,0 |
+    |---|---|---|---|---|
+    | $T$ in ms | 1,2 | 1,7 | 2,4 | 3,4 |
+
+    a) Formuliere eine Hypothese zum Zusammenhang von $T$ und $C$ und beschreibe Aufbau und Durchführung des Experiments. **(5 BE)**
+
+    b) Zeige, dass die Daten zu $T^2 \sim C$ passen, und bestimme die Induktivität. **(5 BE)**
+
+    c) Die aufgezeichneten Kurven sind gedämpft. Erkläre das und gib an, wie man die Schwingungsdauer trotzdem möglichst genau abliest. **(3 BE)**
+  tipps:
+  - Kondensator laden, dann mit einem Umschalter an die Spule legen.
+  - $\frac{T^2}{C} = 4\pi^2L$
+  - Mehrere Perioden messen.
+  loesung: |
+    a) Hypothese: Je größer $C$, desto größer $T$, genauer $T \sim \sqrt{C}$. Der Kondensator wird über einen Umschalter an einer Quelle geladen und dann mit der Spule verbunden. Das Messsystem zeichnet die Spannung am Kondensator auf (Start der Messung beim Umschalten, Abtastrate deutlich über der Schwingungsfrequenz). Verändert wird nur $C$, die Spule bleibt dieselbe.
+
+    b) $\frac{T^2}{C}$: 1,44; 1,45; 1,44; 1,45 $\frac{ms^2}{\mu F}$, also konstant. $\frac{ms^2}{\mu F} = \frac{10^{-6}\ s^2}{10^{-6}\ F} = 1\ \frac{s^2}{F}$. $L = \frac{1{,}44}{4\pi^2}\ H = 0{,}036\ H$.
+
+    c) Der Widerstand der Spule wandelt elektrische Energie in innere Energie um, die Amplitude sinkt. Die Schwingungsdauer ändert sich dabei kaum. Man misst die Zeit für mehrere Perioden zwischen Nulldurchgängen und teilt durch die Anzahl.
+- n: abitur
+  titel: Funketikett
+  lp: [12.2.K4, 12.2.K3, 12.2.I5]
+  text: |
+    Kontaktlose Karten arbeiten mit $13{,}56\ MHz$. In der Karte bilden eine flache Spule ($L = 2{,}0\ \mu H$) und ein Kondensator einen Schwingkreis.
+
+    a) Berechne die nötige Kapazität. **(3 BE)**
+
+    b) Erkläre, wie die Karte ohne eigene Batterie Energie erhält. **(3 BE)**
+
+    c) Die Karte wird direkt an eine Metallplatte gehalten und funktioniert nicht mehr. Stelle dazu eine begründete Vermutung auf. **(3 BE)**
+  tipps:
+  - $C = \frac{1}{4\pi^2f^2L}$
+  - Wechselndes Magnetfeld des Lesegeräts
+  - Was entsteht in Metall, wenn sich das Magnetfeld ändert?
+  loesung: |
+    a) $C = \frac{1}{4\pi^2 \cdot (1{,}356 \cdot 10^7)^2 \cdot 2{,}0 \cdot 10^{-6}}\ F = 6{,}9 \cdot 10^{-11}\ F = 69\ pF$.
+
+    b) Das Lesegerät erzeugt ein magnetisches Wechselfeld. Der Fluss durch die Kartenspule ändert sich ständig, es wird eine Spannung induziert. Weil die Frequenz zur Eigenfrequenz des Schwingkreises passt, wird er besonders stark angeregt (Resonanz). Diese Energie versorgt den Chip.
+
+    c) Im Metall entstehen Wirbelströme, deren Magnetfeld nach Lenz dem Feld des Lesegeräts entgegenwirkt. Der Fluss durch die Kartenspule wird geschwächt. Außerdem ändert sich die Induktivität, sodass die Eigenfrequenz nicht mehr passt.

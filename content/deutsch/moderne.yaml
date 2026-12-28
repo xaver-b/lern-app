@@ -1,0 +1,387 @@
+titel: Literatur der Moderne
+kurz: Jahrhundertwende, Expressionismus, Parabel, Exil
+lernbereich: D.2-2
+vis:
+- id: panther
+  titel: Der Panther, Strophe für Strophe
+  lp: [D.2-2.K7, D.2-2.K3]
+- id: weltende
+  titel: Reihungsstil zum Umbauen
+  lp: [D.2-2.K7, D.2-2.K14]
+glossar:
+- [Moderne, 'Literatur etwa ab 1890, die mit überlieferten Formen und Gewissheiten bricht.']
+- [Ästhetizismus, 'Haltung, die Schönheit und Form über Nutzen und Moral stellt. Leitwort: Kunst um der Kunst willen.']
+- [Symbolismus, 'Strömung, die Stimmungen und Ideen durch Symbole andeutet, statt sie zu benennen.']
+- [Fin de Siècle, 'Stimmung der Jahrhundertwende aus Endzeitgefühl, Müdigkeit und Verfeinerung.']
+- [Nihilismus, 'Überzeugung, dass Werte und Sinn keine sichere Grundlage haben. Verbunden mit Nietzsches Satz vom Tod Gottes.']
+- [Sprachskepsis, 'Zweifel daran, dass Sprache die Wirklichkeit erfassen kann.']
+- [Ich-Dissoziation, 'Zerfall des einheitlichen, seiner selbst sicheren Ichs.']
+- [Expressionismus, 'Strömung etwa 1910 bis 1925: Großstadt, Krieg, Weltende und Aufbruch in greller, verknappter Sprache.']
+- [Reihungsstil, 'Aneinanderreihung unverbundener Bilder, Zeile für Zeile. Auch Simultanstil.']
+- [Parabel, 'Gleichnishafte Erzählung, deren Bildebene auf einen gemeinten Sinn übertragen werden muss.']
+- [Episches Theater, 'Brechts Theaterform, die das Publikum durch Verfremdung zum Nachdenken statt zum Mitfühlen bringen will.']
+- [Verfremdungseffekt, 'Mittel, das Vertrautes fremd macht, zum Beispiel Lieder, Schilder oder die Ansprache des Publikums.']
+- [Neue Sachlichkeit, 'Strömung der 1920er Jahre: nüchtern, genau, nah an Reportage und Alltag.']
+- [Exilliteratur, 'Werke der Autorinnen und Autoren, die ab 1933 vor dem Nationalsozialismus flohen.']
+karten:
+- - Vier Erschütterungen um 1900?
+  - Nietzsche (Werte), Freud (Unbewusstes), Einstein (Raum und Zeit), Technik und Großstadt
+- - Was sagt Freud über das Ich?
+  - Es ist nicht Herr im eigenen Haus. Triebe und Unbewusstes bestimmen mit.
+- - Worum geht es in Hofmannsthals „Ein Brief“ (1902)?
+  - 'Lord Chandos erklärt, warum er nicht mehr schreiben kann: Die Wörter zerfallen ihm. Schlüsseltext der Sprachskepsis.'
+- - Drei Themen des Expressionismus?
+  - Großstadt, Krieg und Weltende, Ich-Zerfall, auch Wahnsinn und Aufbruch zum neuen Menschen
+- - Fünf sprachliche Mittel des Expressionismus?
+  - Reihungsstil, Personifikation von Dingen, Verdinglichung von Menschen, grelle Farben, Neologismen
+- - Warum nutzen viele Expressionisten strenge Formen wie das Sonett?
+  - Die alte Form steht in Spannung zum chaotischen Inhalt und macht ihn schärfer spürbar.
+- - Kennzeichen Kafkas?
+  - Sachliche Sprache für Rätselhaftes, undurchschaubare Macht, Schuld ohne Anlass, vielfache Deutbarkeit
+- - Unterschied zwischen aristotelischem und epischem Theater?
+  - Einfühlung und Katharsis gegen Distanz und Erkenntnis
+- - Was heißt innere Emigration?
+  - Autoren blieben in Deutschland und zogen sich aus der Öffentlichkeit zurück. Wie glaubwürdig das jeweils war, ist umstritten.
+- - Exilautorinnen und Exilautoren?
+  - Bertolt Brecht, Anna Seghers, Thomas und Heinrich Mann, Mascha Kaléko, Else Lasker-Schüler, Stefan Zweig
+- - Was geschah am 10. Mai 1933?
+  - Studierende verbrannten in vielen deutschen Städten öffentlich Bücher verfemter Autoren.
+- - Woran erkennst du eine Parabel?
+  - Knappe Handlung, namenlose Figuren, keine genaue Zeit, Aufforderung zum Übertragen
+quiz:
+- t: mc
+  f: „und hinter tausend Stäben keine Welt“. Welche Erfahrung drückt Rilke aus?
+  o:
+  - Der Gefangene hat die Beziehung zur Wirklichkeit verloren.
+  - Der Panther freut sich auf die Freiheit.
+  - Der Zoo ist leer.
+  - Der Sprecher hasst Tiere.
+  r: 0
+  e: Das Bild lässt sich auf den modernen Menschen übertragen.
+- t: mc
+  f: In van Hoddis’ „Weltende“ stehen abstürzende Dachdecker neben Schnupfen. Was bewirkt das?
+  o:
+  - Katastrophe und Belangloses stehen gleichwertig nebeneinander und wirken grotesk.
+  - Der Text wird sachlich.
+  - Der Schnupfen löst das Weltende aus.
+  - Es entsteht Mitleid mit den Dachdeckern.
+  r: 0
+  e: So wirkt auch eine Zeitung, daher das „liest man“.
+- t: mc
+  f: Was gehört zu Kafkas „Vor dem Gesetz“?
+  o:
+  - namenlose Figuren
+  - sachlicher Ton
+  - ein klares Lehrbeispiel am Schluss
+  - mehrere mögliche Deutungen
+  r: [0, 1, 3]
+  e: Eine ausdrückliche Lehre fehlt, das unterscheidet die moderne von der alten Parabel.
+- t: luecke
+  f: Ergänze.
+  text: Der Ästhetizismus will Kunst {0}. Der Expressionismus will {1}. Brecht will das Publikum {2}.
+  luecken:
+  - o:
+    - ohne Zweck
+    - als politische Waffe
+    r: 0
+  - o:
+    - aufrütteln
+    - beruhigen
+    r: 0
+  - o:
+    - zum Nachdenken bringen
+    - zum Weinen bringen
+    r: 0
+  e: Drei Antworten auf die Frage, wozu Kunst da ist.
+- t: sortieren
+  f: Ordne zeitlich.
+  schritte:
+  - Hofmannsthal, „Ein Brief“
+  - van Hoddis, „Weltende“
+  - Beginn des Ersten Weltkriegs
+  - Uraufführung der „Dreigroschenoper“
+  - Bücherverbrennung
+  - Seghers’ „Das siebte Kreuz“ erscheint im Exil
+  e: 1902, 1911, 1914, 1928, 1933, 1942
+- t: fehler
+  f: Welcher Satz über das epische Theater ist falsch?
+  schritte:
+  - Songs unterbrechen die Handlung.
+  - Die Figuren wenden sich ans Publikum.
+  - Das Publikum soll sich ganz in den Helden einfühlen.
+  - Der Ausgang bleibt manchmal offen.
+  r: 2
+  e: Einfühlung soll gerade gestört werden, damit man urteilt.
+- t: mc
+  f: Welche Strömung passt zu „Die Steine feinden / Fenster grinst Verrat“?
+  o:
+  - Expressionismus, Wortkunst
+  - Realismus
+  - Klassik
+  - Neue Sachlichkeit
+  r: 0
+  e: August Stramm verknappt Sätze auf Wörter und bildet neue Verben.
+- t: mc
+  f: Was beklagt Lord Chandos?
+  o:
+  - Begriffe zerfallen ihm, Sprache und Welt passen nicht mehr zusammen.
+  - Er hat seine Bücher verloren.
+  - Er kann kein Deutsch.
+  - Er wird politisch verfolgt.
+  r: 0
+  e: Paradox ist, dass er dies in glänzender Sprache tut.
+- t: mc
+  f: Eine Autorin schreibt nach 1933 in Paris auf Deutsch für Leser, die ihr Buch nicht kaufen dürfen. Welches Problem des Exils zeigt das?
+  o:
+  - Verlust des Publikums
+  - Mangel an Themen
+  - Zwang zum Reim
+  - Verbot der französischen Sprache
+  r: 0
+  e: Dazu kamen Geldnot, Passprobleme, Heimweh und die Sorge um Angehörige.
+- t: mc
+  f: Was meint „Verdinglichung“?
+  o:
+  - Menschen erscheinen als Dinge.
+  - Dinge handeln wie Menschen.
+  - Texte werden gedruckt.
+  - Gefühle werden benannt.
+  r: 0
+  e: Das Gegenstück ist die Personifikation, beide treten im Expressionismus oft gemeinsam auf.
+aufgaben:
+- n: leicht
+  titel: Der Panther
+  lp: [D.2-2.K7, D.2-2.K3]
+  text: |
+    ```gedicht
+    # Der Panther. Im Jardin des Plantes, Paris | Rainer Maria Rilke, 1902
+    Sein Blick ist vom Vorübergehn der Stäbe
+    so müd geworden, dass er nichts mehr hält.
+    Ihm ist, als ob es tausend Stäbe gäbe
+    und hinter tausend Stäben keine Welt.
+
+    Der weiche Gang geschmeidig starker Schritte,
+    der sich im allerkleinsten Kreise dreht,
+    ist wie ein Tanz von Kraft um eine Mitte,
+    in der betäubt ein großer Wille steht.
+
+    Nur manchmal schiebt der Vorhang der Pupille
+    sich lautlos auf -. Dann geht ein Bild hinein,
+    geht durch der Glieder angespannte Stille -
+    und hört im Herzen auf zu sein.
+    ```
+
+    a) Ordne jeder Strophe einen Aspekt des Tieres zu.
+
+    b) Erkläre, warum die Stäbe „vorübergehen“.
+
+    c) Zeige an zwei Stellen, wie die Form den Inhalt nachahmt.
+  tipps:
+  - Blick, Gang, Bild
+  - Zähle die Hebungen im letzten Vers.
+  loesung: |
+    a) Strophe 1: der Blick, Strophe 2: der Gang, Strophe 3: das Innere, in dem ein Bild erlischt.
+
+    b) Eigentlich läuft der Panther. Aus seiner Sicht bewegen sich die Stäbe. Er erlebt sich nicht mehr als Handelnden.
+
+    c) Dreimal steht „Stäbe“ in Strophe 1, dazu der Binnenreim „Stäbe gäbe“: Die Wiederholung ist wie ein Gitter. Der gleichmäßige Jambus ahmt den kreisenden Gang nach. Der letzte Vers hat nur vier statt fünf Hebungen: Er hört früher auf, wie das Bild. Die Gedankenstriche lassen das Öffnen des Auges stocken.
+- n: leicht
+  titel: Reihungsstil
+  lp: [D.2-2.K7, D.2-2.K14]
+  text: |
+    ```gedicht
+    # Weltende | Jakob van Hoddis, 1911
+    Dem Bürger fliegt vom spitzen Kopf der Hut,
+    In allen Lüften hallt es wie Geschrei.
+    Dachdecker stürzen ab und gehn entzwei
+    Und an den Küsten – liest man – steigt die Flut.
+
+    Der Sturm ist da, die wilden Meere hupfen
+    An Land, um dicke Dämme zu zerdrücken.
+    Die meisten Menschen haben einen Schnupfen.
+    Die Eisenbahnen fallen von den Brücken.
+    ```
+
+    a) Nenne drei Merkmale des Expressionismus.
+
+    b) Schreibe eine eigene Strophe „Weltende heute“ im Reihungsstil und erläutere eine deiner Entscheidungen.
+  tipps:
+  - Jede Zeile ein neues Bild, kein „weil“, kein „dann“
+  loesung: |
+    a) Reihungsstil (fast jeder Vers ist ein eigener Satz und ein eigenes Bild), Verdinglichung („gehn entzwei“ wie Geschirr) und Personifikation („die wilden Meere hupfen“), groteske Mischung von Untergang und Alltag, Bürgerspott.
+
+    b) Beispiel: *Die Server schweigen. Einer sucht sein Kabel. / Am Pol, so meldet man, ist wieder Mai. / Ein Zug bleibt stehn. Es regnet auf die Gabel. / Zwölf Leute liken einen Hilfeschrei.* Erläuterung: „so meldet man“ übernimmt die Funktion von „liest man“, Katastrophen kommen nur als Nachricht an. Die Gabel ist so belanglos wie der Schnupfen. „Liken“ neben „Hilfeschrei“ zeigt die Gleichgültigkeit.
+- n: mittel
+  titel: Krieg in sechs Zeilen
+  lp: [D.2-2.K7, D.2-2.K3, D.4-2.K3]
+  text: |
+    ```gedicht
+    # Patrouille | August Stramm, 1915
+    Die Steine feinden
+    Fenster grinst Verrat
+    Äste würgen
+    Berge Sträucher blättern raschlig
+    Gellen
+    Tod.
+    ```
+
+    a) Untersuche die Sprache.
+
+    b) Erläutere, was die Verknappung leistet.
+
+    c) Vergleiche kurz mit einem Heldengedicht, wie es 1914 viele gab.
+  tipps:
+  - „feinden“ ist kein übliches Verb.
+  - Wer spricht, wer handelt?
+  loesung: |
+    a) Artikel fehlen bis auf „Die Steine“, Satzzeichen bis auf den Schlusspunkt, Nebensätze ganz. Neubildungen machen aus Wörtern Vorgänge: „feinden“ zeigt, dass Steine zu Feinden werden. „raschlig“ verbindet Rascheln und Unruhe. „Fenster grinst Verrat“ behandelt „Verrat“ wie ein Objekt. Alle Dinge sind lebendig und bedrohlich, ein Mensch kommt nicht vor. Nach dem längsten Vers („Berge Sträucher blättern raschlig“) schrumpft der Text auf zwei einzelne Wörter: „Gellen“ und „Tod“.
+
+    b) Die Sprache hat so wenig Zeit wie der Soldat. Man nimmt keine Zusammenhänge wahr, sondern Reize. „Gellen“ kann ein Schuss oder ein Schrei sein. Die Verknappung verdichtet den Augenblick vor dem Tod.
+
+    c) Ein Heldengedicht würde Sinn, Vaterland und Tapferkeit nennen, regelmäßig gereimt sein und ein „wir“ sprechen lassen. Hier gibt es keine Deutung, nur Angst und Ende. Stramm fiel selbst 1915.
+- n: mittel
+  titel: 'Kafka: Bäume'
+  lp: [D.2-2.K7, D.2-1.K2, D.2-2.K2]
+  text: |
+    ```quelle
+    „Denn wir sind wie Baumstämme im Schnee. Scheinbar liegen sie glatt auf, und mit kleinem Anstoß sollte man sie wegschieben können. Nein, das kann man nicht, denn sie sind fest mit dem Boden verbunden. Aber sieh, sogar das ist nur scheinbar.“
+
+    Franz Kafka, „Die Bäume“, in: Betrachtung (1913)
+    ```
+
+    a) Zeichne den Gedankengang in Schritten nach.
+
+    b) Erkläre, warum der Text beunruhigt.
+
+    c) Biete zwei verschiedene Deutungen an.
+  tipps:
+  - Zähle, wie oft die Aussage umgedreht wird.
+  loesung: |
+    a) Vergleich: Menschen sind wie Baumstämme im Schnee. Erster Schein: Sie liegen lose auf, man könnte sie wegschieben. Widerspruch: Nein, sie sind fest verbunden. Zweiter Widerspruch: „Aber sieh, sogar das ist nur scheinbar.“
+
+    b) Jede Sicherheit wird aufgehoben, auch die, die gerade den Irrtum berichtigt hat. Das „Denn“ am Anfang begründet etwas, das nicht dasteht. „Aber sieh“ fordert zum Hinsehen auf, wo Hinsehen nichts nützt. Der Schluss gibt keine Lösung, die Frage nach dem Grund geht immer weiter.
+
+    c) Existenziell: Der Mensch hält sich für verwurzelt, seine Bindung an Welt, Familie, Beruf ist aber ungewiss. Erkenntniskritisch: Wahrheit ist nicht erreichbar, weil hinter jedem Schein ein weiterer liegt. Beides passt zur Sprach- und Erkenntniskrise der Moderne.
+- n: mittel
+  titel: Schönheit oder Schweigen
+  lp: [D.2-2.K7, D.2-2.K2, D.2-2.K12]
+  text: |
+    Um 1900 antworten Autoren verschieden auf den Verlust von Gewissheiten. Zwei Haltungen, für diese App zusammengefasst:
+
+    **A** Die Kunst schuldet der Welt nichts. Sie braucht keinen Nutzen und keine Moral, nur die vollkommene Form.
+
+    **B** Mir fehlen die Worte. Große Begriffe wie „Geist“ oder „Seele“ zerfallen mir, sobald ich sie ausspreche.
+
+    a) Ordne beide einer Strömung oder Haltung zu und nenne je einen Autor. b) Hofmannsthal lässt seinen Lord Chandos im „Brief“ (1902) sehr kunstvoll darüber klagen, dass er nicht mehr schreiben kann. Erkläre den Widerspruch. c) Welche Haltung passt besser zu einer Zeit voller Kriege und Krisen? Nimm Stellung.
+  tipps:
+  - Ein Autor kommt für beides infrage.
+  loesung: |
+    a) A: **Ästhetizismus** (George, früher Hofmannsthal). B: **Sprachskepsis** oder Sprachkrise (Hofmannsthal, „Ein Brief“).
+
+    b) Der Brief beweist mit seinen genauen Bildern, dass Sprache noch viel kann. Es scheitert also nicht das Sprechen überhaupt, sondern das Vertrauen in abstrakte, fertige Begriffe. Gerade aus dem Zweifel entstehen neue Formen: Bruchstück, innerer Monolog, Neubildungen bei Stramm.
+
+    c) Möglich ist: Der Ästhetizismus kann als Flucht gelten, wahrt aber einen Raum, den Politik nicht vereinnahmt. Die Sprachskepsis ist wacher gegen Propaganda, denn wer großen Wörtern misstraut, prüft sie. Einwand: Wer nur zweifelt, handelt nicht. Entscheidend ist eine begründete Abwägung.
+- n: mittel
+  titel: Heimat in der Sprache
+  lp: [D.2-2.K7, D.2-2.K10, D.2-2.K3, D.4-1.K2]
+  text: |
+    Exil gab es schon vor 1933. Heine lebte ab 1831 in Paris, in Deutschland wurden seine Schriften verboten.
+
+    ```gedicht
+    # Ich hatte einst ein schönes Vaterland | Heinrich Heine, aus „In der Fremde“, Neue Gedichte (1844)
+    Ich hatte einst ein schönes Vaterland.
+    Der Eichenbaum
+    Wuchs dort so hoch, die Veilchen nickten sanft.
+    Es war ein Traum.
+
+    Das küßte mich auf deutsch, und sprach auf deutsch
+    (Man glaubt es kaum,
+    Wie gut es klang) das Wort: „Ich liebe dich!“
+    Es war ein Traum.
+    ```
+
+    a) Untersuche, wie Form und Refrain den Verlust gestalten. b) Welche Rolle spielt die Sprache? c) Vergleiche mit der Lage der Exilierten nach 1933. Nutze dein Wissen über ein Werk der Exilliteratur.
+  tipps:
+  - Der Refrain steht zweimal da. Meint er beide Male dasselbe?
+  - Was kann man mitnehmen, wenn man flieht?
+  loesung: |
+    a) Lange Verse beginnen zu schwärmen, kurze brechen ab. Der Refrain „Es war ein Traum.“ holt jede Strophe zurück. „Traum“ ist doppeldeutig: etwas Wunderschönes und etwas, das nie wirklich war. Das Präteritum „hatte einst“ stellt den Verlust an den Anfang. Eiche und Veilchen sind fast zu schöne Vaterlandsbilder, darin steckt leise Ironie.
+
+    b) Heimat ist weniger ein Ort als ein Klang: Das Vaterland „küßte mich auf deutsch“. Die Wiederholung „auf deutsch, und sprach auf deutsch“ und die Klammer, die den Satz mit Staunen unterbricht, zeigen die Rührung. Wer in der Fremde lebt, verliert die Sprache des Alltags und der Liebe. Sprache stiftet also Zugehörigkeit, für den Einzelnen und für eine Gemeinschaft.
+
+    c) **Gemeinsam:** Verbote, Leben in einer anderen Sprache, Bindung an ein Land, das einen ausschließt. **Unterschied:** Nach 1933 drohten Haft und Ermordung, sehr viele flohen gleichzeitig, das Ziel war oft unsicher. In Seghers’ „Transit“ warten Flüchtende in Marseille auf Papiere, dort entscheidet ein Stempel über das Leben. Heines Gedicht trauert, die Exilliteratur will oft auch warnen und bezeugen. Für Schreibende bleibt gleich: Mit den Lesern im eigenen Land fehlt ihnen ihr Publikum.
+- n: abitur
+  titel: Vor dem Gesetz
+  lp: [D.2-2.K7, D.2-2.K3, D.3-2.K5, D.2-2.K2]
+  text: "```quelle\n„Vor dem Gesetz steht ein Türhüter. Zu diesem Türhüter kommt ein Mann vom Lande und bittet um Eintritt in das Gesetz. Aber der Türhüter sagt, daß er ihm jetzt den Eintritt nicht gewähren könne. Der Mann überlegt und fragt dann, ob er also später werde eintreten dürfen. »Es ist möglich,« sagt der Türhüter, »jetzt aber nicht.« Da das Tor zum Gesetz offensteht wie immer und der Türhüter beiseite tritt, bückt sich der Mann, um durch das Tor in das Innere zu sehn. Als der Türhüter das merkt, lacht er und sagt: »Wenn es dich so lockt, versuche es doch, trotz meines Verbotes hineinzugehn. Merke aber: Ich bin mächtig. Und ich bin nur der unterste Türhüter. Von Saal zu Saal stehn aber Türhüter, einer mächtiger als der andere. Schon den Anblick des dritten kann nicht einmal ich mehr ertragen.« Solche Schwierigkeiten hat der Mann vom Lande nicht erwartet; das Gesetz soll doch jedem und immer zugänglich sein, denkt er, aber als er jetzt den Türhüter in seinem Pelzmantel genauer ansieht, seine große Spitznase, den langen, dünnen, schwarzen tatarischen Bart, entschließt er sich, doch lieber zu warten, bis er die Erlaubnis zum Eintritt bekommt. \n\nDer Türhüter gibt ihm einen Schemel und läßt ihn seitwärts von der Tür sich niedersetzen. Dort sitzt er Tage und Jahre. Er macht viele Versuche, eingelassen zu werden, und ermüdet den Türhüter durch seine Bitten. Der Türhüter stellt öfters kleine Verhöre mit ihm an, fragt ihn über seine Heimat aus und nach vielem andern, es sind aber teilnahmslose Fragen, wie sie große Herren stellen, und zum Schlusse sagt er ihm immer wieder, daß er ihn noch nicht einlassen könne. Der Mann, der sich für seine Reise mit vielem ausgerüstet hat, verwendet alles, und sei es noch so wertvoll, um den Türhüter zu bestechen. Dieser nimmt zwar alles an, aber sagt dabei: »Ich nehme es nur an, damit du nicht glaubst, etwas versäumt zu haben.« Während der vielen Jahre beobachtet der Mann den Türhüter fast ununterbrochen. Er vergißt die andern Türhüter und dieser erste scheint ihm das einzige Hindernis für den Eintritt in das Gesetz. Er verflucht den unglücklichen Zufall, in den ersten Jahren rücksichtslos und laut, später, als er alt wird, brummt er nur noch vor sich hin. Er wird kindisch, und, da er in dem jahrelangen Studium des Türhüters auch die Flöhe in seinem Pelzkragen erkannt hat, bittet er auch die Flöhe, ihm zu helfen und den Türhüter umzustimmen. \n\nSchließlich wird sein Augenlicht schwach, und er weiß nicht, ob es um ihn wirklich dunkler wird, oder ob ihn nur seine Augen täuschen. Wohl aber erkennt er jetzt im Dunkel einen Glanz, der unverlöschlich aus der Türe des Gesetzes bricht. Nun lebt er nicht mehr lange. Vor seinem Tode sammeln sich in seinem Kopfe alle Erfahrungen der ganzen Zeit zu einer Frage, die er bisher an den Türhüter noch nicht gestellt hat. Er winkt ihm zu, da er seinen erstarrenden Körper nicht mehr aufrichten kann. Der Türhüter muß sich tief zu ihm hinunterneigen, denn der Größenunterschied hat sich sehr zu ungunsten des Mannes verändert. »Was willst du denn jetzt noch wissen?« fragt der Türhüter, »du bist unersättlich.« »Alle streben doch nach dem Gesetz,« sagt der Mann, »wieso kommt es, daß in den vielen Jahren niemand außer mir Einlaß verlangt hat?« Der Türhüter erkennt, daß der Mann schon an seinem Ende ist, und, um sein vergehendes Gehör noch zu erreichen, brüllt er ihn an: »Hier konnte niemand sonst Einlaß erhalten, denn dieser Eingang war nur für dich bestimmt. Ich gehe jetzt und schließe ihn.«“\n\nFranz Kafka, „Vor dem Gesetz“ (1915), in: Ein Landarzt (1919)\n```\n\na) Interpretieren Sie den Text. **(etwa 75 %)**\n\nb) Vergleichen Sie, wie Recht und Macht hier und in Kleists „Der zerbrochne Krug“ dargestellt werden. **(etwa 25 %)**\n"
+  tipps:
+  - Was hindert den Mann wirklich am Eintritt?
+  - Achte auf Zeitraffung, Größenverhältnisse und den Schlusssatz.
+  - Sammle mehrere Deutungen und halte sie offen.
+  loesung: |
+    **a)** *Hypothese:* Die Parabel zeigt einen Menschen, der an einer Macht scheitert, die er durch sein Warten selbst mit herstellt. Sie lässt offen, ob es einen Weg gegeben hätte.
+
+    *Aufbau:* Ankunft und Verbot, jahrelanges Warten, Sterben mit Frage und Antwort. Die erzählte Zeit eines ganzen Lebens wird stark gerafft („Dort sitzt er Tage und Jahre“), Anfang und Ende werden im Dialog zeitdeckend erzählt. Dadurch gewinnt das letzte Wort Gewicht.
+
+    *Figuren:* Beide sind namenlos und auf Rollen beschränkt. Der Mann vom Lande erwartet, das Gesetz müsse „jedem und immer zugänglich sein“. Der Türhüter verbietet nicht endgültig, er sagt „jetzt aber nicht“, und tritt sogar beiseite. Das Tor steht offen. Der Mann entscheidet sich selbst „doch lieber zu warten“, nachdem er Pelzmantel, Nase und Bart betrachtet hat: Äußere Zeichen der Macht genügen. Er richtet sein Leben auf den Türhüter statt auf das Gesetz, bis er sogar die Flöhe in dessen Kragen bittet. Der „Größenunterschied“ am Ende macht das Machtverhältnis körperlich sichtbar. Er wird „kindisch“, gleichzeitig sieht er im Dunkel „einen Glanz“.
+
+    *Sprache:* Sachlicher, protokollartiger Ton im Präsens, lange, genaue Sätze, indirekte Rede. Das Ungeheuerliche wird nicht kommentiert. Der Türhüter spricht in Paradoxien: Er nimmt Geschenke an, „damit du nicht glaubst, etwas versäumt zu haben“.
+
+    *Schluss:* „dieser Eingang war nur für dich bestimmt“ hebt alles auf: Der Weg war persönlich und wird mit dem Tod geschlossen.
+
+    *Deutungen:* **existenziell** (Lebenssinn wird verfehlt, weil man auf Erlaubnis wartet), **gesellschaftlich** (undurchschaubare Bürokratie, Einschüchterung), **religiös** (Gesetz als göttliche Ordnung, Türhüter als Vermittler), **biografisch** (übermächtiger Vater). Dass keine aufgeht, gehört zum Text: Auch der Leser steht vor einer Tür.
+
+    *Einordnung:* moderne Parabel ohne eindeutige Lehre, Verunsicherung des Subjekts.
+
+    **b)** Bei Kleist ist der Richter eine sichtbare, komische Figur, deren Missbrauch aufgedeckt wird. Es gibt eine höhere Instanz und einen Weg nach Utrecht. Bei Kafka bleibt das Gesetz unsichtbar, sein Vertreter ist nur „der unterste Türhüter“. Bei Kleist kommt die Wahrheit durch Eves Reden ans Licht, der Mann vom Lande stellt seine entscheidende Frage zu spät. Gemeinsam ist beiden, dass Macht von der Angst derer lebt, die ihr gegenüberstehen. Kleist zweifelt am Zustand des Rechts, Kafka daran, ob es überhaupt erreichbar ist.
+- n: abitur
+  titel: Der Gott der Stadt
+  lp: [D.2-2.K7, D.2-2.K3, D.2-2.K10, D.3-2.K5]
+  text: |
+    ```gedicht
+    # Der Gott der Stadt | Georg Heym, 1910
+    Auf einem Häuserblocke sitzt er breit.
+    Die Winde lagern schwarz um seine Stirn.
+    Er schaut voll Wut, wo fern in Einsamkeit
+    Die letzten Häuser in das Land verirrn.
+
+    Vom Abend glänzt der rote Bauch dem Baal,
+    Die großen Städte knien um ihn her.
+    Der Kirchenglocken ungeheure Zahl
+    Wogt auf zu ihm aus schwarzer Türme Meer.
+
+    Wie Korybanten-Tanz dröhnt die Musik
+    Der Millionen durch die Straßen laut.
+    Der Schlote Rauch, die Wolken der Fabrik
+    Ziehn auf zu ihm, wie Duft von Weihrauch blaut.
+
+    Das Wetter schwelt in seinen Augenbrauen.
+    Der dunkle Abend wird in Nacht betäubt.
+    Die Stürme flattern, die wie Geier schauen
+    Von seinem Haupthaar, das im Zorne sträubt.
+
+    Er streckt ins Dunkel seine Fleischerfaust.
+    Er schüttelt sie. Ein Meer von Feuer jagt
+    Durch eine Straße. Und der Glutqualm braust
+    Und frißt sie auf, bis spät der Morgen tagt.
+    ```
+
+    *Baal: heidnischer Gott, dem nach biblischer Überlieferung Menschen geopfert wurden. Korybanten: wild tanzende Priester der Göttin Kybele.*
+
+    Interpretieren Sie das Gedicht. Zeigen Sie dabei, wie Heym die Großstadt mythologisch deutet und welche Zeitkritik darin steckt.
+  tipps:
+  - Welche Bestandteile eines Gottesdienstes findest du?
+  - Farben Rot und Schwarz
+  - Was tut der Gott am Ende mit seinen Anbetern?
+  loesung: |
+    **Hypothese:** Heym verwandelt die moderne Industriestadt in eine Götzenreligion: Die Menschen haben sich eine Macht geschaffen, der sie dienen und die sie vernichtet.
+
+    **Aufbau:** Strophe 1 und 2 stellen den Gott vor, 2 und 3 zeigen seine Verehrung, 4 bereitet mit Gewitter und Nacht die Gewalt vor, 5 bringt den Ausbruch. Der Weg führt vom Sitzen zum Zuschlagen, vom Abend zum späten Morgen.
+
+    **Bilder:** Der Gott sitzt „breit“ da wie ein Besitzer. Sein Blick gilt den „letzte[n] Häuser[n]“, die ihm noch entkommen: Die Stadt frisst das Land. Er ist Baal, kein gütiger Gott. Der Gottesdienst ist verkehrt: Städte „knien“, Kirchenglocken läuten ihm und nicht dem christlichen Gott, der Lärm der „Millionen“ ist ein rasender Kulttanz, Fabrikrauch ersetzt den „Weihrauch“. Moderne und Mythos werden durch Vergleiche („Wie Korybanten-Tanz“, „wie Duft“) verschmolzen. Einzelne Menschen kommen nicht vor, nur Zahlen und Massen.
+
+    **Farben und Natur:** Rot (Abend, Bauch, Feuer) und Schwarz (Winde, Türme, Nacht) bestimmen das Bild. Die Natur dient der Gewalt: Stürme flattern „wie Geier“ von seinem Haupthaar. „Fleischerfaust“ macht aus dem Gott einen Schlächter. „Ein Meer von Feuer jagt / Durch eine Straße“: Das Enjambement überträgt die Bewegung, die kurzen Sätze „Er schüttelt sie.“ wirken wie Schläge. Das Feuer „frißt“.
+
+    **Form:** fünf Strophen, Kreuzreim, fünfhebiger Jambus, meist männliche Kadenzen. Die strenge Ordnung klingt wie das Stampfen einer Maschine und steht im Gegensatz zum Chaos. Am Ende „tagt“ der Morgen „spät“, Hoffnung ist das kaum.
+
+    **Zeitkritik:** Um 1910 wuchs Berlin rasch auf Millionen. Heym zeigt Masse, Lärm und Umweltzerstörung als selbst gewählte Unterwerfung. Fortschritt ist kein Aufstieg, sondern ein Rückfall ins Barbarische. Man kann das Feuer auch als Vorahnung des Krieges lesen, belegt ist diese Absicht nicht.

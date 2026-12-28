@@ -1,0 +1,39 @@
+id: p1-04
+satz: 1
+bereich: Kerne und Teilchen
+gruppe: alle
+titel: Kobalt-60 in Medizin und Technik
+einleitung: |
+  $^{60}_{27}Co$ wird in Reaktoren hergestellt und zur Bestrahlung von Tumoren und zum Sterilisieren verwendet. Es zerfällt mit einer Halbwertszeit von $5{,}27$ Jahren unter $\beta^-$-Emission in ein Isotop von Nickel (Ni), das anschließend zwei $\gamma$-Quanten mit $1{,}17\ MeV$ und $1{,}33\ MeV$ aussendet.
+  Atommassen: $m(^{60}Co) = 59{,}933816\ u$, $m(^{60}Ni) = 59{,}930785\ u$. $1\ a = 3{,}16 \cdot 10^7\ s$.
+teile:
+- nr: a
+  text: |
+    Gib die Zerfallsgleichung an, beschreibe den Vorgang auf der Ebene der Quarks und prüfe die Erhaltung von Ladung, Baryonenzahl und Leptonenzahl für den Zerfall des Neutrons.
+  be: 6
+  loesung: |
+    $^{60}_{27}Co \to {}^{60}_{28}Ni + {}^{0}_{-1}e + \overline{\nu}_e$ (2 BE). Ein d-Quark wird durch die schwache Wechselwirkung zu einem u-Quark (1 BE). $n \to p + e^- + \overline{\nu}_e$: Ladung $0 = 1 - 1 + 0$ (1 BE), Baryonenzahl $1 = 1$ (1 BE), Leptonenzahl $0 = 1 - 1$ (1 BE).
+- nr: b
+  text: |
+    Berechne die gesamte beim Zerfall frei werdende Energie. Bestimme die maximale Energie der Elektronen, wenn der Nickelkern danach beide $\gamma$-Quanten nacheinander aussendet, und erkläre, warum die meisten Elektronen weniger Energie haben.
+  be: 6
+  loesung: |
+    $\Delta m = 0{,}003031\ u$ (1 BE), $Q = 2{,}82\ MeV$ (1 BE). Die Elektronenmassen sind bei Atommassen schon berücksichtigt. Abzüglich $1{,}17\ MeV + 1{,}33\ MeV = 2{,}50\ MeV$ (1 BE) bleiben $0{,}32\ MeV$ für Elektron und Antineutrino (1 BE). Diese Energie verteilt sich zufällig auf beide Teilchen (1 BE), nur im Grenzfall erhält das Elektron fast alles (1 BE).
+- nr: c
+  text: |
+    Eine Quelle hat bei der Lieferung die Aktivität $200\ TBq$. Berechne die Masse des $^{60}Co$ und die Zeit, nach der die Quelle ausgetauscht werden muss, wenn mindestens $120\ TBq$ nötig sind.
+  be: 6
+  loesung: |
+    $\lambda = \frac{\ln 2}{5{,}27 \cdot 3{,}16 \cdot 10^7\ s} = 4{,}16 \cdot 10^{-9}\ \frac{1}{s}$ (1 BE), $N = \frac{A}{\lambda} = 4{,}8 \cdot 10^{22}$ (1 BE), $m = N \cdot 60\ u = 4{,}8 \cdot 10^{-3}\ kg$, also 4,8 g (1 BE). $120 = 200 \cdot 2^{-\frac{t}{T}}$ (1 BE), $t = T \cdot \frac{\ln\frac{200}{120}}{\ln 2}$ (1 BE) $= 3{,}9\ a$ (1 BE).
+- nr: d
+  text: |
+    Eine kleine Prüfquelle erzeugt in $0{,}50\ m$ Abstand eine Dosisleistung von $80\ \mu\frac{Sv}{h}$. Berechne die Dosis bei $30$ Minuten Aufenthalt in $2{,}0\ m$ Abstand und vergleiche sie mit der natürlichen Belastung von $2{,}1\ mSv$ pro Jahr. Begründe zwei weitere Schutzmaßnahmen und nenne eine Annahme deiner Rechnung.
+  be: 7
+  loesung: |
+    Vierfacher Abstand, ein Sechzehntel (1 BE): $5{,}0\ \mu\frac{Sv}{h}$ (1 BE). In 0,5 h: $2{,}5\ \mu Sv$ (1 BE). Das ist etwa 0,12 % der natürlichen Jahresbelastung (1 BE). Abschirmung mit Blei: $\gamma$-Strahlung wird geschwächt (1 BE). Kurzer Aufenthalt: Die Dosis ist proportional zur Zeit (1 BE). Annahme: punktförmige Quelle, keine Absorption und Streuung in der Umgebung (1 BE).
+- nr: e
+  text: |
+    „Lebensmittel, die mit $\gamma$-Strahlung aus $^{60}Co$ sterilisiert wurden, sind radioaktiv.“ Beurteile die Aussage und nenne je ein Argument für und gegen dieses Verfahren.
+  be: 5
+  loesung: |
+    Die Aussage ist falsch (1 BE). $\gamma$-Quanten dieser Energie ionisieren Moleküle und töten Keime, wandeln aber keine Atomkerne um. Die Lebensmittel kommen mit dem Kobalt nicht in Berührung (2 BE). Dafür zum Beispiel: Keime werden ohne Erhitzen abgetötet (1 BE). Dagegen zum Beispiel: Es können sich Geschmack und Vitamine verändern, oder mangelnde Hygiene wird überdeckt (1 BE).

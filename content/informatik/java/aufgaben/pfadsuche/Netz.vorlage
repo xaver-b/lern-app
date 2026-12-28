@@ -1,0 +1,19 @@
+public class Netz {
+  private boolean[][] matrix;
+  private boolean[] besucht;
+
+  public Netz(boolean[][] matrix) {
+    this.matrix = matrix;
+  }
+
+  /** Startet die Tiefensuche: Gibt es einen Weg von start nach ziel? */
+  public boolean istErreichbar(int start, int ziel) {
+    besucht = new boolean[matrix.length];
+    return suche(start, ziel);
+  }
+
+  private boolean suche(int v, int ziel) {
+    // Hier fehlt die rekursive Tiefensuche.
+    return false;
+  }
+}

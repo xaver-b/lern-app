@@ -1,0 +1,261 @@
+titel: Einkommen und soziale Sicherung
+kurz: Tarifverhandlungen, Sozialversicherung, Rente, Krankenversicherung, demografischer Wandel
+lernbereich: 12.2-3
+vis:
+- id: umlage
+  titel: Rente im Umlageverfahren
+  lp: [12.2-3.K2, 12.2-3.I3, 12.2-3.I5, 12.2-3.I6, 12.2-3.I7]
+- id: lohn
+  titel: 'Lohnerhöhung: Kosten und Kaufkraft'
+  lp: [12.2-3.K1, 12.2-3.I2]
+glossar:
+- [Tarifpartner, 'Gewerkschaften auf der einen, Arbeitgeberverbände oder einzelne Arbeitgeber auf der anderen Seite.']
+- [Tarifautonomie, 'Recht der Tarifpartner, Löhne und Arbeitsbedingungen ohne Eingriff des Staats auszuhandeln (Art. 9 Abs. 3 GG).']
+- [Lohnstückkosten, 'Lohnkosten pro produzierter Einheit. Sie steigen, wenn Löhne schneller wachsen als die Produktivität.']
+- [Produktivität, Produktionsmenge pro Arbeitsstunde oder Beschäftigten.]
+- [Umlageverfahren, Die Beiträge von heute bezahlen die Leistungen von heute.]
+- [Kapitaldeckungsverfahren, Beiträge werden angelegt und später samt Erträgen an die Einzahlenden ausgezahlt.]
+- [Solidaritätsprinzip, 'Beiträge richten sich nach dem Einkommen, Leistungen nach dem Bedarf.']
+- [Beitragsbemessungsgrenze, 'Einkommen, bis zu dem Sozialbeiträge berechnet werden. Was darüber liegt, bleibt beitragsfrei.']
+- [Demografischer Wandel, 'Veränderung der Altersstruktur: weniger Geburten, höhere Lebenserwartung, mehr Ältere pro Erwerbstätigem.']
+- [Rentenniveau, 'Verhältnis der Rente nach 45 Jahren mit Durchschnittsverdienst zum aktuellen Durchschnittsverdienst (vor Steuern, nach Sozialbeiträgen).']
+karten:
+- - Die fünf Zweige der gesetzlichen Sozialversicherung?
+  - Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung
+- - Wer zahlt die Unfallversicherung?
+  - Allein der Arbeitgeber
+- - Wer zahlt die übrigen Beiträge?
+  - Arbeitgeber und Arbeitnehmer grundsätzlich je zur Hälfte
+- - Beitragssätze 2026?
+  - Rente 18,6 %, Kranken 14,6 % plus Zusatzbeitrag (im Schnitt 2,9 %), Pflege 3,6 % (Kinderlose mehr), Arbeitslosen 2,6 %
+- - Drei Argumente der Gewerkschaften für höhere Löhne?
+  - Ausgleich der Inflation, Beteiligung am Produktivitätsfortschritt, Umverteilung und Stärkung der Kaufkraft
+- - Drei Argumente der Arbeitgeber gegen hohe Abschlüsse?
+  - Steigende Lohnstückkosten, sinkende Wettbewerbsfähigkeit, Gefahr von Stellenabbau und Verlagerung
+- - Kaufkraftargument?
+  - Höhere Löhne → mehr Konsum → mehr Produktion → mehr Beschäftigung
+- - Kostenargument?
+  - Höhere Löhne → höhere Stückkosten → höhere Preise oder weniger Gewinn → weniger Absatz und Investitionen → weniger Beschäftigung
+- - Wann ist eine Lohnerhöhung kostenneutral?
+  - Wenn sie höchstens so groß ist wie der Produktivitätsfortschritt. Gleicht man auch die Inflation aus, bleiben die realen Lohnstückkosten stabil.
+- - Problem des Umlageverfahrens?
+  - Weniger Beitragszahler müssen mehr Rentner finanzieren.
+- - Problem des Kapitaldeckungsverfahrens?
+  - Kapitalmarktrisiko und Inflation, zudem müsste eine Generation beim Umstieg doppelt zahlen.
+- - Stellschrauben der Rentenversicherung?
+  - Beitragssatz, Rentenniveau, Renteneintrittsalter, Bundeszuschuss, Kreis der Versicherten
+- - Warum steigen die Ausgaben der Krankenversicherung?
+  - Mehr ältere Menschen, medizinischer Fortschritt, höhere Kosten für Kliniken und Arzneimittel
+quiz:
+- t: mc
+  f: Die Löhne steigen um 4 %, die Produktivität um 1 %. Was passiert mit den Lohnstückkosten ungefähr?
+  o:
+  - Sie steigen um 3 %.
+  - Sie sinken um 3 %.
+  - Sie steigen um 5 %.
+  - Sie bleiben gleich.
+  r: 0
+  e: Lohnerhöhung minus Produktivitätszuwachs
+- t: mc
+  f: Welche Versicherung bezahlt allein der Arbeitgeber?
+  o:
+  - Unfallversicherung
+  - Rentenversicherung
+  - Krankenversicherung
+  - Pflegeversicherung
+  r: 0
+  e: Dafür haftet er bei Arbeitsunfällen in der Regel nicht persönlich.
+- t: luecke
+  f: Ergänze.
+  text: Im Umlageverfahren finanzieren {0} die Renten von heute. Im Gegenzug erwerben sie {1} für später.
+  luecken:
+  - o:
+    - die Erwerbstätigen von heute
+    - die Rentner selbst
+    - die Banken
+    r: 0
+  - o:
+    - Ansprüche
+    - Ersparnisse
+    r: 0
+  e: Das nennt man Generationenvertrag.
+- t: mc
+  f: Was belastet die Einnahmen der Rentenversicherung?
+  o:
+  - hohe Arbeitslosigkeit
+  - weniger junge Erwerbstätige
+  - steigende Lebenserwartung
+  - mehr nicht versicherte Beschäftigung
+  r: [0, 1, 3]
+  e: Die steigende Lebenserwartung erhöht die Ausgaben, nicht die Einnahmen.
+- t: eingabe
+  f: Der Bruttolohn beträgt 3000 €, der Beitragssatz zur Rentenversicherung 18,6 %. Wie viel Euro zahlt die Arbeitnehmerin?
+  antwort:
+  - '279'
+  - 279 €
+  - 279,00
+  e: Die Hälfte von 558 €.
+- t: mc
+  f: Welcher Grundsatz gilt in der gesetzlichen Krankenversicherung?
+  o:
+  - Beiträge nach Einkommen, Leistungen nach Bedarf
+  - Beiträge nach Krankheitsrisiko
+  - Leistungen nach Höhe der Beiträge
+  - nur wer krank ist, zahlt
+  r: 0
+  e: Das ist das Solidaritätsprinzip. Beim Krankengeld hängt die Höhe allerdings vom Einkommen ab.
+- t: sortieren
+  f: Ordne den üblichen Ablauf einer Tarifrunde.
+  schritte:
+  - Kündigung oder Auslaufen des Tarifvertrags
+  - Forderung der Gewerkschaft und Angebot der Arbeitgeber
+  - Verhandlungen, begleitet von Warnstreiks
+  - Schlichtung oder Urabstimmung und Streik
+  - Einigung und neuer Tarifvertrag
+  e: Solange der alte Vertrag läuft, gilt Friedenspflicht.
+- t: fehler
+  f: 'Reallohn: Der Lohn steigt um 3 %, die Preise um 5 %. Wo ist der Fehler?'
+  schritte:
+  - Der Nominallohn steigt.
+  - Der Reallohn steigt um 8 %.
+  - Die Kaufkraft sinkt.
+  - 'Näherung: Lohnerhöhung minus Inflationsrate'
+  r: 1
+  e: Der Reallohn sinkt um etwa 2 %.
+- t: mc
+  f: Was besagt die Tarifautonomie?
+  o:
+  - Der Staat greift nicht in Tarifverhandlungen ein.
+  - Jeder Betrieb darf Tarifverträge brechen.
+  - Der Staat legt alle Löhne fest.
+  - Streiks sind verboten.
+  r: 0
+  e: Der gesetzliche Mindestlohn ist eine untere Grenze, die daneben gilt.
+- t: mc
+  f: Wie wirkt Digitalisierung auf die Sozialversicherung?
+  o:
+  - Möglich sind weniger Beiträge aus klassischer Beschäftigung, aber auch höhere Produktivität.
+  - Sie hat keinen Einfluss.
+  - Sie beendet den demografischen Wandel.
+  - Sie senkt automatisch das Rentenalter.
+  r: 0
+  e: Die Richtung hängt davon ab, wie viele neue, versicherte Arbeitsplätze entstehen.
+aufgaben:
+- n: leicht
+  titel: Vom Brutto zum Beitrag
+  lp: [12.2-3.I4, 12.2-3.I6]
+  text: |
+    Ein Angestellter mit einem Kind verdient $4000\ €$ brutto im Monat. Beitragssätze 2026: Rente 18,6 %, Kranken 14,6 % plus 2,9 % Zusatzbeitrag, Pflege 3,6 %, Arbeitslosen 2,6 %. Arbeitgeber und Arbeitnehmer zahlen je die Hälfte.
+
+    a) Berechne seinen Anteil in jedem Zweig und insgesamt.
+
+    b) Welche Versicherung fehlt in der Liste, und wer zahlt sie?
+
+    c) Nenne zwei Leistungen, die nicht aus Beiträgen, sondern aus Steuern bezahlt werden.
+  tipps:
+  - Erst den Satz halbieren.
+  loesung: |
+    a) Rente 372 €, Kranken 8,75 % = 350 €, Pflege 72 €, Arbeitslosen 52 €, zusammen 846 € (21,15 %).
+
+    b) Die Unfallversicherung, allein vom Arbeitgeber bezahlt.
+
+    c) Zum Beispiel Kindergeld, Elterngeld, BAföG, Grundsicherung, der Bundeszuschuss zur Rentenversicherung.
+- n: leicht
+  titel: Positionen im Tarifstreit
+  lp: [12.2-3.I1, 12.2-3.K1]
+  text: |
+    Die Gewerkschaft fordert 6 % mehr Lohn für zwölf Monate. Die Arbeitgeber bieten 4 % verteilt auf 24 Monate. Die Inflationsrate beträgt 2,5 %, die Produktivität wächst um 1 %.
+
+    a) Nenne je zwei Argumente.
+
+    b) Berechne eine Orientierungsgröße, bei der die Beschäftigten Inflationsausgleich und Produktivitätszuwachs erhalten.
+
+    c) Warum fordert die Gewerkschaft mehr als diesen Wert?
+  tipps:
+  - 'Faustregel: Inflation plus Produktivität'
+  loesung: |
+    a) Gewerkschaft: Kaufkraft sichern, Anteil am wirtschaftlichen Erfolg, Fachkräfte gewinnen. Arbeitgeber: steigende Kosten, internationaler Wettbewerb, Planungssicherheit durch lange Laufzeit.
+
+    b) Rund 3,5 % pro Jahr.
+
+    c) Forderungen enthalten Verhandlungsspielraum. Außerdem kann sie eine Umverteilung zugunsten der Beschäftigten anstreben oder Reallohnverluste früherer Jahre aufholen.
+- n: mittel
+  titel: Zwei Wirkungsketten
+  lp: [12.2-3.K1, 12.2-3.I2]
+  text: |
+    Ein Tarifabschluss erhöht die Löhne um 5 %. Die Produktivität wächst um 1 %.
+
+    a) Stelle das Kaufkraftargument und das Kostenargument als Kausalketten dar.
+
+    b) Erkläre, unter welchen Bedingungen welches überwiegt.
+
+    c) Beurteile den Abschluss für eine exportabhängige Branche und für den Einzelhandel.
+  tipps:
+  - 'Wer kauft die Produkte: Inland oder Ausland?'
+  loesung: |
+    a) Kaufkraft: Löhne steigen → verfügbares Einkommen steigt → Konsum steigt → Unternehmen produzieren mehr → mehr Beschäftigung. Kosten: Löhne steigen stärker als die Produktivität → Lohnstückkosten steigen um rund 4 % → Preise steigen oder Gewinne sinken → Absatz und Investitionen gehen zurück → Stellen fallen weg oder werden automatisiert.
+
+    b) Das Kaufkraftargument überwiegt eher, wenn Kapazitäten frei sind, wenig gespart und wenig importiert wird. Das Kostenargument überwiegt eher bei starkem internationalem Wettbewerb und bereits hoher Auslastung.
+
+    c) Exportbranche: Ihre Kunden im Ausland haben keinen Lohnzuwachs, höhere Preise kosten Marktanteile, also eher negativ. Einzelhandel: Er profitiert von höherem Konsum, hat aber selbst hohe Personalkosten. Die Wirkung ist gemischt, eher positiv.
+- n: mittel
+  titel: Rentenformel im Kopf
+  lp: [12.2-3.I5, 12.2-3.I6, 12.2-3.I7, 12.2-3.K2]
+  text: |
+    In einem vereinfachten Modell gilt: Beitragssatz · Durchschnittslohn · Zahl der Beitragszahler = Rente · Zahl der Rentner. Der Durchschnittslohn ist $3500\ €$, die Durchschnittsrente $1400\ €$. Bundeszuschuss: keiner.
+
+    a) Berechne den nötigen Beitragssatz, wenn auf 100 Beitragszahler 50 Rentner kommen.
+
+    b) Wie ändert er sich bei 70 Rentnern auf 100 Beitragszahler?
+
+    c) Der Beitragssatz soll bei 20 % bleiben. Wie hoch wäre dann die Rente? Nenne zwei andere Lösungen.
+  tipps:
+  - Gleichung nach dem Beitragssatz auflösen.
+  loesung: |
+    a) $\frac{1400 \cdot 50}{3500 \cdot 100} = 20\ \%$
+
+    b) $\frac{1400 \cdot 70}{3500 \cdot 100} = 28\ \%$
+
+    c) $\frac{0{,}20 \cdot 3500 \cdot 100}{70} = 1000\ €$. Andere Lösungen: späterer Renteneintritt (mehr Zahler, weniger Empfänger), höherer Bundeszuschuss aus Steuern, mehr Erwerbstätige durch Zuwanderung oder höhere Erwerbsbeteiligung, zusätzliche kapitalgedeckte Vorsorge.
+- n: abitur
+  titel: Tarifforderung beurteilen
+  lp: [12.2-3.K1, 12.2-3.I1, 12.2-3.I2]
+  text: |
+    ```quelle
+    (Erfundener Bericht) In der Metallindustrie von Modellland fordert die Gewerkschaft 7 Prozent mehr Lohn. „Unsere Mitglieder haben zwei Jahre lang Reallohn verloren“, sagt die Verhandlungsführerin. Der Arbeitgeberverband verweist auf Auftragsrückgänge von 5 Prozent und warnt, jede vierte Firma prüfe Verlagerungen. Die Branche exportiert 60 Prozent ihrer Produktion. Die Inflationsrate liegt bei 3 Prozent, der Produktivitätszuwachs bei 1 Prozent.
+    ```
+
+    a) Arbeite die Positionen beider Seiten heraus. **(3 BE)**
+
+    b) Beurteile die Forderung hinsichtlich ihrer Wirkungen auf Wachstum und Beschäftigung. **(8 BE)**
+
+    c) Schlage einen Kompromiss vor, der nicht nur aus einer Prozentzahl besteht, und begründe ihn. **(4 BE)**
+  tipps:
+  - 'Setz die Zahlen aus dem Text ein: Lohnstückkosten, Exportanteil, Konjunkturlage'
+  - Einmalzahlung, Laufzeit, Öffnungsklauseln, Arbeitszeit
+  loesung: |
+    a) Gewerkschaft: 7 % mehr, begründet mit Reallohnverlusten der letzten zwei Jahre. Arbeitgeber: Aufträge sinken um 5 %, Firmen könnten Produktion verlagern, deshalb nur ein niedriger Abschluss.
+
+    b) Lohnstückkosten steigen um rund 6 %. Bei 60 % Export verschlechtert das die preisliche Wettbewerbsfähigkeit deutlich, die Aufträge sinken bereits: Gefahr für Investitionen und Arbeitsplätze, Verlagerung. Andererseits: Real sind es 4 %, die Beschäftigten holen Verluste auf, der private Konsum steigt und stützt die übrige Wirtschaft. Von zusätzlichem Konsum profitiert die exportorientierte Metallindustrie selbst aber wenig. Höhere Löhne können den Fachkräftemangel lindern und Anreize für produktivere Technik setzen. Gesamturteil zum Beispiel: Im jetzigen Umfang für diese Branche in dieser Lage riskant, gesamtwirtschaftlich gemischt. Die Orientierungsgröße Inflation plus Produktivität läge bei 4 %.
+
+    c) Beispiel: 4 % ab sofort, 2 % nach einem Jahr, Laufzeit 24 Monate, dazu eine Einmalzahlung und Öffnungsklauseln für Betriebe in Not gegen Beschäftigungsgarantie. Begründung: Reallöhne werden gesichert, die Kosten steigen verteilt und planbar, eine Einmalzahlung erhöht die Löhne nicht dauerhaft.
+- n: abitur
+  titel: Rente mit Zukunft?
+  lp: [12.2-3.K2, 12.2-3.I3, 12.2-3.I5, 12.2-3.I6, 12.2-3.I7]
+  text: |
+    Auf 100 Beitragszahlende in der Rentenversicherung kommen heute etwa 50 Rentner, um 2040 könnten es mehr als 60 sein. Der Beitragssatz beträgt 2026 18,6 %, das Rentenniveau soll gesetzlich bis 2031 bei 48 % gehalten werden.
+
+    a) Erläutere die Ursachen der Finanzierungsprobleme auf der Einnahmen- und auf der Ausgabenseite. **(5 BE)**
+
+    b) Vergleiche Umlage- und Kapitaldeckungsverfahren. **(5 BE)**
+
+    c) Bewerte den Vorschlag, das Renteneintrittsalter an die Lebenserwartung zu koppeln, aus Sicht von drei Gruppen, und komm zu einem Urteil über die Zukunftsfähigkeit der Rentenversicherung. **(7 BE)**
+  tipps:
+  - Einnahmen = Beitragssatz · Löhne · Zahler
+  - 'Gruppen: junge Erwerbstätige, körperlich Arbeitende kurz vor der Rente, Arbeitgeber, Staat'
+  loesung: |
+    a) Einnahmen: geburtenschwache Jahrgänge zahlen ein, Teilzeit und nicht versicherte Selbstständigkeit senken Beiträge, Arbeitsplätze können durch Automatisierung wegfallen. Ausgaben: Die geburtenstarken Jahrgänge gehen in Rente, die Lebenserwartung und damit die Bezugsdauer steigen, zusätzliche Leistungen wie die Mütterrente kommen hinzu.
+
+    b) Umlage: sofort leistungsfähig, unabhängig vom Kapitalmarkt, schützt bei Inflation gut, weil Beiträge mit den Löhnen steigen; aber abhängig von der Altersstruktur und vom Arbeitsmarkt. Kapitaldeckung: weniger abhängig von der inländischen Demografie, Chance auf Rendite, eigenes Guthaben; aber Kursrisiko, kaum sozialer Ausgleich, und beim Umstieg zahlt eine Generation doppelt. Eine Mischung verteilt die Risiken.
+
+    c) Junge Erwerbstätige: entlastet, weil der Beitragssatz langsamer steigt, müssen selbst aber länger arbeiten. Menschen in körperlich schweren Berufen: benachteiligt, viele schaffen es nicht bis zum höheren Alter und müssten Abschläge hinnehmen, zudem ist ihre Lebenserwartung oft geringer. Arbeitgeber: Fachkräfte bleiben länger, Lohnnebenkosten steigen weniger, dafür sind altersgerechte Arbeitsplätze nötig. Urteil zum Beispiel: Eine Kopplung verteilt die gewonnene Lebenszeit gerechter auf Arbeit und Rente, braucht aber Ausnahmen für belastende Berufe. Allein reicht sie nicht, zusätzlich braucht es mehr Beitragszahler, einen verlässlichen Bundeszuschuss und ergänzende Vorsorge. Dann bleibt das System finanzierbar, allerdings nicht ohne Belastungen.

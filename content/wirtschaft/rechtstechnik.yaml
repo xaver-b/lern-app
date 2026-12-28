@@ -1,0 +1,266 @@
+titel: Juristisch arbeiten und Kaufhandlung
+kurz: Aufbau des BGB, Normenanalyse, Gutachtenstil, drei Rechtsgeschäfte beim Kauf
+lernbereich: 12.3-1
+vis:
+- id: kaufhandlung
+  titel: Kaufhandlung Schritt für Schritt
+  lp: [12.3-1.I2, 12.3-1.I3]
+- id: gutachten
+  titel: Gutachten Satz für Satz
+  lp: [12.3-1.I4, 12.3-1.K1]
+glossar:
+- [Anspruch, 'Recht, von einem anderen ein Tun oder Unterlassen zu verlangen (§ 194 I BGB).']
+- [Anspruchsgrundlage, 'Norm, die als Rechtsfolge einen Anspruch gibt, zum Beispiel § 433 I 1 BGB.']
+- [Tatbestand, Voraussetzungen einer Norm („Wenn-Teil“).]
+- [Rechtsfolge, 'Was eintritt, wenn alle Voraussetzungen vorliegen („Dann-Teil“).']
+- [Subsumtion, 'Prüfung, ob ein konkreter Sachverhalt unter ein Tatbestandsmerkmal passt.']
+- [Gutachtenstil, 'Darstellung in vier Schritten: Obersatz, Definition, Subsumtion, Ergebnis.']
+- [Verpflichtungsgeschäft, 'Rechtsgeschäft, das Pflichten begründet, zum Beispiel ein Kaufvertrag.']
+- [Verfügungsgeschäft, 'Rechtsgeschäft, das ein Recht unmittelbar überträgt oder ändert, zum Beispiel die Übereignung nach § 929 S. 1 BGB.']
+- [Trennungsprinzip, Verpflichtungs- und Verfügungsgeschäft sind rechtlich getrennte Geschäfte.]
+- [Eigentum, Rechtliche Herrschaft über eine Sache (§ 903 BGB).]
+- [Besitz, Tatsächliche Herrschaft über eine Sache (§ 854 I BGB).]
+karten:
+- - Die fünf Bücher des BGB?
+  - 1 Allgemeiner Teil, 2 Recht der Schuldverhältnisse, 3 Sachenrecht, 4 Familienrecht, 5 Erbrecht
+- - Was bedeutet „Ausklammerungsmethode“ im BGB?
+  - Allgemeine Regeln stehen vor der Klammer (vorne) und gelten für die besonderen, die danach kommen.
+- - Wer will was von wem woraus?
+  - 'So beginnt jede Fallprüfung: Anspruchsteller, Anspruchsziel, Anspruchsgegner, Anspruchsgrundlage'
+- - Vier Schritte des Gutachtenstils?
+  - Obersatz (Frage), Definition, Subsumtion, Ergebnis
+- - Wie kommt ein Vertrag zustande?
+  - Durch zwei übereinstimmende Willenserklärungen, Antrag und Annahme (§§ 145 ff. BGB)
+- - Wie viele Rechtsgeschäfte enthält ein Barkauf?
+  - 'Drei: Kaufvertrag, Übereignung der Ware, Übereignung des Geldes'
+- - Voraussetzungen der Übereignung nach § 929 S. 1 BGB?
+  - Einigung, Übergabe, Berechtigung (Verfügungsbefugnis) des Veräußerers
+- - Pflichten des Verkäufers?
+  - Sache übergeben, Eigentum verschaffen (§ 433 I 1), frei von Mängeln (§ 433 I 2)
+- - Pflichten des Käufers?
+  - Kaufpreis zahlen und Sache abnehmen (§ 433 II)
+- - Was besagt das Abstraktionsprinzip?
+  - Das Verfügungsgeschäft ist in seiner Wirksamkeit unabhängig vom Verpflichtungsgeschäft.
+- - Wie zitierst du genau?
+  - 'Paragraf, Absatz, Satz, Gesetz: § 433 Abs. 1 S. 1 BGB, kurz § 433 I 1 BGB'
+- - Woran erkennst du eine Anspruchsgrundlage?
+  - An Formulierungen wie „kann verlangen“ oder „ist verpflichtet“
+- - Unterschied von „und“ und „oder“ in einer Norm?
+  - Bei „und“ müssen alle Merkmale vorliegen (kumulativ), bei „oder“ genügt eines (alternativ).
+quiz:
+- t: mc
+  f: Du mietest ein Fahrrad. Was gilt für dich?
+  o:
+  - Du bist Besitzer, aber nicht Eigentümer.
+  - Du bist Eigentümer, aber nicht Besitzer.
+  - Du bist beides.
+  - Du bist keines von beiden.
+  r: 0
+  e: Besitz ist die tatsächliche, Eigentum die rechtliche Herrschaft.
+- t: mc
+  f: Lena unterschreibt einen Kaufvertrag über ein Auto, das sie nächste Woche abholt. Wem gehört das Auto heute?
+  o:
+  - dem Verkäufer
+  - Lena
+  - beiden gemeinsam
+  - niemandem
+  r: 0
+  e: Der Kaufvertrag verpflichtet nur. Das Eigentum wechselt erst mit Einigung und Übergabe (§ 929 S. 1).
+- t: sortieren
+  f: Ordne die Schritte des Gutachtens.
+  schritte:
+  - 'Obersatz: A könnte einen Anspruch haben'
+  - Definition des Merkmals
+  - 'Subsumtion: Sachverhalt mit der Definition vergleichen'
+  - 'Ergebnis: Das Merkmal liegt vor'
+  e: Diese Folge wiederholt sich für jedes Merkmal, das nicht offensichtlich ist.
+- t: luecke
+  f: Ergänze.
+  text: Im 1. Buch steht der {0}. § 433 steht im {1}, § 929 im {2}.
+  luecken:
+  - o:
+    - Allgemeine Teil
+    - Kaufvertrag
+    r: 0
+  - o:
+    - Schuldrecht
+    - Sachenrecht
+    r: 0
+  - o:
+    - Sachenrecht
+    - Erbrecht
+    r: 0
+  e: 'Der Aufbau spiegelt das Trennungsprinzip: Pflichten im 2. Buch, Eigentum im 3. Buch.'
+- t: mc
+  f: Welche Normen sind Anspruchsgrundlagen?
+  o:
+  - § 433 II BGB
+  - § 823 I BGB
+  - § 90 BGB
+  - § 985 BGB
+  r: [0, 1, 3]
+  e: § 90 definiert nur den Begriff Sache.
+- t: eingabe
+  f: Wie viele Rechtsgeschäfte werden abgeschlossen, wenn du am Kiosk eine Zeitung mit einer Münze bezahlst (ohne Wechselgeld)?
+  antwort:
+  - '3'
+  - drei
+  e: Kaufvertrag und zwei Übereignungen.
+- t: fehler
+  f: Aus einem Gutachten. Welcher Satz passt nicht zum Gutachtenstil?
+  schritte:
+  - A könnte gegen B einen Anspruch aus § 433 II BGB haben.
+  - Dazu müsste ein Kaufvertrag vorliegen.
+  - B muss zahlen, weil B die Jacke gekauft hat.
+  - Also liegt ein Kaufvertrag vor.
+  r: 2
+  e: 'Das ist Urteilsstil: Das Ergebnis steht vor der Begründung.'
+- t: mc
+  f: Ein Schaufenster zeigt eine Uhr mit Preisschild. Was ist das rechtlich?
+  o:
+  - eine Einladung, ein Angebot abzugeben
+  - ein bindender Antrag
+  - eine Annahme
+  - ein Verfügungsgeschäft
+  r: 0
+  e: Der Händler will sich nicht gegenüber jedem binden. Man nennt das invitatio ad offerendum.
+- t: mc
+  f: '§ 929 S. 1 BGB: Was ist die Rechtsfolge?'
+  o:
+  - Das Eigentum geht über.
+  - Der Kaufpreis ist fällig.
+  - Der Besitz endet.
+  - Der Vertrag ist nichtig.
+  r: 0
+  e: Einigung und Übergabe sind Tatbestandsmerkmale.
+- t: mc
+  f: Ein Kaufvertrag ist nichtig, die Übereignung war aber wirksam. Was bedeutet das?
+  o:
+  - Der Käufer ist zunächst Eigentümer geworden, muss das Eigentum aber zurückübertragen.
+  - Der Käufer war nie Eigentümer.
+  - Die Übereignung ist automatisch nichtig.
+  - Der Verkäufer darf die Sache heimlich zurückholen.
+  r: 0
+  e: Folge des Abstraktionsprinzips. Den Rückanspruch gibt § 812 BGB.
+aufgaben:
+- n: leicht
+  titel: Norm zerlegen
+  lp: [12.3-1.I4, 12.3-1.I1]
+  text: |
+    Zerlege die folgenden Normen in Tatbestandsmerkmale und Rechtsfolge und nenne das Buch, in dem sie stehen.
+
+    a) § 929 S. 1 BGB: „Zur Übertragung des Eigentums an einer beweglichen Sache ist erforderlich, dass der Eigentümer die Sache dem Erwerber übergibt und beide darüber einig sind, dass das Eigentum übergehen soll.“
+
+    b) § 433 II BGB: „Der Käufer ist verpflichtet, dem Verkäufer den vereinbarten Kaufpreis zu zahlen und die gekaufte Sache abzunehmen.“
+  tipps:
+  - Was muss vorliegen, was tritt ein?
+  loesung: |
+    a) Tatbestand: bewegliche Sache, Eigentümer (Berechtigung), Übergabe, Einigung über den Eigentumsübergang, alle kumulativ. Rechtsfolge: Das Eigentum geht über. 3. Buch, Sachenrecht.
+
+    b) Tatbestand: Kaufvertrag zwischen Käufer und Verkäufer. Rechtsfolge: Pflicht zur Zahlung und zur Abnahme. 2. Buch, Schuldrecht.
+- n: leicht
+  titel: Drei Geschäfte
+  lp: [12.3-1.I2, 12.3-1.I3]
+  text: |
+    Am Montag einigen sich Emre und die Fahrradhändlerin Berg auf den Kauf eines bestimmten Rads für 600 €. Am Mittwoch bezahlt Emre bar, am Freitag holt er das Rad ab.
+
+    a) Nenne die Rechtsgeschäfte mit Datum und Norm.
+
+    b) Wem gehört das Rad am Donnerstag, wem das Geld?
+
+    c) Welche Ansprüche hat Emre am Donnerstag?
+  tipps:
+  - Verpflichtung und Verfügung trennen.
+  loesung: |
+    a) Montag: Kaufvertrag, § 433. Mittwoch: Übereignung des Geldes, § 929 S. 1. Freitag: Übereignung des Rads, § 929 S. 1.
+
+    b) Rad: noch der Händlerin, weil es an der Übergabe fehlt. Geld: der Händlerin.
+
+    c) Übergabe und Übereignung des mangelfreien Rads aus § 433 I BGB.
+- n: mittel
+  titel: 'Gutachten: Kommt ein Vertrag zustande?'
+  lp: [12.3-1.K1, 12.3-1.I4, 12.3-1.I2]
+  text: |
+    Mira schreibt Paul: „Ich biete dir mein E-Piano für 450 € an, sag mir bis Freitag Bescheid.“ Paul antwortet am Donnerstag: „Abgemacht, ich nehme es!“ Am Samstag will Mira nicht mehr verkaufen. Kann Paul Übergabe und Übereignung verlangen? Schreibe ein Gutachten. Beide sind volljährig.
+  tipps:
+  - 'Anspruchsgrundlage: § 433 I 1 BGB'
+  - Vertrag = Antrag (§ 145) + Annahme (§§ 147, 148)
+  loesung: |
+    Paul könnte gegen Mira einen Anspruch auf Übergabe und Übereignung des E-Pianos aus § 433 I 1 BGB haben.
+
+    Dazu müsste zwischen beiden ein wirksamer Kaufvertrag bestehen. Ein Vertrag kommt durch zwei übereinstimmende Willenserklärungen zustande, Antrag und Annahme (§§ 145 ff. BGB).
+
+    Ein Antrag ist eine Willenserklärung, die so bestimmt ist, dass der andere nur noch zustimmen muss. Mira nennt Kaufsache (ihr E-Piano), Preis (450 €) und den Vertragspartner (Paul). Ein Antrag liegt vor.
+
+    Paul müsste ihn angenommen haben. Annahme ist die vorbehaltlose Zustimmung zum Antrag. Bei einer gesetzten Frist muss sie innerhalb der Frist erfolgen (§ 148 BGB). Paul stimmt am Donnerstag ohne Änderungen zu, die Frist läuft bis Freitag. Eine rechtzeitige Annahme liegt vor.
+
+    Damit besteht ein Kaufvertrag. Dass Mira am Samstag ihre Meinung ändert, ist unerheblich, weil Verträge binden.
+
+    Paul hat gegen Mira einen Anspruch auf Übergabe und Übereignung aus § 433 I 1 BGB.
+- n: mittel
+  titel: Zweimal verkauft
+  lp: [12.3-1.I3, 12.3-1.K1]
+  text: |
+    Tom verkauft seine Kamera am 1. März an Anna, die sie am 5. März abholen will. Am 3. März verkauft er sie noch einmal an Ben, der sie sofort bezahlt und mitnimmt.
+
+    a) Sind beide Kaufverträge wirksam?
+
+    b) Wer ist Eigentümer? Begründe mit § 929 S. 1 BGB.
+
+    c) Welche Bedeutung hat das Trennungsprinzip hier?
+  tipps:
+  - Man kann sich mehrfach verpflichten, aber nur einmal übereignen.
+  loesung: |
+    a) Ja. Der Kaufvertrag mit Anna verpflichtet nur, er hindert Tom nicht, einen zweiten zu schließen.
+
+    b) Ben. Tom war am 3. März noch Eigentümer, also berechtigt. Er und Ben waren sich über den Eigentumsübergang einig, und Tom hat die Kamera übergeben. Mit Anna fehlte die Übergabe.
+
+    c) Verpflichtung und Verfügung sind getrennt. Deshalb kann Ben Eigentümer werden, obwohl Tom gegenüber Anna seine Pflicht verletzt. Anna hat keinen Anspruch gegen Ben, kann aber von Tom Schadensersatz verlangen.
+- n: abitur
+  titel: Schaufensterpreis
+  lp: [12.3-1.K1, 12.3-1.I2, 12.3-1.I4]
+  text: |
+    Im Schaufenster eines Elektromarkts steht ein Fernseher mit dem Schild „99 €“. Gemeint waren 999 €. Frau Kaya legt an der Kasse 99 € hin und sagt: „Ich nehme den aus dem Schaufenster.“ Der Kassierer lehnt ab.
+
+    a) Prüfe im Gutachtenstil, ob Frau Kaya Übergabe und Übereignung des Fernsehers für 99 € verlangen kann. **(8 BE)**
+
+    b) Erläutere, welche Interessen das Gesetz schützt, wenn es Verträge nur bei übereinstimmenden Willenserklärungen entstehen lässt. **(4 BE)**
+  tipps:
+  - Ist das Preisschild ein Antrag?
+  - Rechtsbindungswille prüfen
+  loesung: |
+    a) Frau Kaya könnte gegen den Elektromarkt einen Anspruch aus § 433 I 1 BGB haben. Dazu müsste ein Kaufvertrag durch Antrag und Annahme (§§ 145 ff. BGB) zustande gekommen sein.
+
+    Das Schaufenster mit Preisschild könnte ein Antrag sein. Ein Antrag setzt voraus, dass sich der Erklärende rechtlich binden will. Aus Sicht eines objektiven Empfängers will sich ein Händler mit der Auslage nicht gegenüber jedem Passanten binden, weil er nur begrenzt Ware hat und seine Kunden prüfen möchte. Die Auslage ist daher nur eine Einladung, selbst ein Angebot abzugeben. Ein Antrag des Markts liegt nicht vor.
+
+    An der Kasse erklärt Frau Kaya, sie wolle den Fernseher für 99 € kaufen. Kaufsache, Preis und Vertragspartner stehen fest, sie will sich binden. Das ist ein Antrag.
+
+    Der Markt müsste ihn angenommen haben. Der Kassierer lehnt für den Markt ab. Eine Annahme fehlt.
+
+    Ein Kaufvertrag besteht nicht. Frau Kaya kann den Fernseher nicht für 99 € verlangen.
+
+    b) Geschützt wird die Vertragsfreiheit (Privatautonomie): Niemand soll gegen seinen Willen gebunden werden. Zugleich schützt das Gesetz das Vertrauen des anderen, weil es auf die Sicht des Empfängers ankommt und ein einmal angenommener Antrag bindet. So entsteht Rechtssicherheit für beide.
+- n: abitur
+  titel: Normen verknüpfen
+  lp: [12.3-1.K1, 12.3-1.I1, 12.3-1.I4, 12.3-1.I3]
+  text: |
+    Der 17-jährige Jonas kauft ohne Wissen seiner Eltern auf Raten ein Notebook für 900 €. Der Händler übergibt es ihm. Die Eltern sagen Nein.
+
+    a) Erkläre an diesem Fall, wie die Normen des Allgemeinen Teils (§§ 2, 106, 107, 108 I, 110 BGB) mit § 433 BGB zusammenwirken. **(5 BE)**
+
+    b) Prüfe, ob der Händler die Zahlung des Kaufpreises verlangen kann. Gutachtenstil. **(7 BE)**
+  tipps:
+  - '§ 107: Wann braucht ein Minderjähriger keine Einwilligung?'
+  - '§ 110: „bewirkt“ heißt vollständig bezahlt.'
+  loesung: |
+    a) § 433 steht im besonderen Teil des Schuldrechts und setzt einen wirksamen Vertrag voraus, regelt aber nicht, wann er wirksam ist. Das steht „vor der Klammer“ im Allgemeinen Teil: § 2 legt die Volljährigkeit auf 18 Jahre fest, § 106 macht Personen ab sieben Jahren beschränkt geschäftsfähig, § 107 verlangt für rechtlich nachteilige Geschäfte die Einwilligung, § 108 I regelt die nachträgliche Genehmigung, § 110 enthält eine Ausnahme.
+
+    b) Der Händler könnte gegen Jonas einen Anspruch auf Zahlung aus § 433 II BGB haben. Dazu müsste ein wirksamer Kaufvertrag bestehen. Jonas und der Händler haben sich geeinigt.
+
+    Der Vertrag könnte an der fehlenden Geschäftsfähigkeit scheitern. Jonas ist 17, also beschränkt geschäftsfähig (§§ 2, 106). Er braucht die Einwilligung der Eltern, wenn das Geschäft nicht nur rechtlich vorteilhaft ist (§ 107). Der Kaufvertrag verpflichtet ihn zur Zahlung, ist also nachteilig. Eine vorherige Zustimmung fehlt.
+
+    Nach § 110 wäre der Vertrag wirksam, wenn Jonas die Leistung mit Mitteln bewirkt hätte, die ihm zur freien Verfügung überlassen wurden. Bewirken bedeutet vollständige Erfüllung. Bei Raten ist das nicht der Fall, solange nicht alles bezahlt ist.
+
+    Damit hing die Wirksamkeit von der Genehmigung ab (§ 108 I). Die Eltern haben sie verweigert. Der Vertrag ist unwirksam.
+
+    Der Händler kann keine Zahlung verlangen. Das Notebook muss Jonas allerdings zurückgeben.

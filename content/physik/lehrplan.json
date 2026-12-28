@@ -1,0 +1,425 @@
+[
+ {
+  "id": "12.1",
+  "titel": "Statische elektrische und magnetische Felder",
+  "stunden": "ca. 42 Std.",
+  "punkte": [
+   {
+    "id": "12.1.K1",
+    "text": "beschreiben und erklären Beobachtungen und experimentelle Ergebnisse mithilfe des Konzepts von elektrischem und magnetischem Feld, auch unter Einsatz von Simulationen. Sie beschreiben die Aussage- und Vorhersagemöglichkeiten der Modellierung von alltagsrelevanten Sachverhalten und beachten die Grenzen der verwendeten Modelle. Sie beziehen Überlegungen im Rahmen des Feldkonzepts zurück auf Alltagssituationen und reflektieren Fragen der Generalisierbarkeit."
+   },
+   {
+    "id": "12.1.K2",
+    "text": "nutzen bei quantitativen Betrachtungen Größengleichungen für die elektrische Feldstärke, die magnetische Flussdichte sowie die zugehörigen Kräfte."
+   },
+   {
+    "id": "12.1.K3",
+    "text": "nutzen unter Zuhilfenahme von Pfeildarstellungen das Superpositionsprinzip zur Beschreibung der Überlagerung von Feldern."
+   },
+   {
+    "id": "12.1.K4",
+    "text": "formulieren Hypothesen zur Abhängigkeit der vom Kondensator gespeicherten Ladung und Energie. Sie diskutieren die Eignung vorgegebener Experimente zur Überprüfung dieser Hypothesen und planen ihre Auswertung. Dabei reflektieren sie die Bedeutung von Experimenten für die physikalische Erkenntnisgewinnung."
+   },
+   {
+    "id": "12.1.K5",
+    "text": "planen ein Experiment zur Aufnahme des Zeit-Stromstärke-Diagramms bei der Auf- und Entladung eines Kondensators und untersuchen qualitativ Auswirkungen von Veränderungen der Versuchsparameter. Den zeitlichen Verlauf der Stromstärke beim Entladevorgang beschreiben sie quantitativ durch eine Exponentialfunktion. Sie ermitteln unter Zuhilfenahme geeigneter Software die im Kondensator gespeicherte Ladung aus dem Diagramm und benennen Ursachen der Abweichungen vom theoretisch zu erwartenden Wert."
+   },
+   {
+    "id": "12.1.K6",
+    "text": "beschreiben Analogien zwischen elektrischen, magnetischen und Gravitationsfeldern und nutzen die Analogie zwischen potentieller Energie im elektrischen Feld und Höhenenergie, um das elektrische Potential zu erläutern."
+   },
+   {
+    "id": "12.1.K7",
+    "text": "entwickeln ein Messverfahren zur Bestimmung des Potentials bei einer vorgegebenen Ladungsverteilung. Den selbständig bestimmten Potentialverlauf vergleichen sie mit dem durch reflektierten Einsatz einer Simulation erhaltenen Verlauf der Äquipotentiallinien. Sie nutzen Software zur Auswertung der experimentellen Daten mittels Regression."
+   },
+   {
+    "id": "12.1.K8",
+    "text": "beschreiben, insbesondere auch in alltagsrelevanten Kontexten, die Bewegung geladener Teilchen in homogenen elektrischen Längsfeldern sowie auf Kreisbahnen in homogenen Magnetfeldern quantitativ, in elektrischen Querfeldern qualitativ. Hierzu wählen sie selbstständig geeignete Modellierungen und physikalische Konzepte. Im Zusammenhang mit hohen Geschwindigkeiten erläutern sie den beschränkten Gültigkeitsbereich der Newton’schen Mechanik und verwenden den relativistischen Impuls sowie die relativistische Energie. Sie erschließen sich zielgerichtet Informationen aus digitalen Lernumgebungen sowie für ihre Zwecke passenden selbst gewählten Quellen. Ihre Arbeitsergebnisse dokumentieren sie unter Verwendung geeigneter Darstellungsformen und schlüssiger physikalischer Argumentationsketten."
+   },
+   {
+    "id": "12.1.K9",
+    "text": "erschließen sich physikalische Grundlagen sowie technische Umsetzungen von Hall-Effekt und Hall-Sonde, eines Massenspektrometers sowie eines einfachen Teilchenbeschleunigers. Sie präsentieren ihre Ergebnisse mit ziel- und sachgerechter Schwerpunktsetzung in passender Struktur und unter Verwendung korrekter Fachsprache mithilfe selbst gewählter, auch digitaler Medien unter Berücksichtigung formaler und ästhetischer Gestaltungskriterien. Dabei beachten sie die Urheberschaft, belegen verwendete Quellen und kennzeichnen Zitate."
+   },
+   {
+    "id": "12.1.I1",
+    "text": "elektrische Feldlinien, Feldlinienbilder (u. a. homogenes Feld, Radialfeld einer Punktladung, Dipolfeld), Definition der elektrischen Feldstärke über die Kraft auf eine Probeladung"
+   },
+   {
+    "id": "12.1.I2",
+    "text": "Superposition von Feldern"
+   },
+   {
+    "id": "12.1.I3",
+    "text": "Kapazität, Abhängigkeit der Kapazität eines Plattenkondensators von seinen geometrischen Daten, Dielektrizitätszahl, Energieinhalt des elektrischen Feldes eines Plattenkondensators, technische Anwendungen als Energiespeicher"
+   },
+   {
+    "id": "12.1.I4",
+    "text": "Schülerexperiment: Auf- und Entladevorgang bei einem RC-Glied, Prinzip der Ladungsmessung durch graphische Integration"
+   },
+   {
+    "id": "12.1.I5",
+    "text": "potentielle Energie einer Probeladung im Plattenkondensator, Potential, Spannung als Potentialdifferenz, Zusammenhang zwischen Spannung und elektrischer Feldstärke"
+   },
+   {
+    "id": "12.1.I6",
+    "text": "Spannung als Potentialdifferenz, Schülerexperiment: Eigenschaften von Äquipotentiallinien und Potentialmessungen im elektrischen Feld"
+   },
+   {
+    "id": "12.1.I7",
+    "text": "EVA – eigenverantwortliches Arbeiten: geladene Teilchen in homogenen elektrischen Längs- und Querfeldern, relativistischer Impuls, relativistische Energie, Energie-Impuls-Beziehung"
+   },
+   {
+    "id": "12.1.I8",
+    "text": "Definition der magnetischen Flussdichte; magnetische Flussdichte und Einfluss von Materie auf das Magnetfeld im Innern einer langgestreckten Spule"
+   },
+   {
+    "id": "12.1.I9",
+    "text": "EVA – eigenverantwortliches Arbeiten: Lorentzkraft, Beschreibung der Kreisbahnen geladener Teilchen in homogenen Magnetfeldern"
+   },
+   {
+    "id": "12.1.I10",
+    "text": "EVA – eigenverantwortliches Arbeiten: technische Anwendungen: Geschwindigkeitsfilter, Massenspektrometer, Hall-Effekt und Funktionsprinzip der Hall-Sonde, Teilchenbeschleuniger"
+   }
+  ]
+ },
+ {
+  "id": "12.2",
+  "titel": "Elektromagnetische Induktion und Schwingungen",
+  "stunden": "ca. 20 Std.",
+  "punkte": [
+   {
+    "id": "12.2.K1",
+    "text": "identifizieren und entwickeln Fragestellungen zu Induktionsphänomenen sowie Induktionsvorgängen in einer Spule, zu deren Bearbeitung sie das Induktionsgesetz und das Energiekonzept nutzen. Um Abhängigkeiten zwischen Größen darzustellen bzw. Beziehungen herzuleiten und Strukturen in experimentellen Daten zu erklären, kombinieren sie geeignete Größengleichungen und verwenden sachgerechte graphische Darstellungen sowie graphische Integrationen und Ableitungen."
+   },
+   {
+    "id": "12.2.K2",
+    "text": "erklären die Selbstinduktion in einer Spule beim Ein- und Ausschalten des Stroms mit Fokus auf einer kausal korrekten Argumentationsstruktur. Sie beurteilen Nutzen und Risiken hoher Selbstinduktionsspannungen, auch im Zusammenhang mit technischen Anwendungen. Sie tauschen sich mit anderen konstruktiv über ihre Betrachtungen aus, wobei sie ihre Ergebnisse vertreten, reflektieren und gegebenenfalls korrigieren."
+   },
+   {
+    "id": "12.2.K3",
+    "text": "erklären die auf Induktion beruhenden Funktionsprinzipien technischer Anwendungen unter Beachtung kausal korrekter Beschreibungen. Dazu nutzen sie digitale Lernumgebungen und selbst recherchierte Quellen, die sie anhand von Suchstrategien begründet auswählen. Letztere prüfen sie auch hinsichtlich ihrer Relevanz für die untersuchten Fragestellungen. Sie veranschaulichen ihre Arbeitsergebnisse unter Verwendung von sach-, ziel- und adressatengerechten Darstellungsformen und reflektieren bei ihren Erklärungen auch die große Bedeutung physikalischer Erkenntnisse für den durch Technik geprägten Alltag."
+   },
+   {
+    "id": "12.2.K4",
+    "text": "erklären für den Idealfall der freien ungedämpften elektromagnetischen Schwingung das Zusammenwirken von Kondensator und Spule im Schwingkreis in Analogie zum Federpendel. Sie führen mithilfe des Energieerhaltungssatzes auch quantitative Betrachtungen durch und verwenden Diagramme sowie mathematische Funktionen zur Beschreibung der Schwingungen."
+   },
+   {
+    "id": "12.2.K5",
+    "text": "stellen Hypothesen über Auswirkungen von Veränderungen der Versuchsparameter beim elektromagnetischen Schwingkreis auf. Sie planen experimentelle Vorgehensweisen zur Überprüfung dieser Hypothesen und führen diese Experimente mithilfe eines computergestützten Messwerterfassungssystems angeleitet durch."
+   },
+   {
+    "id": "12.2.I1",
+    "text": "Induktion: magnetischer Fluss und Induktionsgesetz, Erzeugung sinusförmiger Wechselspannung"
+   },
+   {
+    "id": "12.2.I2",
+    "text": "EVA – eigenverantwortliches Arbeiten: Selbstinduktion: Ein- und Ausschaltvorgang bei der Spule, Induktivität, Energieinhalt des magnetischen Feldes einer Spule"
+   },
+   {
+    "id": "12.2.I3",
+    "text": "EVA – eigenverantwortliches Arbeiten: Beispiele technischer Anwendungen der Induktion"
+   },
+   {
+    "id": "12.2.I4",
+    "text": "elektromagnetische Schwingungen: periodischer Energieaustausch zwischen Spule und Kondensator beim Schwingkreis, Analogie zwischen mechanischer und elektromagnetischer Schwingung"
+   },
+   {
+    "id": "12.2.I5",
+    "text": "Schülerexperiment: Untersuchung elektromagnetischer Schwingungen mithilfe eines computergestützten Messwerterfassungssystems, Thomson-Gleichung"
+   }
+  ]
+ },
+ {
+  "id": "12.3",
+  "titel": "Elektromagnetische Wellen",
+  "stunden": "ca. 22 Std.",
+  "punkte": [
+   {
+    "id": "12.3.K1",
+    "text": "beschreiben auf Grundlage von Beobachtungen in Simulationen oder Experimenten die Struktur des elektromagnetischen Feldes im Fernbereich eines Dipols sowie Phänomene bei der Ausbreitung elektromagnetischer Wellen. Sie erkennen die Polarisierbarkeit als Merkmal transversaler Wellen."
+   },
+   {
+    "id": "12.3.K2",
+    "text": "beziehen bei der Untersuchung der Interferenz von Dipol- und Mikrowellenstrahlung sowie Licht am Doppelspalt theoretische Überlegungen und experimentelle Erkenntnisse aufeinander. Dabei identifizieren sie Licht als sichtbaren Teil des elektromagnetischen Spektrums. Sie erläutern die experimentelle Bestimmung der Wellenlänge am Doppelspalt sowie mithilfe der Erzeugung einer stehenden Welle durch Reflexion."
+   },
+   {
+    "id": "12.3.K3",
+    "text": "bestimmen selbständig die Wellenlängen verschiedenfarbigen, von Leuchtdioden emittierten Lichts mithilfe eines Gitters. Dabei erläutern sie die Funktion der einzelnen Komponenten des Aufbaus, diskutieren Möglichkeiten der Minimierung von Messunsicherheiten und ermitteln den quantitativen Einfluss der Unsicherheiten auf das Ergebnis."
+   },
+   {
+    "id": "12.3.K4",
+    "text": "erklären die Entstehung von Röntgenbremsstrahlung durch die Beschleunigung von Elektronen sowie das Bremsspektrum durch Rückgriff auf das Photonenmodell. Sie reflektieren die Folgen einer Entscheidung für den Einsatz von Röntgenstrahlung in der Medizin unter Berücksichtigung des Spektralbereichs von Röntgenstrahlung."
+   },
+   {
+    "id": "12.3.K5",
+    "text": "reflektieren die Universalität des Konzepts der elektromagnetischen Wellen zur Deutung von Phänomenen im gesamten elektromagnetischen Spektrum."
+   },
+   {
+    "id": "12.3.K6",
+    "text": "beurteilen am Beispiel elektromagnetischer Wellen im Alltag vorgegebene Argumentationen, z. B. zum Umgang mit Mobiltelefonen, hinsichtlich ihrer Vertrauenswürdigkeit und Relevanz, wobei sie auch die interessengeleitete Setzung und Verbreitung medialer Inhalte erkennen und den Einfluss der Medien auf gesellschaftliche Diskurse zu technischen Anwendungen hinterfragen. Sie reflektieren auf der Grundlage fachlicher Kriterien sowie ihrer Kenntnisse über schlüssige und überzeugende Argumentationen vorgegebene Risikoeinschätzungen hinsichtlich der Güte des durchgeführten Bewertungsprozesses und entwickeln daraus Handlungsoptionen für den Umgang mit den betrachteten Technologien, die sie durch eine Nutzwertanalyse vergleichen."
+   },
+   {
+    "id": "12.3.I1",
+    "text": "Struktur des elektromagnetischen Wechselfeldes im Fernbereich eines Dipols, Hinweis auf Abstrahlung elektromagnetischer Wellen durch beschleunigte Ladungen"
+   },
+   {
+    "id": "12.3.I2",
+    "text": "Eigenschaften der Dipol- oder Mikrowellenstrahlung: Ausbreitungsgeschwindigkeit, Polarisation, Schwingungsebene, Brechung, Beugung, Reflexion"
+   },
+   {
+    "id": "12.3.I3",
+    "text": "Superposition von Wellen, Interferenz am Doppelspalt, Bedingungen für konstruktive und destruktive Interferenz, stehende Wellen"
+   },
+   {
+    "id": "12.3.I4",
+    "text": "Untersuchung von polychromatischem und insbesondere weißem Licht, Wellenlängenbestimmung von monochromatischem Licht an Doppelspalt und Gitter"
+   },
+   {
+    "id": "12.3.I5",
+    "text": "Schülerexperiment: Bestimmung der Wellenlängen von LEDs mit Licht unterschiedlicher Farbe mithilfe eines Gitters"
+   },
+   {
+    "id": "12.3.I6",
+    "text": "Aufbau der Röntgenröhre, Röntgenbremsspektrum"
+   },
+   {
+    "id": "12.3.I7",
+    "text": "elektromagnetisches Spektrum"
+   }
+  ]
+ },
+ {
+  "id": "13.1-1",
+  "titel": "Eigenschaften von Quantenobjekten",
+  "stunden": "ca. 9 Std.",
+  "punkte": [
+   {
+    "id": "13.1-1.K1",
+    "text": "beschreiben den Aufbau der Elektronenbeugungsröhre und formulieren basierend auf qualitativen Untersuchungen Hypothesen zur Interpretation des Schirmbilds. Zur Überprüfung der Hypothese, dass Elektronen Welleneigenschaften besitzen, planen sie ein weiteres Experiment."
+   },
+   {
+    "id": "13.1-1.K2",
+    "text": "erschließen sich mithilfe einer digitalen Simulation die wesentlichen Eigenschaften des Quantenobjekts Elektron. Dabei folgern sie die Unzulänglichkeit der klassischen Beschreibung sowie die Notwendigkeit der Einführung des Begriffs Quantenobjekt."
+   },
+   {
+    "id": "13.1-1.K3",
+    "text": "schließen anhand experimenteller Daten auf den quantitativen Zusammenhang zwischen Impuls und Wellenlänge des Quantenobjekts Elektron. Sie bestimmen die Proportionalitätskonstante h unter Berücksichtigung von Messunsicherheiten."
+   },
+   {
+    "id": "13.1-1.K4",
+    "text": "identifizieren mithilfe einer digitalen Simulation des Doppelspaltexperiments das Photon durch Vergleich mit den Eigenschaften des Elektrons als Quantenobjekt."
+   },
+   {
+    "id": "13.1-1.K5",
+    "text": "ermitteln aus der Grenzfrequenz des Röntgenbremsspektrums das Planck’sche Wirkungsquantum als Proportionalitätskonstante zwischen Frequenz und Photonenenergie und folgern die universelle Bedeutung dieser Konstante. Den Impuls des Photons leiten sie aus einer relativistischen Betrachtung ab."
+   },
+   {
+    "id": "13.1-1.I1",
+    "text": "Qualitative Experimente mit der Elektronenbeugungsröhre"
+   },
+   {
+    "id": "13.1-1.I2",
+    "text": "Simulation des Doppelspaltexperiments: wellenartiges, teilchenartiges und stochastisches Verhalten des Quantenobjekts Elektron, Interpretation mithilfe einer Wellenfunktion"
+   },
+   {
+    "id": "13.1-1.I3",
+    "text": "de Broglie‑Beziehung für das Elektron"
+   },
+   {
+    "id": "13.1-1.I4",
+    "text": "wellenartiges, teilchenartiges und stochastisches Verhalten des Quantenobjekts Photon"
+   },
+   {
+    "id": "13.1-1.I5",
+    "text": "Energie und Impuls des Photons"
+   }
+  ]
+ },
+ {
+  "id": "13.1-2",
+  "titel": "Einblick in das Weltbild der Quantenphysik",
+  "stunden": "ca. 6 Std.",
+  "punkte": [
+   {
+    "id": "13.1-2.K1",
+    "text": "interpretieren das Betragsquadrat der Wellenfunktion als Nachweiswahrscheinlichkeit. Sie erläutern das Prinzip der Superposition quantenphysikalischer Zustände und die Determiniertheit der zeitlichen Entwicklung der Wellenfunktion."
+   },
+   {
+    "id": "13.1-2.K2",
+    "text": "erläutern das grundlegende Prinzip der Komplementarität am Beispiel der Beschreibung eines Quantenobjekts als Welle und Teilchen."
+   },
+   {
+    "id": "13.1-2.K3",
+    "text": "beschreiben exemplarisch am Doppelspaltexperiment den quantenphysikalischen Messprozess als zufällige Auswahl eines Realität werdenden Zustands. An einem ausgewählten Beispiel erläutern sie die Nicht-Lokalität eines quantenphysikalischen Zustands. Sie vergleichen den quantenphysikalischen mit dem klassischen Messprozess und reflektieren die Problematik der Übertragung von Begriffen aus der Anschauungswelt in die Quantenphysik."
+   },
+   {
+    "id": "13.1-2.I1",
+    "text": "Wellenfunktion: Zusammenhang von Wellenfunktion und Nachweiswahrscheinlichkeit, Superposition, Determiniertheit"
+   },
+   {
+    "id": "13.1-2.I2",
+    "text": "Komplementarität"
+   },
+   {
+    "id": "13.1-2.I3",
+    "text": "quantenphysikalischer Messprozess, Kausalität, Realität, Nicht‑Lokalität, Komplementarität von Weginformation und Interferenzfähigkeit"
+   }
+  ]
+ },
+ {
+  "id": "13.2",
+  "titel": "Ein Atommodell der Quantenphysik",
+  "stunden": "ca. 16 Std.",
+  "punkte": [
+   {
+    "id": "13.2.K1",
+    "text": "verwenden das Modell des eindimensionalen Potentialtopfs mit unendlich hohen Wänden, um grundlegende Eigenschaften eines Systems mit einem räumlich eingeschränkten Elektron zu beschreiben. Sie skizzieren die Wellenfunktionen sowie die zugehörigen Dichten der Aufenthaltswahrscheinlichkeit und schließen auf diskrete Energieniveaus. Zur Lage dieser Energieniveaus stellen sie quantitative Betrachtungen an."
+   },
+   {
+    "id": "13.2.K2",
+    "text": "erkunden mithilfe digitaler Simulationen für weitere einfache Potentialverläufe die Form der Wellenfunktionen sowie die Lage der Energieniveaus. Hierbei machen sie auch das Zustandekommen der Atombindung plausibel."
+   },
+   {
+    "id": "13.2.K3",
+    "text": "erweitern die Betrachtungen von eindimensionalen Orbitalen auf drei Dimensionen, auch mithilfe von mechanischen Analogien und digitalen Simulationen. Sie beschreiben den Zusammenhang zwischen Quantenzahlen und Struktur der Orbitale am Beispiel des Wasserstoffatoms und entnehmen der Simulation die Energiewerte des Wasserstoffatoms."
+   },
+   {
+    "id": "13.2.K4",
+    "text": "verifizieren anhand des Wasserstoffspektrums das dem Modell entnommene Energieniveauschema."
+   },
+   {
+    "id": "13.2.K5",
+    "text": "erläutern für beliebige Atome Beobachtungen zu Emission und Absorption von Strahlung mithilfe des vorgegebenen Energieniveauschemas der Atomhülle als Ganzes."
+   },
+   {
+    "id": "13.2.K6",
+    "text": "erläutern die Funktion der Komponenten des Aufbaus sowie die Durchführung und die Auswertung des Franck‑Hertz-Versuchs. Dabei formulieren sie unter Verwendung der Fachsprache kausal und chronologisch korrekt strukturiert. Sie erläutern die grundlegenden Unterschiede zwischen einer Anregung durch Photonenabsorption und durch Elektronenstöße."
+   },
+   {
+    "id": "13.2.I1",
+    "text": "Eindimensionaler Potentialtopf mit unendlich hohen Wänden: eindimensionale stehende Wellen, diskrete Energiewerte, Wellenfunktionen und Nachweiswahrscheinlichkeiten für das Elektron"
+   },
+   {
+    "id": "13.2.I2",
+    "text": "Wellenfunktionen für weitere eindimensionale Potentiale, u. a. Potentialtopf mit endlich hohen Wänden, Coulomb‑Potential, Hinweis auf den Tunneleffekt"
+   },
+   {
+    "id": "13.2.I3",
+    "text": "Darstellung von Aufenthaltswahrscheinlichkeiten durch Orbitale, Struktur der Orbitale des Wasserstoffatoms, Quantenzahlen, Energiewerte für Wasserstoff"
+   },
+   {
+    "id": "13.2.I4",
+    "text": "Emission und Absorption von Licht atomarer Gase, Energieniveauschema der Atomhülle, charakteristisches Röntgenspektrum"
+   },
+   {
+    "id": "13.2.I5",
+    "text": "Energieübertrag durch Stoßanregung, Franck‑Hertz-Versuch"
+   }
+  ]
+ },
+ {
+  "id": "13.3",
+  "titel": "Strukturuntersuchungen zum Aufbau der Materie",
+  "stunden": "ca. 7 Std.",
+  "punkte": [
+   {
+    "id": "13.3.K1",
+    "text": "erläutern Methoden der Strukturuntersuchung zum Aufbau der Materie und Grundaussagen des Standardmodells. Sie recherchieren selbständig in verschiedenen, auch digitalen Quellen unterschiedlicher Niveaus und wählen für ihre Zwecke passende Quellen aus. Dabei analysieren sie die Darstellungen der Quellen hinsichtlich Argumentationsstruktur, Fachsprache und Relevanz. Sie ordnen die gewonnenen Ergebnisse und bereiten sie unter Verwendung geeigneter digitaler Werkzeuge zu einer Präsentation auf, für die sie geeignete Schwerpunkte setzen und aussagekräftige schematische Darstellungen entwerfen. Dabei belegen sie verwendete Quellen und kennzeichnen Zitate."
+   },
+   {
+    "id": "13.3.K2",
+    "text": "diskutieren am Beispiel der Teilchenphysik den Wert physikalischer Grundlagenforschung für die Gesellschaft und beziehen begründet einen Standpunkt zur Sinnhaftigkeit von Großforschungseinrichtungen."
+   },
+   {
+    "id": "13.3.I1",
+    "text": "EVA – eigenverantwortliches Arbeiten: Überblick über Methoden zur Strukturuntersuchung: Interferenz, Aufnahme und Abgabe von Energie, Streuexperimente, Kollisionsexperimente"
+   },
+   {
+    "id": "13.3.I2",
+    "text": "EVA – eigenverantwortliches Arbeiten: Grundaussagen des Standardmodells: Zusammensetzung der Hadronen aus Quarks, Teilchenfamilien, fundamentale Wechselwirkungen und ihre Austauschteilchen, Erhaltung der Leptonen- und Baryonenzahl"
+   }
+  ]
+ },
+ {
+  "id": "13.4-1",
+  "titel": "Ein einfaches Kernmodell der Quantenphysik",
+  "stunden": "ca. 12 Std.",
+  "punkte": [
+   {
+    "id": "13.4-1.K1",
+    "text": "führen quantitative Betrachtungen zur mittleren Bindungsenergie pro Nukleon und zu Energiebilanzen bei Zerfällen und ausgewählten Beispielen von Kernreaktionen durch."
+   },
+   {
+    "id": "13.4-1.K2",
+    "text": "beurteilen die Eignung des Modells des eindimensionalen unendlich hohen Potentialtopfs zur Beschreibung des Atomkerns. Sie erweitern das Modell unter Berücksichtigung der Eigenschaften der starken und der elektromagnetischen Wechselwirkung sowie den Eigenschaften der Nukleonen als Quantenobjekte. Sie reflektieren Möglichkeiten und Grenzen des Erkenntnisgewinnungsprozesses aus Analogieüberlegungen."
+   },
+   {
+    "id": "13.4-1.K3",
+    "text": "nutzen das eingeführte Kernmodell zur Erklärung der Entstehung von α‑, β‑ und γ‑Strahlung. Im Rahmen der Interpretation vorgegebener Energiespektren dieser Strahlungsarten erläutern sie auch die Bedeutung dieser Spektren für die experimentelle Bestätigung des eingeführten Kernmodells. Dabei ergänzen sie exemplarisch die Energiebetrachtungen durch qualitative Impulsbetrachtungen."
+   },
+   {
+    "id": "13.4-1.I1",
+    "text": "Massendefekt und mittlere Bindungsenergie je Nukleon in Abhängigkeit von der Nukleonenzahl"
+   },
+   {
+    "id": "13.4-1.I2",
+    "text": "Potentialtopfmodell des Kerns, Hinweis auf das Pauli‑Prinzip"
+   },
+   {
+    "id": "13.4-1.I3",
+    "text": "Entstehung von α‑, β-‑, β+‑ und γ‑Strahlung, Tunneleffekt beim α‑Zerfall, β‑Zerfälle im Standardmodell, Stabilität von Atomkernen"
+   },
+   {
+    "id": "13.4-1.I4",
+    "text": "Energiebilanzen bei Zerfällen und Kernreaktionen, Energiespektren der Strahlungsarten"
+   }
+  ]
+ },
+ {
+  "id": "13.4-2",
+  "titel": "Radioaktivität und Kernenergietechnik",
+  "stunden": "ca. 13 Std.",
+  "punkte": [
+   {
+    "id": "13.4-2.K1",
+    "text": "erläutern ausgehend von der ionisierenden Wirkung der α‑, β‑ und γ‑Strahlung die grundsätzliche Funktionsweise eines Geiger‑Müller-Zählers."
+   },
+   {
+    "id": "13.4-2.K2",
+    "text": "erläutern unter Zuhilfenahme geeigneter Software anhand vorgegebener experimenteller Daten zum radioaktiven Zerfall das Zerfallsgesetz und deuten die Streuung der Messwerte als Folge der stochastischen Natur des radioaktiven Zerfalls."
+   },
+   {
+    "id": "13.4-2.K3",
+    "text": "wählen im Rahmen von Anwendungen zum radioaktiven Zerfall problembezogen geeignete Größengleichungen zur quantitativen Beschreibung aus und interpretieren ihre Ergebnisse im jeweiligen Sachkontext."
+   },
+   {
+    "id": "13.4-2.K4",
+    "text": "reflektieren vorgegebene Regeln zum Strahlenschutz und formulieren, gestützt auf eigene Modellierungen und Berechnungen, Risikoabschätzungen und Bewertungen. Dabei diskutieren sie auch die Generalisierbarkeit der verwendeten theoretischen Überlegungen und Modellierungen."
+   },
+   {
+    "id": "13.4-2.K5",
+    "text": "erläutern ausgehend vom prinzipiellen Aufbau eines Kernreaktors seine grundlegende Funktionsweise. Vor dem Hintergrund unterschiedlicher Meinungen in der Gesellschaft über Chancen und Risiken der Kernenergienutzung nehmen sie einen eigenen begründeten Standpunkt zu diesem Thema ein, tauschen sich untereinander konstruktiv über die zugrunde liegenden Sachverhalte aus, vertreten und korrigieren gegebenenfalls den eigenen Standpunkt und entwickeln Handlungsoptionen im Hinblick auf die künftige Energieversorgung Deutschlands. Hierfür entnehmen sie Informationen aus verschiedenen, auch selbständig recherchierten digitalen Quellen und beurteilen die Informationen sowie deren Darstellung hinsichtlich Vertrauenswürdigkeit und Relevanz."
+   },
+   {
+    "id": "13.4-2.I1",
+    "text": "Ionisierende Wirkung und Nachweis von α‑, β‑ und γ‑Strahlung"
+   },
+   {
+    "id": "13.4-2.I2",
+    "text": "Aktivität, Zerfallsgesetz, Halbwertszeit"
+   },
+   {
+    "id": "13.4-2.I3",
+    "text": "Anwendung des radioaktiven Zerfalls zur Altersbestimmung am Beispiel der C14‑Methode"
+   },
+   {
+    "id": "13.4-2.I4",
+    "text": "Strahlenbelastung des Menschen durch natürliche und künstliche Strahlung, Energiedosis und Äquivalentdosis, Maßnahmen zum Strahlenschutz"
+   },
+   {
+    "id": "13.4-2.I5",
+    "text": "Kernenergietechnik: Kernspaltung, Kettenreaktion und prinzipieller Aufbau eines Kernreaktors, Chancen und Risiken der Kernenergienutzung"
+   }
+  ]
+ }
+]

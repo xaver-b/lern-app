@@ -1,0 +1,20 @@
+id: m2-02
+satz: 2
+bereich: Analysis
+gruppe: A1
+titel: Schar dritten Grades
+einleitung: |
+  Gegeben ist die Schar $f_a(x) = x^3 - ax^2$ mit $a > 0$.
+teile:
+- nr: a
+  text: |
+    Bestimme die Koordinaten des Tiefpunkts in Abhängigkeit von $a$.
+  be: 3
+  loesung: |
+    $f_a'(x) = 3x^2 - 2ax = x(3x - 2a)$ (1 BE). Wechsel von − nach + bei $x = \frac{2a}{3}$ (1 BE). $T_a(\frac{2a}{3} \mid -\frac{4a^3}{27})$ (1 BE).
+- nr: b
+  text: |
+    Der Graph von $f_a$ schließt mit der x-Achse ein Flächenstück mit dem Inhalt $\frac{4}{3}$ ein. Bestimme $a$.
+  be: 2
+  loesung: |
+    Nullstellen 0 und $a$, $\int_0^a (x^3 - ax^2)\,dx = \frac{a^4}{4} - \frac{a^4}{3} = -\frac{a^4}{12}$ (1 BE). $\frac{a^4}{12} = \frac{4}{3}$, $a^4 = 16$, $a = 2$ (1 BE).

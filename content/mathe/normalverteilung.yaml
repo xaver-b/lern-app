@@ -1,0 +1,273 @@
+titel: Normalverteilung
+kurz: Stetige Zufallsgrößen, Glockenkurve, Sigma-Regeln
+lernbereich: '13.2'
+vis:
+- id: glocke
+  titel: Glockenkurve
+  lp: [13.2.K3, 13.2.K4]
+glossar:
+- [Stetige Zufallsgröße, 'Zufallsgröße, die jeden Wert aus einem Intervall annehmen kann, zum Beispiel eine Länge.']
+- [Dichtefunktion, Funktion $\varphi \ge 0$ mit Gesamtfläche 1. Flächen unter ihrem Graphen sind Wahrscheinlichkeiten.]
+- [Kumulative Verteilungsfunktion, '$\Phi(x) = P(X \le x)$, Fläche unter der Dichtefunktion links von $x$.']
+- [Normalverteilung, 'Stetige Verteilung mit glockenförmiger Dichte, festgelegt durch $\mu$ und $\sigma$.']
+- [Sigma-Regeln, 'Etwa 68,3 % der Werte liegen im Abstand höchstens $\sigma$ von $\mu$, 95,4 % im Abstand $2\sigma$, 99,7 % im Abstand $3\sigma$.']
+karten:
+- - Unterschied diskret und stetig?
+  - 'Diskret: einzelne Werte, die man aufzählen kann. Stetig: alle Werte eines Intervalls.'
+- - $P(X = 5)$ bei einer normalverteilten Zufallsgröße?
+  - 0, denn über einer einzelnen Stelle liegt keine Fläche.
+- - Wie erhält man Wahrscheinlichkeiten aus der Dichte?
+  - $P(a \le X \le b) = \int_a^b \varphi(x)\,dx$
+- - Wo hat die Glockenkurve ihren Hochpunkt, wo die Wendestellen?
+  - Hochpunkt bei $\mu$, Wendestellen bei $\mu - \sigma$ und $\mu + \sigma$.
+- - Term der Dichte?
+  - $\varphi(x) = \frac{1}{\sigma\sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}$
+- - $\sigma$ wird größer. Wie ändert sich die Kurve?
+  - Breiter und flacher, der Flächeninhalt bleibt 1.
+- - $\mu$ wird größer. Wie ändert sich die Kurve?
+  - Sie verschiebt sich nach rechts, die Form bleibt.
+- - Sigma-Regeln?
+  - '$1\sigma$: 68,3 %, $2\sigma$: 95,4 %, $3\sigma$: 99,7 %'
+- - Um $\mu$ symmetrische Intervalle für 90 %, 95 %, 99 %?
+  - $\mu \pm 1{,}64\sigma$, $\mu \pm 1{,}96\sigma$, $\mu \pm 2{,}58\sigma$
+- - $P(X > b)$?
+  - $1 - \Phi(b)$
+- - Zusammenhang von $\varphi$ und $\Phi$?
+  - $\Phi' = \varphi$. $\Phi$ ist eine Stammfunktion von $\varphi$, aber keine Integralfunktion, denn $\Phi$ hat keine Nullstelle.
+- - Wert von $\Phi(\mu)$?
+  - $\frac{1}{2}$ wegen der Symmetrie
+quiz:
+- t: mc
+  f: Welche Zufallsgröße ist stetig?
+  o:
+  - Dauer eines Telefonats
+  - Anzahl der Anrufe pro Tag
+  - Augensumme zweier Würfel
+  - Zahl der Geschwister
+  r: 0
+  e: Die Dauer kann jeden Wert in einem Intervall annehmen.
+- t: eingabe
+  f: Wie groß ist $P(X \le 40)$, wenn $X$ normalverteilt ist mit $\mu = 40$ und $\sigma = 3$?
+  antwort:
+  - 0,5
+  - 1/2
+  - 50%
+  - 50 %
+  e: Die Kurve ist symmetrisch zu $x = \mu$.
+- t: mc
+  f: $\varphi(x) = \frac{1}{4\sqrt{2\pi}}e^{-\frac{(x-10)^2}{32}}$. Welche Parameter liest man ab?
+  o:
+  - $\mu = 10$, $\sigma = 4$
+  - $\mu = 10$, $\sigma = 16$
+  - $\mu = 32$, $\sigma = 10$
+  - $\mu = -10$, $\sigma = 4$
+  r: 0
+  e: Vor der Wurzel steht $\sigma = 4$, und $2\sigma^2 = 32$ passt dazu.
+- t: mc
+  f: $X$ ist normalverteilt mit $\mu = 100$, $\sigma = 15$. Wie groß ist $P(85 \le X \le 115)$ ungefähr?
+  o:
+  - 68 %
+  - 95 %
+  - 50 %
+  - 34 %
+  r: 0
+  e: Das ist das Intervall $\mu \pm \sigma$.
+- t: mc
+  f: Welche Aussagen über den Graphen von $\Phi$ stimmen?
+  o:
+  - Er ist streng monoton steigend.
+  - Er nähert sich für große $x$ dem Wert 1.
+  - Er ist achsensymmetrisch zu $x = \mu$.
+  - Er hat bei $\mu$ einen Wendepunkt.
+  r: [0, 1, 3]
+  e: $\Phi' = \varphi > 0$, und $\varphi$ hat bei $\mu$ sein Maximum.
+- t: luecke
+  f: Ergänze.
+  text: Vergrößert man $\sigma$, wird der Hochpunkt der Glockenkurve {0}, weil die Gesamtfläche {1}.
+  luecken:
+  - o:
+    - niedriger
+    - höher
+    r: 0
+  - o:
+    - 1 bleibt
+    - kleiner wird
+    - größer wird
+    r: 0
+  e: Breiter und flacher.
+- t: eingabe
+  f: $P(X \le 12) = 0{,}8$. Wie groß ist $P(X > 12)$?
+  antwort:
+  - 0,2
+  - 20%
+  - 20 %
+  e: Gegenereignis.
+- t: fehler
+  f: $X$ ist normalverteilt mit $\mu = 50$, $\sigma = 2$. Gesucht ist $P(X \ge 54)$ mit den Sigma-Regeln. Wo ist der Fehler?
+  schritte:
+  - $54 = \mu + 2\sigma$
+  - $P(46 \le X \le 54) \approx 0{,}954$
+  - außerhalb liegen $0{,}046$
+  - $P(X \ge 54) \approx 0{,}046$
+  r: 3
+  e: 'Nur die Hälfte liegt rechts: $0{,}023$.'
+- t: mc
+  f: Warum ist $P(X < 3) = P(X \le 3)$ bei stetigen Zufallsgrößen?
+  o:
+  - Weil $P(X = 3) = 0$ ist.
+  - Weil man rundet.
+  - Das stimmt nicht.
+  - Weil 3 nicht vorkommen kann.
+  r: 0
+  e: Eine einzelne Stelle trägt keine Fläche bei.
+- t: sortieren
+  f: Ordne die Intervalle nach ihrer Wahrscheinlichkeit, kleinste zuerst.
+  schritte:
+  - $[\mu; \mu + \sigma]$
+  - $[\mu - \sigma; \mu + \sigma]$
+  - $[\mu - \sigma; \mu + 2\sigma]$
+  - $[\mu - 2\sigma; \mu + 2\sigma]$
+  e: Rund 34 %, 68 %, 82 %, 95 %.
+aufgaben:
+- n: leicht
+  titel: Sigma-Regeln
+  lp: [13.2.K4]
+  text: |
+    Die Füllmenge von Flaschen ist normalverteilt mit $\mu = 502$ ml und $\sigma = 2$ ml. Beantworte nur mit den Sigma-Regeln:
+
+    a) In welchem um $\mu$ symmetrischen Intervall liegen rund 95,4 % der Flaschen?
+
+    b) Welcher Anteil der Flaschen enthält weniger als 500 ml?
+
+    c) Welcher Anteil enthält zwischen 500 ml und 506 ml?
+  tipps:
+  - 500 ist $\mu - \sigma$.
+  - Zerlege bei c) an der Stelle $\mu$.
+  loesung: |
+    a) $[498; 506]$
+
+    b) Außerhalb von $\mu \pm \sigma$ liegen $1 - 0{,}683 = 0{,}317$, links davon die Hälfte: rund 15,9 %.
+
+    c) $\frac{0{,}683}{2} + \frac{0{,}954}{2} = 0{,}8185$, rund 81,9 %.
+- n: leicht
+  titel: Diskret oder stetig
+  lp: [13.2.K1, 13.2.K2]
+  text: |
+    a) Ordne zu: Anzahl der Tore, Temperatur um 12 Uhr, Gewicht eines Apfels, Zahl der Fehler in einem Diktat.
+
+    b) Die Körpergröße von 1000 Personen wird in Klassen von 5 cm eingeteilt und als Histogramm gezeichnet. Beschreibe die Form, die man erwartet, und was mit dem Histogramm passiert, wenn man viel mehr Personen misst und die Klassen immer schmaler macht.
+  tipps:
+  - Kann man die möglichen Werte aufzählen?
+  - Zufällige Einflüsse gleichen sich oft aus.
+  loesung: |
+    a) Diskret: Tore, Fehler. Stetig: Temperatur, Gewicht.
+
+    b) Viele Personen liegen nahe am Mittelwert, wenige weit davon entfernt, nach beiden Seiten etwa gleich: glockenförmig. Mit schmaleren Klassen und mehr Daten nähern sich die Oberkanten der Rechtecke einer glatten Kurve an, der Dichtefunktion der Normalverteilung. (Bei einer gemischten Gruppe aus Männern und Frauen kann die Form etwas breiter ausfallen, weil sich zwei Glocken überlagern.)
+- n: mittel
+  titel: Schrauben
+  lp: [13.2.K4, 13.2.K3]
+  text: |
+    Die Länge von Schrauben ist normalverteilt mit $\mu = 40{,}0$ mm und $\sigma = 0{,}2$ mm.
+
+    a) Berechne mit dem Taschenrechner die Wahrscheinlichkeit, dass eine Schraube zwischen 39,7 mm und 40,5 mm lang ist.
+
+    b) Bestimme ein um $\mu$ symmetrisches Intervall, in dem die Länge mit 90 % Wahrscheinlichkeit liegt.
+
+    c) Die Maschine wird genauer eingestellt. Welche Standardabweichung ist nötig, damit 99 % der Schrauben höchstens 0,3 mm von 40,0 mm abweichen?
+  tipps:
+  - $P = \Phi(40{,}5) - \Phi(39{,}7)$
+  - 90 % entsprechen $\mu \pm 1{,}64\sigma$.
+  - 99 % entsprechen $\mu \pm 2{,}58\sigma$.
+  loesung: |
+    a) $P(39{,}7 \le X \le 40{,}5) \approx 0{,}927$.
+
+    b) $40 \pm 1{,}64 \cdot 0{,}2 = 40 \pm 0{,}33$: rund $[39{,}67; 40{,}33]$.
+
+    c) $2{,}58\sigma = 0{,}3$, $\sigma \approx 0{,}116$ mm.
+- n: mittel
+  titel: Dichtefunktion untersuchen
+  lp: [13.2.K3]
+  text: |
+    Gegeben ist $\varphi(x) = \frac{1}{\sqrt{2\pi}} \cdot e^{-\frac{1}{2}x^2}$.
+
+    a) Gib Erwartungswert und Standardabweichung an.
+
+    b) Zeige mit der Ableitung, dass der Hochpunkt bei $x = 0$ und die Wendestellen bei $x = \pm 1$ liegen.
+
+    c) Erläutere, wie der Graph der Dichte für $\mu = 3$ und $\sigma = 2$ aus diesem Graphen entsteht.
+  tipps:
+  - $\varphi'(x) = -x \cdot \varphi(x)$
+  - Strecken in x-Richtung, stauchen in y-Richtung, verschieben.
+  loesung: |
+    a) $\mu = 0$, $\sigma = 1$.
+
+    b) $\varphi'(x) = -x\varphi(x)$, Nullstelle 0 mit Wechsel von + nach −. $\varphi''(x) = -\varphi(x) - x\varphi'(x) = (x^2 - 1)\varphi(x)$, Nullstellen $\pm 1$ mit Vorzeichenwechsel.
+
+    c) Strecken in x-Richtung mit Faktor 2, in y-Richtung mit Faktor $\frac{1}{2}$ (die Fläche bleibt 1), dann um 3 nach rechts verschieben.
+- n: abitur
+  titel: Kaffeeautomat
+  lp: [13.2.K4, 13.2.K3]
+  text: |
+    Ein Automat füllt Becher. Die Füllmenge $X$ ist normalverteilt mit $\mu = 200$ ml und $\sigma = 5$ ml. Ein Becher fasst 212 ml. Die Füllmengen der Becher sind voneinander unabhängig.
+
+    a) Bestimme die Wahrscheinlichkeit, dass ein Becher überläuft. **(2 BE)**
+
+    b) Berechne die Wahrscheinlichkeit, dass von 100 Bechern höchstens einer überläuft. **(4 BE)**
+
+    c) Der Betreiber will, dass höchstens 0,1 % der Becher überlaufen. Bestimme, auf welchen Wert $\mu$ bei gleichem $\sigma$ höchstens eingestellt werden darf. Verwende $P(X \le \mu + 3{,}09\sigma) \approx 0{,}999$. **(3 BE)**
+
+    d) Begründe, dass das Modell der Normalverteilung streng genommen nicht stimmen kann, hier aber trotzdem brauchbar ist. **(3 BE)**
+  tipps:
+  - $P(X > 212)$
+  - Bei b) entsteht eine Binomialverteilung mit $n = 100$.
+  - Negative Füllmengen gibt es nicht.
+  loesung: |
+    a) $P(X > 212) = 1 - \Phi(212) \approx 0{,}0082$.
+
+    b) $Y$: Anzahl der überlaufenden Becher, $n = 100$, $p \approx 0{,}0082$. $P(Y \le 1) = 0{,}9918^{100} + 100 \cdot 0{,}0082 \cdot 0{,}9918^{99} \approx 0{,}439 + 0{,}363 = 0{,}802$.
+
+    c) $\mu + 3{,}09 \cdot 5 \le 212$, $\mu \le 196{,}55$ ml.
+
+    d) Die Normalverteilung ordnet jedem noch so großen oder negativen Bereich eine positive Wahrscheinlichkeit zu. Füllmengen sind aber nie negativ und nach oben begrenzt. Der Wert 0 liegt 40 Standardabweichungen unter $\mu$, die Wahrscheinlichkeit dafür ist praktisch null. Der Fehler spielt also keine Rolle.
+- n: abitur
+  titel: Von der Fläche zum Parameter
+  lp: [13.2.K1, 13.2.K3, 13.2.K4]
+  text: |
+    Die Abbildung zeigt die Dichte einer normalverteilten Zufallsgröße $X$. Die markierte Fläche hat den Inhalt 0,3.
+
+    ```graph
+    x 0 16 2
+    y 0 0.16 0.05
+    achse x ; φ
+    f 0.1329808*e^(-(x-8)^2/18) | φ
+    flaeche 0.1329808*e^(-(x-8)^2/18) ; 8 10.5249
+    ```
+
+    a) Gib $\mu$ an und begründe, dass die markierte Fläche von $\mu$ bis zu einer Stelle $b$ reicht, für die $P(X \le b) = 0{,}8$ gilt. **(3 BE)**
+
+    b) Bestimme $P(16 - b \le X \le b)$. **(3 BE)**
+
+    c) Die Wendestellen liegen bei 5 und 11. Gib $\sigma$ an und beurteile die Aussage „Etwa zwei Drittel aller Werte liegen zwischen 5 und 11“. **(3 BE)**
+
+    d) Skizziere den Graphen der kumulativen Verteilungsfunktion und kennzeichne drei besondere Punkte. **(4 BE)**
+  tipps:
+  - Links von $\mu$ liegt die Hälfte der Fläche.
+  - $16 - b$ ist das Spiegelbild von $b$ an $x = 8$.
+  loesung: |
+    a) Hochpunkt bei 8, also $\mu = 8$. $P(X \le b) = 0{,}5 + 0{,}3 = 0{,}8$.
+
+    b) Das Intervall ist symmetrisch zu $\mu = 8$: $2 \cdot 0{,}3 = 0{,}6$.
+
+    c) Wendestellen bei $\mu \pm \sigma$, also $\sigma = 3$. Die Aussage stimmt: rund 68,3 %, also gut zwei Drittel.
+
+    d) Streng monoton steigende Kurve von 0 nach 1, zum Beispiel mit den Punkten $(8 \mid 0{,}5)$ (Wendepunkt), $(5 \mid 0{,}16)$ und $(11 \mid 0{,}84)$.
+
+    ```graph
+    x 0 16 2
+    y 0 1.1 0.25
+    achse x ; Φ
+    f 1/(1+e^(-(0.07056*((x-8)/3)^3+1.5976*(x-8)/3))) | Φ
+    punkt 8 0.5
+    punkt.2 5 0.1587
+    punkt.2 11 0.8413
+    ```

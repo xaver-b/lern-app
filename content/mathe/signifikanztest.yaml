@@ -1,0 +1,246 @@
+titel: Einseitiger Signifikanztest
+kurz: Hypothesen prüfen, Fehler erster und zweiter Art, Ergebnisse richtig deuten
+lernbereich: '12.3'
+vis:
+- id: signifikanz
+  titel: Signifikanztest
+  lp: [12.3.K2, 12.3.K3]
+glossar:
+- [Nullhypothese, 'Annahme $H_0$, die man mit dem Test verwerfen kann.']
+- [Signifikanzniveau, 'Obergrenze $\alpha$ für die Wahrscheinlichkeit, die Nullhypothese irrtümlich abzulehnen.']
+- [Ablehnungsbereich, 'Menge der Testergebnisse, bei denen man $H_0$ verwirft.']
+- [Fehler erster Art, '$H_0$ ist wahr, wird aber abgelehnt.']
+- [Fehler zweiter Art, '$H_0$ ist falsch, wird aber nicht abgelehnt.']
+karten:
+- - Was macht die beurteilende Statistik anders als die Wahrscheinlichkeitsrechnung?
+  - 'Wahrscheinlichkeitsrechnung: vom bekannten $p$ auf Ergebnisse. Statistik: von einer Stichprobe auf das unbekannte $p$.'
+- - Fehler erster Art?
+  - Wahre Nullhypothese wird abgelehnt.
+- - Fehler zweiter Art?
+  - Falsche Nullhypothese wird nicht abgelehnt.
+- - Wann ist ein Test rechtsseitig?
+  - 'Bei $H_0: p \le p_0$. Abgelehnt wird bei vielen Treffern, $\overline{A} = \{k; …; n\}$.'
+- - Wann ist ein Test linksseitig?
+  - 'Bei $H_0: p \ge p_0$. Abgelehnt wird bei wenigen Treffern, $\overline{A} = \{0; …; k\}$.'
+- - Bedingung für den rechtsseitigen Ablehnungsbereich?
+  - Kleinstes $k$ mit $P_{p_0}(X \ge k) \le \alpha$
+- - 'Warum rechnet man bei $H_0: p \le p_0$ mit $p = p_0$?'
+  - Dort ist die Fehlerwahrscheinlichkeit am größten. Hält man $\alpha$ hier ein, dann auch für alle kleineren $p$.
+- - Was braucht man, um den Fehler zweiter Art zu berechnen?
+  - Eine konkrete Trefferwahrscheinlichkeit $p_1$, die statt $p_0$ gelten soll.
+- - Was bedeutet „signifikant auf dem 5-%-Niveau“?
+  - Wäre $H_0$ wahr, käme ein so extremes Ergebnis höchstens mit 5 % Wahrscheinlichkeit vor.
+- - Was sagt der Test **nicht**?
+  - Wie wahrscheinlich die Nullhypothese ist.
+- - Kleineres $\alpha$ bei gleichem $n$. Was passiert mit $\beta$?
+  - $\beta$ wird größer.
+- - Wie werden beide Fehler kleiner?
+  - Durch einen größeren Stichprobenumfang.
+- - Wie wählt man die Nullhypothese?
+  - So, dass der schlimmere Irrtum der Fehler erster Art ist, oder als Gegenteil dessen, was man belegen will.
+quiz:
+- t: mc
+  f: Man vermutet, dass mehr als 10 % der Teile defekt sind, und will das belegen. Welche Nullhypothese passt?
+  o:
+  - '$H_0: p \le 0{,}1$'
+  - '$H_0: p > 0{,}1$'
+  - '$H_0: p \ge 0{,}1$'
+  - '$H_0: p = 0{,}5$'
+  r: 0
+  e: Belegen kann man nur durch Ablehnen. Die Nullhypothese ist also das Gegenteil der Vermutung.
+- t: mc
+  f: '$H_0: p \ge 0{,}4$ wird mit einer Stichprobe getestet ($X$: Anzahl der Treffer). Wann lehnt man ab?'
+  o:
+  - bei sehr kleinen Werten von $X$
+  - bei sehr großen Werten von $X$
+  - bei Werten nahe am Erwartungswert
+  - nie
+  r: 0
+  e: Wenige Treffer sprechen gegen ein großes $p$.
+- t: mc
+  f: Ein Test ergibt kein signifikantes Ergebnis. Was darf man sagen?
+  o:
+  - $H_0$ kann nicht abgelehnt werden.
+  - $H_0$ ist bewiesen.
+  - $H_0$ ist mit 95 % Wahrscheinlichkeit wahr.
+  - Die Gegenhypothese ist falsch.
+  r: 0
+  e: Nicht ablehnen ist kein Beweis. Vielleicht war die Stichprobe zu klein.
+- t: mc
+  f: Welche Aussagen über $\alpha$ und $\beta$ stimmen?
+  o:
+  - Verkleinert man den Ablehnungsbereich, sinkt die Wahrscheinlichkeit für den Fehler erster Art.
+  - Dabei steigt die Wahrscheinlichkeit für den Fehler zweiter Art.
+  - Beide ergeben immer zusammen 1.
+  - Mit größerem $n$ kann man beide verkleinern.
+  r: [0, 1, 3]
+  e: Sie gehören zu verschiedenen Annahmen über $p$, deshalb ist ihre Summe nicht 1.
+- t: eingabe
+  f: 'Für $H_0: p \le 0{,}1$, $n = 100$ ist $P(X \ge 15) \approx 0{,}073$ und $P(X \ge 16) \approx 0{,}040$. Wie groß ist die kleinste Zahl im Ablehnungsbereich bei $\alpha = 5\ \%$?'
+  antwort:
+  - '16'
+  e: Erst ab 16 liegt die Wahrscheinlichkeit unter 5 %.
+- t: luecke
+  f: Ergänze.
+  text: Der Fehler erster Art kann nur auftreten, wenn $H_0$ {0} ist. Ein Feueralarm ohne Feuer entspricht bei $H_0$ „Es brennt nicht“ dem Fehler {1} Art.
+  luecken:
+  - o:
+    - wahr
+    - falsch
+    r: 0
+  - o:
+    - erster
+    - zweiter
+    r: 0
+  e: Es brennt nicht, die Nullhypothese stimmt, wird aber durch den Alarm verworfen.
+- t: fehler
+  f: 'Bei $H_0: p \le 0{,}5$, $n = 20$ soll $\overline{A} = \{k; …; 20\}$ mit $\alpha = 5\ \%$ bestimmt werden. Wo ist der Fehler?'
+  schritte:
+  - $P_{0{,}5}(X \ge k) \le 0{,}05$
+  - $1 - P_{0{,}5}(X \le k - 1) \le 0{,}05$
+  - $P_{0{,}5}(X \le k - 1) \ge 0{,}95$
+  - 'Tabelle: $P(X \le 13) \approx 0{,}942$, $P(X \le 14) \approx 0{,}979$'
+  - $k = 14$
+  r: 4
+  e: $k - 1 = 14$, also $k = 15$.
+- t: sortieren
+  f: Ordne die Schritte eines Signifikanztests.
+  schritte:
+  - Nullhypothese festlegen
+  - Stichprobenumfang und Signifikanzniveau festlegen
+  - Ablehnungsbereich bestimmen
+  - Stichprobe ziehen
+  - Entscheiden und im Sachzusammenhang deuten
+  e: Der Ablehnungsbereich muss vor der Stichprobe feststehen, sonst könnte man ihn passend wählen.
+- t: mc
+  f: „Das Ergebnis ist auf dem 5-%-Niveau signifikant. Also ist $H_0$ mit 95 % Wahrscheinlichkeit falsch.“ Was stimmt daran nicht?
+  o:
+  - $H_0$ ist wahr oder falsch, der Test liefert dafür keine Wahrscheinlichkeit.
+  - Es müsste 5 % heißen.
+  - 'Es müsste heißen: mit Sicherheit falsch.'
+  - Die Aussage ist richtig.
+  r: 0
+  e: Die 5 % beziehen sich auf das Ergebnis, falls $H_0$ stimmt, nicht auf $H_0$ selbst.
+- t: eingabe
+  f: '$H_0: p \ge 0{,}5$ wird mit $n = 100$ geprüft, $\overline{A} = \{0; …; 41\}$. In der Stichprobe gibt es 43 Treffer. Wird $H_0$ abgelehnt? (ja oder nein)'
+  antwort:
+  - nein
+  e: 43 liegt nicht im Ablehnungsbereich.
+aufgaben:
+- n: leicht
+  titel: Hypothesen und Fehler benennen
+  lp: [12.3.K1, 12.3.K2]
+  text: |
+    Eine Firma behauptet, höchstens 5 % ihrer Lampen seien defekt. Ein Händler will das mit 200 Lampen prüfen.
+
+    a) Gib eine passende Nullhypothese an und begründe, ob der Test links- oder rechtsseitig ist.
+
+    b) Beschreibe die Fehler erster und zweiter Art in diesem Zusammenhang und ihre Folgen für die Beteiligten.
+  tipps:
+  - Was will der Händler nachweisen können?
+  - 'Fehler erster Art: $H_0$ stimmt, wird aber abgelehnt.'
+  loesung: |
+    a) $H_0: p \le 0{,}05$. Viele defekte Lampen sprechen dagegen, also rechtsseitig mit $\overline{A} = \{k; …; 200\}$.
+
+    b) Fehler erster Art: Die Lampen sind in Ordnung ($p \le 0{,}05$), der Händler lehnt trotzdem ab. Schaden für die Firma. Fehler zweiter Art: Es sind mehr als 5 % defekt, der Test fällt aber nicht auf. Schaden für den Händler.
+- n: leicht
+  titel: Fehler erster Art berechnen
+  lp: [12.3.K2]
+  text: |
+    Jemand hat den Verdacht, dass eine Münze zu oft „Kopf“ zeigt, und testet $H_0: p \le 0{,}5$ ($p$ ist die Wahrscheinlichkeit für „Kopf“). Man wirft 10-mal und lehnt $H_0$ ab, wenn mindestens 9-mal Kopf fällt.
+
+    a) Berechne die Wahrscheinlichkeit für den Fehler erster Art.
+
+    b) Berechne die Wahrscheinlichkeit für den Fehler zweiter Art, wenn tatsächlich $p = 0{,}8$ gilt.
+  tipps:
+  - $P_{0{,}5}(X \ge 9) = \frac{10 + 1}{2^{10}}$
+  - 'Fehler zweiter Art: nicht ablehnen, also $X \le 8$ bei $p = 0{,}8$.'
+  loesung: |
+    a) $P(X \ge 9) = \frac{11}{1024} \approx 1{,}07\ \%$.
+
+    b) $P_{0{,}8}(X \le 8) = 1 - (10 \cdot 0{,}8^9 \cdot 0{,}2 + 0{,}8^{10}) \approx 1 - 0{,}376 = 0{,}624$. Die Fälschung bleibt also meistens unbemerkt, 10 Würfe sind zu wenig.
+- n: mittel
+  titel: Ablehnungsbereich bestimmen
+  lp: [12.3.K3, 12.3.K2]
+  text: |
+    Ein Verlag vermutet, dass höchstens 10 % der Abonnenten kündigen werden, möchte aber merken, wenn es mehr sind. Es werden 100 Abonnenten befragt, Signifikanzniveau 5 %.
+
+    a) Formuliere $H_0$ und bestimme den Ablehnungsbereich. Es gilt für $p = 0{,}1$: $P(X \le 14) \approx 0{,}9274$, $P(X \le 15) \approx 0{,}9601$, $P(X \le 16) \approx 0{,}9794$.
+
+    b) Tatsächlich wollen 20 % kündigen. Bestimme die Wahrscheinlichkeit, dass der Test das nicht erkennt. Es gilt $P_{0{,}2}(X \le 15) \approx 0{,}1285$.
+
+    c) In der Umfrage wollen 14 Personen kündigen. Formuliere das Ergebnis des Tests.
+  tipps:
+  - Kleinstes $k$ mit $P(X \le k - 1) \ge 0{,}95$
+  - 'Nicht erkennen heißt: Ergebnis liegt nicht im Ablehnungsbereich.'
+  loesung: |
+    a) $H_0: p \le 0{,}1$. $P(X \ge k) \le 0{,}05$ bedeutet $P(X \le k - 1) \ge 0{,}95$, also $k - 1 = 15$, $\overline{A} = \{16; …; 100\}$.
+
+    b) $P_{0{,}2}(X \le 15) \approx 12{,}9\ \%$.
+
+    c) 14 liegt nicht im Ablehnungsbereich. Die Umfrage liefert auf dem 5-%-Niveau keinen ausreichenden Grund, die Annahme „höchstens 10 %“ zu verwerfen. Bewiesen ist sie damit nicht.
+- n: mittel
+  titel: Umfrage vor der Wahl
+  lp: [12.3.K1, 12.3.K3, 12.3.K4]
+  text: |
+    Eine Partei hatte zuletzt 30 % der Stimmen. Die Konkurrenz meint, der Anteil sei gesunken. In einer Umfrage unter 200 zufällig ausgewählten Wahlberechtigten geben 47 an, die Partei zu wählen.
+
+    a) Teste auf dem 5-%-Niveau. Für $p = 0{,}3$ gilt $P(X \le 48) \approx 0{,}0359$ und $P(X \le 49) \approx 0{,}0506$.
+
+    b) Eine Zeitung schreibt: „Mit 95 % Wahrscheinlichkeit liegt die Partei jetzt unter 30 %.“ Nimm Stellung.
+
+    c) Nenne zwei Gründe, warum auch ein signifikantes Umfrageergebnis falsch liegen kann.
+  tipps:
+  - '$H_0: p \ge 0{,}3$, weil man das Sinken belegen will.'
+  - 'Linksseitig: größtes $k$ mit $P(X \le k) \le 0{,}05$.'
+  loesung: |
+    a) $H_0: p \ge 0{,}3$. $\overline{A} = \{0; …; 48\}$, weil $P(X \le 48) \le 0{,}05$, aber $P(X \le 49) > 0{,}05$. 47 liegt darin, $H_0$ wird abgelehnt. Der Rückgang ist auf dem 5-%-Niveau signifikant.
+
+    b) Falsch gedeutet. Der Test sagt nur: Läge der Anteil noch bei mindestens 30 %, käme ein so kleines Ergebnis (höchstens 48) höchstens in rund 3,6 % der Fälle vor. Über die Wahrscheinlichkeit, dass der Anteil gesunken ist, sagt er nichts.
+
+    c) Fehler erster Art: Es kann Zufall sein. Außerdem kann die Stichprobe verzerrt sein, zum Beispiel weil manche nicht antworten oder nicht ehrlich sind.
+- n: abitur
+  titel: Neues Medikament
+  lp: [12.3.K1, 12.3.K2, 12.3.K3, 12.3.K4]
+  text: |
+    Das bisherige Medikament wirkt bei 50 % der Erkrankten. Ein neues soll besser sein. Es wird an 50 Personen getestet, $X$ ist die Anzahl der Personen, denen es hilft.
+
+    Für $p = 0{,}5$ und $n = 50$: $P(X \le 30) \approx 0{,}9405$, $P(X \le 31) \approx 0{,}9675$, $P(X \le 32) \approx 0{,}9836$. Für $p = 0{,}7$: $P(X \le 31) \approx 0{,}1406$.
+
+    a) Begründe die Wahl $H_0: p \le 0{,}5$ mit den Folgen des Fehlers erster Art. **(3 BE)**
+
+    b) Bestimme den Ablehnungsbereich auf dem 5-%-Niveau. **(4 BE)**
+
+    c) Das neue Medikament hilft in Wahrheit 70 % der Erkrankten. Bestimme die Wahrscheinlichkeit, dass der Test die Verbesserung nicht erkennt, und nenne zwei Maßnahmen, die diese Wahrscheinlichkeit verringern. **(4 BE)**
+
+    d) In der Studie hilft das Medikament 33 Personen. Formuliere das Ergebnis so, dass es statistisch korrekt ist. **(3 BE)**
+  tipps:
+  - Was passiert, wenn ein nicht besseres Medikament eingeführt wird?
+  - $P(X \le k - 1) \ge 0{,}95$
+  - Die beiden Stellschrauben sind $\alpha$ und $n$.
+  loesung: |
+    a) Fehler erster Art: Das neue Medikament ist nicht besser, wird aber dafür gehalten. Dann stellt man viele Menschen ohne Nutzen um, mit Kosten und unbekannten Nebenwirkungen. Diese Fehlentscheidung will man durch $\alpha$ begrenzen.
+
+    b) $P(X \ge k) \le 0{,}05$, also $P(X \le k - 1) \ge 0{,}95$, $k - 1 = 31$. $\overline{A} = \{32; …; 50\}$.
+
+    c) $P_{0{,}7}(X \le 31) \approx 14{,}1\ \%$. Verringern lässt sie sich durch mehr Testpersonen oder ein größeres Signifikanzniveau (dann steigt aber das Risiko für den Fehler erster Art).
+
+    d) 33 liegt im Ablehnungsbereich. „Das Ergebnis ist auf dem 5-%-Niveau signifikant: Wäre das Medikament nicht besser als das alte, hätte es mit höchstens 5 % Wahrscheinlichkeit mindestens 32 von 50 Personen geholfen.“ Ein Beweis ist das nicht.
+- n: abitur
+  titel: Wer testet, wählt die Hypothese
+  lp: [12.3.K1, 12.3.K3, 12.3.K4]
+  text: |
+    Ein Fahrdienst wirbt: „Mindestens 60 % unserer Fahrten sind pünktlich.“ Eine Verbraucherzentrale und der Fahrdienst selbst wollen je einen Test mit 100 Fahrten durchführen.
+
+    Für $n = 100$, $p = 0{,}6$: $P(X \le 51) \approx 0{,}0423$, $P(X \le 52) \approx 0{,}0638$, $P(X \le 67) \approx 0{,}9385$, $P(X \le 68) \approx 0{,}9602$.
+
+    a) Die Verbraucherzentrale möchte die Werbung widerlegen, der Fahrdienst möchte sie belegen. Gib für beide die Nullhypothese und den Ablehnungsbereich auf dem 5-%-Niveau an. **(6 BE)**
+
+    b) Von 100 Fahrten sind 58 pünktlich. Erläutere, zu welchem Ergebnis beide kommen und warum das kein Widerspruch ist. **(4 BE)**
+  tipps:
+  - Nullhypothese ist jeweils das Gegenteil dessen, was man belegen will.
+  - Verbraucherzentrale linksseitig, Fahrdienst rechtsseitig.
+  loesung: |
+    a) Verbraucherzentrale: $H_0: p \ge 0{,}6$, $\overline{A} = \{0; …; 51\}$. Fahrdienst: $H_0: p \le 0{,}6$, $P(X \le k - 1) \ge 0{,}95$ ergibt $k - 1 = 68$, $\overline{A} = \{69; …; 100\}$.
+
+    b) 58 liegt in keinem der beiden Ablehnungsbereiche. Die Verbraucherzentrale kann die Werbung nicht widerlegen, der Fahrdienst kann sie nicht belegen. Das ist kein Widerspruch: Nicht ablehnen heißt nur, dass die Daten nicht ausreichen. Das Ergebnis passt sowohl zu $p = 0{,}6$ als auch zu etwas kleineren Werten.

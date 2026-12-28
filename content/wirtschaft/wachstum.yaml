@@ -1,0 +1,272 @@
+titel: Wachstum und Beschäftigung
+kurz: BIP-Verwendung, Arbeitslosigkeit, Nachfrage- und Angebotspolitik, Staatsschulden, Klimaschutz
+lernbereich: 12.2-2
+vis:
+- id: verwendung
+  titel: Verwendungsrechnung des BIP
+  lp: [12.2-2.I5, 12.2-2.I6, 12.2-2.K1]
+- id: multiplikator
+  titel: Staatsausgaben wirken weiter
+  lp: [12.2-2.K1, 12.2-2.I6, 12.2-2.I7]
+glossar:
+- [Verwendungsrechnung, 'Aufteilung des BIP nach seiner Verwendung: Konsum, Investitionen, Staatsverbrauch, Außenbeitrag.']
+- [Außenbeitrag, Exporte minus Importe von Waren und Dienstleistungen.]
+- [Expansiver Effekt, 'Wirkung, die Nachfrage, Produktion und Beschäftigung erhöht.']
+- [Kontraktiver Effekt, 'Wirkung, die Nachfrage, Produktion und Beschäftigung verringert.']
+- [Nachfrageorientierte Wirtschaftspolitik, Der Staat gleicht Schwankungen der Gesamtnachfrage aus (antizyklische Fiskalpolitik). Geht auf Keynes zurück.]
+- [Angebotsorientierte Wirtschaftspolitik, 'Der Staat verbessert die Bedingungen für Unternehmen, damit sie investieren und Arbeitsplätze schaffen.']
+- [Konjunkturelle Arbeitslosigkeit, Arbeitslosigkeit durch zu geringe Gesamtnachfrage im Abschwung.]
+- [Strukturelle Arbeitslosigkeit, 'Arbeitslosigkeit, weil sich die Wirtschaftsstruktur ändert und Arbeitslose und offene Stellen nicht zusammenpassen.']
+- [Schuldenbremse, 'Regel im Grundgesetz (Art. 109, 115), die neue Staatsschulden begrenzt.']
+- [Atypische Beschäftigung, 'Teilzeit mit wenigen Stunden, Befristung, Leiharbeit oder geringfügige Beschäftigung.']
+karten:
+- - Formel der Verwendungsrechnung?
+  - $BIP = C + I + G + (Ex - Im)$
+- - Wer sind die Nachfrager hinter $C$, $I$, $G$ und $Ex$?
+  - Haushalte, Unternehmen, Staat, Ausland
+- - Formel der Arbeitslosenquote?
+  - $\frac{\text{registrierte Arbeitslose}}{\text{Erwerbspersonen}} \cdot 100\ \%$
+- - Wer wird von der Arbeitslosenquote nicht erfasst?
+  - Menschen in Fördermaßnahmen, Kurzarbeitende und die stille Reserve, die sich nicht arbeitslos meldet
+- - Grundidee der Nachfragetheorie?
+  - Der Markt ist nicht immer stabil. Fehlt private Nachfrage, soll der Staat mit Ausgaben oder Steuersenkungen gegensteuern und im Boom sparen.
+- - Grundidee der Angebotstheorie?
+  - Die Rentabilität der Unternehmen bestimmt Investitionen und Beschäftigung. Der Staat soll Kosten, Steuern und Bürokratie senken und verlässlich sein.
+- - Typische Maßnahmen der Nachfragepolitik?
+  - Konjunkturprogramme, öffentliche Investitionen, Senkung der Mehrwertsteuer, Kindergeldbonus
+- - Typische Maßnahmen der Angebotspolitik?
+  - Niedrigere Unternehmenssteuern, Abbau von Bürokratie, Forschungsförderung, flexiblerer Arbeitsmarkt
+- - Probleme der Nachfragepolitik?
+  - Staatsverschuldung, Zeitverzögerung, Strohfeuer, Mitnahmeeffekte, Nachfrage fließt in Importe
+- - Probleme der Angebotspolitik?
+  - Wirkt langsam, höhere Gewinne werden nicht unbedingt investiert, Gefahr sozialer Ungleichheit und fehlender Nachfrage
+- - Regel der Schuldenbremse für den Bund?
+  - Das strukturelle Defizit darf höchstens 0,35 % des BIP betragen. Ausnahmen gelten in Notlagen, seit 2025 auch für Verteidigungsausgaben über 1 % des BIP.
+- - Schuldenregeln der EU?
+  - Defizit höchstens 3 % und Schuldenstand höchstens 60 % des BIP
+- - Marktwirtschaftliches Instrument im Klimaschutz?
+  - 'Der Emissionshandel: Unternehmen brauchen für jede Tonne CO₂ ein Zertifikat, die Gesamtmenge sinkt jedes Jahr.'
+quiz:
+- t: mc
+  f: Ein Automobilzulieferer schließt, weil Elektroautos weniger Teile brauchen. Welche Arbeitslosigkeit entsteht?
+  o:
+  - strukturelle
+  - konjunkturelle
+  - saisonale
+  - Sucharbeitslosigkeit
+  r: 0
+  e: Die Ursache ist ein dauerhafter Wandel der Technik.
+- t: eingabe
+  f: C = 2200, I = 900, G = 950, Ex = 1800, Im = 1650 (Mrd. €). Wie groß ist das BIP in Mrd. €?
+  antwort:
+  - '4200'
+  - 4200 Mrd. €
+  e: $2200 + 900 + 950 + 150$
+- t: mc
+  f: Der Staat senkt in der Rezession die Einkommensteuer. Zu welchem Konzept passt das am besten, wenn der Konsum gestärkt werden soll?
+  o:
+  - Nachfragepolitik
+  - Angebotspolitik
+  - Geldpolitik
+  - Außenhandelspolitik
+  r: 0
+  e: Mehr verfügbares Einkommen soll die Konsumnachfrage erhöhen.
+- t: luecke
+  f: Ergänze.
+  text: Nach der Nachfragetheorie soll der Staat im Abschwung {0} ausgeben und im Boom {1}. Man nennt das {2}.
+  luecken:
+  - o:
+    - mehr
+    - weniger
+    r: 0
+  - o:
+    - Schulden abbauen
+    - noch mehr ausgeben
+    r: 0
+  - o:
+    - antizyklisch
+    - prozyklisch
+    r: 0
+  e: In der Praxis fällt vor allem das Sparen im Boom schwer.
+- t: mc
+  f: Welche Maßnahmen sind angebotsorientiert?
+  o:
+  - niedrigere Unternehmenssteuern
+  - schnellere Genehmigungsverfahren
+  - Einmalzahlung an Haushalte
+  - Förderung von Forschung in Unternehmen
+  r: [0, 1, 3]
+  e: Die Einmalzahlung stärkt den Konsum, also die Nachfrage.
+- t: sortieren
+  f: Ordne die Wirkungskette eines Konjunkturprogramms.
+  schritte:
+  - Staat vergibt Aufträge zum Bau von Schulen
+  - Baufirmen produzieren mehr und stellen Personal ein
+  - Einkommen der Beschäftigten steigen
+  - Haushalte konsumieren mehr
+  - Auch andere Unternehmen produzieren mehr
+  e: So entsteht der Multiplikatoreffekt.
+- t: fehler
+  f: Welche Aussage zur Verwendungsrechnung ist falsch?
+  schritte:
+  - Exporte erhöhen das BIP.
+  - Der Kauf einer Maschine zählt zu den Investitionen.
+  - Importe zählen zum BIP, weil Deutsche sie kaufen.
+  - Das Gehalt einer Lehrerin steckt im Staatsverbrauch.
+  r: 2
+  e: Importe werden abgezogen, weil sie im Ausland produziert wurden.
+- t: mc
+  f: Was ist ein Mitnahmeeffekt?
+  o:
+  - Eine Prämie geht an Käufer, die auch ohne sie gekauft hätten.
+  - Kunden nehmen Waren ohne Bezahlung mit.
+  - Unternehmen verlagern die Produktion.
+  - Der Staat nimmt mehr Steuern ein.
+  r: 0
+  e: Das Geld wirkt dann nicht zusätzlich.
+- t: eingabe
+  f: Es gibt 2,4 Mio. Arbeitslose und 40 Mio. Erwerbspersonen. Wie hoch ist die Arbeitslosenquote in Prozent?
+  antwort:
+  - '6'
+  - 6 %
+  - 6,0
+  e: $\frac{2{,}4}{40}$
+- t: mc
+  f: Warum kann hohe Staatsverschuldung private Investitionen verdrängen?
+  o:
+  - Der Staat fragt Kredite nach, dadurch können die Zinsen steigen.
+  - Der Staat verbietet private Kredite.
+  - Unternehmen müssen Staatsanleihen kaufen.
+  - Weil Steuern sofort auf null sinken.
+  r: 0
+  e: Man nennt das Crowding-out. Ob es eintritt, hängt von der Lage am Kapitalmarkt ab.
+aufgaben:
+- n: leicht
+  titel: BIP berechnen
+  lp: [12.2-2.I5]
+  text: |
+    Für ein Land gilt (in Mrd. €): private Konsumausgaben 1500, Investitionen 600, Konsumausgaben des Staats 650, Exporte 1100, Importe 1000.
+
+    a) Berechne Außenbeitrag und BIP.
+
+    b) Die Exporte sinken um 10 %. Berechne die direkte Wirkung auf das BIP in Prozent.
+
+    c) Warum kann die gesamte Wirkung größer sein?
+  tipps:
+  - $BIP = C + I + G + (Ex - Im)$
+  loesung: |
+    a) Außenbeitrag 100, BIP $= 1500 + 600 + 650 + 100 = 2850$ Mrd. €.
+
+    b) $-110$ Mrd. €, das sind $\frac{110}{2850} = 3{,}9\ \%$ weniger.
+
+    c) Exportfirmen kürzen Löhne und Investitionen, dadurch sinken auch Konsum und Aufträge bei Zulieferern.
+- n: leicht
+  titel: Arbeitslosigkeit unterscheiden
+  lp: [12.2-2.I3, 12.2-2.I4]
+  text: |
+    a) Ordne zu: Ein Reisebüro schließt, weil Kunden online buchen. In einer Rezession entlässt ein Maschinenbauer 50 Beschäftigte. In einer Region gibt es viele Arbeitslose ohne Ausbildung und viele offene Stellen für Elektrikerinnen und Elektriker.
+
+    b) Nenne zu jeder Art eine passende Maßnahme.
+
+    c) Die Arbeitslosenquote sinkt von 6,0 % auf 5,5 %, gleichzeitig steigt der Anteil atypischer Beschäftigung von 19 % auf 22 %. Beurteile.
+  tipps:
+  - Vorübergehend oder dauerhaft?
+  loesung: |
+    a) Reisebüro: strukturell. Maschinenbauer: konjunkturell. Region: strukturell (Qualifikation passt nicht).
+
+    b) Konjunkturell: Konjunkturprogramm, Kurzarbeitergeld. Strukturell: Umschulung, Ausbildung, Ansiedlung neuer Branchen, Hilfe beim Umzug.
+
+    c) Weniger Arbeitslose sind positiv. Viele neue Stellen können aber befristet, in Leiharbeit oder mit wenigen Stunden sein, also unsicher und schlechter bezahlt. Teilzeit kann allerdings auch gewünscht sein. Eine Kennzahl allein reicht nicht.
+- n: mittel
+  titel: Kausalketten
+  lp: [12.2-2.K1, 12.2-2.I2, 12.2-2.I6, 12.2-2.I7]
+  text: |
+    Stelle die beabsichtigte Wirkung auf Wachstum und Beschäftigung in einer Kausalkette dar und ordne die Maßnahme einem Konzept zu.
+
+    a) Der Staat verdoppelt für zwei Jahre seine Ausgaben für die Sanierung von Schienen.
+
+    b) Der Staat senkt die Körperschaftsteuer und verkürzt Genehmigungsverfahren.
+
+    c) Nenne zu beiden je einen Grund, warum die Wirkung ausbleiben kann.
+  tipps:
+  - Beginne mit der Maßnahme und lass keinen Schritt aus.
+  loesung: |
+    a) Staatliche Nachfrage steigt (öffentliche Investition, in der Verwendungsrechnung Teil von $I$) → Bauunternehmen erhalten Aufträge → Produktion und Beschäftigung steigen → Einkommen steigen → Konsum $C$ steigt → weitere Produktion. Nachfrageorientiert, expansiv. Bessere Schienen verbessern langfristig auch die Angebotsbedingungen.
+
+    b) Kosten sinken, Gewinnaussichten steigen → Unternehmen investieren mehr → neue Anlagen und Arbeitsplätze → Produktionsmöglichkeiten und Einkommen wachsen. Angebotsorientiert.
+
+    c) Zu a): Baufirmen sind schon ausgelastet, dann steigen vor allem die Preise. Oder die Planung dauert so lange, dass das Geld erst im nächsten Aufschwung wirkt. Zu b): Fehlt die Nachfrage, investieren Unternehmen trotz niedriger Steuern nicht, sondern schütten Gewinne aus.
+- n: mittel
+  titel: 'Schulden: Fluch oder Chance'
+  lp: [12.2-2.I8, 12.2-2.K2]
+  text: |
+    Ein Staat hat ein BIP von 4000 Mrd. €, einen Schuldenstand von 2600 Mrd. € und plant eine Neuverschuldung von 100 Mrd. €.
+
+    a) Berechne Schuldenstands- und Defizitquote und vergleiche mit den EU-Grenzen.
+
+    b) Das nominale BIP wächst im selben Jahr um 4 %. Berechne die neue Schuldenstandsquote.
+
+    c) Nenne zwei Argumente für und zwei gegen kreditfinanzierte Investitionen.
+  tipps:
+  - 'Quote = Betrag : BIP'
+  loesung: |
+    a) Schuldenstand $\frac{2600}{4000} = 65\ \%$ (Grenze 60 % überschritten). Defizit $\frac{100}{4000} = 2{,}5\ \%$ (Grenze 3 % eingehalten).
+
+    b) $\frac{2700}{4160} = 64{,}9\ \%$. Trotz neuer Schulden sinkt die Quote minimal, weil das BIP wächst.
+
+    c) Dafür: Investitionen in Schienen, Schulen und Klimaschutz nützen auch künftigen Generationen. In der Rezession stützen sie Nachfrage und Beschäftigung. Dagegen: Zinszahlungen engen künftige Haushalte ein. Hohe Schulden können Vertrauen und Bonität kosten und die Zinsen erhöhen.
+- n: abitur
+  titel: Wirtschaftspolitik beurteilen
+  lp: [12.2-2.K1, 12.2-2.K2, 12.2-2.I2, 12.2-2.I7, 12.2-2.I8, 12.2-2.I9]
+  text: |
+    ```quelle
+    Modellland befindet sich in einer Rezession: reales BIP −0,8 %, Arbeitslosenquote von 5 auf 6,5 % gestiegen, Inflationsrate 1 %, Schuldenstand 70 % des BIP. Die Regierung diskutiert zwei Pakete.
+    Paket 1: Alle Haushalte erhalten einmalig 300 €, die Mehrwertsteuer sinkt für ein Jahr um drei Prozentpunkte. Kosten: 1,5 % des BIP, finanziert durch Kredite.
+    Paket 2: Unternehmen dürfen Investitionen in klimafreundliche Anlagen drei Jahre lang schneller abschreiben, Genehmigungen werden beschleunigt. Kosten: 0,5 % des BIP pro Jahr.
+    ```
+
+    a) Stelle für beide Pakete die beabsichtigte Wirkungsweise dar und ordne sie einem Konzept zu. **(8 BE)**
+
+    b) Bewerte die Pakete aus Sicht eines Gewerkschaftsbunds, eines Unternehmerverbands und einer Umweltorganisation. **(6 BE)**
+
+    c) Formuliere eine begründete Empfehlung. Berücksichtige den Staatshaushalt. **(5 BE)**
+  tipps:
+  - '$C$, $I$, $G$, Außenbeitrag: Welche Größe wird zuerst berührt?'
+  - Welche Kriterien sind für wen wichtig?
+  - 'Kriterien: Schnelligkeit, Dauer, Kosten, Verteilung, Umwelt'
+  loesung: |
+    a) Paket 1: Verfügbares Einkommen steigt und Preise sinken → Konsum $C$ steigt → Produktion und Beschäftigung steigen → weitere Einkommen (Multiplikator). Nachfrageorientiert, expansiv. Paket 2: Schnellere Abschreibung senkt die Steuerlast in den ersten Jahren, schnellere Genehmigung senkt Kosten und Unsicherheit → Investitionen $I$ steigen → kurzfristig mehr Nachfrage nach Anlagen, langfristig größere Produktionskapazität und Arbeitsplätze. Überwiegend angebotsorientiert.
+
+    b) Gewerkschaftsbund: begrüßt Paket 1, weil Haushalte entlastet werden, einkommensschwache profitieren vom festen Betrag verhältnismäßig stark. Bei Paket 2 fordert er Garantien für Arbeitsplätze. Unternehmerverband: bevorzugt Paket 2 (niedrigere Kosten, Planungssicherheit), sieht bei Paket 1 ein Strohfeuer und künftige Steuerlasten. Umweltorganisation: kritisiert bei Paket 1 mehr Konsum ohne Lenkung, begrüßt an Paket 2 die klimafreundlichen Anlagen, befürchtet aber geschwächte Umweltprüfungen.
+
+    c) Beispiel: Die Rezession zeigt sich in fehlender Nachfrage (niedrige Inflation), deshalb braucht es eine schnelle Wirkung. Paket 1 wirkt schnell, ist aber teuer, nur vorübergehend und erhöht die ohnehin hohe Verschuldung; ein Teil wird gespart oder für Importe ausgegeben. Paket 2 kostet insgesamt gleich viel, wirkt langsamer, aber dauerhaft und nützt dem Klima. Empfehlung: Paket 2, ergänzt um eine kleinere, gezielte Zahlung an einkommensschwache Haushalte, die fast alles ausgeben. Andere Empfehlungen sind möglich, wenn die Kriterien offengelegt werden.
+- n: abitur
+  titel: Klimaschutz durch CO₂-Preis
+  lp: [12.2-2.I9, 12.2-2.K2, 12.2-2.I1]
+  text: |
+    a) Erkläre mit dem Marktmodell, wie ein CO₂-Preis auf den Markt für Benzin wirkt, und zeichne ein Diagramm. **(5 BE)**
+
+    b) Vergleiche den CO₂-Preis mit einem Verbot nach den Kriterien Wirksamkeit, Kosten und soziale Gerechtigkeit. **(6 BE)**
+
+    c) Erläutere, warum trotzdem ein stetiges und angemessenes Wachstum als Ziel begründet wird. **(3 BE)**
+  tipps:
+  - Welche Kurve verschiebt sich?
+  - Denke an die Rückgabe der Einnahmen an die Bürger.
+  loesung: |
+    a) Der CO₂-Preis erhöht die Kosten der Anbieter, die Angebotskurve verschiebt sich nach oben. Der Gleichgewichtspreis steigt, die Menge sinkt. Wie stark, hängt davon ab, wie leicht Verbraucher ausweichen können.
+
+    ```graph
+    x 0 10 2
+    y 0 10 2
+    ohne
+    achse Menge ; Preis
+    f 9-0.8x ; 0 10 | Nachfrage
+    f.2 1+0.8x ; 0 9 | Angebot
+    f.3 3+0.8x ; 0 8 | mit CO₂-Preis
+    punkt.2 5 5
+    punkt.3 3.75 6
+    ```
+
+    b) Wirksamkeit: Ein Verbot wirkt sicher und sofort, aber nur im geregelten Bereich. Ein Preis lenkt überall, die genaue Menge ist nur beim Emissionshandel durch die Obergrenze festgelegt. Kosten: Beim Preis sparen zuerst die, für die es am billigsten ist, das ist effizient. Verbote erzwingen auch teure Lösungen. Gerechtigkeit: Ein Preis belastet Haushalte mit kleinem Einkommen verhältnismäßig stärker, das lässt sich durch eine Rückzahlung pro Kopf ausgleichen. Ein Verbot trifft alle gleich, unabhängig vom Geldbeutel, kann aber einzelne hart treffen.
+
+    c) Wachstum schafft Arbeitsplätze und Einkommen, erleichtert die Finanzierung von Sozialversicherung und Schulden und entschärft Verteilungskonflikte. „Angemessen“ heißt heute auch: ohne die natürlichen Lebensgrundlagen zu zerstören, also möglichst entkoppelt vom Ressourcenverbrauch.

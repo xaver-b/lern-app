@@ -1,0 +1,252 @@
+titel: 'Erpenbeck: Heimsuchung'
+kurz: Ein Haus am See, ein Jahrhundert, zwölf Lebensgeschichten
+lernbereich: D.2-2
+vis:
+- id: hauszeit
+  titel: Das Haus durch die Zeit
+  lp: [D.2-2.K9, D.2-2.K15, D.2-2.K3]
+- id: motivnetz
+  titel: Motive verfolgen
+  lp: [D.2-2.K3, D.2-2.K10]
+glossar:
+- [Heimsuchung, 'Mehrdeutiger Titel: Suche nach einem Heim, Unglück, das über jemanden kommt, und biblischer Besuch.']
+- [Episodenroman, 'Roman aus weitgehend eigenständigen Kapiteln, die durch Ort, Motive oder Thema verbunden sind.']
+- [Multiperspektivität, 'Darstellung aus mehreren Blickwinkeln, von denen keiner die ganze Wahrheit besitzt.']
+- [Zyklisches Erzählen, 'Erzählen in Wiederkehr: Jahreszeiten, Rituale und Sätze kommen erneut vor.']
+- [Prolog, Vorspann. Hier entsteht die Seenlandschaft durch die Eiszeit.]
+- [Epilog, Nachspann. Hier wird das Haus abgerissen.]
+- [Restitution, 'Rückgabe von Eigentum, das in der NS-Zeit oder in der DDR entzogen wurde.']
+- [Arisierung, NS-Begriff für die Verdrängung jüdischer Menschen aus Besitz und Beruf und die Aneignung ihres Eigentums.]
+- [Unberechtigte Eigenbesitzerin, 'Juristischer Ausdruck: Jemand besitzt eine Sache wie ein Eigentümer, ohne es rechtlich zu sein. Titel des letzten Figurenkapitels.']
+- [Erinnerungsliteratur, 'Literatur, die individuelles und gemeinsames Erinnern und Vergessen zum Thema macht.']
+karten:
+- - Wer, wann, was?
+  - Jenny Erpenbeck, geboren 1967 in Ost-Berlin, „Heimsuchung“, Roman, 2008
+- - Wo spielt der Roman?
+  - Auf einem Grundstück am Scharmützelsee in Brandenburg, das auch „Märkisches Meer“ genannt wird
+- - Wie ist er gebaut?
+  - Prolog, elf Figurenkapitel im Wechsel mit elf Kapiteln „Der Gärtner“, Epilog
+- - Wer ist der Gärtner?
+  - Eine namenlose, fast stumme Figur ohne bekannte Herkunft, die das Grundstück pflegt und mit ihm altert
+- - Was geschieht mit Klara, der jüngsten Tochter des Großbauern?
+  - Sie wird sonderbar, der Vater entmündigt sie und verkauft ihr Erbe, ein Waldstück, in drei Teilen. Sie ertrinkt im See.
+- - Wer kauft die drei Teile?
+  - Ein Kaffee- und Teeimporteur, der jüdische Tuchfabrikant und der Berliner Architekt
+- - Wie kommt der Architekt an das Nachbargrundstück?
+  - Er kauft es der jüdischen Familie zur Hälfte des Verkehrswerts ab, als sie ausreisen muss.
+- - Was geschieht mit Doris?
+  - Das Mädchen versteckt sich in einer dunklen Kammer im Warschauer Ghetto, wird entdeckt, abtransportiert und im Lager erschossen.
+- - Warum flieht der Architekt aus der DDR?
+  - Er hat Material im Westen besorgt und muss mit Verhaftung rechnen. Er vergräbt Wertsachen und verlässt sein Haus.
+- - Was verbindet die Schriftstellerin mit dem Haus?
+  - Sie kehrt aus dem sowjetischen Exil zurück und zieht mit ihrem Mann in das Haus, das ihr der Staat überlässt.
+- - Was geschieht nach 1989?
+  - Erben der Architektenseite fordern das Grundstück zurück. Die Enkelin der Schriftstellerin muss Abschied nehmen, das Haus wird abgerissen.
+- - Drei Leitmotive?
+  - Schrank und verborgene Kammer, Schlüssel und Tür, Wasser und See, auch Handtücher und das farbige Glas
+quiz:
+- t: mc
+  f: Welche Funktion hat der Prolog mit der Eiszeit?
+  o:
+  - Er zeigt Menschen und ihren Besitz als kurze Episode in der Erdgeschichte.
+  - Er erklärt den Hausbau.
+  - Er stellt die Hauptfigur vor.
+  - Er spielt in der Zukunft.
+  r: 0
+  e: Der Maßstab verändert den Blick auf alles, was folgt.
+- t: mc
+  f: Warum heißt das letzte Figurenkapitel in Amtssprache?
+  o:
+  - Der Kontrast von Rechtsbegriff und persönlicher Bindung wird sichtbar.
+  - Die Autorin war Richterin.
+  - Es ist ein Gesetzestext.
+  - Die Figur ist eine Diebin.
+  r: 0
+  e: Heimat lässt sich nicht einklagen, das Recht kennt nur Eigentum.
+- t: mc
+  f: Welche Bedeutungen stecken im Titel?
+  o:
+  - Suche nach einem Heim
+  - Unglück, das hereinbricht
+  - Besuch
+  - Heimlichkeit vor dem Gesetz
+  r: [0, 1, 2]
+  e: Die Mehrdeutigkeit ist das Programm des Romans.
+- t: luecke
+  f: Ergänze.
+  text: Die meisten Figuren haben {0}. Das jüdische Mädchen dagegen wird {1}. Dadurch wird es {2}.
+  luecken:
+  - o:
+    - keinen Namen, sondern eine Rolle
+    - einen vollständigen Namen
+    r: 0
+  - o:
+    - mit Namen genannt
+    - nie benannt
+    r: 0
+  - o:
+    - als einzelner Mensch erinnert
+    - zur Nebenfigur
+    r: 0
+  e: Auch die übrigen Mitglieder seiner Familie werden genannt.
+- t: sortieren
+  f: Ordne die Kapitel nach ihrem Auftreten.
+  schritte:
+  - Der Großbauer und seine vier Töchter
+  - Der Architekt
+  - Der Tuchfabrikant
+  - Der Rotarmist
+  - Die Schriftstellerin
+  - Die unberechtigte Eigenbesitzerin
+  e: Dazwischen steht jeweils ein Kapitel „Der Gärtner“.
+- t: fehler
+  f: Welche Aussage ist falsch?
+  schritte:
+  - Der Roman umfasst etwa ein Jahrhundert.
+  - Das Haus verbindet die Schicksale.
+  - Ein Ich-Erzähler begleitet alle Figuren durch das Haus.
+  - Am Ende steht der Abriss.
+  r: 2
+  e: Es gibt keinen Ich-Erzähler. Die Erzählinstanz nähert sich wechselnden Figuren an.
+- t: mc
+  f: Was erreicht der Roman, indem er den Architekten verständlich und schuldig zugleich zeigt?
+  o:
+  - Leser müssen selbst urteilen und erkennen, wie Selbstrechtfertigung funktioniert.
+  - Er spricht ihn frei.
+  - Er macht ihn zum Helden.
+  - Er lässt seine Schuld weg.
+  r: 0
+  e: Der Architekt redet sich ein, er habe der Familie mit dem Kauf geholfen.
+- t: mc
+  f: Warum wiederholt der Roman bestimmte Sätze und Handgriffe?
+  o:
+  - Sie zeigen Rituale, Wiederkehr und Zwang der Geschichte.
+  - Aus Versehen.
+  - Damit er länger wird.
+  - Um Reime zu bilden.
+  r: 0
+  e: Die Wiederholung verbindet Kapitel, deren Figuren einander nie begegnen.
+- t: mc
+  f: Das Kapitel über den Rotarmisten und das über die Frau des Architekten berühren dieselbe Nacht. Was leistet das?
+  o:
+  - Das Geschehen im Schrank erscheint aus zwei Sichten und bleibt vieldeutig.
+  - Eine Version ist als Traum gekennzeichnet.
+  - Die Schuldfrage wird vor Gericht geklärt.
+  - Es entsteht Komik.
+  r: 0
+  e: Gewalt, Angst und Verlorenheit lassen sich nicht in Täter und Opfer allein auflösen, die Gewalt wird dadurch aber nicht entschuldigt.
+- t: mc
+  f: Welche Aussage zum Gärtner überzeugt am ehesten?
+  o:
+  - Er verkörpert die Arbeit an der Natur und bleibt, während Besitzer wechseln.
+  - Er ist der heimliche Eigentümer.
+  - Er ist der Erzähler.
+  - Er vertritt eine Partei.
+  r: 0
+  e: 'Auch er vergeht: Er wird schwächer und verschwindet zuletzt.'
+aufgaben:
+- n: leicht
+  titel: Zeit und Figuren ordnen
+  lp: [D.2-2.K15, D.2-2.K3]
+  text: |
+    Lege eine Tabelle an: Figur, Zeit, Verhältnis zum Haus, Verlust. Fülle sie für Tuchfabrikant, Architekt, Schriftstellerin und unberechtigte Eigenbesitzerin.
+  tipps:
+  - Jede Figur gewinnt etwas und verliert es.
+  loesung: |
+    | Figur | Zeit | Verhältnis zum Haus | Verlust |
+    |---|---|---|---|
+    | **Tuchfabrikant** | 1930er Jahre | Nachbargrundstück mit Badehaus | Besitz, Heimat und ermordete Angehörige |
+    | **Architekt** | 1930er bis frühe 1950er | baut das Haus für sich und seine Frau, erwirbt das Nachbargrundstück | Haus durch Flucht in den Westen |
+    | **Schriftstellerin** | ab den 1950er Jahren | Zuflucht nach dem Exil, Ort zum Schreiben | Gewissheit ihrer Ideale |
+    | **Unberechtigte Eigenbesitzerin** | nach 1989 | Ort der Kindheit | Haus durch Rückgabeforderung und Abriss |
+- n: leicht
+  titel: Den Titel deuten
+  lp: [D.2-2.K3, D.4-2.K2]
+  text: |
+    Erkläre drei Bedeutungen von „Heimsuchung“ und ordne jeder eine Figur oder ein Geschehen zu.
+  tipps:
+  - Heim + Suchung, heimgesucht werden, Besuch
+  loesung: |
+    1. **Suche nach einem Heim:** Die Schriftstellerin sucht nach dem Exil wieder ein Zuhause. 2. **Unglück, Plage:** Krieg, Verfolgung und Enteignung kommen über das Grundstück, am stärksten über Doris und ihre Familie. 3. **Besuch:** Alle Bewohner sind Gäste auf Zeit, ein Kapitel heißt „Die Besucherin“. Im religiösen Wort „Mariä Heimsuchung“ steckt der Besuch Marias bei Elisabeth. Der Roman lässt offen, ob das Haus die Menschen oder die Menschen das Haus heimsuchen.
+- n: mittel
+  titel: Bauform deuten
+  lp: [D.2-2.K3, D.2-2.K9]
+  text: |
+    Erläutere, wie der Wechsel von Figurenkapiteln und Gärtner-Kapiteln wirkt. Gehe auf Zeit, Sprache und Menschenbild ein.
+  tipps:
+  - Geschichte und Natur
+  - Was erfährt man über die Gedanken des Gärtners?
+  loesung: |
+    Die Figurenkapitel sind an historische Einschnitte gebunden: Kaiserreich, Nationalsozialismus, Krieg, DDR, Wende. Sie erzählen Besitz, Hoffnung, Verlust. Die Gärtner-Kapitel dazwischen sind kurz und beschreiben Arbeit: pflanzen, gießen, fällen, ernten. Hier gilt die **zyklische Zeit** der Jahreszeiten, dort die **lineare Zeit** der Geschichte. Wiederkehrende Formulierungen verstärken den Eindruck eines Rituals. Die Sprache bleibt sachlich, die Gedanken des Gärtners bleiben unbekannt, man weiß nur, was die Leute über ihn sagen. Er erscheint fast wie ein Teil des Ortes.
+
+    Wirkung: Die Schicksale werden unterbrochen und relativiert, aber nicht getröstet. Dass auch der Gärtner Eingriffe von oben ausführt und schließlich gebrechlich wird, verhindert eine Verklärung der Natur. Menschenbild: Der Mensch gestaltet und besitzt nur vorübergehend.
+- n: mittel
+  titel: Schuld und Selbstrechtfertigung
+  lp: [D.2-2.K3, D.2-2.K2, D.2-2.K9]
+  text: |
+    Der Architekt kauft das Grundstück der jüdischen Nachbarn zur Hälfte des Verkehrswerts und denkt später, er habe ihnen damit die Ausreise ermöglicht.
+
+    a) Zerlege die Rechtfertigung in ihre Teile. b) Beurteile sie. c) Erkläre, warum der Roman ihn nicht ausdrücklich verurteilt.
+  tipps:
+  - Wer profitiert, wer hatte die Wahl?
+  loesung: |
+    a) Er unterstellt, dass die Familie dringend Geld brauchte (stimmt), dass sein Kauf ihr half (teilweise), dass er dafür Anerkennung statt Schuld verdient (Folgerung). Verschwiegen wird, dass er die Notlage ausnutzte und dauerhaft gewann.
+
+    b) Dass ein Geschäft der anderen Seite noch einen kleinen Nutzen bringt, macht es nicht gerecht, wenn sie unter Zwang handelt. Er war nicht Urheber der Verfolgung, aber Nutznießer. Die Familie konnte nicht einmal frei über das Geld verfügen, ein Teil der Angehörigen wurde ermordet.
+
+    c) Durch die Nähe zu seiner Sicht erleben Leser, wie vernünftig sich Schuld anfühlen kann. Der Tuchfabrikant kommt im folgenden Figurenkapitel, sodass der Vergleich das Urteil spricht. Diese Zurückhaltung fordert mehr als eine Anklage: Man fragt sich, wie man selbst gedacht hätte.
+- n: abitur
+  titel: Vergleich mit einem Gedicht
+  lp: [D.2-2.K3, D.2-2.K10, D.3-2.K5]
+  text: |
+    ```gedicht
+    # Mein altes Haus | für diese App geschrieben
+    Die Schlüssel sind verteilt. Es bleibt der Flur,
+    der noch nach Regen riecht und nassen Schuhn.
+    Am Pfosten steht, mit Bleistift, eine Spur:
+    So hoch war ich. Den Strich ließ jeder ruhn.
+
+    Wer vor uns hier war, weiß ich nicht genau.
+    Man sprach davon mit einer Hand am Mund.
+    Im Keller stand ein Koffer, klein und grau,
+    wir spielten Reise. Niemand sagte, und
+
+    wir fragten nicht. Nun misst ein Mann den Raum.
+    Er sagt: ab Mai. Er klopft an jede Wand.
+    Ich streich den Bleistift nach. Man sieht ihn kaum.
+    Dann geb ich ihm den Schlüssel in die Hand.
+    ```
+
+    a) Interpretieren Sie das Gedicht. **(etwa 65 %)**
+
+    b) Vergleichen Sie, wie hier und in „Heimsuchung“ vom Abschied von einem Haus erzählt wird. **(etwa 35 %)**
+  tipps:
+  - 'Zwei Verluste: der eigene und der der Vorbewohner'
+  - Der Satz „Niemand sagte, und // wir fragten nicht“ reißt über die Strophe.
+  - Was bedeutet der Bleistiftstrich?
+  loesung: |
+    **a)** *Hypothese:* Beim Abschied vom Haus der Kindheit erkennt das Ich, dass sein eigener Verlust auf einem älteren, verschwiegenen ruht.
+
+    *Aufbau:* Strophe 1 Abschied und Erinnerung, Strophe 2 die Vorbewohner und das Schweigen, Strophe 3 Übergabe. *Form:* drei Quartette, Kreuzreim, fünfhebiger Jambus: äußere Ordnung bei innerer Unruhe. Kurze Sätze und Pausen im Versinneren bremsen („ab Mai.“). Das Enjambement über die Strophengrenze („Niemand sagte, und // wir fragten nicht“) lässt eine Lücke: Genau dort, wo das Gesagte stehen müsste, ist Leere.
+
+    *Bilder:* Der Geruch nasser Schuhe macht Heimat sinnlich. Der **Bleistiftstrich** ist Maß des Wachsens und eine Spur, die das Ich nachzieht, ein Versuch gegen das Vergessen. Der **Koffer** deutet auf Flucht oder Deportation, das Kinderspiel „Reise“ wird im Rückblick beklemmend. „Mit einer Hand am Mund“ zeigt Scham. Der Mann, der misst und klopft, sieht nur Raum und Wände, sein „ab Mai“ ist reine Geschäftssprache. *Schluss:* Der Schlüssel wechselt die Hand wie wohl schon früher. Ob das Ich nun fragen wird, bleibt offen.
+
+    **b)** *Gemeinsam:* Das Haus speichert Geschichte, Dinge erzählen von Vertriebenen, die Nachgeborenen ahnen mehr, als ausgesprochen wurde. Die „unberechtigte Eigenbesitzerin“ räumt und putzt ein letztes Mal das Haus, das sie verliert, das ähnelt dem Nachziehen des Strichs. Geschäftssprache trifft auf Erinnerung (Amtstitel, „ab Mai“). *Unterschiede:* Das Gedicht bleibt bei einem Ich und einem Augenblick. Der Roman stellt viele Leben gleichberechtigt nebeneinander und nennt, was im Gedicht nur vermutet wird, Doris’ Geschichte wird erzählt. Außerdem setzt er mit Eiszeit und Abriss einen Rahmen, in dem jeder Besitz vorläufig ist. *Ergebnis:* Beide zeigen, dass Heimat aus Erinnerung besteht und dass redliches Erinnern auch die Vorgänger einschließen muss.
+- n: abitur
+  titel: Heimat als Besitz?
+  lp: [D.2-2.K9, D.2-2.K2, D.2-2.K10, D.3-2.K6]
+  text: |
+    Untersuchen und erörtern Sie: Wem gehört in „Heimsuchung“ das Haus? Unterscheiden Sie juristische, moralische und emotionale Zugehörigkeit und beziehen Sie Kleists „Der zerbrochne Krug“ ein.
+  tipps:
+  - Für jede der drei Ebenen mindestens eine Figur
+  - Welche Rolle spielen Verträge?
+  loesung: |
+    **Juristisch:** Kaufverträge, Enteignung, Nutzungsrecht, Rückgabeanspruch. Jeder Staat ordnet das Eigentum neu und nennt es Recht. Der Architekt besitzt formal korrekt, was er durch Unrecht gewann, seine Seite kann nach 1989 dennoch Ansprüche stellen. Die Enkelin der Schriftstellerin heißt juristisch „unberechtigt“.
+
+    **Moralisch:** Am stärksten wäre der Anspruch der jüdischen Familie. Ihr Schicksal zeigt, dass Rückgabe Vernichtung nicht aufhebt. Die Tochter des Bauern, Klara, wurde um ihr Erbe gebracht, auch dieser Anfang ist nicht unschuldig. Der Gärtner, der alles gepflegt hat, besitzt nichts.
+
+    **Emotional:** Kindheit, Arbeit und Erinnerung binden. Die Enkelin kennt jede Ecke, die Frau des Architekten hing an der Schönheit des Hauses. Aber auch Bindung begründet keinen Vorrang, denn mehrere empfinden sie zugleich.
+
+    **Vergleich:** Bei Kleist beansprucht Frau Marthe Recht für den Krug und meint zugleich den guten Namen ihrer Tochter. Auch dort kann das Gericht den Gegenstand klären, aber nicht den Verlust. Während Kleist den Schuldigen an einem Vormittag entlarvt, verteilt Erpenbeck Schuld und Leid auf Generationen.
+
+    **Ergebnis:** Der Roman gibt keine Eigentümerin an. Er zeigt Heimat als etwas, das man nur auf Zeit hat, und verlegt den eigentlichen Anspruch in die Erinnerung. Der Abriss am Ende beendet jeden Streit, ohne ihn zu lösen.

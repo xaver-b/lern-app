@@ -1,0 +1,16 @@
+import java.util.Arrays;
+
+public class Mergesort {
+  public static int[] sortieren(int[] feld) {
+    // Abbruchbedingung, dann teilen mit Arrays.copyOfRange(feld, von, bis), bis zählt nicht mit
+    return feld;
+  }
+
+  /** Mischt zwei sortierte Felder zu einem sortierten Feld. */
+  public static int[] mischen(int[] links, int[] rechts) {
+    int[] ergebnis = new int[links.length + rechts.length];
+    int l = 0; // nächste Stelle in links
+    int r = 0; // nächste Stelle in rechts
+    return ergebnis;
+  }
+}

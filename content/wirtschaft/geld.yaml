@@ -1,0 +1,298 @@
+titel: Geld und Preisniveau
+kurz: Inflation messen, Folgen, EZB, Leitzinsen, Geldmengensteuerung
+lernbereich: 13.2-1
+vis:
+- id: inflation
+  titel: Kaufkraft und Realzins
+  lp: [13.2-1.K1, 13.2-1.I1]
+- id: transmission
+  titel: Leitzins und seine Wirkung
+  lp: [13.2-1.K2, 13.2-1.K3, 13.2-1.I2, 13.2-1.I3, 13.2-1.I4, 13.2-1.I5]
+glossar:
+- [Inflation, Anhaltender Anstieg des allgemeinen Preisniveaus.]
+- [Deflation, Anhaltender Rückgang des allgemeinen Preisniveaus.]
+- [Harmonisierter Verbraucherpreisindex, 'Preisindex, der im ganzen Euroraum einheitlich berechnet wird und an dem die EZB ihr Ziel misst (HVPI).']
+- [Warenkorb, 'Repräsentative Auswahl von Gütern, deren Preise gewichtet in den Verbraucherpreisindex eingehen.']
+- [Realzins, 'Zins nach Abzug der Inflation, näherungsweise Nominalzins minus Inflationsrate.']
+- [Leitzinsen, 'Zinssätze, zu denen Banken bei der Zentralbank Geld anlegen oder leihen.']
+- [Einlagesatz, 'Zins, den Banken für über Nacht bei der EZB angelegtes Geld bekommen. Er ist heute der wichtigste Leitzins.']
+- [Expansive Geldpolitik, 'Lockere Geldpolitik, die Zinsen senkt und die Geldmenge erhöht.']
+- [Kontraktive Geldpolitik, 'Straffe Geldpolitik, die Zinsen erhöht und die Geldmenge begrenzt.']
+- [Transmissionsmechanismus, 'Weg, auf dem geldpolitische Maßnahmen über Banken und Märkte auf Nachfrage und Preise wirken.']
+- [Anleihekäufe, 'Kauf von Staats- und Unternehmensanleihen durch die Zentralbank, um langfristige Zinsen zu senken und Geld in Umlauf zu bringen.']
+karten:
+- - Inflationsziel der EZB?
+  - '2 % mittelfristig, symmetrisch: Abweichungen nach oben und unten sind gleichermaßen unerwünscht.'
+- - Warum nicht 0 %?
+  - Sicherheitsabstand zur Deflation, Messfehler im Index, Spielraum für Zinssenkungen, leichtere Anpassung von Löhnen und Preisen
+- - Formel der Inflationsrate?
+  - $\frac{\text{Index neu} - \text{Index alt}}{\text{Index alt}} \cdot 100\ \%$
+- - Wer verliert durch Inflation?
+  - Sparer mit niedrigem Nominalzins, Bezieher fester Einkommen, Gläubiger
+- - Wer kann durch Inflation gewinnen?
+  - Schuldner mit festem Zins, auch der Staat, und Besitzer von Sachwerten
+- - Warum ist Deflation gefährlich?
+  - 'Käufe werden aufgeschoben, Gewinne und Löhne sinken, Schulden werden real schwerer: eine Abwärtsspirale'
+- - Nachfrage- und Angebotsinflation?
+  - 'Nachfrageinflation: Die Nachfrage übersteigt die Kapazitäten. Angebotsinflation: Kosten wie Energie steigen.'
+- - Wichtigste Leitzinsen der EZB?
+  - Einlagesatz, Hauptrefinanzierungssatz, Spitzenrefinanzierungssatz
+- - Wirkungskette einer Zinserhöhung?
+  - Leitzins ↑ → Bankzinsen ↑ → Kredite teurer, Sparen attraktiver → Investitionen und Konsum ↓ → Nachfrage ↓ → Preisauftrieb ↓
+- - Mandat der EZB?
+  - Vorrangig Preisniveaustabilität. Soweit das nicht gefährdet ist, unterstützt sie die allgemeine Wirtschaftspolitik der EU (Art. 127 AEUV).
+- - Warum ist die EZB unabhängig?
+  - Damit Regierungen sie nicht für billige Staatskredite oder Wahlgeschenke nutzen können (Art. 130 AEUV).
+- - Grenzen der Geldpolitik?
+  - Zeitverzögerung, Untergrenze der Zinsen, Kostenschocks, unterschiedliche Lage in den Euroländern, Verhalten der Banken und Haushalte
+- - Monetäre und realwirtschaftliche Größen?
+  - 'Monetär: Geldmenge M3, Kreditwachstum, Zinsen. Realwirtschaftlich: Wachstum, Löhne, Auslastung, Energiepreise, Wechselkurs'
+quiz:
+- t: mc
+  f: Der Nominalzins beträgt 2 %, die Inflationsrate 3 %. Wie hoch ist der Realzins ungefähr?
+  o:
+  - −1 %
+  - 1 %
+  - 5 %
+  - 6 %
+  r: 0
+  e: Das Guthaben wächst, kann aber weniger kaufen.
+- t: eingabe
+  f: Der Preisindex steigt von 120 auf 123. Wie hoch ist die Inflationsrate in Prozent?
+  antwort:
+  - 2,5
+  - 2,5 %
+  e: $\frac{3}{120}$
+- t: mc
+  f: Die Inflation sinkt von 5 % auf 3 %. Was gilt für das Preisniveau?
+  o:
+  - Es steigt langsamer.
+  - Es sinkt.
+  - Es bleibt gleich.
+  - Es ist um 2 % gefallen.
+  r: 0
+  e: Preise sinken erst bei negativer Inflationsrate.
+- t: sortieren
+  f: Ordne die Wirkungskette einer Leitzinssenkung.
+  schritte:
+  - EZB senkt den Leitzins
+  - Geschäftsbanken senken ihre Kreditzinsen
+  - Unternehmen investieren mehr, Haushalte konsumieren mehr
+  - Gesamtnachfrage steigt
+  - Preisauftrieb nimmt zu
+  e: So soll eine zu niedrige Inflation wieder in Richtung 2 % steigen.
+- t: mc
+  f: Was ist eine kontraktive Maßnahme?
+  o:
+  - Erhöhung des Einlagesatzes
+  - Verkauf von Anleihen durch die EZB
+  - Senkung der Leitzinsen
+  - Ausweitung der Anleihekäufe
+  r: [0, 1]
+  e: 'Kontraktiv heißt: Geld wird knapper oder teurer.'
+- t: luecke
+  f: Ergänze.
+  text: Vorrangiges Ziel der EZB ist {0}. Sie zielt auf {1} % Inflation, gemessen am {2}.
+  luecken:
+  - o:
+    - Preisniveaustabilität
+    - Vollbeschäftigung
+    - ein starker Euro
+    r: 0
+  - o:
+    - '2'
+    - '0'
+    - '4'
+    r: 0
+  - o:
+    - HVPI
+    - BIP
+    - DAX
+    r: 0
+  e: Beschäftigung ist nur ein nachrangiges Ziel.
+- t: mc
+  f: Energiepreise steigen wegen eines Kriegs stark. Warum hilft eine Zinserhöhung nur begrenzt?
+  o:
+  - Sie schafft keine zusätzliche Energie, sondern dämpft nur die Nachfrage.
+  - Sie erhöht das Energieangebot.
+  - Zinsen wirken nie auf Preise.
+  - Energie ist nicht im Warenkorb.
+  r: 0
+  e: Sie kann aber Folgewirkungen auf Löhne und andere Preise begrenzen.
+- t: fehler
+  f: Wo steckt der Fehler?
+  schritte:
+  - Inflation senkt die Kaufkraft des Geldes.
+  - Inflation schadet vor allem Schuldnern mit festem Zins.
+  - Feste Renten verlieren real an Wert.
+  - Sachwerte können vor Inflation schützen.
+  r: 1
+  e: 'Schuldner profitieren: Sie zahlen mit Geld zurück, das weniger wert ist.'
+- t: mc
+  f: 'Ein Warenkorb: Lebensmittel (Gewicht 20 %) steigen um 10 %, der Rest um 0 %. Wie hoch ist die Inflationsrate?'
+  o:
+  - 2 %
+  - 10 %
+  - 5 %
+  - 0,2 %
+  r: 0
+  e: $0{,}20 \cdot 10\ \%$
+- t: mc
+  f: Warum kann es ein Problem sein, dass ein Leitzins für 20 oder mehr Länder gilt?
+  o:
+  - Konjunktur und Inflation unterscheiden sich zwischen den Ländern.
+  - Jedes Land hat eine eigene Währung.
+  - Die EZB darf nur für Deutschland handeln.
+  - Banken nutzen den Euro nicht.
+  r: 0
+  e: Für ein Land in der Rezession kann der Zins zu hoch, für ein boomendes zu niedrig sein.
+aufgaben:
+- n: leicht
+  titel: Inflationsrate berechnen
+  lp: [13.2-1.I1]
+  text: |
+    In einem Modellland besteht der Warenkorb aus:
+
+    | Gruppe | Gewicht | Preisänderung |
+    |---|---|---|
+    | Wohnen und Energie | 30 % | +6 % |
+    | Nahrungsmittel | 15 % | +4 % |
+    | Verkehr | 15 % | −2 % |
+    | Sonstiges | 40 % | +1 % |
+
+    a) Berechne die Inflationsrate.
+
+    b) Warum kann die gefühlte Inflation davon abweichen?
+
+    c) Warum trifft diese Inflation Haushalte mit kleinem Einkommen stärker?
+  tipps:
+  - Gewicht mal Preisänderung, dann addieren.
+  loesung: |
+    a) $0{,}30 \cdot 6 + 0{,}15 \cdot 4 + 0{,}15 \cdot (-2) + 0{,}40 \cdot 1 = 1{,}8 + 0{,}6 - 0{,}3 + 0{,}4 = 2{,}5\ \%$
+
+    b) Häufig gekaufte Güter wie Lebensmittel fallen stärker auf als seltene Käufe. Jeder Haushalt hat zudem einen eigenen Warenkorb.
+
+    c) Sie geben einen größeren Teil für Wohnen, Energie und Nahrung aus, und gerade diese Preise steigen am stärksten.
+- n: leicht
+  titel: Gewinner und Verlierer
+  lp: [13.2-1.K1]
+  text: |
+    Die Inflationsrate springt unerwartet von 2 % auf 6 %. Beurteile die Folgen für
+
+    a) eine Rentnerin mit 20 000 € auf einem Konto mit 1 % Zins,
+
+    b) eine Familie mit einem Baukredit zu 2 % festem Zins, deren Löhne mit der Inflation steigen,
+
+    c) ein Unternehmen, das viel Energie einkauft,
+
+    d) den hoch verschuldeten Staat.
+  tipps:
+  - Realzins und reale Schulden
+  loesung: |
+    a) Verliert: Der Realzins beträgt etwa −5 %, ihr Guthaben verliert in einem Jahr rund 1000 € an Kaufkraft. b) Gewinnt beim Kredit: Realzins etwa −4 %, die Rate wird im Verhältnis zum Lohn leichter. c) Kosten steigen. Es verliert, wenn es die Preise nicht erhöhen kann. d) Alte Schulden sinken real, Steuereinnahmen steigen nominal. Neue Kredite werden aber teurer, und Ausgaben für Löhne und Soziales steigen.
+- n: mittel
+  titel: Leitzins und Marktmodell
+  lp: [13.2-1.K1, 13.2-1.K2, 13.2-1.I2]
+  text: |
+    Die EZB erhöht die Leitzinsen um 0,5 Prozentpunkte.
+
+    a) Stelle die beabsichtigte Wirkung in einer Kausalkette dar.
+
+    b) Zeige im Marktmodell am Beispiel des Markts für Neubauwohnungen, was mit Preis und Menge passiert.
+
+    c) Nenne zwei Nebenwirkungen.
+  tipps:
+  - Welche Kurve verschiebt sich, wenn Baukredite teurer werden?
+  loesung: |
+    a) Leitzins ↑ → Banken verdienen mehr Zins bei der EZB und verlangen höhere Kreditzinsen → Kredite teurer, Sparen lohnender → Investitionen und kreditfinanzierter Konsum ↓ → Gesamtnachfrage ↓ → Unternehmen können Preise weniger erhöhen → Inflation ↓. Zusätzlich wird der Euro tendenziell stärker, Importe werden billiger.
+
+    b) Die Nachfragekurve verschiebt sich nach links, Preis und Menge sinken. Weil auch das Bauen teurer finanziert wird, kann zusätzlich das Angebot zurückgehen. Dann sinkt die Menge noch stärker, die Preiswirkung wird schwächer.
+
+    ```graph
+    x 0 10 2
+    y 0 10 2
+    ohne
+    achse Menge ; Preis
+    f 9-0.8x ; 0 10 | Nachfrage alt
+    f.3 6.5-0.8x ; 0 8 | Nachfrage neu
+    f.2 1+0.8x ; 0 9 | Angebot
+    punkt 5 5
+    punkt.3 3.44 3.75
+    ```
+
+    c) Weniger Wachstum und Beschäftigung, höhere Zinslast für verschuldete Staaten und Haushalte, stärkerer Euro erschwert Exporte.
+- n: mittel
+  titel: Leitzinsentscheidung nachvollziehen
+  lp: [13.2-1.K3, 13.2-1.I4, 13.2-1.I5]
+  text: |
+    Für einen Währungsraum (Zielinflation 2 %) liegen Daten vor:
+
+    | | Vorjahr | aktuell |
+    |---|---|---|
+    | Inflationsrate | 2,1 % | 3,2 % |
+    | Kerninflation (ohne Energie und Nahrung) | 2,0 % | 2,3 % |
+    | Wachstum des realen BIP | 1,2 % | 0,3 % |
+    | Lohnzuwachs | 3,0 % | 3,2 % |
+    | Wachstum der Geldmenge M3 | 3,5 % | 3,0 % |
+    | Energiepreise | 0 % | +18 % |
+
+    a) Welche Größen sind monetär, welche realwirtschaftlich?
+
+    b) Woher kommt die Inflation vermutlich?
+
+    c) Begründe je ein Argument für und gegen eine Zinserhöhung und entscheide aus Sicht des Mandats.
+  tipps:
+  - Vergleiche Gesamt- und Kerninflation.
+  loesung: |
+    a) Monetär: Geldmenge M3. Realwirtschaftlich: BIP-Wachstum, Löhne, Energiepreise. Inflations- und Kernrate sind die Preisentwicklung selbst.
+
+    b) Vor allem von den Energiepreisen, also von der Angebotsseite. Die Kerninflation steigt nur leicht, das Geldmengenwachstum lässt sogar nach, die Löhne wachsen kaum schneller.
+
+    c) Für eine Erhöhung: 3,2 % liegt deutlich über 2 %. Werden höhere Inflationserwartungen in Löhne und Preise eingebaut, verfestigt sie sich. Gegen eine Erhöhung: Der Zins schafft keine Energie, die Wirtschaft wächst kaum, eine Straffung könnte eine Rezession auslösen. Das Ziel gilt mittelfristig, ein einmaliger Schock kann vorübergehen. Entscheidung: Das Mandat stellt Preisniveaustabilität an die erste Stelle. Vertretbar ist ein kleiner Schritt, um Erwartungen zu verankern, oder Abwarten, solange die Kernrate nahe 2 % bleibt. Wichtig ist die Begründung mit Daten.
+- n: abitur
+  titel: Geldpolitik in Modellland
+  lp: [13.2-1.K1, 13.2-1.K2, 13.2-1.K3, 13.2-1.I2, 13.2-1.I3, 13.2-1.I5]
+  text: |
+    ```quelle
+    Die Zentralbank eines Währungsraums hält die Inflation seit zwei Jahren für zu niedrig (0,4 Prozent bei einem Ziel von 2 Prozent). Der Leitzins liegt bereits bei 0 Prozent. Sie beschließt, monatlich Staats- und Unternehmensanleihen im Wert von 40 Milliarden Euro zu kaufen. Ein Finanzminister freut sich: „Das macht unsere Schulden billiger.“ Eine Sparervertreterin klagt: „Wir werden schleichend enteignet.“ (frei erfunden)
+    ```
+
+    a) Erläutere, warum 0,4 % Inflation für eine Zentralbank ein Problem sein kann. **(4 BE)**
+
+    b) Stelle die beabsichtigte Wirkungsweise der Anleihekäufe dar. **(5 BE)**
+
+    c) Erkläre zwei Gründe, warum die Maßnahme wirkungslos bleiben könnte. **(4 BE)**
+
+    d) Beurteile die Aussagen des Ministers und der Sparervertreterin unter Einbezug von Mandat und Unabhängigkeit. **(5 BE)**
+  tipps:
+  - Deflationsgefahr
+  - Kurs der Anleihen steigt, was passiert mit der Rendite?
+  - Verbot der direkten Staatsfinanzierung (Art. 123 AEUV)
+  loesung: |
+    a) Der Abstand zur Deflation ist klein. Bei sinkenden Preisen schieben Haushalte und Unternehmen Käufe auf, Produktion und Einkommen gehen zurück, die reale Last der Schulden steigt. Außerdem hat die Zentralbank bei niedrigen Zinsen kaum Spielraum. Unterschreitungen des Ziels sind genauso unerwünscht wie Überschreitungen.
+
+    b) Zentralbank kauft Anleihen → Nachfrage nach Anleihen ↑ → Kurse ↑ → Renditen und damit langfristige Zinsen ↓. Banken und Anleger haben mehr Geld und suchen andere Anlagen → mehr und günstigere Kredite, höhere Aktien- und Immobilienpreise → Investitionen und Konsum ↑ → Gesamtnachfrage ↑ → Preise steigen Richtung 2 %. Der Euro wird tendenziell schwächer, das stützt Exporte und verteuert Importe.
+
+    c) Banken halten das Geld, statt es zu verleihen, weil sie Ausfälle fürchten. Unternehmen investieren trotz niedriger Zinsen nicht, wenn sie keine Aufträge erwarten. Außerdem kann das Geld in Vermögenspreise statt in Güternachfrage fließen. Wirkung erst mit Verzögerung.
+
+    d) Minister: Sinkende Renditen verbilligen neue Staatsschulden, das stimmt. Es ist aber nur eine Nebenwirkung. Direkte Staatsfinanzierung ist verboten, gekauft werden darf nur auf dem Markt und zur Erfüllung des Preisziels. Die Unabhängigkeit soll verhindern, dass sich Regierungen auf billiges Geld verlassen. Sparervertreterin: Bei Nullzins und 0,4 % Inflation ist der Realzins leicht negativ, die Kritik ist nachvollziehbar. „Enteignung“ ist aber überzogen: Der Verlust ist klein, und Sparer profitieren auch von sicheren Arbeitsplätzen und steigenden Vermögenspreisen. Die Zentralbank hat kein Mandat für hohe Sparzinsen.
+- n: abitur
+  titel: Zinserhöhung in unsicherer Zeit
+  lp: [13.2-1.K2, 13.2-1.K3, 13.2-1.I3, 13.2-1.I5]
+  text: |
+    Die EZB hat ihren Einlagesatz 2026 in drei Schritten von 2,00 % auf 2,75 % erhöht (zuletzt mit Wirkung zum 23. Dezember). Sie begründete das mit einer Inflation oberhalb des Ziels.
+
+    a) Erkläre, wie sich dieser Schritt auf eine Bauherrin, eine Sparerin und einen exportierenden Maschinenbauer auswirkt. **(6 BE)**
+
+    b) Vor der Entscheidung forderten manche Politiker niedrigere Zinsen, um die Konjunktur zu stützen. Beurteile die Forderung mit Blick auf Mandat und Unabhängigkeit der EZB. **(5 BE)**
+
+    c) Diskutiere, ob die EZB auch Klimaschutz berücksichtigen sollte. **(4 BE)**
+  tipps:
+  - Denke auch an den Wechselkurs.
+  - Art. 127 und 130 AEUV
+  loesung: |
+    a) Bauherrin: Baukredite werden tendenziell teurer, sie baut kleiner, später oder gar nicht. Schließt sie erst jetzt ab, steigt ihre Rate. Sparerin: Tages- und Festgeldzinsen steigen meist mit, bei einer Inflation über dem Zins bleibt der Realzins aber negativ. Maschinenbauer: Investitionskredite werden teurer, die Nachfrage im Inland schwächt sich ab. Steigt wegen der höheren Zinsen der Eurokurs, werden seine Produkte im Ausland teurer. Dafür werden importierte Rohstoffe günstiger.
+
+    b) Vorrangiges Ziel ist die Preisniveaustabilität (Art. 127 I AEUV). Liegt die Inflation darüber, muss die EZB handeln, auch wenn das die Konjunktur bremst. Unterstützen darf sie die Wirtschaftspolitik nur, soweit das Ziel nicht beeinträchtigt wird. Weisungen von Regierungen darf sie weder einholen noch annehmen (Art. 130 AEUV). Äußern dürfen Politiker ihre Meinung. Folgte die EZB solchem Druck, verlöre sie Glaubwürdigkeit, die Inflationserwartungen stiegen. Andererseits muss auch die EZB ihre Entscheidungen öffentlich begründen, und eine zu starke Bremse hätte hohe Kosten.
+
+    c) Dafür: Klimaschäden und Energiepreise beeinflussen das Preisniveau, der Umweltschutz gehört zu den allgemeinen Zielen der EU. Dagegen: Klimapolitik ist Aufgabe gewählter Parlamente, zusätzliche Ziele können zu Konflikten mit dem Preisziel führen und die Unabhängigkeit gefährden. Mögliches Ergebnis: Risiken durch den Klimawandel berücksichtigen, aber keine eigene Klimapolitik.

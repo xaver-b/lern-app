@@ -1,0 +1,204 @@
+titel: Praktische Softwareentwicklung
+kurz: Qualität, Ergonomie, Observer und MVC, Vorgehensmodelle, Testen und Projektarbeit.
+lernbereich: '12.7'
+vis:
+  - { id: mvc, titel: Observer und MVC, lp: [12.7.K5, 12.7.I4] }
+  - { id: vorgehen, titel: Wasserfall oder agil, lp: [12.7.K4, 12.7.I6, 12.7.I7] }
+visCode: [heft/mvc/Zaehler.java#model, heft/mvc/Steuerung.java#controller]
+glossar:
+  - [Scrum, 'Agiler Ablauf mit Product Backlog, Sprints, Review und Retrospektive.']
+  - [Product Backlog, 'Nach Wichtigkeit geordnete Liste aller Anforderungen bei Scrum.']
+  - [Softwarequalität, 'Wie gut Software die Anforderungen erfüllt, außen für Nutzer und innen für Entwickler.']
+  - [Softwareergonomie, 'Anpassung von Software an die Fähigkeiten und Bedürfnisse der Menschen, die sie benutzen.']
+  - [Programmbibliothek, 'Sammlung fertiger Klassen, die man über ihre Schnittstelle nutzt.']
+  - [Persistent, 'Dauerhaft gespeichert, also auch nach Programmende noch vorhanden.']
+  - [Observer, 'Entwurfsmuster: Ein Objekt benachrichtigt alle angemeldeten Beobachter, wenn es sich ändert.']
+  - [Model-View-Controller, 'Architekturmuster, das Daten und Regeln (Model), Anzeige (View) und Eingabe (Controller) trennt.']
+  - [Wasserfallmodell, 'Vorgehensmodell mit nacheinander abgeschlossenen Phasen von der Analyse bis zur Wartung.']
+  - [Agile Softwareentwicklung, 'Entwicklung in kurzen Durchläufen mit ständiger Rückmeldung und lauffähigen Zwischenständen.']
+  - [Sprint, Fester kurzer Zeitabschnitt in der agilen Entwicklung.]
+  - [User Story, 'Kurze Anforderung aus Sicht eines Nutzers.']
+  - [Retrospektive, 'Rückblick des Teams auf seine Zusammenarbeit mit dem Ziel, sie zu verbessern.']
+  - [Integrationstest, 'Test, ob mehrere Teile eines Programms zusammen funktionieren.']
+  - [Refaktorierung, 'Verbesserung der inneren Struktur von Code, ohne sein Verhalten zu ändern.']
+  - [Meilenstein, Überprüfbares Zwischenziel in einem Projekt.]
+  - [Versionsverwaltung, 'System, das alle Stände eines Projekts speichert und Änderungen mehrerer Personen zusammenführt.']
+karten:
+  - [Nenne je zwei äußere und innere Merkmale der Softwarequalität., 'Außen: Funktionalität, Benutzbarkeit. Innen: Änderbarkeit, Übertragbarkeit.']
+  - ['Was bedeutet Erwartungskonformität?', 'Die Software verhält sich so, wie es Nutzer aus anderen Programmen und vom Thema her gewohnt sind.']
+  - ['Was bedeutet Selbstbeschreibungsfähigkeit?', 'Es ist jederzeit erkennbar, wo man ist, was passiert und was man tun kann.']
+  - [Welches Problem löst das Observer-Muster?, 'Mehrere Objekte sollen über Änderungen informiert werden, ohne dass das beobachtete Objekt sie genau kennt.']
+  - [Wofür ist bei MVC das Model zuständig?, 'Für Daten und Regeln. Es kennt die Oberfläche nicht.']
+  - [Was machen View und Controller?, 'Die View zeigt an. Der Controller nimmt Eingaben entgegen und ruft das Model auf.']
+  - [Nenne die sechs Phasen des Wasserfallmodells., 'Analyse, Entwurf, Implementierung, Test, Bewertung und Abnahme, Betrieb und Wartung.']
+  - [Was heißt iterativ inkrementell?, 'In wiederholten Durchläufen wird das Produkt verbessert und Stück für Stück erweitert.']
+  - [Was ist eine User Story? Gib das Muster an., 'Anforderung aus Nutzersicht: Als … möchte ich …, damit …']
+  - [Was ist eine Retrospektive?, 'Rückblick des Teams auf den Arbeitsprozess nach einem Sprint.']
+  - [Welche drei Arten von Testfällen brauchst du?, 'Normalfall, Grenzfall und Fehlerfall.']
+  - [Was ist Refaktorierung?, 'Die innere Struktur des Codes wird besser, das Verhalten bleibt gleich.']
+  - [Was ist ein Merge-Konflikt?, 'Zwei Personen haben dieselbe Stelle geändert. Die Versionsverwaltung kann nicht selbst entscheiden.']
+  - [Wozu vereinbart ein Team früh Schnittstellen?, 'Damit alle gleichzeitig an ihren Teilen arbeiten können und diese am Ende zusammenpassen.']
+  - ['Unterschied zwischen Review und Retrospektive bei Scrum?', 'Review: Das Zwischenprodukt wird dem Kunden gezeigt. Retrospektive: Das Team bespricht seine Zusammenarbeit.']
+quiz:
+  - { t: mc, f: 'Eine App löscht alle Eingaben, wenn ein Feld falsch ausgefüllt ist. Welches Kriterium der Ergonomie ist vor allem verletzt?', o: [Fehlertoleranz, Individualisierbarkeit, Aufgabenangemessenheit, Lernförderlichkeit], r: 0, e: 'Kleine Fehler sollen sich mit wenig Aufwand korrigieren lassen.' }
+  - { t: mc, f: 'Welche Merkmale sind innere Qualitätsmerkmale?', o: [Änderbarkeit, Benutzbarkeit, Übertragbarkeit, Zuverlässigkeit], r: [0, 2], e: 'Benutzbarkeit und Zuverlässigkeit erleben die Nutzer direkt.' }
+  - { t: mc, f: 'In einem Schachprogramm prüft eine Klasse, ob ein Zug erlaubt ist. Wohin gehört sie bei MVC?', o: [Model, View, Controller], r: 0, e: 'Spielregeln gehören zum Model.' }
+  - t: sortieren
+    f: Bringe die Phasen des Wasserfallmodells in die richtige Reihenfolge.
+    schritte: [Analyse, Entwurf, Implementierung, Test, Bewertung und Abnahme, Betrieb und Wartung]
+    e: Jede Phase baut auf den Ergebnissen der vorherigen auf.
+  - t: sortieren
+    f: 'Ein Klick bei MVC mit Observer: Was passiert nacheinander?'
+    schritte: [Der Nutzer klickt auf den Knopf, Der Controller ruft eine Methode des Models auf, Das Model ändert seinen Zustand, Das Model benachrichtigt alle Beobachter, Die View zeigt den neuen Zustand]
+    e: Die View wird nicht vom Controller geändert, sondern reagiert auf die Benachrichtigung.
+  - { t: mc, f: 'Eine Behörde bestellt eine Steuerungssoftware. Alle Anforderungen sind gesetzlich festgelegt, jede Phase muss dokumentiert werden. Welches Modell passt besser?', o: ['Wasserfallmodell', 'Agiles Vorgehen'], r: 0, e: 'Stabile Vorgaben und hohe Dokumentationspflicht sprechen für das Wasserfallmodell.' }
+  - t: fehler
+    f: 'Die Methode soll bei Änderungen alle Beobachter informieren. Welche Zeile wird zu früh ausgeführt?'
+    schritte: ['`public void setzen(int neu) {`', '`  benachrichtigen();`', '`  wert = neu;`', '`}`']
+    r: 1
+    e: 'Es wird benachrichtigt, bevor der neue Wert gespeichert ist. Die Beobachter bekommen den alten Wert.'
+  - { t: mc, f: 'Eintritt frei bis einschließlich 5 Jahre. Welche Testwerte prüfen genau die Grenze?', o: ['0 und 100', '5 und 6', '4 und 5', '6 und 7'], r: 1, e: 'Der Wechsel passiert zwischen 5 und 6.' }
+  - t: luecke
+    f: Ergänze den Text zur agilen Entwicklung.
+    text: 'Ein {0} dauert meist 1 bis 4 Wochen. Eine Anforderung aus Nutzersicht heißt {1}, sie wird in {2} zerlegt.'
+    luecken: [{ o: [Sprint, Meilenstein, Commit], r: 0 }, { o: [User Story, Retrospektive, Pflichtenheft], r: 0 }, { o: [Tasks, Phasen, Branches], r: 0 }]
+    e: Am Ende eines Sprints steht ein lauffähiges Zwischenprodukt.
+  - { t: mc, f: 'Was gehört nicht zur Refaktorierung?', o: ['Eine lange Methode aufteilen', 'Variablen umbenennen', 'Eine neue Exportfunktion einbauen', 'Doppelten Code auslagern'], r: 2, e: 'Eine neue Funktion ändert das Verhalten nach außen.' }
+  - { t: mc, f: 'Ihr wollt im Schulprojekt ein Foto aus dem Internet verwenden. Was müsst ihr prüfen?', o: ['Ob das Foto groß genug ist', 'Ob es eine Lizenz gibt, die eure Nutzung erlaubt', 'Nichts, Schulprojekte sind immer ausgenommen', 'Ob es schon jemand anderes verwendet'], r: 1, e: 'Fotos sind urheberrechtlich geschützt. Ohne passende Lizenz oder Erlaubnis darf man sie nicht einfach veröffentlichen.' }
+aufgaben:
+  - n: leicht
+    titel: Fahrkartenautomat
+    lp: [12.7.K2, 12.7.I2]
+    text: Ein Fahrkartenautomat zeigt nach der Wahl des Ziels zwölf Tarife mit Abkürzungen, bricht nach 20 Sekunden ohne Eingabe ab und nennt den Knopf zum Bezahlen „Transaktion initiieren“. Beurteile die Gebrauchstauglichkeit anhand von drei Kriterien und schlage je eine Verbesserung vor.
+    tipps: ['Ordne jedem der drei Mängel ein Kriterium zu.']
+    loesung: |
+      - **Aufgabenangemessenheit:** Zwölf Tarife überfordern bei einer einfachen Fahrt. Verbesserung: den üblichen Tarif vorschlagen, andere unter „weitere Tarife“.
+      - **Steuerbarkeit:** Der Abbruch nach 20 Sekunden setzt unter Druck. Verbesserung: nachfragen „Brauchen Sie mehr Zeit?“.
+      - **Selbstbeschreibungsfähigkeit:** „Transaktion initiieren“ und Abkürzungen sind unverständlich. Verbesserung: „Bezahlen“ und ausgeschriebene Tarife.
+
+      Fazit: Für geübte Personen benutzbar, für Gelegenheitsnutzer schlecht geeignet.
+  - n: leicht
+    titel: Testfälle finden
+    lp: [12.7.I8]
+    text: Eine Methode `versandkosten(double bestellwert)` liefert 4,90 € bei einem Bestellwert unter 50 € und sonst 0 €. Negative Werte sind ungültig und ergeben −1. Gib mindestens sechs sinnvolle Testfälle mit erwartetem Ergebnis an und ordne sie nach Normal-, Grenz- und Fehlerfall.
+    tipps: ['Die Grenzen liegen bei 0 und bei 50.', 'Was passiert bei genau 50 €?']
+    loesung: |
+      | Art | Eingabe | erwartet |
+      |---|---|---|
+      | Normalfall | 20 | 4,90 |
+      | Normalfall | 80 | 0 |
+      | Grenzfall | 49,99 | 4,90 |
+      | Grenzfall | 50 | 0 |
+      | Grenzfall | 0 | 4,90 |
+      | Fehlerfall | −0,01 | −1 |
+      | Fehlerfall | −30 | −1 |
+  - n: mittel
+    titel: Wetterstation mit MVC
+    lp: [12.7.K5, 12.7.I4, 12.7.K3]
+    text: |
+      Eine Wetterstation speichert Temperatur und Luftdruck. Es gibt eine Anzeige als Zahl, eine als Kurve und einen Knopf „Neu messen“.
+
+      a) Ordne sinnvolle Klassen den Teilen Model, View und Controller zu. b) Zeichne ein Klassendiagramm mit Observer-Muster. c) Begründe, welche Klassen sich ändern, wenn eine dritte Anzeige dazukommt.
+    tipps: ['Beide Anzeigen sind Beobachter derselben Wetterstation.', 'Bei c): Wer kennt die konkreten Anzeigen?']
+    loesung: |
+      a) Model: `Wetterstation`. View: `Zahlenanzeige`, `Kurvenanzeige`. Controller: `Steuerung`, sie reagiert auf den Knopf.
+
+      b)
+
+      ```bild
+      titel Klassendiagramm Wetterstation
+      kasten c 0 2.6 Steuerung
+      kasten w 0 0 Wetterstation | --- | temperatur | luftdruck | --- | anmelden(b) | messen()
+      kasten b 4 0 «interface» Beobachter | --- | aktualisieren(temperatur, luftdruck)
+      kasten z 2.9 2.4 Zahlenanzeige
+      kasten k 5.1 2.4 Kurvenanzeige
+      pfeil c w station 1
+      pfeil w b beobachter *
+      vererbung z b
+      vererbung k b
+      ```
+
+      c) Neu ist nur die Klasse der dritten Anzeige, die `Beobachter` implementiert. Dazu kommt eine Zeile zum Anmelden, zum Beispiel in der `Steuerung`. `Wetterstation` bleibt unverändert, weil sie nur das Interface kennt.
+  - n: mittel
+    titel: Code verbessern
+    lp: [12.7.I9, 12.7.K5]
+    text: |
+      Untersuche die Methode `p` aus dem Heft im Abschnitt „Refaktorieren“ (Vorher).
+
+      a) Nenne drei Schwächen. b) Der Betreiber führt eine Ermäßigung für Studierende ein. Erläutere, warum das in der Fassung „Nachher“ leichter geht. c) Erläutere, welche Rolle automatisierte Tests beim Refaktorieren spielen.
+    tipps: ['Achte auf Namen, Zahlen und Wiederholungen.']
+    loesung: |
+      a) Die Namen `p`, `x`, `a`, `e` sagen nichts aus. Die Zahlen 0.5, 0.8, 14 und 65 stehen ohne Erklärung im Code. Die Rundung ist zweimal gleich programmiert.
+
+      b) Man ergänzt eine Konstante `FAKTOR_STUDIERENDE`, einen Parameter `boolean studiert` und eine weitere Fallunterscheidung, die `aufCentRunden` wiederverwendet. Die Aufrufe müssen den neuen Wert übergeben. In der alten Fassung müsste man zusätzlich die Rundung ein drittes Mal kopieren. Muss sie später geändert werden, wären drei Stellen betroffen.
+
+      c) Die Tests laufen vor und nach dem Umbau. Sind die Ergebnisse gleich, hat sich das Verhalten bei den getesteten Eingaben nicht geändert. So traut man sich auch größere Umbauten zu.
+  - n: mittel
+    titel: Fenster für das Inventar
+    lp: [12.7.K3, 12.7.K2, 12.7.I3]
+    text: |
+      Eine Schule will Geräte erfassen. Man gibt einen Namen ein und speichert ihn. Leere und doppelte Namen werden abgelehnt. Die Klasse `Geraeteliste` mit `hinzufuegen(String name)` (liefert `false` bei Ablehnung) und `anzahlGeben()` ist fertig.
+
+      a) Skizziere die Oberfläche und benenne die Swing-Klassen der Teile.
+
+      b) Begründe zwei deiner Entscheidungen mit Kriterien der Softwareergonomie.
+
+      c) Implementiere das Fenster in Java und probiere es auf einem PC aus.
+    tipps: ['Du brauchst Beschriftung, Textfeld, Knopf und eine Stelle für Rückmeldungen.', 'Was sieht die Person nach dem Speichern, was nach einer Ablehnung?', '`eingabe.getText()` liest das Textfeld, `setText` schreibt.']
+    loesung: |
+      a) Von links nach rechts: `JLabel` „Name des Geräts:“, `JTextField` für die Eingabe, `JButton` „Gerät speichern“, darunter ein `JLabel` für Meldungen. Alles liegt in einem `JFrame`.
+
+      b) **Selbstbeschreibungsfähigkeit:** Der Knopf heißt „Gerät speichern“ statt „OK“, und jede Aktion bekommt eine Meldung. **Fehlertoleranz:** Bei einem doppelten Namen bleibt der Text stehen und kann verbessert werden.
+
+      c)
+
+      ```java
+      heft/geraete/Geraetefenster.java#fenster
+      heft/geraete/Geraeteliste.java#model
+      ```
+  - n: abitur
+    titel: Vorgehensmodell für eine Vereins-App
+    lp: [12.7.K4, 12.7.I5, 12.7.I6, 12.7.I7]
+    text: |
+      Ein Sportverein möchte eine App für Termine, Anwesenheit und Fahrgemeinschaften. Die Wünsche sind noch unklar, in acht Wochen beginnt die Saison. Fünf Schülerinnen und Schüler entwickeln die App.
+
+      a) Beurteile, ob Wasserfallmodell oder agiles Vorgehen besser passt. **(5 BE)**
+
+      b) Formuliere drei User Stories und zerlege eine davon in vier Tasks. **(5 BE)**
+
+      c) Schlage drei Meilensteine vor. **(3 BE)**
+
+      d) Vergleiche, wie das Wasserfallmodell und agiles Vorgehen die Qualität des Produkts sichern. **(4 BE)**
+    tipps: ['Achte auf die Hinweise „noch unklar“ und „acht Wochen“.', 'Muster: Als … möchte ich …, damit …', 'Ein Meilenstein muss überprüfbar sein.']
+    loesung: |
+      a) Für agil spricht: Die Anforderungen sind unklar, der Verein kann nach jedem Sprint ausprobieren und Wünsche anpassen. Nach acht Wochen gibt es sehr wahrscheinlich etwas Lauffähiges, auch wenn noch Funktionen fehlen. Gegen das Wasserfallmodell spricht, dass Fehler in der Planung erst beim Test auffallen würden, also kurz vor Saisonbeginn. Für das Wasserfallmodell spräche die bessere Übersicht über den Gesamtumfang. Fazit: Agiles Vorgehen mit Sprints von zwei Wochen passt besser.
+
+      b) (1) Als Trainerin möchte ich Spieler als anwesend markieren, damit ich die Beteiligung sehe. (2) Als Spieler möchte ich für ein Training absagen, damit der Trainer planen kann. (3) Als Elternteil möchte ich freie Plätze im Auto anbieten, damit alle zum Spiel kommen.
+
+      Tasks zu (1): Klasse `Anwesenheit` im Model schreiben. Liste mit Haken als View gestalten. Speichern in der Datenbank. Automatisierte Tests für leere Gruppen und doppelte Markierungen.
+
+      c) Nach 2 Wochen: Termine lassen sich anlegen und anzeigen. Nach 4 Wochen: Anwesenheit funktioniert mit einer echten Trainingsgruppe. Nach 6 Wochen: Alle Kernfunktionen sind getestet, der Verein hat die App abgenommen. Zwei Wochen bleiben als Puffer.
+
+      d) Das Wasserfallmodell setzt auf geprüfte Dokumente am Ende jeder Phase und eine eigene Testphase. Das ist gründlich und gut nachweisbar, Denkfehler aus der Analyse fallen aber erst spät auf. Agiles Vorgehen testet laufend und holt nach jedem Sprint Rückmeldung ein. Falsch verstandene Wünsche fallen früh auf, dafür müssen alte Teile bei jeder Erweiterung neu getestet werden, am besten automatisch. Je Modell 1 BE für das Verfahren und 1 BE für die Bewertung.
+  - n: abitur
+    titel: Projekt mit fremden Daten
+    lp: [12.7.K6, 12.7.K1, 12.7.I10, 12.7.I1]
+    text: |
+      Ein Team entwickelt eine Kursverwaltung für die Volkshochschule. Zum Testen hat ein Mitglied die echte Teilnehmerliste mit Adressen in das öffentliche Repository geladen. Ein anderes hat eine Klasse aus einem Forum kopiert.
+
+      a) Beurteile beide Vorgänge und beschreibe, was das Team jetzt tun muss. **(5 BE)**
+
+      b) Nenne je zwei produktorientierte und prozessorientierte Maßnahmen, die solche Probleme oder Fehler im Code verhindern. **(4 BE)**
+
+      c) Beurteile das Produkt anhand dieses Befunds: Die Suche dauert bei 5000 Teilnehmern 8 Sekunden, der Code hat keine Kommentare, abgestürzt ist er im Test nie. **(3 BE)**
+    tipps: ['Reicht es, die Datei im nächsten Commit zu löschen?', 'Produktorientiert prüft das Ergebnis, prozessorientiert den Weg.', 'Ordne jeden Befund einem Merkmal zu.']
+    loesung: |
+      a) **Teilnehmerliste:** Personenbezogene Daten wurden ohne Rechtsgrundlage veröffentlicht. Ein Löschen im nächsten Commit genügt nicht, weil die Versionsverwaltung alte Stände behält. Das Repository muss sofort auf privat gestellt, die Datei aus der ganzen Geschichte entfernt und die Volkshochschule informiert werden. Diese prüft, ob sie die Panne melden muss. Künftig erfundene Testdaten verwenden. **Klasse aus dem Forum:** Code ist in der Regel urheberrechtlich geschützt. Das Team muss die Lizenz klären, den Urheber nennen, wenn es verlangt ist, oder die Klasse selbst schreiben.
+
+      b) Produktorientiert: automatisierte Tests, Durchsicht des Codes durch eine zweite Person vor dem Zusammenführen. Prozessorientiert: verbindliche Regeln für Daten und Lizenzen, Retrospektive nach jedem Sprint.
+
+      c) Effizienz (außen): 8 Sekunden sind für eine Suche zu lang, zum Beispiel wegen ungeeigneter Datenstruktur. Änderbarkeit (innen): Ohne Dokumentation wird die Weiterentwicklung mühsam. Zuverlässigkeit (außen): gut, soweit getestet, aber kein Beweis für Fehlerfreiheit. Insgesamt lauffähig, vor dem Einsatz sollte vor allem die Suche verbessert werden.
+programme:
+  - { id: testfall, n: leicht, lp: [12.7.I8], datei: Notenrechner, titel: Fehler mit Tests finden, text: 'In diesem Programm stecken vier Fehler. Lies die fehlgeschlagenen Tests und behebe sie Schritt für Schritt.', tipps: ['15 Punkte sind erlaubt. Prüfe den Vergleich.', '0 Punkte brauchen eine eigene Abfrage. In Java ergibt `(0 - 1) / 3` den Wert 0.', 'Bei welchem Index beginnt ein Feld?', 'Ganzzahl durch Ganzzahl schneidet Nachkommastellen ab. Wandle mit `(double)` um.'] }
+  - { id: inventar, n: mittel, lp: [12.7.K5, 12.7.I3], datei: Inventar, titel: Inventar mit Bibliotheksklassen, text: 'Vervollständige die Klasse `Inventar`. Sie benutzt `ArrayList` aus der Java-Bibliothek.', tipps: ['`for (Geraet g : geraete)` durchläuft die Liste.', 'Texte vergleichst du mit `equals`.', '`namen.sort(null)` sortiert in der natürlichen Reihenfolge, bei Texten also alphabetisch.'] }
+  - { id: beobachter, n: mittel, lp: [12.7.I4, 12.7.K5], datei: Thermometer, titel: Observer-Muster, text: 'Mache die Klasse `Thermometer` beobachtbar. Alle angemeldeten Beobachter bekommen neue Werte, aber nur, wenn sich wirklich etwas geändert hat.', tipps: ['Anmelden und Abmelden sind je eine Zeile mit der `ArrayList`.', 'Vergleiche `neu` mit dem alten Wert, bevor du ihn überschreibst.', 'Rufe in einer Schleife `b.aktualisieren(temperatur)` auf.'] }

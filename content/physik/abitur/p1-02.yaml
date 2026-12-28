@@ -1,0 +1,38 @@
+id: p1-02
+satz: 1
+bereich: Schwingungen und Wellen
+gruppe: alle
+titel: Vom Schwingkreis zum Licht
+einleitung: |
+  Elektromagnetische Schwingungen und Wellen treten in ganz verschiedenen Größenordnungen auf.
+teile:
+- nr: a
+  text: |
+    Ein Schwingkreis besteht aus einer Spule mit $L = 25\ mH$ und einem Kondensator mit $C = 4{,}0\ \mu F$. Der Kondensator wird auf $12\ V$ geladen. Berechne die Schwingungsdauer und die maximale Stromstärke im ungedämpften Fall.
+  be: 6
+  loesung: |
+    $T = 2\pi\sqrt{LC}$ (1 BE) $= 2\pi\sqrt{1{,}0 \cdot 10^{-7}}\ s$ (1 BE) $= 2{,}0\ ms$ (1 BE). Energieerhaltung: $\frac{1}{2}C\hat{U}^2 = \frac{1}{2}L\hat{I}^2$ (1 BE), $\hat{I} = \hat{U}\sqrt{\frac{C}{L}}$ (1 BE) $= 0{,}15\ A$ (1 BE).
+- nr: b
+  text: |
+    Erkläre, warum der Strom nicht aufhört, wenn der Kondensator entladen ist, und gib an, welche Größen des Federpendels der Ladung, der Stromstärke und der Induktivität entsprechen.
+  be: 6
+  loesung: |
+    Ist der Kondensator leer, ist die Stromstärke maximal und die Energie steckt im Magnetfeld der Spule (1 BE). Sinkt der Strom, nimmt der Fluss ab, es wird eine Spannung induziert (1 BE), die den Strom aufrechterhält und den Kondensator umgekehrt auflädt (1 BE). Ladung: Auslenkung (1 BE), Stromstärke: Geschwindigkeit (1 BE), Induktivität: Masse (1 BE).
+- nr: c
+  text: |
+    Zwei gleichphasige Mikrowellensender mit $\lambda = 3{,}0\ cm$ stehen $12\ cm$ auseinander. Ein Empfänger am Punkt P ist $84{,}0\ cm$ von Sender 1 und $88{,}5\ cm$ von Sender 2 entfernt. Untersuche, was er registriert. Bestimme außerdem, was geschieht, wenn die Frequenz verdoppelt wird.
+  be: 7
+  loesung: |
+    Gangunterschied $\Delta s = 4{,}5\ cm$ (1 BE) $= 1{,}5\lambda$ (1 BE), also destruktive Interferenz (1 BE): Der Empfänger registriert ein Minimum, nicht genau null, weil die Entfernungen verschieden sind (1 BE). Bei doppelter Frequenz ist $\lambda = 1{,}5\ cm$ (1 BE), $\Delta s = 3\lambda$ (1 BE), konstruktive Interferenz, ein Maximum (1 BE).
+- nr: d
+  text: |
+    Licht einer Leuchtdiode fällt senkrecht auf ein Gitter mit 400 Strichen pro Millimeter. Auf einem Schirm im Abstand $30{,}0\ cm$ haben die beiden Maxima erster Ordnung den Abstand $15{,}8\ cm$ voneinander. Berechne die Wellenlänge und begründe, ob die Kleinwinkelnäherung hier zulässig ist, wenn der Fehler unter 1 % bleiben soll.
+  be: 6
+  loesung: |
+    $b = 2{,}50\ \mu m$ (1 BE). $d = 7{,}9\ cm$, $\tan\alpha = \frac{7{,}9}{30{,}0} = 0{,}263$, $\alpha = 14{,}8°$ (2 BE). $\lambda = b\sin\alpha = 637\ nm$ (1 BE). Mit der Näherung ergäbe sich $b \cdot \frac{d}{a} = 658\ nm$ (1 BE), rund 3 % zu viel, sie ist nicht zulässig (1 BE).
+- nr: e
+  text: |
+    In einem Internetforum steht: „WLAN-Router sind gefährlich, denn sie senden Strahlung aus, und Strahlung verursacht Krebs.“ Beurteile das Argument fachlich.
+  be: 5
+  loesung: |
+    „Strahlung“ wird für sehr verschiedene Dinge verwendet (1 BE). Krebs auslösen kann nachweislich ionisierende Strahlung wie Röntgenstrahlung (1 BE). Die Photonen von WLAN haben bei einigen GHz rund $10^{-5}\ eV$ und können keine Atome ionisieren (1 BE). Nachgewiesen ist eine geringe Erwärmung, für die Grenzwerte gelten (1 BE). Der Schluss ist deshalb falsch, das Forum nennt auch keinen Beleg (1 BE).

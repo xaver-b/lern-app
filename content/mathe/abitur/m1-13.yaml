@@ -1,0 +1,38 @@
+id: m1-13
+satz: 1
+bereich: Geometrie
+gruppe: B
+titel: Glaspyramide
+einleitung: |
+  In einem Park steht eine Glaspyramide mit quadratischer Grundfläche $ABCD$ und Spitze $S$: $A(6 \mid 0 \mid 0)$, $B(6 \mid 6 \mid 0)$, $C(0 \mid 6 \mid 0)$, $D(0 \mid 0 \mid 0)$, $S(3 \mid 3 \mid 4)$. Eine Einheit entspricht einem Meter, der Boden liegt in der $x_1x_2$-Ebene.
+teile:
+- nr: a
+  text: |
+    Bestimme eine Gleichung der Ebene $E$, in der die Seitenfläche $ABS$ liegt, in Koordinatenform und beschreibe ihre besondere Lage.
+  be: 4
+  loesung: |
+    $\overrightarrow{AB} = \begin{pmatrix}0\\6\\0\end{pmatrix}$, $\overrightarrow{AS} = \begin{pmatrix}-3\\3\\4\end{pmatrix}$ (1 BE). $\overrightarrow{AB} \times \overrightarrow{AS} = \begin{pmatrix}24\\0\\18\end{pmatrix}$, also $\vec{n} = \begin{pmatrix}4\\0\\3\end{pmatrix}$ (1 BE). $E: 4x_1 + 3x_3 - 24 = 0$ (1 BE). Parallel zur $x_2$-Achse (1 BE).
+- nr: b
+  text: |
+    Berechne den Winkel, den die Seitenfläche $ABS$ mit dem Boden einschließt.
+  be: 2
+  loesung: |
+    $\cos\varphi = \frac{3}{5}$ (1 BE), $\varphi \approx 53{,}1°$ (1 BE).
+- nr: c
+  text: |
+    Berechne das Volumen der Pyramide und den Inhalt der gesamten Glasfläche (ohne Boden).
+  be: 4
+  loesung: |
+    $V = \frac{1}{3} \cdot 36 \cdot 4 = 48\ m^3$ (1 BE). $|\overrightarrow{AB} \times \overrightarrow{AS}| = 6 \cdot 5 = 30$, eine Seitenfläche hat $15\ m^2$ (2 BE). Aus Symmetriegründen insgesamt $60\ m^2$ (1 BE).
+- nr: d
+  text: |
+    In der Pyramide soll eine Kugel liegen, die den Boden und alle vier Seitenflächen berührt. Bestimme ihren Mittelpunkt und ihren Radius.
+  be: 4
+  loesung: |
+    Wegen der Symmetrie $M(3 \mid 3 \mid r)$ (1 BE). Abstand zu $E$: $\frac{|12 + 3r - 24|}{5} = r$ (1 BE). $M$ liegt auf derselben Seite von $E$ wie der Ursprung, also $12 - 3r = 5r$ (1 BE), $r = 1{,}5$, $M(3 \mid 3 \mid 1{,}5)$ (1 BE).
+- nr: e
+  text: |
+    Ein Bodenstrahler steht im Punkt $L(8{,}5 \mid 2 \mid 0)$ und leuchtet in Richtung $\vec{u} = \begin{pmatrix}-2\\0\\1\end{pmatrix}$. Zeige, dass der Lichtstrahl die Seitenfläche $ABS$ trifft, und berechne den Winkel zwischen Strahl und Fläche.
+  be: 6
+  loesung: |
+    $4(8{,}5 - 2\lambda) + 3\lambda - 24 = 10 - 5\lambda = 0$, $\lambda = 2$ (1 BE), Punkt $T(4{,}5 \mid 2 \mid 2)$ (1 BE). In der Höhe 2, also auf halber Höhe, reicht die Seitenfläche von $x_2 = 1{,}5$ bis $x_2 = 4{,}5$. $T$ liegt dazwischen, also auf der Fläche (2 BE). $\sin\alpha = \frac{|-8 + 3|}{5 \cdot \sqrt{5}} = \frac{1}{\sqrt{5}}$, $\alpha \approx 26{,}6°$ (2 BE).

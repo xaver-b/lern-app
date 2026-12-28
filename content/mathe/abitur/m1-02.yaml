@@ -1,0 +1,20 @@
+id: m1-02
+satz: 1
+bereich: Analysis
+gruppe: A1
+titel: Integralfunktion
+einleitung: |
+  Gegeben ist $f(x) = \frac{1}{2}x^2 - 2$ mit $D_f = \mathbb{R}$ und die Integralfunktion $J(x) = \int_0^x f(t)\,dt$.
+teile:
+- nr: a
+  text: |
+    Begründe mithilfe des Graphen von $f$, wie viele Extremstellen $J$ hat, und gib ihre Lage und Art an.
+  be: 3
+  loesung: |
+    $J' = f$ (1 BE). $f$ hat die Nullstellen $-2$ und 2. Bei $-2$ wechselt $f$ von + nach −, dort hat $J$ ein Maximum (1 BE). Bei 2 Wechsel von − nach +, dort hat $J$ ein Minimum. Weitere Nullstellen hat $f$ nicht (1 BE).
+- nr: b
+  text: |
+    Berechne alle Nullstellen von $J$.
+  be: 2
+  loesung: |
+    $J(x) = \frac{1}{6}x^3 - 2x = x(\frac{1}{6}x^2 - 2)$ (1 BE). $x = 0$, $x = \pm\sqrt{12} = \pm 2\sqrt{3}$ (1 BE).

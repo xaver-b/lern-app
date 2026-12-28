@@ -1,0 +1,110 @@
+id: w1-01
+satz: 1
+bereich: Volkswirtschaft
+gruppe: alle
+titel: Ein Fahrradhersteller unter Druck
+einleitung: |
+  Die „Isarrad GmbH“ in Modellland baut E-Bikes. Der Euro ist die Währung von Modellland, die Zentralbank ist die EZB. Alle Unternehmen, Personen und Zahlen sind erfunden.
+
+  **M1: Zahlen der Isarrad GmbH**
+
+  | | Vorjahr | laufendes Jahr |
+  |---|---|---|
+  | verkaufte E-Bikes | 5200 | 4300 |
+  | Preis je E-Bike | 2500 € | 2500 € |
+  | variable Kosten je E-Bike | 1500 € | 1600 € |
+  | Fixkosten | 3 600 000 € | 3 600 000 € |
+  | Eigenkapital | 4 000 000 € | 4 000 000 € |
+
+  Kapazität: 6000 E-Bikes pro Jahr.
+
+  **M2: Wirtschaftsdaten Modellland**
+
+  | | Vorjahr | laufendes Jahr |
+  |---|---|---|
+  | Wachstum des realen BIP | +1,4 % | −0,7 % |
+  | Arbeitslosenquote | 5,0 % | 5,9 % |
+  | Inflationsrate | 2,2 % | 1,2 % |
+  | Leistungsbilanzsaldo in % des BIP | +3,0 | +3,8 |
+  | Auftragseingang der Industrie | +0,5 % | −5,0 % |
+
+  **M3: Aus einem Zeitungsbericht**
+
+  „Die Regierung will mit einem Milliardenprogramm Radwege und Schienen ausbauen und dafür neue Schulden aufnehmen. Die Opposition hält dagegen: Statt Strohfeuern brauche das Land niedrigere Unternehmenssteuern und weniger Vorschriften.“
+teile:
+- nr: '1'
+  vor: |
+    M1
+  text: |
+    Berechne für beide Jahre Gewinnschwelle, Gewinn, Umsatz- und Eigenkapitalrentabilität der Isarrad GmbH und erläutere die Ursachen der Entwicklung.
+  be: 14
+  loesung: |
+    Vorjahr: Deckungsbeitrag 1000 €, Gewinnschwelle $\frac{3\,600\,000}{1000} = 3600$ Stück (1 BE). Gewinn $5200 \cdot 1000\ € - 3\,600\,000\ € = 1\,600\,000\ €$ (2 BE). Umsatz 13 000 000 €, Umsatzrentabilität 12,3 % (1 BE), Eigenkapitalrentabilität 40 % (1 BE).
+
+    Laufendes Jahr: Deckungsbeitrag 900 €, Gewinnschwelle 4000 Stück (1 BE). Gewinn $4300 \cdot 900\ € - 3\,600\,000\ € = 270\,000\ €$ (2 BE). Umsatz 10 750 000 €, Umsatzrentabilität 2,5 % (1 BE), Eigenkapitalrentabilität 6,75 % (1 BE).
+
+    Ursachen: Der Absatz sinkt um 900 Stück oder 17 % (1 BE), was zur Rezession passt (1 BE). Höhere Stückkosten drücken den Deckungsbeitrag und erhöhen die Gewinnschwelle (1 BE). Die Fixkosten bleiben und verteilen sich auf weniger Stück, deshalb bricht der Gewinn viel stärker ein als der Absatz (1 BE).
+- nr: '2'
+  text: |
+    Die Geschäftsleitung erwägt, für 1 200 000 € eine automatische Montagelinie anzuschaffen (Nutzungsdauer 8 Jahre, kein Restwert). Sie senkt die variablen Kosten um 150 € je E-Bike, 14 Stellen fallen weg. Berechne bei 4300 E-Bikes pro Jahr den zusätzlichen Jahresgewinn und die Amortisationsdauer (ohne Zinsen) und beurteile die Investition aus der Sicht von zwei Stakeholdern.
+  be: 12
+  loesung: |
+    Ersparnis: $4300 \cdot 150\ € = 645\,000\ €$ pro Jahr (1 BE). Abschreibung: $\frac{1\,200\,000}{8} = 150\,000\ €$ (1 BE). Zusätzlicher Gewinn: 495 000 € (1 BE). Amortisation: $\frac{1\,200\,000}{645\,000} = 1{,}9$ Jahre (1 BE).
+
+    Eigentümer (4 BE): hoher zusätzlicher Gewinn, schnelle Amortisation, damit geringes Risiko, bessere Wettbewerbsfähigkeit. Dagegen: Die Finanzierung belastet in der Krise, bei weiter sinkendem Absatz schrumpft der Vorteil, höhere Fixkosten.
+
+    Beschäftigte (4 BE): 14 Menschen verlieren die Stelle, Unsicherheit und Verlust von Erfahrung. Andererseits können die übrigen Stellen sicherer werden, wenn der Betrieb überlebt. Mögliche Milderung: Umschulung, Abbau über Ruhestand.
+
+    Andere Stakeholder wie Kunden, Gemeinde oder Bank sind ebenso möglich. Voraussetzung ist ein abgewogenes Urteil.
+- nr: '3'
+  text: |
+    Analysiere mithilfe von M2 die gesamtwirtschaftliche Lage von Modellland im laufenden Jahr und ordne sie begründet einer Konjunkturphase zu.
+  be: 14
+  loesung: |
+    Wachstum: Von +1,4 % auf −0,7 %, das reale BIP schrumpft, Ziel deutlich verfehlt (3 BE). Beschäftigung: Die Quote steigt um 0,9 Prozentpunkte auf 5,9 %, Ziel verfehlt (2 BE). Preisniveau: 1,2 % liegt unter den angestrebten 2 %, der Rückgang weist auf schwache Nachfrage hin (3 BE). Außenwirtschaft: Der Überschuss wächst auf 3,8 %, bleibt unter der EU-Schwelle von 6 %, entfernt sich aber vom Gleichgewicht. Eine mögliche Ursache sind sinkende Importe in der Rezession (2 BE).
+
+    Phase: Abschwung oder Rezession (1 BE), weil das BIP sinkt, der Frühindikator Auftragseingang um 5 % fällt und die Arbeitslosigkeit als Spätindikator schon steigt (2 BE). Mit einer raschen Erholung ist deshalb nicht zu rechnen (1 BE).
+- nr: '4'
+  text: |
+    Stelle die beabsichtigte Wirkungsweise der beiden in M3 genannten wirtschaftspolitischen Vorschläge dar und ordne sie jeweils einem Konzept zu **(10 BE)**. Beurteile anschließend, welcher Vorschlag in der Lage von Modellland geeigneter ist **(10 BE)**.
+  be: 20
+  loesung: |
+    Regierung (5 BE): Staatliche Ausgaben steigen → Bauunternehmen erhalten Aufträge → Produktion und Beschäftigung steigen → Einkommen steigen → Konsum steigt → weitere Produktion (Multiplikator). Expansiv, nachfrageorientiert, kreditfinanziert und antizyklisch.
+
+    Opposition (5 BE): Niedrigere Steuern und weniger Vorschriften → Kosten sinken, erwartete Rendite steigt → Investitionen steigen → Produktionskapazität, Wettbewerbsfähigkeit und Arbeitsplätze nehmen zu. Angebotsorientiert, eher langfristig.
+
+    Beurteilung (10 BE), zum Beispiel: Die Lage ist durch fehlende Nachfrage geprägt: niedrige Inflation, einbrechende Aufträge. Das spricht für das Programm. Weil Kapazitäten frei sind, steigen eher Produktion als Preise. Der Ausbau von Radwegen und Schienen verbessert zugleich die Angebotsbedingungen und nützt dem Klima, auch die Isarrad GmbH profitiert. Dagegen: Planung dauert, das Geld könnte zu spät wirken, die Schulden steigen, private Investitionen könnten verdrängt werden, rechtliche Grenzen wie die Schuldenbremse sind zu beachten. Für die Steuersenkung spricht die dauerhafte Wirkung. In der Rezession investieren Unternehmen bei leeren Auftragsbüchern aber kaum, auch sie kostet Einnahmen. Fazit: kurzfristig das Programm, vor allem schnell umsetzbare Teile, dazu der Abbau von Vorschriften, der wenig kostet und das Programm beschleunigt. Ein anderes Urteil ist gleichwertig, wenn es begründet ist.
+- nr: '5'
+  text: |
+    Die EZB senkt in dieser Lage den Leitzins um 0,5 Prozentpunkte. Stelle die beabsichtigte Wirkung auf das Preisniveau dar, erkläre die Folgen für den Wechselkurs des Euro und damit für den Export der Isarrad GmbH und nenne zwei Wirkungsgrenzen.
+  be: 14
+  loesung: |
+    Wirkung (5 BE): Leitzins ↓ → Banken senken Kredit- und Sparzinsen → Investitionen und kreditfinanzierter Konsum ↑ → Gesamtnachfrage ↑ → Unternehmen können Preise erhöhen → Inflation steigt Richtung 2 %. Expansive Maßnahme.
+
+    Wechselkurs (5 BE): Anlagen in Euro werden weniger attraktiv → Anleger tauschen Euro in andere Währungen → Euro-Angebot steigt, Nachfrage sinkt → Abwertung → E-Bikes werden im Ausland billiger → Exporte der Isarrad GmbH steigen tendenziell. Gegenläufig: Importierte Akkus und Motoren werden teurer, die variablen Kosten steigen.
+
+    Grenzen (4 BE), je 2 BE: Wirkungsverzögerung, Unternehmen investieren trotz niedriger Zinsen nicht, Banken geben die Senkung nicht weiter, ein einheitlicher Zins passt nicht für alle Länder.
+- nr: '6'
+  text: |
+    Frau Sommer kauft für private Zwecke beim Händler „Radhaus“ ein neues E-Bike der Isarrad GmbH für 2500 €, das sofort übergeben wird. Vertraglich ist ein Akku mit 700 Wh vereinbart. Nach drei Monaten stellt eine Werkstatt fest, dass ein Akku mit 500 Wh eingebaut ist.
+
+    a) Prüfe im Gutachtenstil, ob Frau Sommer vom Radhaus Nacherfüllung verlangen kann. **(14 BE)**
+
+    b) Das Radhaus reagiert acht Wochen lang nicht auf ihre Mitteilung. Erläutere, welche weiteren Rechte Frau Sommer hat, und empfiehl eines davon begründet. **(6 BE)**
+
+    c) Vor ihrer Wohnung stößt der achtjährige Nachbarsjunge Ben beim Fußballspielen das ordentlich abgestellte E-Bike um. Reparaturkosten: 200 €. Erläutere, unter welchen Voraussetzungen Ben und seine Eltern haften. **(6 BE)**
+  be: 26
+  loesung: |
+    a) Obersatz: Anspruch auf Nacherfüllung aus §§ 437 Nr. 1, 439 I BGB (1 BE). Kaufvertrag nach § 433 liegt vor (1 BE). Frau Sommer ist Verbraucherin (§ 13), das Radhaus Unternehmer (§ 14), Verbrauchsgüterkauf (§ 474 I) (2 BE).
+
+    Sachmangel: Definition nach § 434 I, II: Die Sache muss den subjektiven Anforderungen entsprechen, also die vereinbarte Beschaffenheit haben (2 BE). Vereinbart sind 700 Wh, eingebaut 500 Wh. Die Anforderung ist nicht erfüllt, ein Mangel liegt vor (2 BE).
+
+    Gefahrübergang: mit der Übergabe, § 446 (1 BE). Der Mangel zeigte sich nach drei Monaten, also innerhalb eines Jahres. Nach § 477 I wird vermutet, dass er bei Gefahrübergang vorlag. Zudem wurde der Akku erkennbar nicht ausgetauscht (2 BE).
+
+    Verjährung: zwei Jahre ab Ablieferung, § 438 I Nr. 3, II, nicht eingetreten (1 BE).
+
+    Rechtsfolge: Wahlrecht zwischen Nachbesserung (Einbau eines 700-Wh-Akkus) und Ersatzlieferung, Kosten beim Händler (§ 439 I, II) (1 BE). Ergebnis: Anspruch besteht (1 BE).
+
+    b) Rücktritt oder Minderung (§§ 437 Nr. 2, 323, 441), daneben Schadensersatz statt der Leistung (§§ 437 Nr. 3, 280 I, III, 281), wenn das Radhaus die Pflichtverletzung zu vertreten hat (1 BE). Eine Fristsetzung ist entbehrlich, weil seit der Mitteilung eine angemessene Zeit verstrichen ist, § 475d I Nr. 1 (2 BE). Der Mangel ist erheblich, rund 29 % weniger Energie (1 BE). Empfehlung mit Begründung (2 BE), zum Beispiel Rücktritt, weil sie die Reichweite braucht, oder Minderung, weil sie das Rad behalten möchte.
+
+    c) Ben: Anspruch aus § 823 I BGB, Eigentum ist verletzt (1 BE). Mit acht Jahren ist er nach § 828 I nicht ausgeschlossen. § 828 II hilft ihm nicht, weil kein Unfall mit einem fahrenden Kraftfahrzeug vorliegt (1 BE). Er haftet nach § 828 III nur, wenn er die nötige Einsicht hatte, und nur bei Fahrlässigkeit, gemessen an Gleichaltrigen (2 BE). Eltern: Sie haften nach § 832 I, außer sie weisen nach, dass sie ihre Aufsichtspflicht erfüllt haben oder der Schaden auch sonst entstanden wäre (S. 2). Einen Achtjährigen darf man grundsätzlich ohne ständige Aufsicht draußen spielen lassen, eine Haftung ist also eher abzulehnen (2 BE).

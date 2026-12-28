@@ -1,0 +1,19 @@
+public class Neuron {
+  private double[] gewichte;
+  private double schwellenwert;
+
+  public Neuron(double[] gewichte, double schwellenwert) {
+    this.gewichte = gewichte;
+    this.schwellenwert = schwellenwert;
+  }
+
+  /** Summe aller Eingaben mal Gewicht. */
+  public double gewichteteSumme(double[] eingabe) {
+    return -1;
+  }
+
+  /** Heaviside-Funktion: 1, wenn die Summe den Schwellenwert erreicht, sonst 0. */
+  public int ausgabe(double[] eingabe) {
+    return -1;
+  }
+}

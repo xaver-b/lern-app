@@ -1,0 +1,631 @@
+[
+ {
+  "id": "12.1",
+  "titel": "Rekursion",
+  "stunden": "ca. 8 Std.",
+  "punkte": [
+   {
+    "id": "12.1.K1",
+    "text": "analysieren rekursive Algorithmen und erläutern das Prinzip der Rekursion. Dabei vergleichen sie iterative und rekursive Algorithmen für geeignete Problemstellungen."
+   },
+   {
+    "id": "12.1.K2",
+    "text": "implementieren rekursive Algorithmen zur Lösung von Problemen und Aufgaben, wie z. B. Berechnung des ggT, Erzeugung selbstähnlicher Figuren, Türme von Hanoi."
+   },
+   {
+    "id": "12.1.K3",
+    "text": "erläutern die Idee der Tiefensuche in Graphen, formulieren den zugehörigen Algorithmus und wenden diesen an konkreten Beispielen an."
+   },
+   {
+    "id": "12.1.K4",
+    "text": "implementieren die Tiefensuche in Graphen und modifizieren den Algorithmus in geeigneter, vom Anwendungskontext abhängiger Weise, z. B. bei der Auswahl oder Bearbeitung aller erreichbaren Knoten mit bestimmten Eigenschaften."
+   },
+   {
+    "id": "12.1.I1",
+    "text": "Rekursion: rekursiver Aufruf, Abbruchbedingung, lineare und verzweigte Rekursion"
+   },
+   {
+    "id": "12.1.I2",
+    "text": "Tiefensuche"
+   }
+  ]
+ },
+ {
+  "id": "12.2",
+  "titel": "Listen",
+  "stunden": "ca. 21 Std.",
+  "punkte": [
+   {
+    "id": "12.2.K1",
+    "text": "modellieren mithilfe einfach verketteter Listen lineare Datenstrukturen aus verschiedenen Situationen ihres Lebensumfeldes, z. B. eine Playlist. Sie nutzen dabei das Konzept der Trennung von Struktur und Daten sowie das Entwurfsmuster Kompositum."
+   },
+   {
+    "id": "12.2.K2",
+    "text": "entwickeln basierend auf ihrem Modell der einfach verketteten Liste Algorithmen zum Einfügen bzw. Löschen von Elementen an beliebiger Stelle sowie zum Durchlaufen der Liste, um z. B. Elemente zu suchen oder zu verändern. Dabei nutzen sie das Prinzip der Rekursion."
+   },
+   {
+    "id": "12.2.K3",
+    "text": "erläutern die Kommunikation zwischen Objekten anhand gegebener Sequenzdiagramme, insbesondere zwischen den Objekten der Listenstruktur."
+   },
+   {
+    "id": "12.2.K4",
+    "text": "implementieren einfach verkettete Listen und die zugehörigen Algorithmen mithilfe einer objektorientierten Programmiersprache."
+   },
+   {
+    "id": "12.2.K5",
+    "text": "nutzen bei der Modellierung und Implementierung von alltagsnahen Anwendungssituationen die flexible Verwendbarkeit einfach verketteter Listen; dabei setzen sie insbesondere die Datenstrukturen Stapel und Warteschlange um."
+   },
+   {
+    "id": "12.2.I1",
+    "text": "einfach verkettete Liste: rekursive Struktur, ausgewählte und soweit möglich rekursiv definierte Methoden, u. a. zum Einfügen, Entfernen und Suchen von Elementen sowie zur Bestimmung der Listenlänge"
+   },
+   {
+    "id": "12.2.I2",
+    "text": "Trennung von Struktur und Daten bzw. Inhalt"
+   },
+   {
+    "id": "12.2.I3",
+    "text": "Entwurfsmuster Kompositum"
+   },
+   {
+    "id": "12.2.I4",
+    "text": "Sequenzdiagramm"
+   },
+   {
+    "id": "12.2.I5",
+    "text": "Grundprinzip von Stapel (LIFO) und Warteschlange (FIFO)"
+   }
+  ]
+ },
+ {
+  "id": "12.3",
+  "titel": "Bäume",
+  "stunden": "ca. 16 Std.",
+  "punkte": [
+   {
+    "id": "12.3.K1",
+    "text": "modellieren geordnete Binärbäume zu verschiedenen Problemstellungen ihres Erfahrungsbereiches (z. B. digitales Wörterbuch), in denen eine effiziente Datenhaltung wichtig ist. Sie nutzen dabei das Konzept der Trennung von Struktur und Daten sowie das Entwurfsmuster Kompositum und erkennen die Wiederverwendbarkeit eines Entwurfsmusters."
+   },
+   {
+    "id": "12.3.K2",
+    "text": "entwickeln rekursive Algorithmen zur Verwaltung der Daten, die in einem Binärbaum gespeichert sind, insbesondere zur Traversierung eines Binärbaums sowie zum Einfügen und Suchen in einem geordneten Binärbaum, und wenden diese Algorithmen an konkreten Beispielen an."
+   },
+   {
+    "id": "12.3.K3",
+    "text": "implementieren auf der Grundlage gegebener Modelle geordnete Binärbäume mithilfe einer objektorientierten Programmiersprache."
+   },
+   {
+    "id": "12.3.K4",
+    "text": "vergleichen und bewerten geordnete Binärbäume und einfach verkettete Listen hinsichtlich der Anzahl der Schlüsselvergleiche bei Suchanfragen. Dabei wird ihnen bewusst, dass die Effizienz einer Suche insbesondere von der Struktur des geordneten Binärbaums abhängig ist."
+   },
+   {
+    "id": "12.3.K5",
+    "text": "nutzen bei der Bearbeitung von alltagsnahen Anwendungssituationen (z. B. Speicherung und Verarbeitung von Personendaten) eine bereits implementierte Version eines geordneten Binärbaums und passen diese an die konkrete Aufgabenstellung an."
+   },
+   {
+    "id": "12.3.K6",
+    "text": "erläutern an konkreten Beispielen, wie Bäume, die keine geordneten Binärbaume sind, zur Lösung praxisrelevanter Aufgaben verwendet werden, z. B. Huffman-Baum zur Umsetzung einer Textkompression, Quad-Tree zur Flächenindizierung oder Hash-Baum zur Sicherstellung der Integrität von Daten."
+   },
+   {
+    "id": "12.3.I1",
+    "text": "Baum: Wurzel, Knoten, Kante, Blatt, Pfad, Höhe, Ebene"
+   },
+   {
+    "id": "12.3.I2",
+    "text": "Binärbaum; Spezialfälle: vollständig, balanciert, entartet"
+   },
+   {
+    "id": "12.3.I3",
+    "text": "geordneter Binärbaum: Definition, Einfügen und Suchen von Elementen"
+   },
+   {
+    "id": "12.3.I4",
+    "text": "Trennung von Struktur und Daten bzw. Inhalt"
+   },
+   {
+    "id": "12.3.I5",
+    "text": "Entwurfsmuster Kompositum"
+   },
+   {
+    "id": "12.3.I6",
+    "text": "Traversierungsstrategien im Binärbaum: Preorder, Inorder, Postorder"
+   }
+  ]
+ },
+ {
+  "id": "12.4",
+  "titel": "Funktionsweise eines Rechners",
+  "stunden": "ca. 26 Std.",
+  "punkte": [
+   {
+    "id": "12.4.K1",
+    "text": "beschreiben die wesentlichen Komponenten eines Computersystems und vergleichen dieses mit der Von-Neumann-Architektur. Dabei erkennen sie, dass die Von-Neumann-Architektur die Grundlage moderner Computersysteme bildet."
+   },
+   {
+    "id": "12.4.K2",
+    "text": "erläutern die Erweiterung der Darstellung von natürlichen Zahlen im Binärsystem auf die Darstellung von ganzen Zahlen unter Verwendung des Zweierkomplements; dabei betrachten sie Zahlbereichsgrenzen für Binärzahlen mit fester Stellenzahl und führen Berechnungen mit Überlauf durch."
+   },
+   {
+    "id": "12.4.K3",
+    "text": "beschreiben anhand gegebener Transistorschaltungen, wie elementare logische Funktionen (u. a. AND, OR, NOT) auf Hardwareebene in Form von Logikgattern realisiert werden können."
+   },
+   {
+    "id": "12.4.K4",
+    "text": "erläutern, wie n-stellige logische Funktionen durch disjunktive Normalformen dargestellt werden können; für einfache Beispiele (u. a. Halbaddierer, Volladdierer) überführen sie disjunktive Normalformen in Schaltungen auf Basis von Logikgattern und simulieren diese mit geeigneter Software. So erhalten sie einen Einblick in den Ablauf von Rechenvorgängen auf Hardwareebene."
+   },
+   {
+    "id": "12.4.K5",
+    "text": "modellieren geeignete Problemstellungen (z. B. sensorgesteuerte Aktionen) mithilfe logischer Funktionen und erläutern, dass deren Beschreibung in disjunktiver Normalform in der Regel nicht zur einfachsten Realisierung einer Schaltung führt."
+   },
+   {
+    "id": "12.4.K6",
+    "text": "erläutern, wie sich jede logische Funktion nur durch die NAND-Funktion darstellen lässt, und beschreiben die dadurch entstehenden Möglichkeiten für die technische Realisierung von Hardwarekomponenten."
+   },
+   {
+    "id": "12.4.K7",
+    "text": "erläutern den Aufbau und die Funktionsweise einer Registermaschine."
+   },
+   {
+    "id": "12.4.K8",
+    "text": "erläutern die Abarbeitung eines Programms durch eine Registermaschine und beschreiben den zugrunde liegenden Algorithmus, z. B. in einer höheren Programmiersprache oder einem Struktogramm."
+   },
+   {
+    "id": "12.4.K9",
+    "text": "setzen einfache Algorithmen in Assemblersprache um und testen diese Programme mithilfe einer Registermaschinensimulation."
+   },
+   {
+    "id": "12.4.I1",
+    "text": "Von-Neumann-Modell als grundlegendes Modell für moderne Rechner: Prozessor (Rechenwerk, Steuerwerk), Speicher, Ein- und Ausgabeeinheit, Bussystem (Datenbus, Steuerbus, Adressbus)"
+   },
+   {
+    "id": "12.4.I2",
+    "text": "Zweierkomplement, Zahlenbereiche elementarer Datentypen, Übertrag, Überlauf"
+   },
+   {
+    "id": "12.4.I3",
+    "text": "Logikgatter: AND, OR, NOT, NAND; Halb- und Volladdierer"
+   },
+   {
+    "id": "12.4.I4",
+    "text": "Schaltbelegungstabellen, logische Funktionen, disjunktive Normalform"
+   },
+   {
+    "id": "12.4.I5",
+    "text": "Registermaschine: Akkumulator, Befehlsregister, Befehlszähler, Statusregister, Befehlszyklus, direkte und indirekte Adressierung"
+   },
+   {
+    "id": "12.4.I6",
+    "text": "Kontrollstrukturen in Assemblersprache"
+   }
+  ]
+ },
+ {
+  "id": "12.5",
+  "titel": "Betriebssysteme, Prozesse und Nebenläufigkeit",
+  "stunden": "ca. 23 Std.",
+  "punkte": [
+   {
+    "id": "12.5.K1",
+    "text": "erläutern den Zweck sowie die Aufgaben eines Betriebssystems und beschreiben dessen prinzipiellen Aufbau anhand eines Schalenmodells."
+   },
+   {
+    "id": "12.5.K2",
+    "text": "vergleichen die Anforderungen, die an Betriebssysteme in unterschiedlichen Einsatzszenarien (z. B. Einzel- und Mehrbenutzerbetrieb) gestellt werden."
+   },
+   {
+    "id": "12.5.K3",
+    "text": "nutzen und beschreiben Funktionen und Mechanismen von Betriebssystemen, die dem Schutz und der Sicherheit von elektronischen Geräten dienen, und erläutern, welche Sicherheitsrisiken mit Betriebssystemen verbunden sind. Dabei betrachten sie insbesondere die Rechteverwaltung in Betriebssystemen."
+   },
+   {
+    "id": "12.5.K4",
+    "text": "beschreiben und bewerten unterschiedliche Scheduling-Strategien, die von Betriebssystemen bei der Prozessverwaltung eingesetzt werden, um den zeitlichen Ablauf von Prozessen zu regeln."
+   },
+   {
+    "id": "12.5.K5",
+    "text": "analysieren parallele Abläufe an Alltagsbeispielen, insbesondere im Hinblick auf die Nutzung gemeinsamer Ressourcen, und begründen die Notwendigkeit der Synchronisation."
+   },
+   {
+    "id": "12.5.K6",
+    "text": "modellieren anhand einfacher Beispiele die Nutzung gemeinsamer Ressourcen in einem Betriebsmittelzuteilungsgraph (z. B. Verwaltung von Druckaufträgen, Verkehrssituationen, Lagerverwaltung mit mehreren Lieferanten, Steuerung von Roboteranlagen) und analysieren diesen hinsichtlich einer möglichen Verklemmungssituation; sie erläutern die Coffman-Bedingungen und entwickeln daraus mögliche Maßnahmen zur Verhinderung von Verklemmungen in Anwendungssituationen."
+   },
+   {
+    "id": "12.5.K7",
+    "text": "modellieren nebenläufige Prozesse bzw. Teilprozesse (Threads) mit Sequenzdiagrammen."
+   },
+   {
+    "id": "12.5.K8",
+    "text": "erläutern das Monitor- und das Semaphorkonzept als mögliche Strategien zur Synchronisation nebenläufiger Prozesse."
+   },
+   {
+    "id": "12.5.K9",
+    "text": "implementieren Beispiele mit nebenläufigen (Teil-)Prozessen und synchronisieren diese."
+   },
+   {
+    "id": "12.5.I1",
+    "text": "zentrale Aufgaben eines Betriebssystems: Prozessverwaltung, Speicherverwaltung, Geräte- und Dateiverwaltung, Benutzerverwaltung"
+   },
+   {
+    "id": "12.5.I2",
+    "text": "Betriebssystemkern (Kernel), Kernelmodus (Kernel-Mode), Benutzermodus (User-Mode), Dienst, Schnittstelle, Systemaufruf"
+   },
+   {
+    "id": "12.5.I3",
+    "text": "Zugriffsrechte, Zugriffskontrolle, Authentifizierung"
+   },
+   {
+    "id": "12.5.I4",
+    "text": "Prozess, Prozesszustände (bereit, aktiv, blockiert, beendet), aktives und passives Warten, Prozess-Scheduler, Schedulingstrategien (First Come First Served, Round-Robin, Shortest-Job-First, Prioritätsscheduling)"
+   },
+   {
+    "id": "12.5.I5",
+    "text": "Nebenläufigkeit, Synchronisation, kritischer Abschnitt, wechselseitiger Ausschluss"
+   },
+   {
+    "id": "12.5.I6",
+    "text": "Betriebsmittel, Betriebsmittelzuteilungsgraph, Verklemmung (Deadlock), Coffman-Bedingungen, ununterbrechbare Ressource"
+   },
+   {
+    "id": "12.5.I7",
+    "text": "Monitorkonzept, Semaphorkonzept; leichtgewichtiger Prozess (Thread); Sequenzdiagramm"
+   },
+   {
+    "id": "12.5.I8",
+    "text": "Erzeuger-Verbraucher-Problem, Leser-Schreiber-Problem, Philosophenproblem"
+   }
+  ]
+ },
+ {
+  "id": "12.6",
+  "titel": "Informationssicherheit",
+  "stunden": "ca. 6 Std.",
+  "punkte": [
+   {
+    "id": "12.6.K1",
+    "text": "analysieren exemplarisch ein Informatiksystem (z. B. Smartphone-App, Smarthome-System, Informatiksystem eines Unternehmens) hinsichtlich der Umsetzung wichtiger Schutzziele der Informationssicherheit und bewerten das Erreichen dieser Ziele."
+   },
+   {
+    "id": "12.6.K2",
+    "text": "beschreiben verschiedene Arten der Gefährdung eines Informatiksystems und analysieren ein mögliches Angriffsszenario."
+   },
+   {
+    "id": "12.6.K3",
+    "text": "erläutern Maßnahmen, die die Informationssicherheit gewährleisten sollen. In diesem Kontext werden ihnen technische und wirtschaftliche Grenzen bewusst."
+   },
+   {
+    "id": "12.6.K4",
+    "text": "erörtern verschiedene Perspektiven einer Fragestellung der Informationssicherheit, z. B. Offenlegung oder Nichtoffenlegung von Schwachstellen. Dabei berücksichtigen sie individuelle und gesellschaftliche Auswirkungen."
+   },
+   {
+    "id": "12.6.I1",
+    "text": "wichtige Schutzziele der Informationssicherheit: Vertraulichkeit, Integrität, Verfügbarkeit, Authentizität"
+   },
+   {
+    "id": "12.6.I2",
+    "text": "Gefährdungskategorien: höhere Gewalt (z. B. Blitzeinschlag), organisatorische Mängel (z. B. unzureichende Regelungen), menschliche Fehlhandlungen (z. B. Preisgabe eines Passworts), technisches Versagen (z. B. Hardwareausfall), vorsätzliche Handlungen, z. B. Schadprogramme, DDoS"
+   },
+   {
+    "id": "12.6.I3",
+    "text": "Sicherheitsmaßnahmen: organisatorisch (z. B. Richtlinien, Passwortregel), technisch (z. B. Antivirensoftware, Firewall, Verschlüsselung, Sandbox), physisch, z. B. Zugangskontrolle"
+   }
+  ]
+ },
+ {
+  "id": "12.7",
+  "titel": "Praktische Softwareentwicklung, Projekt",
+  "stunden": "ca. 40 Std.",
+  "punkte": [
+   {
+    "id": "12.7.K1",
+    "text": "beurteilen anhand ausgewählter Kriterien die Qualität eines Softwareprodukts."
+   },
+   {
+    "id": "12.7.K2",
+    "text": "beurteilen die Gebrauchstauglichkeit eines Softwareprodukts hinsichtlich ausgewählter Prüfkriterien der Softwareergonomie."
+   },
+   {
+    "id": "12.7.K3",
+    "text": "entwerfen und implementieren einfache grafische Benutzeroberflächen. Dabei berücksichtigen sie ausgewählte Prüfkriterien der Softwareergonomie."
+   },
+   {
+    "id": "12.7.K4",
+    "text": "beurteilen das Wasserfallmodell und ein agiles Vorgehensmodell der Softwareentwicklung hinsichtlich ihres Beitrags zur Sicherstellung der Softwarequalität."
+   },
+   {
+    "id": "12.7.K5",
+    "text": "verwenden Entwurfs- bzw. Architekturmuster sowie Programmbibliotheken, dokumentieren und refaktorieren den Quellcode und führen unterschiedliche Tests zur Überprüfung der Funktionalität von Softwareprodukten durch."
+   },
+   {
+    "id": "12.7.K6",
+    "text": "führen ein Softwareprojekt zu einer Aufgabenstellung aus der Praxis (z. B. Inventarverwaltung, einfaches Spiel, Kursverwaltung als Webanwendung) gemäß einem Vorgehensmodell der Softwareentwicklung im Team eigenverantwortlich und arbeitsteilig unter Verwendung eines Versionsverwaltungssystems durch. Dabei wenden sie produkt- und prozessorientierte Maßnahmen des Softwarequalitätsmanagements an, reflektieren ihren Arbeitsprozess und beachten Aspekte des Urheberrechts und Datenschutzes."
+   },
+   {
+    "id": "12.7.I1",
+    "text": "Merkmale der Softwarequalität: äußere bzw. nutzerbezogene (z. B. Funktionalität, Zuverlässigkeit, Effizienz, Benutzbarkeit) und innere bzw. entwicklerbezogene, z. B. Übertragbarkeit, Änderbarkeit"
+   },
+   {
+    "id": "12.7.I2",
+    "text": "Prüfkriterien der Softwareergonomie: z. B. Aufgabenangemessenheit, Selbstbeschreibungsfähigkeit, Erwartungskonformität"
+   },
+   {
+    "id": "12.7.I3",
+    "text": "Bibliotheksklassen: z. B. für Listen, Elemente einer grafischen Benutzeroberfläche, Taktgeber, Methoden zur persistenten Datenspeicherung"
+   },
+   {
+    "id": "12.7.I4",
+    "text": "Entwurfs- bzw. Architekturmuster: Observer-Pattern, Model-View-Controller (MVC)"
+   },
+   {
+    "id": "12.7.I5",
+    "text": "Grundlagen der Projektplanung: Zielsetzung, Arbeitsteilung, Schnittstellen, Meilensteine"
+   },
+   {
+    "id": "12.7.I6",
+    "text": "Wasserfallmodell: Analyse, Entwurf, Implementierung, Test, Bewertung und Abnahme, Betrieb und Wartung"
+   },
+   {
+    "id": "12.7.I7",
+    "text": "agile Softwareentwicklung: agiles Manifest, agile Methoden (z. B. User Stories, Tasks, Project Board, Sprints, Retrospektive); iterativ inkrementelle Softwareentwicklung"
+   },
+   {
+    "id": "12.7.I8",
+    "text": "Testen: z. B. manuelles Überprüfen, automatisiertes Testen, Debuggen, Durchführen von Integrationstests"
+   },
+   {
+    "id": "12.7.I9",
+    "text": "Refaktorierung: z. B. Erhöhung von Lesbarkeit und Verständlichkeit, Vermeidung von Redundanz, Erweiterbarkeit"
+   },
+   {
+    "id": "12.7.I10",
+    "text": "Dokumentation: Projektdokumentation gemäß dem gewählten Vorgehensmodell, Dokumentation des Quellcodes"
+   }
+  ]
+ },
+ {
+  "id": "13.1",
+  "titel": "Internet der Dinge",
+  "stunden": "ca. 15 Std.",
+  "punkte": [
+   {
+    "id": "13.1.K1",
+    "text": "erläutern den Begriff Internet der Dinge (IoT, Internet of Things) und beschreiben Einsatzmöglichkeiten von IoT-Systemen, z. B. Smarthome."
+   },
+   {
+    "id": "13.1.K2",
+    "text": "entwickeln Anwendungen für eine Physical-Computing-Plattform, z. B. zur Erfassung von Messdaten mit Sensoren und zur Steuerung von Aktoren."
+   },
+   {
+    "id": "13.1.K3",
+    "text": "entwickeln im Team eine Client-Server-Anwendung in einem lokalen Netzwerk unter Verwendung einer Physical-Computing-Plattform, um Daten zu erfassen, zu verarbeiten, darzustellen und (persistent) zu speichern, z. B. mithilfe eines Datenbankservers. Dabei verwenden sie geeignete Protokolle."
+   },
+   {
+    "id": "13.1.K4",
+    "text": "analysieren IoT-Systeme, die auch außerhalb eines lokalen Netzwerks erreichbar sind, insbesondere im Hinblick auf mögliche Angriffsszenarien."
+   },
+   {
+    "id": "13.1.K5",
+    "text": "erweitern ihre entwickelte Client-Server-Anwendung zu einem einfachen IoT-System, auf das auch von außerhalb des lokalen Netzwerks zugegriffen werden kann, und ergreifen dabei Sicherheitsmaßnahmen zum Schutz vor möglichen Angriffen."
+   },
+   {
+    "id": "13.1.K6",
+    "text": "erläutern Chancen und Risiken des Internets der Dinge aus individueller und gesellschaftlicher Sicht. Dabei reflektieren sie insbesondere ihren eigenen Umgang mit IoT-Systemen."
+   },
+   {
+    "id": "13.1.I1",
+    "text": "Internet der Dinge (IoT, Internet of Things): u. a. Sensoren, Aktoren, Client, Server"
+   },
+   {
+    "id": "13.1.I2",
+    "text": "Sicherheitsmaßnahmen: organisatorisch (z. B. Richtlinien, Passwortregeln), technisch (z. B. Antivirensoftware, Firewall, Verschlüsselung, Sandbox), physisch, z. B. Zugangskontrolle"
+   }
+  ]
+ },
+ {
+  "id": "13.2",
+  "titel": "Künstliche Intelligenz",
+  "stunden": "ca. 34 Std.",
+  "punkte": [
+   {
+    "id": "13.2.K1",
+    "text": "erstellen eine Wissensbasis zu einem abgeschlossenen System der realen Welt (z. B. Stammbaum) durch die Angabe von Fakten und Regeln. Dabei verwenden sie auch rekursive Beschreibungen."
+   },
+   {
+    "id": "13.2.K2",
+    "text": "entwerfen Anfragen an eine Wissensbasis mithilfe eines Softwaresystems zur Lösung von Fragestellungen, z. B. Färbung von Landkarten, logische Rätsel."
+   },
+   {
+    "id": "13.2.K3",
+    "text": "untersuchen und beschreiben an Beispielen die Strategie der automatisierten Ableitung von Aussagen durch eine Inferenzmaschine."
+   },
+   {
+    "id": "13.2.K4",
+    "text": "erklären den prinzipiellen Aufbau eines künstlichen neuronalen Netzes, führen an einfachen Beispielen eine Forward Propagation zu gegebenen Eingabewerten durch und beschreiben die Zielsetzung der Fehlerrückführung."
+   },
+   {
+    "id": "13.2.K5",
+    "text": "analysieren unter Verwendung einer geeigneten Software den Einfluss von Trainingsdaten und Hyperparametern, insbesondere der Anzahl von Schichten und Neuronen, auf den Lernerfolg künstlicher neuronaler Netze."
+   },
+   {
+    "id": "13.2.K6",
+    "text": "beschreiben die Funktionsweise des k-Means-Algorithmus als Beispiel unüberwachten Lernens und implementieren diesen für ein Beispiel."
+   },
+   {
+    "id": "13.2.K7",
+    "text": "analysieren für verschiedene Eingabedaten die Ergebnisse, die der k-Means-Algorithmus in Abhängigkeit von k liefert."
+   },
+   {
+    "id": "13.2.K8",
+    "text": "erläutern die Grundprinzipien überwachten Lernens (supervised learning), unüberwachten Lernens (unsupervised learning) und bestärkenden Lernens (reinforcement learning)."
+   },
+   {
+    "id": "13.2.K9",
+    "text": "wenden ein maschinelles Lernverfahren auf eine Problemstellung an. Mithilfe geeigneter Softwaresysteme bereiten sie dabei je nach Verfahren Daten vor, variieren Parameter und interpretieren und bewerten ihre Ergebnisse."
+   },
+   {
+    "id": "13.2.K10",
+    "text": "nehmen zu aktuellen Einsatzmöglichkeiten des maschinellen Lernens (z. B. Gesichtserkennung, Clustering von Kundendaten zu Marketingzwecken) Stellung, indem sie Chancen und Risiken beschreiben und diese hinsichtlich individueller und gesellschaftlicher Verantwortung bewerten."
+   },
+   {
+    "id": "13.2.I1",
+    "text": "wissensbasiertes System: Wissensbasis (Prädikat, Fakt, Regel), Inferenzmaschine"
+   },
+   {
+    "id": "13.2.I2",
+    "text": "neuronales Netz: Ein-, Ausgabeschicht, verdeckte Schicht, Gewichte; Forward Propagation und Fehlerrückführung (Backpropagation), Kostenfunktion"
+   },
+   {
+    "id": "13.2.I3",
+    "text": "Clustering, k-Means-Algorithmus"
+   },
+   {
+    "id": "13.2.I4",
+    "text": "maschinelles Lernen: überwachtes Lernen (supervised learning), unüberwachtes Lernen (unsupervised learning), bestärkendes Lernen (reinforcement learning)"
+   },
+   {
+    "id": "13.2.I5",
+    "text": "ethische Fragen bei Künstlicher Intelligenz"
+   }
+  ]
+ },
+ {
+  "id": "13.3",
+  "titel": "Formale Sprachen und Automaten",
+  "stunden": "ca. 24 Std.",
+  "punkte": [
+   {
+    "id": "13.3.K1",
+    "text": "untersuchen formale Sprachen aus ihrem Alltag (z. B. Autokennzeichen, E-Mail-Adressen, Gleitkommazahlen) und formulieren Regeln, nach denen die Menge der Wörter der jeweiligen Sprache gebildet wird."
+   },
+   {
+    "id": "13.3.K2",
+    "text": "definieren Grammatiken zur Erzeugung formaler Sprachen. Für geeignete Grammatiken verwenden sie zur Notation der Produktionsregeln insbesondere die Erweiterte Backus-Naur-Form (EBNF) und Syntaxdiagramme."
+   },
+   {
+    "id": "13.3.K3",
+    "text": "entwerfen zum Erkennen regulärer Sprachen endliche Automaten."
+   },
+   {
+    "id": "13.3.K4",
+    "text": "implementieren deterministische endliche Automaten zur automatisierten Überprüfung der Zugehörigkeit von Wörtern zu einer regulären Sprache."
+   },
+   {
+    "id": "13.3.K5",
+    "text": "erläutern das Konzept des Nichtdeterminismus bei Automaten anhand geeigneter Beispiele."
+   },
+   {
+    "id": "13.3.K6",
+    "text": "erläutern anhand von Beispielen wie beliebig tief geschachtelten Klammerausdrücken, dass es Sprachen gibt, die nicht regulär sind. Damit wird ihnen bewusst, dass für die automatisierte Verarbeitung von nicht regulären Sprachen, wie z. B. höheren Programmiersprachen, das Modell des endlichen Automaten nicht ausreicht."
+   },
+   {
+    "id": "13.3.K7",
+    "text": "beschreiben das Modell der Turingmaschine und erläutern anhand von Beispielen ihre Funktionsweise bei der Erkennung von Sprachen."
+   },
+   {
+    "id": "13.3.K8",
+    "text": "entwerfen Turingmaschinen für einfache Beispiele Turing-erkennbarer Sprachen."
+   },
+   {
+    "id": "13.3.I1",
+    "text": "formale Sprache als Menge von Wörtern über einem Alphabet: Zeichen, Alphabet (Zeichenvorrat), Wort (Zeichenkette), Syntax, Semantik"
+   },
+   {
+    "id": "13.3.I2",
+    "text": "Grammatik: Terminal, Nichtterminal, Produktionsregel, Startsymbol"
+   },
+   {
+    "id": "13.3.I3",
+    "text": "Notation formaler Sprachen: u. a. Syntaxdiagramm und Erweiterte Backus-Naur-Form (EBNF)"
+   },
+   {
+    "id": "13.3.I4",
+    "text": "Ableitung eines Wortes einer formalen Sprache als Folge von Regelanwendungen; Ableitungsbaum"
+   },
+   {
+    "id": "13.3.I5",
+    "text": "endlicher Automat: Zustandsmenge, Eingabealphabet, Zustandsübergang, Startzustand, Endzustand, Fehlerzustand (Fangzustand); reguläre Sprache"
+   },
+   {
+    "id": "13.3.I6",
+    "text": "Automat: deterministisch, nichtdeterministisch"
+   },
+   {
+    "id": "13.3.I7",
+    "text": "Turingmaschine: Zustandsmenge, Eingabealphabet, Bandalphabet, Zustandsübergang, Konfiguration; Turing-erkennbare Sprache"
+   }
+  ]
+ },
+ {
+  "id": "13.4",
+  "titel": "Algorithmen, Komplexität und Berechenbarkeit",
+  "stunden": "ca. 32 Std.",
+  "punkte": [
+   {
+    "id": "13.4.K1",
+    "text": "erläutern den Begriff Turing-Berechenbarkeit und zeigen für einfache Funktionen (z. B. Inkrement einer Binärzahl, Summe binärer Zahlen) durch Angabe einer passenden Turingmaschine, dass diese Funktionen Turing-berechenbar sind. Sie präzisieren den Algorithmusbegriff und nennen die Äquivalenz verschiedener Berechnungsmodelle (Church-Turing-These)."
+   },
+   {
+    "id": "13.4.K2",
+    "text": "bewerten durch Zeitmessungen und Zählverfahren (z. B. Zählen der Aufrufe bei der Ausführung rekursiver Algorithmen, Zählen der zeitkritischen Anweisungen) den Laufzeitaufwand von Algorithmen."
+   },
+   {
+    "id": "13.4.K3",
+    "text": "beschreiben das asymptotische Laufzeitverhalten von Algorithmen unter Verwendung der Landau-Notation."
+   },
+   {
+    "id": "13.4.K4",
+    "text": "begründen, dass ein hoher Laufzeitaufwand sicherheitsrelevant sein kann, z. B. bei der Ermittlung eines Passworts mit dem Brute-Force-Verfahren."
+   },
+   {
+    "id": "13.4.K5",
+    "text": "entwerfen Algorithmen zur Lösung von Problemen und implementieren ausgewählte Beispiele. Dazu wenden sie geeignete Strategien an, wählen passende Datenstrukturen und nutzen ggf. die Möglichkeit, ein Problem auf ein anderes zurückzuführen (z. B. das SAT-Problem auf das Cliquenproblem); sie betrachten dabei auch Algorithmen, die Näherungslösungen liefern, z. B. zur Lösung des Handlungsreisendenproblems."
+   },
+   {
+    "id": "13.4.K6",
+    "text": "vergleichen und beurteilen Algorithmen zur Lösung eines Problems u. a. hinsichtlich des Laufzeitverhaltens und schätzen die Komplexität des betrachteten Problems ab."
+   },
+   {
+    "id": "13.4.K7",
+    "text": "beschreiben die Definition der Komplexitätsklassen P und NP sowie die Bedeutung der Fragestellung P≟NP, insbesondere für moderne Verschlüsselungsverfahren."
+   },
+   {
+    "id": "13.4.K8",
+    "text": "erläutern das Halteproblem als Beispiel für Probleme, die nicht berechenbar sind."
+   },
+   {
+    "id": "13.4.I1",
+    "text": "Berechenbarkeit: Turing-berechenbar, Algorithmus, Church-Turing-These"
+   },
+   {
+    "id": "13.4.I2",
+    "text": "Laufzeitaufwand von Algorithmen (linear, quadratisch als Beispiele für polynomiales Laufzeitverhalten, exponentiell, logarithmisch), Best Case, Average Case, Worst Case"
+   },
+   {
+    "id": "13.4.I3",
+    "text": "Algorithmen: u. a. die Sortieralgorithmen Bubblesort, Mergesort"
+   },
+   {
+    "id": "13.4.I4",
+    "text": "Landausche O-Notation"
+   },
+   {
+    "id": "13.4.I5",
+    "text": "Lösungsstrategien: Brute-Force, Greedy, Divide and Conquer, Zurückführen auf ein bereits gelöstes Problem"
+   },
+   {
+    "id": "13.4.I6",
+    "text": "Probleme: Sortierproblem, SAT-Problem, Handlungsreisendenproblem, Rucksackproblem, Cliquenproblem"
+   },
+   {
+    "id": "13.4.I7",
+    "text": "Komplexität von Problemen, Komplexität von Algorithmen"
+   },
+   {
+    "id": "13.4.I8",
+    "text": "Mengen P und NP"
+   },
+   {
+    "id": "13.4.I9",
+    "text": "Halteproblem"
+   }
+  ]
+ }
+]

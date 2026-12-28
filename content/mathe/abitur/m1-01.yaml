@@ -1,0 +1,20 @@
+id: m1-01
+satz: 1
+bereich: Analysis
+gruppe: A1
+titel: Produkt mit e-Funktion
+einleitung: |
+  Gegeben ist $f(x) = (x - 2) \cdot e^x$ mit $D_f = \mathbb{R}$.
+teile:
+- nr: a
+  text: |
+    Bestimme die Nullstelle von $f$ sowie Lage und Art des Extrempunkts.
+  be: 3
+  loesung: |
+    Nullstelle $x = 2$, weil $e^x \ne 0$ (1 BE). $f'(x) = e^x + (x-2)e^x = (x-1)e^x$ (1 BE). Bei $x = 1$ Wechsel von − nach +: Tiefpunkt $(1 \mid -e)$ (1 BE).
+- nr: b
+  text: |
+    Zeige, dass $F(x) = (x - 3)e^x$ eine Stammfunktion von $f$ ist, und berechne $\int_2^3 f(x)\,dx$.
+  be: 2
+  loesung: |
+    $F'(x) = e^x + (x - 3)e^x = (x-2)e^x$ (1 BE). $F(3) - F(2) = 0 - (-e^2) = e^2$ (1 BE).

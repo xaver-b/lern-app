@@ -1,0 +1,294 @@
+titel: Sprechen, Zuhören, Medien
+kurz: Vortrag, Diskussion, Kolloquium, Meinungsbildung im Netz
+lernbereich: D.1-3
+vis:
+- id: redeanalyse
+  titel: 'Rede: Stimme und Pausen'
+  lp: [D.1-2.K1, D.1-2.K4]
+- id: quellencheck
+  titel: Quellencheck
+  lp: [D.2-4.K1, D.1-3.K3]
+glossar:
+- [Debatte, Geregelte Auseinandersetzung über eine Entscheidungsfrage mit festen Rollen und Zeiten.]
+- [Moderation, 'Leitung eines Gesprächs: Ziel klären, Wort erteilen, zusammenfassen, fair bleiben.']
+- [Aktives Zuhören, Aufmerksames Zuhören mit Rückfragen und Wiedergabe in eigenen Worten.]
+- [Filterblase, 'Folge personalisierter Auswahl: Man sieht überwiegend, was zum bisherigen Verhalten passt. Wie stark sie wirkt, ist umstritten.']
+- [Echokammer, 'Gruppe, in der sich gleiche Meinungen gegenseitig bestätigen.']
+- [Algorithmus (Medien), 'Rechenvorschrift, nach der eine Plattform Inhalte auswählt und ordnet, meist nach erwarteter Aufmerksamkeit.']
+- [Desinformation, Absichtlich verbreitete falsche oder irreführende Information.]
+- [Deepfake, 'Mit KI erzeugtes oder verändertes Bild, Video oder Tonstück, das echt wirken soll.']
+- [Bestätigungsfehler, 'Neigung, Informationen zu bevorzugen, die zur eigenen Meinung passen.']
+- [Kolloquium, Mündliche Abiturprüfung in Bayern mit Vortrag und Gespräch.]
+karten:
+- - Aufbau einer Rede?
+  - Einstieg mit Anlass, These, Hauptteil mit wenigen starken Argumenten, Einwand, Appell
+- - Fünf Regeln für Folien?
+  - Wenig Text, große Schrift, ein Gedanke pro Folie, Bild mit Funktion, Quelle angeben
+- - Regeln eines demokratischen Diskurses?
+  - Ausreden lassen, Gründe geben, Person achten, sich korrigieren lassen, Regeln gelten für alle
+- - Wie gibst du gute Rückmeldung?
+  - Beobachtung nennen, Wirkung beschreiben, konkreten Vorschlag machen
+- - Wie notierst du beim Zuhören?
+  - Gliederung und Stichworte statt ganzer Sätze, eigene Fragen getrennt am Rand
+- - Vier Fragen beim Prüfen einer Quelle?
+  - Wer steckt dahinter? Welche Belege? Was sagen andere? Wie aktuell?
+- - Was ist seitliches Lesen?
+  - Man verlässt die Seite und prüft an anderer Stelle, was über Anbieter und Behauptung bekannt ist.
+- - Vorteil und Problem sozialer Medien für die Demokratie?
+  - Viele kommen zu Wort und können sich organisieren. Zugleich verbreiten sich Empörung und Falsches schnell.
+- - Fünf Elemente der Filmsprache?
+  - Einstellungsgröße, Perspektive, Bewegung, Schnitt, Ton
+- - Froschperspektive und Vogelperspektive?
+  - 'Von unten: mächtig, bedrohlich. Von oben: klein, ausgeliefert, Überblick. Es kommt auf den Zusammenhang an.'
+- - Diegetischer und nicht-diegetischer Ton?
+  - Ton aus der erzählten Welt oder von außen dazugelegt, zum Beispiel Filmmusik
+- - Wie begegnest du Killerphrasen?
+  - Benennen, nachfragen, zur Sache zurückführen
+quiz:
+- t: mc
+  f: 'In einer Diskussion sagt jemand: „Davon verstehst du nichts.“ Welche Reaktion ist am besten?'
+  o:
+  - „Welchen Punkt hältst du für falsch?“
+  - „Du noch weniger!“
+  - schweigend gehen
+  - lauter werden
+  r: 0
+  e: Die Frage führt zur Sache zurück und zwingt zur Begründung.
+- t: mc
+  f: Ein Video zeigt einen Politiker mit einer schockierenden Aussage. Was tust du zuerst?
+  o:
+  - nach der Originalaufnahme und Berichten anderer Medien suchen
+  - sofort teilen
+  - nur die Zahl der Likes prüfen
+  - die Kommentare lesen und glauben
+  r: 0
+  e: Hohe Verbreitung ist kein Beleg.
+- t: mc
+  f: Was gehört zu gutem Vortragen eines Gedichts?
+  o:
+  - sinnvolle Pausen
+  - Betonung nach Bedeutung
+  - Leiern am Versende
+  - Tempowechsel mit Funktion
+  r: [0, 1, 3]
+  e: Über Enjambements spricht man in der Regel hinweg.
+- t: luecke
+  f: Ergänze.
+  text: Wenn Nachrichten danach ausgewählt werden, was wir anklicken, kann {0} entstehen. In {1} bestätigen sich Gleichgesinnte. Der eigene {2} verstärkt beides.
+  luecken:
+  - o:
+    - eine Filterblase
+    - ein Kanon
+    r: 0
+  - o:
+    - einer Echokammer
+    - einem Kolloquium
+    r: 0
+  - o:
+    - Bestätigungsfehler
+    - Sprechakt
+    r: 0
+  e: Technik, Gruppe und Psychologie wirken zusammen.
+- t: sortieren
+  f: Ordne eine Rede.
+  schritte:
+  - Anlass und Aufmerksamkeit
+  - These
+  - stärkste Gründe mit Beispiel
+  - Einwand aufnehmen
+  - Appell
+  e: Eine gute Rede endet mit dem, was das Publikum tun soll.
+- t: fehler
+  f: Welcher Moderationssatz ist unpassend?
+  schritte:
+  - „Ich fasse die zwei Positionen zusammen.“
+  - „Frau Demir war als Nächste dran.“
+  - „Der Vorschlag von Tom ist natürlich der einzig vernünftige.“
+  - „Können Sie das an einem Beispiel zeigen?“
+  r: 2
+  e: Wer moderiert, ergreift nicht Partei.
+- t: mc
+  f: Warum wirken Pausen?
+  o:
+  - Sie geben Zeit zum Verstehen und heben das Folgende hervor.
+  - Sie zeigen Unsicherheit und sind zu vermeiden.
+  - Sie verlängern die Redezeit.
+  - Sie ersetzen Argumente.
+  r: 0
+  e: Ungeübte halten Pausen für viel länger, als sie sind.
+- t: mc
+  f: Eine Webseite nennt keinen Verantwortlichen und zitiert „eine Studie“ ohne Titel. Wie bewertest du sie?
+  o:
+  - als nicht verlässlich, solange Belege fehlen
+  - als neutral
+  - als wissenschaftlich
+  - als amtlich
+  r: 0
+  e: In Deutschland ist ein Impressum meist Pflicht, sein Fehlen ist ein Warnzeichen.
+- t: mc
+  f: Eine Figur steht klein am Rand einer riesigen leeren Halle. Was bewirkt die Totale?
+  o:
+  - Sie zeigt Einsamkeit und Ohnmacht.
+  - Sie zeigt Gesichtsausdruck genau.
+  - Sie verkürzt die Zeit.
+  - Sie ersetzt den Ton.
+  r: 0
+  e: Einstellungsgröße ist ein Deutungsangebot, wie eine Metapher im Text.
+- t: mc
+  f: Was ist in einer Debatte die richtige Form der Streitfrage?
+  o:
+  - „Soll die Schule um 9 Uhr beginnen?“
+  - „Wie findet ihr Schule?“
+  - „Was ist Zeit?“
+  - „Warum ist früher Beginn schlecht?“
+  r: 0
+  e: Sie muss mit Ja oder Nein entscheidbar sein und darf die Antwort nicht vorgeben.
+aufgaben:
+- n: leicht
+  titel: Ein Gedicht vortragen
+  lp: [D.1-2.K1, D.1-1.K2]
+  text: |
+    Bereite Goethes „Ein gleiches“ (siehe Thema Interpretieren) zum Vortrag vor. Markiere Pausen (|), lange Pausen (||) und Betonungen. Begründe drei Entscheidungen. Nimm dich dann auf und höre dir selbst zu.
+  tipps:
+  - Wo ist ein Satz zu Ende, wo nur ein Vers?
+  loesung: |
+    Beispiel: *Über **allen** Gipfeln ist **Ruh**, || in allen **Wipfeln** spürest du kaum einen **Hauch**; || die **Vögelein** schweigen im Walde. || Warte nur, | **balde** | ruhest **du** | auch. ||*
+
+    Begründung: Zwischen „Gipfeln“ und „Ist Ruh“ keine Pause, weil der Satz weitergeht. Nach „Ruh“ eine lange, damit die Ruhe hörbar wird. „balde“ für sich: ein kleiner Aufschub, der den letzten Satz vorbereitet. Das zweite „du“ wird betont, weil der Mensch nun in die Natur einbezogen wird. Stimme zum Schluss leiser und langsamer.
+- n: leicht
+  titel: Rückmeldung verbessern
+  lp: [D.1-1.K1, D.1-3.K2]
+  text: |
+    Verbessere: a) „War langweilig.“ b) „Du hast schlecht gesprochen.“ c) „Super, alles toll!“
+  tipps:
+  - Beobachtung, Wirkung, Vorschlag
+  loesung: |
+    a) „Du hast die ersten fünf Minuten nur abgelesen. Ich bin dabei ausgestiegen. Mit deinem Beispiel vom Ende als Einstieg hättest du mich sofort gehabt.“
+
+    b) „Du hast sehr schnell gesprochen, bei den Zahlen kam ich nicht mit. Eine Pause nach jeder Zahl würde helfen.“
+
+    c) „Dein Vergleich mit dem Uhrwerk hat mir den Aufbau klargemacht. Behalte ihn. Offen blieb mir, woher die Zahl auf Folie 3 stammt.“
+
+    Auch Lob braucht eine Beobachtung, sonst lernt man nichts daraus.
+- n: mittel
+  titel: Diskussion auswerten
+  lp: [D.1-1.K1, D.1-3.K1, D.1-3.K2]
+  text: |
+    ```quelle
+    **Moderatorin:** Sollen Klassenchats verboten werden? Herr Arnold.
+    **Arnold:** Ganz klar ja. Bei uns haben Kinder nachts 200 Nachrichten bekommen.
+    **Yilmaz:** Das kenne ich. Aber ein Verbot …
+    **Arnold:** Entschuldigung, Sie haben ja keine Kinder.
+    **Yilmaz:** … ein Verbot verlagert den Chat nur. Dann sieht ihn niemand mehr.
+    **Arnold:** Mit dem Argument können wir auch den Diebstahl erlauben.
+    **Moderatorin:** Herr Arnold, Frau Yilmaz hatte das Wort. Frau Yilmaz, was schlagen Sie stattdessen vor?
+
+    *(erfundenes Gespräch, für diese App geschrieben)*
+    ```
+
+    a) Bewerte das Gesprächsverhalten der drei.
+
+    b) Prüfe Arnolds zweites Argument.
+
+    c) Formuliere eine faire und starke Fassung von Arnolds Position.
+  tipps:
+  - Unterbrechung, Person, Analogie
+  loesung: |
+    a) Arnold beginnt mit einer klaren These und einem Beispiel, unterbricht dann und greift die Person an. Yilmaz erkennt sein Beispiel an („Das kenne ich“), führt ihren Satz ruhig zu Ende und bleibt bei der Sache. Die Moderatorin stellt das Rederecht wieder her und fragt lösungsorientiert, ohne zu werten. Sie hätte auch den persönlichen Angriff benennen können.
+
+    b) Er vergleicht Chats mit Diebstahl. Die Analogie hinkt: Diebstahl ist immer Unrecht, ein Chat nur bei Missbrauch. Richtig daran ist, dass schlechte Durchsetzbarkeit allein kein Grund gegen ein Verbot ist.
+
+    c) „Ein Verbot wird nicht jeden Chat verhindern, da haben Sie recht. Es nimmt aber den Druck, dabei sein zu müssen, weil niemand etwas Offizielles verpasst. Für Hausaufgaben gibt es andere Wege.“
+- n: mittel
+  titel: Eine kurze Rede schreiben
+  lp: [D.1-2.K2, D.1-2.K3, D.1-2.K4]
+  text: |
+    Du sprichst bei der Abiturfeier drei Minuten zum Thema „Was wir voneinander gelernt haben“. Schreibe die Rede (etwa 330 Wörter) oder den Anfang und Schluss ausführlich. Notiere Regie für Stimme, Pause und ein mögliches Bild.
+  tipps:
+  - Ein Leitbild statt vieler Sprüche
+  - Kurze Sätze für das Ohr
+  loesung: |
+    **Beispiel (Anfang):** *„Im ersten Jahr saß neben mir jemand, der jeden Morgen fragte: Hast du einen Stift? | Jeden Morgen. Zwei Jahre lang. | Ich habe ihn dafür gehasst. || Heute weiß ich: Er hatte einen. (Stimme senken) Er wusste nur nicht, wie man sonst ein Gespräch anfängt.“*
+
+    **Mitte:** drei kurze Beobachtungen, die am Stift hängen: ausleihen, zurückgeben, nicht zurückgeben. Dank an Lehrkräfte und Familien mit einem genauen Beispiel statt „für alles“.
+
+    **Beispiel (Schluss):** *„Wir gehen jetzt an Orte, an denen uns niemand kennt. | Da werden wir sitzen und nicht wissen, wie man anfängt. || Dann fragt nach einem Stift.“* (Stift hochhalten, Pause, abgehen)
+
+    **Bild:** ein einzelnes Foto eines zerkauten Stifts, erst am Ende. Begründung: Ein Gegenstand hält die Rede zusammen, Wiederholung („jeden Morgen“) schafft Rhythmus, die Pause vor der Pointe Spannung. Kein Text auf der Folie, damit alle zuhören.
+- n: mittel
+  titel: Mitschrift anlegen
+  lp: [D.3-1.K3, D.1-1.K1, D.1-1.K2]
+  text: |
+    Lass dir den Text vorlesen (Vorlesefunktion oder eine zweite Person) und schreib mit. Schau erst danach auf den Text.
+
+    > „Wir reden heute über Hörspiele. Drei Dinge unterscheiden sie vom Buch. Erstens die Stimme: Sie legt fest, wie alt oder müde eine Figur klingt. Im Buch entscheidet das jeder selbst. Zweitens das Geräusch. Eine knarrende Tür ersetzt eine halbe Seite Beschreibung. Drittens, und das wird oft vergessen, die Stille. Eine Pause im Hörspiel ist nie leer, wir warten ja auf etwas. Mein Fazit: Das Hörspiel nimmt uns Bilder nicht ab, es nimmt uns nur die Stimmen ab.“
+    > *(für diese App geschrieben)*
+
+    a) Fertige eine Mitschrift mit Thema, Gliederung, Abkürzungen und Fazit an. b) Notiere eine Rückfrage. c) Untersuche, wie der Vortrag das Zuhören erleichtert.
+  tipps:
+  - Zahlwörter wie „Erstens“ sind Wegweiser.
+  - Schreib keine ganzen Sätze.
+  loesung: |
+    a) Zum Beispiel:
+
+    | Thema: Hörspiel ↔ Buch | Notiz |
+    |---|---|
+    | 1 Stimme | legt Alter, Stimmung fest; Buch: Leser entscheidet |
+    | 2 Geräusch | ersetzt Beschr. (Bsp. Tür) |
+    | 3 Stille (!) | Pause = Spannung, wir warten |
+    | **Fazit** | nimmt Stimmen ab, nicht Bilder |
+
+    Rechts bleibt Rand für Fragen. Pfeile und Zeichen sparen Zeit, aber benutze immer dieselben.
+
+    b) „Gibt Musik nicht doch Bilder vor?“ Oder: „Gilt das auch für Hörbücher mit nur einer Stimme?“
+
+    c) Ankündigung der Zahl („Drei Dinge“), Gliederungswörter, je ein kurzes Beispiel, eine hervorgehobene Stelle („das wird oft vergessen“), ein klares Fazit. Kurze Sätze helfen, weil man beim Hören nicht zurückblättern kann.
+- n: abitur
+  titel: Meinungsbildung im Netz
+  lp: [D.1-3.K3, D.2-4.K1, D.2-4.K2, D.3-2.K6]
+  text: |
+    ```quelle
+    **M 1** (erfundener Zeitungskommentar) „Früher entschieden wenige Redaktionen, was wichtig ist. Heute entscheidet eine Formel, und sie kennt nur eine Frage: Bleibst du noch?“
+
+    **M 2** (erfundene Stellungnahme) „Unsere Empfehlungen zeigen, was Menschen interessiert. Wir schreiben niemandem etwas vor.“
+
+    **M 3** (erfundener Erfahrungsbericht) „Ohne das Netz hätte niemand von der Schließung unseres Krankenhauses erfahren. In einer Woche waren wir viertausend.“
+    ```
+
+    Erörtern Sie, ob soziale Medien die demokratische Meinungsbildung eher fördern oder gefährden. Nutzen Sie die Materialien und eigenes Wissen.
+  tipps:
+  - 'Beide Seiten: Zugang und Auswahl'
+  - Stimmt der Satz aus M 2 wirklich?
+  - Unterscheide Technik, Geschäftsmodell und Nutzung.
+  loesung: |
+    **Fördernd:** Jede und jeder kann veröffentlichen, die Macht einzelner Redaktionen sinkt (M 1, erster Satz). Betroffene organisieren sich schnell (M 3). Vielfalt der Stimmen, direkte Nachfrage bei Politikern, Aufdecken von Missständen.
+
+    **Gefährdend:** Auswahl nach Verweildauer belohnt Empörung und Zuspitzung (M 1). Falsches verbreitet sich ohne Prüfung, Deepfakes untergraben Vertrauen auch in echte Aufnahmen. Hass verdrängt Menschen aus der Debatte. Steuerung und bezahlte Kampagnen bleiben unsichtbar.
+
+    **Prüfung von M 2:** „Zeigen, was interessiert“ klingt neutral. Interesse wird aber am Klick gemessen, nicht an Bedeutung. Auch eine Auswahl ohne Vorschrift lenkt (Agenda-Setting). Der Text verschweigt das wirtschaftliche Interesse.
+
+    **Einschränkung:** Filterblasen sind nach der Forschung weniger dicht als oft behauptet, viele Menschen nutzen mehrere Quellen. Auch frühere Medien waren einseitig. Nicht das Netz, sondern seine Regeln und unser Umgang entscheiden.
+
+    **Ergebnis:** Soziale Medien erweitern den Zugang zur Öffentlichkeit und schwächen gemeinsame Maßstäbe. Nötig sind Transparenz der Auswahl, starke unabhängige Medien und Nutzer, die prüfen, bevor sie teilen.
+- n: abitur
+  titel: Kolloquium vorbereiten
+  lp: [D.1-3.K2, D.1-2.K2, D.2-2.K10, D.2-4.K3]
+  text: |
+    **Übung für die mündliche Prüfung.** Im Kolloquium bereitest du dich etwa 30 Minuten vor, trägst dann ungefähr 10 Minuten vor und führst darüber ein Gespräch. Danach geht es etwa 15 Minuten um zwei weitere Ausbildungsabschnitte.
+
+    Aufgabe: „Großstadt in der Literatur der Moderne“. Text: Alfred Wolfenstein, „Städter“ (siehe Thema Interpretieren).
+
+    a) Erstelle einen Stichwortzettel für den Vortrag.
+
+    b) Notiere drei wahrscheinliche Nachfragen mit Antworten.
+
+    c) Vergleiche mit einer Einstellung eines Films: Die Kamera fährt an hundert erleuchteten Fenstern vorbei, in jedem sitzt ein einzelner Mensch. Dazu nur Straßenlärm.
+  tipps:
+  - Stichwörter, keine Sätze
+  - Kernaussage in den ersten zwei Minuten
+  loesung: |
+    **a)** *1 Kernaussage:* Nähe ohne Begegnung. *2 Kontext:* 1914, Expressionismus, Wachstum der Städte. *3 Aufbau:* Sonett, Quartette außen, Terzette innen, Wende V. 12. *4 Mittel:* „dicht“, Personifikation der Häuser, Verdinglichung der Leute, Enjambements. *5 Schluss:* „alleine“. *6 Vergleich:* Heym, „Der Gott der Stadt“: Masse und Mythos statt Einzelner. *7 Ausblick:* heute.
+
+    **b)** *Warum ein Sonett?* Strenge Form gegen chaotische Erfahrung, sie wirkt wie die enge Bauweise. *Ist das Gedicht nur negativ?* Ja, überwiegend. Gemeinsam ist den Menschen immerhin, dass „ein jeder“ so fühlt. Der Leser erkennt sich wieder. *Gibt es andere Stadtbilder?* Ja, etwa die Neue Sachlichkeit mit Tempo und Vergnügen oder Storms Heimatstadt.
+
+    **c)** Die seitliche Fahrt reiht Bilder wie der Reihungsstil. Jedes Fenster ist ein Rahmen im Rahmen und trennt wie Wolfensteins „Höhle“. Fehlende Musik verweigert Trost, der Lärm bleibt außen. Unterschied: Der Film zeigt nur Außenansichten, das Gedicht lässt im „ich“ das Innere sprechen.

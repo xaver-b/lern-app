@@ -1,0 +1,17 @@
+import java.util.ArrayList;
+
+public class Thermometer {
+  private double temperatur = 20.0;
+  private ArrayList<Beobachter> beobachter = new ArrayList<>();
+
+  public void anmelden(Beobachter b) {
+  }
+
+  public void abmelden(Beobachter b) {
+  }
+
+  /** Benachrichtigt alle Beobachter, aber nur wenn sich der Wert ändert. */
+  public void temperaturSetzen(double neu) {
+    temperatur = neu;
+  }
+}

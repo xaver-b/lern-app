@@ -1,0 +1,81 @@
+id: d1-01
+satz: 1
+bereich: Interpretieren
+gruppe: alle
+titel: 'Aufgabe I: Dämmerung in zwei Epochen'
+einleitung: |
+  ```gedicht
+  # Text A: Zwielicht | Joseph von Eichendorff, 1815
+  Dämmrung will die Flügel spreiten,
+  Schaurig rühren sich die Bäume,
+  Wolken ziehn wie schwere Träume –
+  Was will dieses Graun bedeuten?
+
+  Hast ein Reh du, lieb vor andern,
+  Laß es nicht alleine grasen,
+  Jäger ziehn im Wald und blasen,
+  Stimmen hin und wieder wandern.
+
+  Hast du einen Freund hienieden,
+  Trau ihm nicht zu dieser Stunde,
+  Freundlich wohl mit Aug und Munde,
+  Sinnt er Krieg im tück'schen Frieden.
+
+  Was heut müde gehet unter,
+  Hebt sich morgen neugeboren.
+  Manches bleibt in Nacht verloren –
+  Hüte dich, bleib wach und munter!
+  ```
+
+  ```gedicht
+  # Text B: Die Dämmerung | Alfred Lichtenstein, 1911
+  Ein dicker Junge spielt mit einem Teich.
+  Der Wind hat sich in einem Baum gefangen.
+  Der Himmel sieht verbummelt aus und bleich,
+  Als wäre ihm die Schminke ausgegangen.
+
+  Auf lange Krücken schief herabgebückt
+  Und schwatzend kriechen auf dem Feld zwei Lahme.
+  Ein blonder Dichter wird vielleicht verrückt.
+  Ein Pferdchen stolpert über eine Dame.
+
+  An einem Fenster klebt ein fetter Mann.
+  Ein Jüngling will ein weiches Weib besuchen.
+  Ein grauer Clown zieht sich die Stiefel an.
+  Ein Kinderwagen schreit und Hunde fluchen.
+  ```
+
+  *Eichendorffs Gedicht steht in seinem Roman „Ahnung und Gegenwart“.*
+teile:
+- nr: a
+  text: |
+    Interpretieren Sie Text A.
+  be: 70
+  loesung: |
+    **Verstehen und Deuten (etwa 45 BE)**
+
+    *Einleitung und Hypothese (6 BE):* Naturgedicht der Romantik. Mögliche Hypothese: Das Gedicht gestaltet die Dämmerung als Zwischenzeit, in der Vertrautes seine Verlässlichkeit verliert, und zeigt so die bedrohte Seite der romantischen Welt.
+
+    *Aufbau (8 BE):* Strophe 1 entwirft ein unheimliches Naturbild und endet mit einer Frage. Strophe 2 und 3 antworten nicht, sondern warnen: erst vor Gefahr für das Geliebte (Reh, Jäger), dann vor dem Verrat des Freundes. Strophe 4 spannt den Bogen zum Kreislauf von Nacht und Morgen, schränkt ihn ein und schließt mit einem Appell. Bewegung: Natur, Liebe, Freundschaft, eigenes Leben.
+
+    *Sprache und Bilder (20 BE):* Die Dämmerung ist personifiziert als großer Vogel („will die Flügel spreiten“), „will“ deutet eine Absicht an. Bäume „rühren sich“ ohne genannten Grund. Der Vergleich „wie schwere Träume“ verbindet Außen und Innen. „Graun“ ist doppeldeutig: Farbe und Grauen. „Zwielicht“ enthält „zwei“ und erinnert an Zwietracht. Das Reh steht für Verletzliches, vielleicht eine Geliebte. Jäger, Wald und Hörnerklang sind sonst freundliche romantische Motive, hier klingen sie bedrohlich, die Stimmen haben keinen Ort („hin und wieder“). Strophe 3 häuft Gegensätze: „Freund“ und „Trau ihm nicht“, „Freundlich“ und „Krieg“, das Oxymoron vom „tück'schen Frieden“. Bedingungssätze ohne „wenn“ und Imperative wenden sich an ein „du“, das auch Selbstanrede sein kann. In Strophe 4 weckt „neugeboren“ Hoffnung, „Manches bleibt in Nacht verloren“ nimmt sie teilweise zurück. Der Gedankenstrich hält inne, dann folgt der letzte Aufruf.
+
+    *Form (6 BE):* vier volksliedhafte Strophen, vierhebiger Trochäus, umarmender Reim, durchgehend weibliche Kadenzen. Der Reim schließt die mittleren Verse ein, der fallende Rhythmus drängt. Schlichte Form und Verunsicherung stehen in Spannung.
+
+    *Einordnung (5 BE):* Romantik mit ihrer dunklen Seite, Gefährdung des Subjekts. Hintergrund können die unsicheren Jahre der napoleonischen Zeit sein. Religiöse Deutung: Wachsamkeit („bleib wach“) als christliche Mahnung.
+
+    **Darstellung (etwa 25 BE):** klare Gliederung nach Aspekten, genaue Belege, Fachbegriffe, Sprache und Richtigkeit.
+- nr: b
+  text: |
+    Vergleichen Sie, wie die Dämmerung in den beiden Texten gestaltet und gedeutet wird. Beziehen Sie den jeweiligen Epochenhintergrund ein.
+  be: 30
+  loesung: |
+    **Inhaltliche Leistung (etwa 21 BE)**
+
+    *Gemeinsam (5 BE):* Übergangszeit, in der Ordnungen unsicher werden, Personifikation der Natur, regelmäßige Strophen mit Reim.
+
+    *Unterschiede (12 BE):* **Wahrnehmung:** Bei Eichendorff fügt sich alles zu einer Stimmung, ein Sprecher sucht Bedeutung („Was will dieses Graun bedeuten?“). Bei Lichtenstein stehen Bilder unverbunden nebeneinander (Reihungsstil), niemand fragt nach dem Sinn. **Natur:** dort geheimnisvoll und beseelt, hier lächerlich geworden: Dem Himmel ist „die Schminke ausgegangen“. **Menschen:** dort ein „du“, das gewarnt wird, hier Typen mit unbestimmtem Artikel („Ein dicker Junge“, „ein fetter Mann“), Dinge handeln („Ein Kinderwagen schreit“), Größen- und Machtverhältnisse kippen („Ein Pferdchen stolpert über eine Dame“). **Ton:** Ernst und Mahnung gegen Groteske und Kälte. **Schluss:** Appell mit Hoffnung gegen Lärm ohne Lösung.
+
+    *Epochen (4 BE):* Die Romantik rechnet noch mit einem Sinn hinter den Erscheinungen, auch wenn er bedrohlich ist. Der frühe Expressionismus zeigt eine zerfallene Welt und das Ende des ordnenden Ichs (Großstadtwahrnehmung, Vorkriegszeit).
+
+    **Darstellung (etwa 9 BE):** Vergleich nach Kriterien, nicht nacheinander, sprachliche Richtigkeit.

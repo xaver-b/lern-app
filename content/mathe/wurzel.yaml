@@ -1,0 +1,235 @@
+titel: Umkehrfunktion und Wurzelfunktion
+kurz: Umkehrbarkeit, Potenzen mit rationalen Exponenten, Wurzelfunktionen untersuchen
+lernbereich: 12.4-2
+vis:
+- id: umkehr
+  titel: Funktion und Umkehrfunktion
+  lp: [12.4-2.K1]
+glossar:
+- [Umkehrfunktion, '$f^{-1}$ ordnet jedem Funktionswert $f(x)$ wieder $x$ zu. Gibt es nur, wenn $f$ umkehrbar ist.']
+- [Umkehrbar, 'Jeder Funktionswert kommt genau einmal vor. Hinreichend: strenge Monotonie auf einem Intervall.']
+- [Radikand, 'Term unter der Wurzel, muss mindestens 0 sein.']
+karten:
+- - Wann ist eine Funktion auf einem Intervall sicher umkehrbar?
+  - Wenn sie dort streng monoton ist.
+- - Wie entsteht der Graph der Umkehrfunktion?
+  - Durch Spiegeln an der Geraden $y = x$ (gleiche Einheiten auf den Achsen).
+- - Was passiert mit Definitions- und Wertemenge?
+  - 'Sie tauschen: $D_{f^{-1}} = W_f$, $W_{f^{-1}} = D_f$.'
+- - Wie bestimmt man den Term der Umkehrfunktion?
+  - $y = f(x)$ nach $x$ auflösen, dann $x$ und $y$ vertauschen.
+- - Umkehrfunktion von $x^2$ auf $\mathbb{R}_0^+$?
+  - $\sqrt{x}$ mit $D = \mathbb{R}_0^+$
+- - Ableitung von $\sqrt{x}$?
+  - $\frac{1}{2\sqrt{x}}$ für $x > 0$
+- - Ableitung von $\sqrt{v(x)}$?
+  - $\frac{v'(x)}{2\sqrt{v(x)}}$
+- - Ableitung von $x^r$ für rationales $r$?
+  - $r \cdot x^{r-1}$ (für $x > 0$)
+- - $\sqrt[3]{x^2}$ als Potenz?
+  - $x^{\frac{2}{3}}$ für $x \ge 0$
+- - Was ist mit der Tangente an $\sqrt{x}$ im Punkt $(0 \mid 0)$?
+  - Sie ist senkrecht. $f'(x) \to +\infty$ für $x \to 0^+$, $f$ ist bei 0 nicht differenzierbar.
+- - Warum muss man beim Quadrieren einer Gleichung die Probe machen?
+  - Quadrieren kann zusätzliche, falsche Lösungen erzeugen.
+quiz:
+- t: mc
+  f: Welche Definitionsmenge hat $f(x) = \sqrt{6 - 2x}$?
+  o:
+  - $]-\infty; 3]$
+  - $[3; +\infty[$
+  - $]-\infty; 3[$
+  - $\mathbb{R}\setminus\{3\}$
+  r: 0
+  e: $6 - 2x \ge 0$ bedeutet $x \le 3$. Die Grenze gehört dazu.
+- t: mc
+  f: Welche Umkehrfunktion hat $f(x) = 2x - 6$?
+  o:
+  - $f^{-1}(x) = \frac{1}{2}x + 3$
+  - $f^{-1}(x) = \frac{1}{2x - 6}$
+  - $f^{-1}(x) = -2x + 6$
+  - $f^{-1}(x) = \frac{1}{2}x + 6$
+  r: 0
+  e: $y = 2x - 6$, $x = \frac{y + 6}{2} = \frac{1}{2}y + 3$.
+- t: eingabe
+  f: Der Punkt $(2 \mid 7)$ liegt auf $G_f$. Welcher Punkt liegt auf dem Graphen von $f^{-1}$? Schreibe in der Form a|b
+  antwort:
+  - 7|2
+  - 7 | 2
+  - (7|2)
+  e: Spiegeln an $y = x$ vertauscht die Koordinaten.
+- t: mc
+  f: Welche Ableitung hat $f(x) = \sqrt{3x + 1}$?
+  o:
+  - $\frac{3}{2\sqrt{3x+1}}$
+  - $\frac{1}{2\sqrt{3x+1}}$
+  - $\frac{3}{\sqrt{3x+1}}$
+  - $\frac{1}{2\sqrt{3}}$
+  r: 0
+  e: 'Kettenregel: innere Ableitung 3.'
+- t: mc
+  f: Welche Funktionen sind auf ihrer angegebenen Definitionsmenge umkehrbar?
+  o:
+  - $x^3$ auf $\mathbb{R}$
+  - $x^2$ auf $\mathbb{R}$
+  - $x^2$ auf $]-\infty; 0]$
+  - $e^x$ auf $\mathbb{R}$
+  - $\sin x$ auf $\mathbb{R}$
+  r: [0, 2, 3]
+  e: $x^2$ und $\sin x$ nehmen auf $\mathbb{R}$ Werte mehrfach an.
+- t: fehler
+  f: Löse $\sqrt{x + 2} = x$. Wo ist der Fehler?
+  schritte:
+  - $x + 2 = x^2$
+  - $x^2 - x - 2 = 0$
+  - $x = 2$ oder $x = -1$
+  - Beide Werte sind Lösungen.
+  r: 3
+  e: 'Probe: $\sqrt{-1 + 2} = 1 \ne -1$. Nur $x = 2$ ist Lösung.'
+- t: luecke
+  f: Ergänze.
+  text: $\frac{1}{\sqrt{x}} =$ {0} und $x \cdot \sqrt{x} =$ {1}.
+  luecken:
+  - o:
+    - x^(−1/2)
+    - x^(1/2)
+    - x^(−2)
+    r: 0
+  - o:
+    - x^(3/2)
+    - x^(1/2)
+    - x²
+    r: 0
+  e: '$\frac{1}{\sqrt{x}} = x^{-\frac{1}{2}}$. Beim Produkt Exponenten addieren: $1 + \frac{1}{2} = \frac{3}{2}$.'
+- t: eingabe
+  f: Berechne $f'(9)$ für $f(x) = \sqrt{x}$ als Bruch.
+  antwort:
+  - 1/6
+  e: $\frac{1}{2\sqrt{9}} = \frac{1}{6}$
+- t: sortieren
+  f: Bestimme die Umkehrfunktion von $f(x) = \sqrt{x - 1}$. Ordne.
+  schritte:
+  - $y = \sqrt{x - 1}$ mit $y \ge 0$
+  - $y^2 = x - 1$
+  - $x = y^2 + 1$
+  - $f^{-1}(x) = x^2 + 1$ mit $D = \mathbb{R}_0^+$
+  e: Die Definitionsmenge der Umkehrfunktion ist die Wertemenge von $f$.
+- t: mc
+  f: $f$ ist streng monoton fallend und umkehrbar. Was gilt für $f^{-1}$?
+  o:
+  - Sie ist auch streng monoton fallend.
+  - Sie ist streng monoton steigend.
+  - Sie hat eine Nullstelle.
+  - Man kann nichts sagen.
+  r: 0
+  e: Beim Spiegeln an $y = x$ bleibt „fallend“ erhalten.
+aufgaben:
+- n: leicht
+  titel: Ableiten mit rationalen Exponenten
+  lp: [12.4-2.K2]
+  text: |
+    Leite ab (jeweils für $x > 0$):
+
+    a) $f(x) = 4\sqrt{x}$ b) $g(x) = \sqrt[3]{x}$ c) $h(x) = x^2\sqrt{x}$ d) $k(x) = \frac{1}{\sqrt{x}}$ e) $m(x) = \sqrt{x^2 + 9}$ f) $n(x) = \frac{\sqrt{x}}{x + 1}$
+  tipps:
+  - Schreibe Wurzeln als Potenzen.
+  - $x^2 \cdot x^{\frac{1}{2}} = x^{\frac{5}{2}}$
+  loesung: |
+    a) $\frac{2}{\sqrt{x}}$ b) $\frac{1}{3}x^{-\frac{2}{3}} = \frac{1}{3\sqrt[3]{x^2}}$ c) $\frac{5}{2}x^{\frac{3}{2}} = \frac{5}{2}x\sqrt{x}$ d) $-\frac{1}{2}x^{-\frac{3}{2}} = -\frac{1}{2x\sqrt{x}}$ e) $\frac{x}{\sqrt{x^2+9}}$
+
+    f) Quotientenregel: $n'(x) = \frac{\frac{1}{2\sqrt{x}}(x + 1) - \sqrt{x}}{(x + 1)^2}$. Mit $2\sqrt{x}$ erweitern: $n'(x) = \frac{1 - x}{2\sqrt{x}(x + 1)^2}$.
+- n: leicht
+  titel: Umkehrfunktion bestimmen
+  lp: [12.4-2.K1]
+  text: |
+    Gegeben ist $f(x) = x^2 - 4$ mit $D_f = [0; +\infty[$.
+
+    a) Begründe, dass $f$ umkehrbar ist, auf ganz $\mathbb{R}$ aber nicht wäre.
+
+    b) Bestimme Term, Definitions- und Wertemenge von $f^{-1}$.
+
+    c) Beschreibe, wie der Graph von $f^{-1}$ aus $G_f$ entsteht.
+  tipps:
+  - $f'(x) = 2x$
+  - Beim Wurzelziehen bleibt wegen $x \ge 0$ nur das positive Vorzeichen.
+  loesung: |
+    a) $f'(x) = 2x > 0$ für $x > 0$, also streng monoton steigend auf $[0; +\infty[$. Auf $\mathbb{R}$ ist zum Beispiel $f(1) = f(-1)$.
+
+    b) $y = x^2 - 4$, $x = \sqrt{y + 4}$. $f^{-1}(x) = \sqrt{x + 4}$, $D = W_f = [-4; +\infty[$, $W = [0; +\infty[$.
+
+    c) Spiegelung an der Geraden $y = x$.
+- n: mittel
+  titel: Wurzelfunktion untersuchen
+  lp: [12.4-2.K3, 12.4-2.K2]
+  text: |
+    Gegeben ist $f(x) = x \cdot \sqrt{4 - x}$ mit maximaler Definitionsmenge.
+
+    a) Bestimme $D_f$ und die Nullstellen.
+
+    b) Zeige $f'(x) = \frac{8 - 3x}{2\sqrt{4 - x}}$ und bestimme den Hochpunkt.
+
+    c) Untersuche $f'(x)$ für $x \to 4^-$ und deute das Ergebnis am Graphen.
+  tipps:
+  - Produktregel und Kettenregel, dann auf einen Nenner bringen.
+  - $\sqrt{4-x} = \frac{2(4-x)}{2\sqrt{4-x}}$
+  loesung: |
+    a) $4 - x \ge 0$: $D_f = ]-\infty; 4]$. Nullstellen 0 und 4.
+
+    b) $f'(x) = \sqrt{4-x} + x \cdot \frac{-1}{2\sqrt{4-x}} = \frac{2(4-x) - x}{2\sqrt{4-x}} = \frac{8 - 3x}{2\sqrt{4-x}}$. Null für $x = \frac{8}{3}$, Wechsel von + nach −. $f(\frac{8}{3}) = \frac{8}{3}\sqrt{\frac{4}{3}} = \frac{16}{3\sqrt{3}} = \frac{16\sqrt{3}}{9} \approx 3{,}08$. Hochpunkt $(\frac{8}{3} \mid \frac{16\sqrt{3}}{9})$.
+
+    c) Zähler geht gegen $-4$, Nenner gegen 0 (positiv): $f'(x) \to -\infty$. Der Graph endet im Punkt $(4 \mid 0)$ mit senkrechter Tangente.
+- n: mittel
+  titel: Punkt mit kleinstem Abstand
+  lp: [12.4-2.K3]
+  text: |
+    Auf dem Graphen von $f(x) = \sqrt{x}$ mit $x \ge 0$ liegt der Punkt $P(x \mid \sqrt{x})$. Bestimme den Punkt, der von $Q(2 \mid 0)$ den kleinsten Abstand hat, und gib diesen Abstand an.
+  tipps:
+  - $d(x) = \sqrt{(x-2)^2 + x}$
+  - Der Abstand ist am kleinsten, wenn der Radikand am kleinsten ist.
+  loesung: |
+    $d(x) = \sqrt{(x - 2)^2 + (\sqrt{x})^2} = \sqrt{x^2 - 3x + 4}$. Weil die Wurzelfunktion streng monoton steigt, genügt der Radikand $r(x) = x^2 - 3x + 4$. $r'(x) = 2x - 3 = 0$ für $x = \frac{3}{2}$, nach oben geöffnete Parabel, also Minimum. $P(\frac{3}{2} \mid \sqrt{\frac{3}{2}})$, Abstand $\sqrt{\frac{7}{4}} = \frac{\sqrt{7}}{2} \approx 1{,}32$.
+- n: mittel
+  titel: Sichtweite
+  lp: [12.4-2.K1, 12.4-2.K2, 12.4-2.K3]
+  text: |
+    Aus der Höhe $h$ (in Metern) sieht man bei klarer Luft näherungsweise $s(h) = 3{,}57\sqrt{h}$ Kilometer weit.
+
+    a) Berechne die Sichtweite von einem 40 m hohen Turm und bestimme, wie hoch man für 50 km Sicht sein muss. **(3 BE)**
+
+    b) Bestimme den Term der Umkehrfunktion und erläutere ihre Bedeutung. **(3 BE)**
+
+    c) Berechne $s'(4)$ und $s'(100)$ und erläutere damit die Aussage: „Je höher man schon ist, desto weniger bringt ein zusätzlicher Meter.“ **(4 BE)**
+
+    d) Beurteile allgemein: Wie verändert sich die Sichtweite, wenn man die Höhe vervierfacht? **(2 BE)**
+  tipps:
+  - $50 = 3{,}57\sqrt{h}$
+  - $s'(h) = \frac{3{,}57}{2\sqrt{h}}$
+  loesung: |
+    a) $s(40) \approx 22{,}6$ km. $\sqrt{h} = \frac{50}{3{,}57}$, $h \approx 196$ m.
+
+    b) $s = 3{,}57\sqrt{h}$, $h = \left(\frac{s}{3{,}57}\right)^2$. $s^{-1}(x) = \frac{x^2}{3{,}57^2} \approx 0{,}0785x^2$ für $x \ge 0$. Sie gibt zu einer gewünschten Sichtweite die nötige Höhe an.
+
+    c) $s'(4) = \frac{3{,}57}{4} \approx 0{,}89$ km pro Meter, $s'(100) = \frac{3{,}57}{20} \approx 0{,}18$ km pro Meter. Die Ableitung $\frac{3{,}57}{2\sqrt{h}}$ wird mit wachsendem $h$ kleiner, der Graph ist rechtsgekrümmt.
+
+    d) $s(4h) = 3{,}57\sqrt{4h} = 2 \cdot s(h)$. Sie verdoppelt sich.
+- n: abitur
+  titel: Umkehrbarkeit begründen
+  lp: [12.4-2.K1, 12.4-2.K3]
+  text: |
+    Gegeben ist $f(x) = \sqrt{x^2 + 1} - x$ mit $D_f = \mathbb{R}$.
+
+    a) Zeige, dass $f(x) > 0$ für alle $x$ gilt. **(2 BE)**
+
+    b) Weise nach, dass $f$ umkehrbar ist. **(4 BE)**
+
+    c) Zeige, dass $f^{-1}(x) = \frac{1 - x^2}{2x}$ gilt, und gib $D_{f^{-1}}$ an. Du darfst verwenden, dass $W_f = \mathbb{R}^+$ ist. **(4 BE)**
+  tipps:
+  - $\sqrt{x^2+1} > \sqrt{x^2} = |x|$
+  - $f'(x) = \frac{x}{\sqrt{x^2+1}} - 1$. Wie groß kann der Bruch höchstens sein?
+  - $y + x = \sqrt{x^2+1}$, dann quadrieren.
+  loesung: |
+    a) $\sqrt{x^2 + 1} > \sqrt{x^2} = |x| \ge x$, also ist die Differenz positiv.
+
+    b) $f'(x) = \frac{x}{\sqrt{x^2+1}} - 1$. Aus $\sqrt{x^2+1} > |x| \ge x$ folgt $\frac{x}{\sqrt{x^2+1}} < 1$, also $f'(x) < 0$ für alle $x$. $f$ ist auf $\mathbb{R}$ streng monoton fallend und damit umkehrbar.
+
+    c) $y + x = \sqrt{x^2+1}$, quadrieren: $y^2 + 2xy + x^2 = x^2 + 1$, also $2xy = 1 - y^2$ und $x = \frac{1-y^2}{2y}$ (erlaubt, weil $y > 0$). Vertauschen: $f^{-1}(x) = \frac{1-x^2}{2x}$ mit $D_{f^{-1}} = W_f = \mathbb{R}^+$.

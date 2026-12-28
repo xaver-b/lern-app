@@ -1,0 +1,20 @@
+id: m2-06
+satz: 2
+bereich: Analysis
+gruppe: A2
+titel: Umkehrfunktion
+einleitung: |
+  Gegeben ist $f(x) = \sqrt{2x - 4}$ mit $D_f = [2; +\infty[$.
+teile:
+- nr: a
+  text: |
+    Bestimme den Term und die Definitionsmenge der Umkehrfunktion.
+  be: 3
+  loesung: |
+    $y^2 = 2x - 4$, $x = \frac{1}{2}y^2 + 2$ (1 BE). $f^{-1}(x) = \frac{1}{2}x^2 + 2$ (1 BE), $D_{f^{-1}} = W_f = [0; +\infty[$ (1 BE).
+- nr: b
+  text: |
+    Zeige, dass der Graph von $f$ die Gerade $y = x$ nicht schneidet.
+  be: 2
+  loesung: |
+    $\frac{1}{2}x^2 + 2 = x$ bzw. $2x - 4 = x^2$ führt auf $x^2 - 2x + 4 = 0$ (1 BE). Diskriminante $4 - 16 < 0$, keine Lösung (1 BE).

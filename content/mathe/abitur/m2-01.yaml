@@ -1,0 +1,20 @@
+id: m2-01
+satz: 2
+bereich: Analysis
+gruppe: A1
+titel: Asymptoten und Tangente
+einleitung: |
+  Gegeben ist $f(x) = \frac{2x + 1}{x - 1}$ mit maximaler Definitionsmenge.
+teile:
+- nr: a
+  text: |
+    Gib die Gleichungen aller Asymptoten des Graphen an.
+  be: 2
+  loesung: |
+    $x = 1$ (1 BE), $y = 2$ (1 BE).
+- nr: b
+  text: |
+    Bestimme eine Gleichung der Tangente an den Graphen im Punkt $(2 \mid 5)$.
+  be: 3
+  loesung: |
+    $f'(x) = \frac{2(x-1) - (2x+1)}{(x-1)^2} = \frac{-3}{(x-1)^2}$ (1 BE), $f'(2) = -3$ (1 BE). $5 = -6 + t$, $y = -3x + 11$ (1 BE).

@@ -1,0 +1,20 @@
+id: m2-07
+satz: 2
+bereich: Stochastik
+gruppe: A2
+titel: Test mit fünf Würfen
+einleitung: |
+  Man vermutet, dass eine Münze zu oft „Kopf“ zeigt. Sie wird fünfmal geworfen. Die Nullhypothese $p \le \frac{1}{2}$ wird nur abgelehnt, wenn fünfmal „Kopf“ fällt.
+teile:
+- nr: a
+  text: |
+    Berechne die größtmögliche Wahrscheinlichkeit für den Fehler erster Art.
+  be: 2
+  loesung: |
+    Größter Wert bei $p = \frac{1}{2}$ (1 BE): $\left(\frac{1}{2}\right)^5 = \frac{1}{32}$ (1 BE).
+- nr: b
+  text: |
+    In Wahrheit gilt $p = \frac{4}{5}$. Beschreibe den Fehler zweiter Art im Sachzusammenhang und zeige, dass seine Wahrscheinlichkeit größer als 60 % ist.
+  be: 3
+  loesung: |
+    Die Münze zeigt zu oft Kopf, der Test führt aber nicht zur Ablehnung von $H_0$ (1 BE). $1 - 0{,}8^5$ (1 BE) $= 1 - 0{,}32768 = 0{,}67232 > 0{,}6$ (1 BE).

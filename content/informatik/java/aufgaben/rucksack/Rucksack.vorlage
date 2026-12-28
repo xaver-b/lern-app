@@ -1,0 +1,15 @@
+public class Rucksack {
+  /** Brute-Force: bester Gesamtwert mit den Gegenständen ab Nummer i. */
+  public static int besterWert(int[] gewicht, int[] wert, int i, int platz) {
+    // Keine Gegenstände mehr übrig: 0
+    // Sonst: besseres Ergebnis aus "mit Gegenstand i" und "ohne Gegenstand i"
+    return -1;
+  }
+
+  /** Greedy: nimmt immer den passenden Gegenstand mit dem höchsten Wert pro Kilogramm. */
+  public static int greedy(int[] gewicht, int[] wert, int platz) {
+    boolean[] benutzt = new boolean[gewicht.length];
+    int summe = 0;
+    return summe;
+  }
+}

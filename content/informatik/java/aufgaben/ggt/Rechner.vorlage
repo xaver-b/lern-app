@@ -1,0 +1,11 @@
+public class Rechner {
+  public static int ggt(int a, int b) {
+    // Abbruchfall: Was ist der ggT, wenn b gleich 0 ist?
+    return 0;
+  }
+
+  public static int quersumme(int n) {
+    // Tipp: n % 10 ist die letzte Ziffer, n / 10 der Rest der Zahl.
+    return 0;
+  }
+}

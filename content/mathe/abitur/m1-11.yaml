@@ -1,0 +1,67 @@
+id: m1-11
+satz: 1
+bereich: Analysis
+gruppe: B
+titel: Funktion mit e und Regenbecken
+einleitung: |
+  Gegeben ist die Funktion $f(x) = x^2 \cdot e^{1-x}$ mit $D_f = \mathbb{R}$. Ihr Graph heißt $G_f$.
+teile:
+- nr: 1a
+  text: |
+    Gib die Nullstelle von $f$ an und untersuche das Verhalten von $f$ für $x \to -\infty$ und $x \to +\infty$.
+  be: 3
+  loesung: |
+    Nullstelle $x = 0$ (1 BE). $x \to -\infty$: beide Faktoren gehen gegen $+\infty$, also $f(x) \to +\infty$ (1 BE). $x \to +\infty$: $f(x) = e \cdot \frac{x^2}{e^x} \to 0$ (1 BE).
+- nr: 1b
+  text: |
+    Bestimme Lage und Art der Extrempunkte von $G_f$.
+  be: 5
+  loesung: |
+    $f'(x) = 2xe^{1-x} - x^2e^{1-x} = x(2 - x)e^{1-x}$ (2 BE). Nullstellen 0 und 2 (1 BE). Vorzeichen −, +, −: Tiefpunkt $(0 \mid 0)$, Hochpunkt $(2 \mid \frac{4}{e})$ (2 BE).
+- nr: 1c
+  text: |
+    Bestimme die Wendestellen von $f$ und skizziere $G_f$ für $-0{,}5 \le x \le 6$.
+  be: 4
+  loesung: |
+    $f''(x) = (2 - 2x)e^{1-x} - (2x - x^2)e^{1-x} = (x^2 - 4x + 2)e^{1-x}$ (1 BE). $x = 2 \pm \sqrt{2}$, zwei einfache Nullstellen, also Vorzeichenwechsel (1 BE). Skizze 2 BE.
+
+    ```graph
+    x -1 7
+    y -0.5 2.5
+    f x^2*e^(1-x) ; -0.55 7 | f
+    punkt 2 1.4715 H
+    punkt.2 0.5858 0.5193
+    punkt.2 3.4142 1.0425
+    ```
+- nr: 1d
+  text: |
+    Zeige, dass $F(x) = -(x^2 + 2x + 2)e^{1-x}$ eine Stammfunktion von $f$ ist. Weise nach, dass das Flächenstück, das $G_f$ und die x-Achse im ersten Quadranten einschließen und das nach rechts unbegrenzt ist, den Inhalt $2e$ hat.
+  be: 5
+  loesung: |
+    $F'(x) = -(2x + 2)e^{1-x} + (x^2 + 2x + 2)e^{1-x} = x^2e^{1-x}$ (2 BE). $\int_0^z f(x)\,dx = -(z^2 + 2z + 2)e^{1-z} + 2e$ (2 BE). Für $z \to +\infty$ geht der erste Summand gegen 0, es bleibt $2e$ (1 BE).
+- nr: 1e
+  text: |
+    Betrachtet wird $J(x) = \int_1^x f(t)\,dt$. Begründe ohne Berechnung des Terms, dass $J$ genau eine Nullstelle hat.
+  be: 3
+  loesung: |
+    $J(1) = 0$ (1 BE). $J'(x) = f(x) \ge 0$, und $f$ wird nur an einer einzigen Stelle 0 (1 BE). Also ist $J$ streng monoton steigend und hat höchstens eine Nullstelle (1 BE).
+- nr: 2a
+  vor: |
+    Bei einem Gewitter fließt Regenwasser in ein Rückhaltebecken, das anfangs leer ist. Die Zuflussrate wird für $0 \le t \le 6$ durch $r(t) = 500 \cdot f(t)$ beschrieben ($t$ in Stunden, $r$ in m³ pro Stunde).
+  text: |
+    Gib an, wann die Zuflussrate am größten ist, und berechne diesen Wert auf ganze m³ pro Stunde gerundet.
+  be: 2
+  loesung: |
+    Nach 2 Stunden (1 BE). $500 \cdot \frac{4}{e} \approx 736$ m³ pro Stunde (1 BE).
+- nr: 2b
+  text: |
+    Berechne, wie viel Wasser in den ersten vier Stunden zufließt.
+  be: 4
+  loesung: |
+    $500 \cdot (F(4) - F(0))$ (2 BE) $= 500 \cdot (2e - 26e^{-3}) \approx 2071$ m³ (2 BE).
+- nr: 2c
+  text: |
+    Durch einen Ablauf können bis zu 500 m³ pro Stunde abfließen. Zeige, dass sich das Becken erst nach einer Stunde zu füllen beginnt. Beschreibe, wie man den Zeitpunkt mit der größten Wassermenge im Becken bestimmt, und zeige, dass er zwischen $t = 3$ und $t = 4$ liegt.
+  be: 4
+  loesung: |
+    $r(1) = 500$, und $r$ steigt auf $[0; 2]$, also fließt vorher höchstens so viel zu, wie abfließen kann (2 BE). Die Wassermenge wächst, solange $r(t) > 500$ ist, gesucht ist also die zweite Lösung von $f(t) = 1$ (1 BE). $f(3) = 9e^{-2} \approx 1{,}22 > 1$ und $f(4) = 16e^{-3} \approx 0{,}80 < 1$, und $f$ fällt dort (1 BE).

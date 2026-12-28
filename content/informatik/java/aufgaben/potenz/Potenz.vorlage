@@ -1,0 +1,11 @@
+public class Potenz {
+  public static int aufrufe = 0;
+
+  public static long hoch(long x, int n) {
+    aufrufe++; // nicht löschen: so zählen die Tests deine Aufrufe
+    if (n == 0) {
+      return 1;
+    }
+    return x * hoch(x, n - 1); // richtig, aber zu viele Aufrufe
+  }
+}

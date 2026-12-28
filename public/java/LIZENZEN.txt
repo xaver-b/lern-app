@@ -1,0 +1,7 @@
+Der Java-Compiler in dieser App ist ein selbst gebautes Modul aus dem Projekt
+https://github.com/konsoletyper/teavm-javac (Apache License 2.0, Copyright Alexey Andreev).
+Es enthaelt:
+- TeaVM 0.17.0, Apache License 2.0, https://github.com/konsoletyper/teavm
+- javac aus OpenJDK 25, GNU GPL v2 mit Classpath Exception,
+  Quelltext: https://github.com/openjdk/jdk25u (Revision 6c48f4ed707bf0b15f9b6098de30db8aae6fa40f)
+Lizenztexte: https://www.apache.org/licenses/LICENSE-2.0 und https://openjdk.org/legal/gplv2+ce.html

@@ -1,0 +1,20 @@
+id: m2-09
+satz: 2
+bereich: Geometrie
+gruppe: A2
+titel: Rechtwinkliges Dreieck
+einleitung: |
+  Die Vektoren $\vec{a} = \begin{pmatrix}2\\1\\2\end{pmatrix}$ und $\vec{b} = \begin{pmatrix}t\\2\\-3\end{pmatrix}$ mit $t \in \mathbb{R}$ spannen ein Dreieck auf.
+teile:
+- nr: a
+  text: |
+    Bestimme $t$ so, dass $\vec{a}$ und $\vec{b}$ einen rechten Winkel einschließen.
+  be: 2
+  loesung: |
+    $2t + 2 - 6 = 0$ (1 BE), $t = 2$ (1 BE).
+- nr: b
+  text: |
+    Untersuche, ob es einen Wert von $t$ gibt, für den das Dreieck den Flächeninhalt 4 hat.
+  be: 3
+  loesung: |
+    $\vec{a} \times \vec{b} = \begin{pmatrix}-7\\2t+6\\4-t\end{pmatrix}$ (1 BE). $\frac{1}{2}\sqrt{5t^2 + 16t + 101} = 4$ führt auf $5t^2 + 16t + 37 = 0$ (1 BE). Diskriminante $256 - 740 < 0$, also gibt es keinen solchen Wert (1 BE).

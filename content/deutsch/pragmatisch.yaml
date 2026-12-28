@@ -1,0 +1,285 @@
+titel: Sachtexte und Reden analysieren
+kurz: Textsorten, Argumentation, Rhetorik, Framing und Manipulation
+lernbereich: D.2-3
+vis:
+- id: argumentbau
+  titel: Ein Argument zerlegen
+  lp: [D.2-3.K2, D.3-2.K4]
+- id: framing
+  titel: Gleiche Nachricht, anderer Rahmen
+  lp: [D.2-3.K3, D.4-1.K4]
+glossar:
+- [Pragmatischer Text, 'Sachtext mit einem Zweck im wirklichen Leben, etwa Bericht, Kommentar, Rede, Essay.']
+- [Intention, 'Absicht, die ein Text erkennbar verfolgt: informieren, überzeugen, auffordern, unterhalten.']
+- [These, 'Behauptung, die begründet werden muss.']
+- [Autoritätsargument, Stützt sich auf anerkannte Fachleute oder Quellen.]
+- [Faktenargument, Stützt sich auf überprüfbare Tatsachen.]
+- [Normatives Argument, Stützt sich auf Werte oder Gesetze.]
+- [Analogieargument, Überträgt einen Vergleichsfall auf den vorliegenden Fall.]
+- [Indirektes Argument, 'Entkräftet die Gegenposition, um die eigene zu stützen.']
+- [Framing, Deutungsrahmen durch Wortwahl und Auswahl. „Steuerlast“ und „Steuerbeitrag“ legen verschiedene Bewertungen nahe.]
+- [Agenda-Setting, 'Medien bestimmen durch Auswahl und Häufigkeit, worüber die Öffentlichkeit nachdenkt.']
+- [Narrativ, 'Sinnstiftende Erzählung, die Ereignisse ordnet und Werte vermittelt.']
+- [Persuasion, Überzeugen oder Überreden durch Sprache.]
+- [Euphemismus, 'Beschönigender Ausdruck, zum Beispiel „freisetzen“ für „entlassen“.']
+- [Essay, 'Offener, subjektiver, gedanklich beweglicher Text, der ein Thema umkreist statt es abschließend zu klären.']
+karten:
+- - Bestandteile eines vollständigen Arguments?
+  - These, Begründung, Beleg oder Beispiel, Rückbindung an die These
+- - Ethos, Pathos, Logos?
+  - Überzeugen durch Glaubwürdigkeit, durch Gefühl, durch Vernunft
+- - Bericht und Kommentar?
+  - Der Bericht informiert möglichst neutral, der Kommentar bewertet und ist namentlich gekennzeichnet.
+- - Glosse?
+  - Kurzer, spöttischer Meinungstext mit Pointe
+- - Vier Formen des Aufbaus?
+  - Linear steigernd, antithetisch, aspektorientiert, assoziativ
+- - Wie unterscheiden sich Analyse und Erörterung?
+  - Die Analyse zeigt, wie ein Text funktioniert. Die Erörterung prüft, ob seine Position überzeugt.
+- - Fünf Schritte der Sachtextanalyse?
+  - Einordnen, Inhalt und Gedankengang, Argumentation, Sprache mit Wirkung, Intention und Beurteilung
+- - Drei Scheinargumente?
+  - Angriff auf die Person, falsches Entweder-oder, Dammbruch
+- - Was ist eine rhetorische Frage?
+  - Eine Frage, deren Antwort schon feststeht und die Zustimmung lenken soll
+- - Anapher, Trikolon, Klimax?
+  - Gleicher Satzanfang, Dreigliedrigkeit, Steigerung
+- - Was heißt „kontextuelle Einbettung“?
+  - Wer spricht wann, wo, zu wem, in welcher Lage und in welchem Medium?
+- - Wie gibst du fremde Gedanken wieder?
+  - Mit Konjunktiv I, Redeverben und Quellenangabe, deutlich getrennt von der eigenen Meinung
+quiz:
+- t: mc
+  f: „Drei von vier Befragten stimmten zu, das zeigt, dass die Regel richtig ist.“ Wo liegt der Fehler?
+  o:
+  - Mehrheit beweist keine Richtigkeit.
+  - Drei von vier sind weniger als die Hälfte.
+  - Zahlen sind nie erlaubt.
+  - Es fehlt eine Metapher.
+  r: 0
+  e: Aus einer Meinungsverteilung folgt noch kein sachlicher Grund.
+- t: mc
+  f: '„Flüchtlingswelle“ statt „Menschen auf der Flucht“: Was leistet die Metapher?'
+  o:
+  - Sie stellt Menschen als Naturgewalt und Bedrohung dar.
+  - Sie nennt eine genaue Zahl.
+  - Sie ist neutral.
+  - Sie erklärt Fluchtursachen.
+  r: 0
+  e: 'Solche Bilder legen Lösungen nahe: Gegen Wellen baut man Dämme.'
+- t: mc
+  f: Eine Redaktion bringt zehn Tage lang jeden Abend zuerst einen Fahrraddiebstahl. Danach halten viele das für ein Hauptproblem. Wie heißt der Effekt?
+  o:
+  - Agenda-Setting
+  - Euphemismus
+  - Analogie
+  - Essay
+  r: 0
+  e: Medien sagen weniger, was wir denken, als worüber.
+- t: mc
+  f: Welche Texte sind meinungsbetont?
+  o:
+  - Kommentar
+  - Glosse
+  - Meldung
+  - politische Rede
+  r: [0, 1, 3]
+  e: Die Meldung nennt knapp Tatsachen.
+- t: luecke
+  f: Bestimme die Argumenttypen.
+  text: „Laut Verfassung ist die Würde unantastbar“ ist ein {0} Argument. „Die Forscherin X bestätigt“ ist ein {1}. „Beim Rauchverbot gab es dieselbe Sorge, und sie war unbegründet“ ist ein {2}.
+  luecken:
+  - o:
+    - normatives
+    - indirektes
+    r: 0
+  - o:
+    - Autoritätsargument
+    - Analogieargument
+    r: 0
+  - o:
+    - Analogieargument
+    - Faktenargument
+    r: 0
+  e: Ein Typ ist nicht von selbst gut oder schlecht, er muss passen.
+- t: sortieren
+  f: Ordne den Aufbau einer Sachtextanalyse.
+  schritte:
+  - 'Text vorstellen: Autor, Titel, Quelle, Thema'
+  - Position und Gedankengang wiedergeben
+  - Argumentation untersuchen
+  - Sprache und Wirkung untersuchen
+  - Intention und Überzeugungskraft beurteilen
+  e: Sprache und Argumentation kannst du auch verbinden.
+- t: fehler
+  f: Welcher Satz gehört nicht in eine Analyse?
+  schritte:
+  - Die Autorin stützt ihre These auf eine Studie.
+  - Durch die Anapher prägt sich die Forderung ein.
+  - Ich finde auch, dass Handys verboten gehören.
+  - Der Text richtet sich an Eltern.
+  r: 2
+  e: Die eigene Meinung gehört nur in die Erörterung und wird dort begründet.
+- t: mc
+  f: „Wer gegen das Tempolimit ist, dem sind Tote egal.“ Welches unfaire Mittel ist das?
+  o:
+  - Unterstellung und falsches Entweder-oder
+  - Autoritätsargument
+  - Konzession
+  - Definition
+  r: 0
+  e: Man kann aus anderen Gründen dagegen sein und trotzdem Unfälle vermeiden wollen.
+- t: mc
+  f: Woran erkennst du einen Essay?
+  o:
+  - an der persönlichen, tastenden Gedankenführung
+  - an Tabellen und Fußnoten
+  - an strenger Pro-Contra-Gliederung
+  - am Reim
+  r: 0
+  e: Der Name bedeutet „Versuch“.
+- t: mc
+  f: „Freisetzung von Personal“ ist …
+  o:
+  - ein Euphemismus
+  - eine Hyperbel
+  - eine Anapher
+  - ein Neologismus der Jugendsprache
+  r: 0
+  e: Die Kündigung klingt wie eine Befreiung.
+aufgaben:
+- n: leicht
+  titel: Meldung, Kommentar, Glosse
+  lp: [D.2-3.K2]
+  text: |
+    Ordne zu und begründe:
+
+    A „Der Stadtrat von Neuhausen hat gestern mit 21 zu 14 Stimmen beschlossen, die Bahnhofstraße für Autos zu sperren.“
+
+    B „Endlich. Die Sperrung ist überfällig, denn eine Innenstadt gehört den Menschen und nicht den Parkplätzen.“
+
+    C „Nun wird man also zu Fuß gehen müssen. In der Bahnhofstraße! Experten rechnen mit frischer Luft und ersten Fällen von Gespräch.“
+  tipps:
+  - Tatsache, Wertung, Spott
+  loesung: |
+    A Meldung: Ort, Zeit, Zahlen, keine Wertung. B Kommentar: klares Urteil („Endlich“, „überfällig“), Begründung mit einem Wert. C Glosse: Ironie, gespielte Aufregung, Pointe („erste Fälle von Gespräch“ wie eine Krankheit).
+- n: leicht
+  titel: Argumente vervollständigen
+  lp: [D.3-2.K6, D.2-3.K2]
+  text: |
+    These: „Schulen sollten eine tägliche Lesezeit einführen.“ Baue zwei vollständige Argumente, eines als Faktenargument und eines als normatives Argument. Verwende keine erfundenen Zahlen.
+  tipps:
+  - These, weil, denn, zum Beispiel, also
+  loesung: |
+    **Fakten:** Eine tägliche Lesezeit ist sinnvoll, weil Lesen Übung braucht. Wer regelmäßig zusammenhängende Texte liest, erkennt Wörter schneller und hat mehr Aufmerksamkeit für den Inhalt frei. Das zeigt sich im Unterricht dort, wo lange Aufgabentexte auch in Mathe verstanden werden müssen. Deshalb nützt die Zeit allen Fächern. *(In einem echten Aufsatz sollte hier das Material als Beleg stehen.)*
+
+    **Normativ:** Schulen sollen gleiche Chancen eröffnen, das ist Teil ihres Auftrags. Nicht alle Kinder haben zu Hause Bücher und Ruhe. Eine gemeinsame Lesezeit gibt allen denselben Zugang und dient damit der Gerechtigkeit.
+- n: mittel
+  titel: Framing vergleichen
+  lp: [D.2-3.K3, D.4-1.K4, D.4-2.K2]
+  text: |
+    Zwei Überschriften zum selben Beschluss:
+
+    A „Rathaus **bittet** Autofahrer **zur Kasse**: Parken wird **doppelt so teuer**“
+
+    B „Stadt **schafft Platz**: Neue Parkgebühr **entlastet Anwohner**“
+
+    a) Untersuche die Rahmungen.
+
+    b) Formuliere eine möglichst neutrale Überschrift.
+
+    c) Erläutere, warum auch sie nicht ganz ohne Rahmen auskommt.
+  tipps:
+  - Wer handelt, wer ist Opfer, wer profitiert?
+  loesung: |
+    a) A stellt Autofahrer als Betroffene dar, „zur Kasse bitten“ ist ironisch höflich und meint abkassieren. „Doppelt so teuer“ nennt nur das Verhältnis, nicht den Betrag. Rahmen: Belastung durch die Behörde. B macht die Stadt zur aktiven Helferin, nennt den Zweck als Tatsache und die Kosten gar nicht direkt. Rahmen: Lebensqualität. „Entlastet“ setzt voraus, dass es eine Last gab.
+
+    b) „Parkgebühr in der Innenstadt steigt von 1 auf 2 Euro pro Stunde“ (mit den wirklichen Zahlen).
+
+    c) Schon die Auswahl rahmt: Es geht um den Preis, nicht um den Zweck oder die Dauer. Neutralität heißt deshalb, wichtige Angaben überprüfbar zu nennen, nicht, keinen Standpunkt zu haben.
+- n: mittel
+  titel: Scheinargumente entlarven
+  lp: [D.4-1.K4, D.1-3.K1, D.3-2.K6]
+  text: |
+    ```quelle
+    „Meine Damen und Herren, wer heute noch gegen das neue Stadion ist, hat unseren Verein nie geliebt. Herr Kolb rechnet Ihnen Kosten vor, ausgerechnet Herr Kolb, der nicht einmal eine Dauerkarte hat! Wenn wir jetzt nicht bauen, spielt in zehn Jahren hier niemand mehr Fußball, dann schließen die Läden, dann ziehen die Jungen weg. Alle Experten sind sich einig. Es gibt nur zwei Wege: Beton oder Bedeutungslosigkeit.“
+
+    *(erfundene Rede, für diese App geschrieben)*
+    ```
+
+    Nenne fünf unfaire oder fehlerhafte Mittel und formuliere zu zweien eine sachliche Erwiderung.
+  tipps:
+  - Person, Dammbruch, Experten, Entweder-oder
+  loesung: |
+    1. **Unterstellung:** Gegner lieben den Verein nicht. 2. **Angriff auf die Person:** Herr Kolb hat keine Dauerkarte, das sagt nichts über seine Rechnung. 3. **Dammbruch:** eine Kette von Folgen ohne Nachweis. 4. **Unklare Autorität:** „Alle Experten“ ohne Namen. 5. **Falsches Entweder-oder:** Sanierung oder kleinerer Neubau werden verschwiegen. Dazu ein Klangmittel: Die Alliteration „Beton oder Bedeutungslosigkeit“ lässt die Alternative einprägsam und zwingend wirken.
+
+    **Erwiderungen:** „Ob Herr Kolb eine Dauerkarte hat, ändert nichts an seinen Zahlen. Welche davon ist falsch?“ – „Zwischen Neubau und Nichtstun liegt die Sanierung. Wurden die Kosten dafür geprüft?“
+- n: abitur
+  titel: Eine Rede analysieren
+  lp: [D.3-2.K4, D.2-3.K2, D.4-1.K4, D.1-1.K2]
+  text: |
+    ```quelle
+    **Rede zur Wiedereröffnung der Stadtbibliothek**
+
+    Liebe Bürgerinnen und Bürger,
+
+    vor zwei Jahren hieß es: Wozu noch eine Bibliothek? Es steht doch alles im Netz. Ich habe diesen Satz oft gehört, meist von Menschen, die ihr eigenes Arbeitszimmer haben.
+
+    Im Netz steht alles, das stimmt. Auch das Falsche. Auch das Gekaufte. Auch das, was nur dort steht, damit wir länger bleiben. Eine Bibliothek will nicht, dass wir länger bleiben. Sie freut sich nur.
+
+    Wer kommt hierher? Der Rentner, der die Zeitung liest, weil das Abo zu teuer geworden ist. Die Schülerin, die zu Hause keinen Tisch hat. Der Mann, der einen Antrag ausfüllen muss und das Wort „Bedarfsgemeinschaft“ nicht versteht. Es gibt in unserer Stadt viele Orte, an denen man etwas kaufen kann. Es gibt nur wenige, an denen man sein darf, ohne etwas zu kaufen.
+
+    Ja, das Haus hat Geld gekostet, mehr als geplant, und wer das kritisiert, hat recht zu fragen. Aber fragen wir auch in die andere Richtung: Was kostet es eine Stadt, wenn ihre Bürger nicht mehr prüfen können, was man ihnen erzählt?
+
+    Demokratie braucht Türen, die offen stehen. Diese hier ist ab heute wieder offen. Treten Sie ein. Bleiben Sie, solange Sie wollen. Und seien Sie leise, wenigstens hier drin. Draußen dürfen Sie dann wieder laut werden.
+
+    *(erfundene Rede einer Bürgermeisterin, für diese App geschrieben)*
+    ```
+
+    a) Analysieren Sie die Rede. **(etwa 70 %)**
+
+    b) Erörtern Sie, ob öffentliche Bibliotheken im digitalen Zeitalter notwendig sind. **(etwa 30 %)**
+  tipps:
+  - 'Gliedere nach Gedankenschritten: Einwand, Widerlegung, Beispiele, Zugeständnis, Appell.'
+  - Welche Wirkung hat das wiederholte „Auch das“?
+  - Welche Werte werden angesprochen?
+  loesung: |
+    **a)** *Einordnung:* Festrede vor Bürgern, Anlass ist die Wiedereröffnung nach umstrittenen Kosten. *Intention:* die Ausgabe rechtfertigen, die Bibliothek als Ort der Demokratie darstellen, zum Besuch auffordern.
+
+    *Gedankengang:* Die Rednerin beginnt mit dem Einwand „Es steht doch alles im Netz“, gibt ihm scheinbar recht und kehrt ihn um. Dann belegt sie den sozialen Nutzen mit drei Beispielen, räumt die Kosten ein, stellt eine Gegenfrage und schließt mit Appell.
+
+    *Argumentation:* **Indirektes Argument** (Widerlegung des Einwands), **Beispielargumente** (Rentner, Schülerin, Mann mit Antrag), **Konzession** („hat recht zu fragen“), **normatives Argument** (Demokratie braucht urteilsfähige Bürger). Fakten im engeren Sinn fehlen: weder Besucherzahlen noch Kosten werden genannt, „mehr als geplant“ bleibt ungenau.
+
+    *Sprache:* Die Spitze „meist von Menschen, die ihr eigenes Arbeitszimmer haben“ verschiebt die Frage vom Technischen zum Sozialen. Sie ist zugleich ein leichter Angriff auf die Person. Die Anapher „Auch das …“ in elliptischen Sätzen steigert sich bis zum Vorwurf, Plattformen wollten uns festhalten. Darauf antwortet die Personifikation „Sie freut sich nur“ mit Wärme. Die drei Figuren bilden ein Trikolon aus verschiedenen Lebensaltern und Notlagen, das Amtswort „Bedarfsgemeinschaft“ zeigt Ausgrenzung durch Sprache. Der Parallelismus „Es gibt … viele Orte … Es gibt nur wenige“ schärft den Gegensatz von Kaufen und Sein. Die rhetorische Frage nach den Kosten kehrt die Beweislast um. Die Tür ist wörtlich und Metapher für Teilhabe. Der Schluss verbindet mit Humor Leise und Laut, Lesen und politischen Protest.
+
+    *Beurteilung:* Überzeugend, weil sie den Einwand ernst nimmt und Kürze mit Anschaulichkeit verbindet. Schwächer ist, dass konkrete Kosten und Alternativen fehlen.
+
+    **b)** *Dafür:* Zugang unabhängig vom Einkommen, Beratung bei der Prüfung von Quellen, Arbeitsplätze, Treffpunkt ohne Konsum, Leseförderung. *Dagegen:* hohe laufende Kosten, digitale Ausleihe erreicht auch Menschen auf dem Land, Nutzung je nach Ort gering. *Abwägung:* Der reine Buchbestand rechtfertigt kein großes Haus mehr. Notwendig ist die Bibliothek als öffentlicher Lern- und Begegnungsort, der digitale Angebote einschließt. Daraus folgt aber auch die Pflicht zu passenden Öffnungszeiten und Personal.
+- n: abitur
+  titel: Einen Text erörtern
+  lp: [D.3-2.K6, D.2-3.K3, D.2-3.K1]
+  text: |
+    ```quelle
+    **Lest, was ihr wollt**
+
+    Der Kanon ist ein Museum mit schlechten Öffnungszeiten. Drinnen stehen die immer gleichen Büsten, draußen stehen die Jugendlichen und schauen aufs Handy. Seit Jahrzehnten beklagen wir, dass junge Leute nicht lesen, und geben ihnen dann mit siebzehn ein Drama von achtzehnhundertirgendwas. Das ist, als wollte man jemandem mit Lebertran das Essen beibringen.
+
+    Lesen lernt man durch Lust. Wer dreißig Fantasyromane verschlingt, versteht mehr von Spannung, Figuren und Welten als jemand, der eine Zusammenfassung von „Faust“ auswendig lernt. Und wer entscheidet eigentlich, was Weltliteratur ist? Lange waren es Männer, die Männer lasen. Ein Kanon verrät mehr über seine Verwalter als über die Literatur.
+
+    Schafft die Pflichtlektüren ab. Gebt den Klassen ein Budget, einen Buchladen und eine Stunde Zeit. Es werden Bücher gekauft werden, die uns nicht gefallen. Eben darum werden sie gelesen.
+
+    *(erfundener Kommentar, für diese App geschrieben)*
+    ```
+
+    a) Arbeiten Sie die Position und die Argumentation des Textes heraus. **(etwa 40 %)**
+
+    b) Erörtern Sie die Forderung, Pflichtlektüren abzuschaffen. **(etwa 60 %)**
+  tipps:
+  - Welche Vergleiche ersetzen Argumente?
+  - Was kann man nur gemeinsam lesen?
+  loesung: |
+    **a)** *Position:* Pflichtlektüren sollen durch freie Auswahl der Klassen ersetzt werden. *Argumente:* 1. Der Kanon erreicht Jugendliche nicht (Behauptung mit Bild vom Museum). 2. Lesen lernt man durch Lust, Vielleser gewinnen Kompetenz auch an Unterhaltung (Erfahrungsargument, verglichen mit dem schlechtesten Fall, der auswendig gelernten Zusammenfassung). 3. Der Kanon ist Ergebnis von Macht (historisches Argument). *Sprache:* Vergleiche (Museum, Lebertran) ersetzen teilweise Belege, der Spott „achtzehnhundertirgendwas“ spielt Unkenntnis, Imperative am Ende, Pointe. Zahlen und Studien fehlen.
+
+    **b)** *Zustimmung:* Interesse fördert Ausdauer. Die Auswahl war lange einseitig, viele Autorinnen fehlten. Mitbestimmung nimmt Schüler ernst. *Einwände:* Der Text vergleicht begeisterte Fantasyleser mit schlechten Faust-Lernern, fair wäre, beide gut Lesende zu vergleichen. Gerade Schwieriges braucht den Unterricht, Leichtes liest man auch allein. Gemeinsame Texte ermöglichen Gespräch, Vergleichbarkeit in Prüfungen und Zugang zu einem kulturellen Gedächtnis, auch für Kinder, die es zu Hause nicht bekommen. Wer ihn abschafft, benachteiligt eher die, denen er helfen will. Machtkritik am Kanon spricht für seine Erweiterung, nicht für seine Abschaffung.
+
+    *Ergebnis:* Weder starrer Kanon noch reine Beliebigkeit. Sinnvoll ist eine Mischung aus wenigen gemeinsamen und selbst gewählten Werken, dazu die offene Frage im Unterricht, warum ein Text ausgewählt wurde. So arbeitet auch der bayerische Lehrplan: Er nennt Epochen und eine Mindestzahl, legt Lektüren aber nur teilweise fest.

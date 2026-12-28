@@ -1,0 +1,276 @@
+titel: Elektromagnetische Induktion
+kurz: Magnetischer Fluss, Induktionsgesetz, Wechselspannung, Selbstinduktion, Technik
+lernbereich: '12.2'
+vis:
+- id: leiterschleife
+  titel: Spule fährt durch ein Magnetfeld
+  lp: [12.2.K1, 12.2.I1]
+- id: generator
+  titel: Drehende Spule
+  lp: [12.2.K3, 12.2.I1]
+- id: selbstinduktion
+  titel: Ein- und Ausschalten einer Spule
+  lp: [12.2.K2, 12.2.I2]
+glossar:
+- [Magnetischer Fluss, '$\Phi = B \cdot A \cdot \cos\alpha$, anschaulich die Zahl der Feldlinien durch eine Fläche. Einheit Weber: $1\ Wb = 1\ Vs$.']
+- [Induktion, 'Entstehung einer Spannung in einer Spule, wenn sich der magnetische Fluss durch sie ändert.']
+- [Lenz'sche Regel, 'Die Induktionsspannung ist so gerichtet, dass ein durch sie verursachter Strom der Ursache entgegenwirkt.']
+- [Selbstinduktion, Induktion in einer Spule durch die Änderung ihres eigenen Stroms.]
+- [Induktivität, '$L$, gibt an, wie stark eine Spule Stromänderungen entgegenwirkt: $U_{ind} = -L \cdot \dot{I}$. Einheit Henry: $1\ H = 1\ \frac{Vs}{A}$.']
+- [Wirbelstrom, 'Strom auf geschlossenen Bahnen in einem Metallstück, der durch Induktion entsteht.']
+- [Transformator, 'Zwei Spulen auf einem gemeinsamen Eisenkern, die Wechselspannungen umwandeln.']
+karten:
+- - Induktionsgesetz?
+  - $U_{ind} = -N \cdot \dot{\Phi}$
+- - Auf welche Arten kann sich der Fluss ändern?
+  - Flussdichte, Fläche im Feld oder Winkel zwischen Fläche und Feld ändern sich.
+- - Was besagt das Minuszeichen im Induktionsgesetz?
+  - 'Die Lenz''sche Regel: Die Induktion wirkt ihrer Ursache entgegen. Das folgt aus der Energieerhaltung.'
+- - Scheitelspannung einer rotierenden Spule?
+  - $\hat{U} = N \cdot B \cdot A \cdot \omega$
+- - Induktivität einer langgestreckten Spule?
+  - $L = \mu_0\mu_r\frac{N^2 A}{l}$
+- - Energie im Magnetfeld einer Spule?
+  - $E_{mag} = \frac{1}{2}LI^2$
+- - Warum leuchtet eine Lampe in Reihe mit einer Spule verzögert auf?
+  - Beim Einschalten steigt der Strom, das wachsende Magnetfeld induziert eine Gegenspannung, die den Anstieg bremst.
+- - Warum entsteht beim Ausschalten einer Spule eine hohe Spannung?
+  - Der Strom sinkt sehr schnell, $\dot{I}$ und damit $U_{ind}$ sind groß.
+- - Verhältnis der Spannungen am idealen Transformator?
+  - $\frac{U_1}{U_2} = \frac{N_1}{N_2}$ (unbelastet, ohne Verluste)
+- - Warum funktioniert ein Transformator nicht mit Gleichspannung?
+  - Ein konstanter Strom erzeugt einen konstanten Fluss, es wird nichts induziert.
+- - Wie funktioniert ein Induktionskochfeld?
+  - Hochfrequenter Wechselstrom in einer Spule erzeugt ein wechselndes Magnetfeld. Im Topfboden entstehen Wirbelströme, die ihn erwärmen.
+- - Wie erhält man den Fluss aus dem $t$-$U$-Diagramm?
+  - 'Durch graphische Integration: Die Fläche unter dem Graphen ist (bis auf Vorzeichen und $N$) die Flussänderung.'
+quiz:
+- t: mc
+  f: Durch eine ruhende Spule geht ein starkes, konstantes Magnetfeld. Welche Spannung wird induziert?
+  o:
+  - keine
+  - eine große, weil B groß ist
+  - eine Wechselspannung
+  - eine konstante Gleichspannung
+  r: 0
+  e: Nur eine Flussänderung induziert.
+- t: eingabe
+  f: Der Fluss durch eine Spule mit 100 Windungen ändert sich gleichmäßig um 0,020 Wb in 0,50 s. Welchen Betrag in Volt hat die Spannung?
+  antwort:
+  - '4'
+  - 4,0
+  - 4 V
+  - 4,0 V
+  e: $100 \cdot \frac{0{,}020}{0{,}50}$
+- t: mc
+  f: Die Drehfrequenz eines Generators wird verdoppelt. Was passiert mit der Scheitelspannung?
+  o:
+  - Sie verdoppelt sich.
+  - Sie vervierfacht sich.
+  - Sie bleibt gleich.
+  - Sie halbiert sich.
+  r: 0
+  e: $\hat{U} = NBA\omega \sim f$
+- t: luecke
+  f: Ergänze.
+  text: Beim Ausschalten sinkt der Strom. Die induzierte Spannung ist so gerichtet, dass sie den Strom {0}. Beim Einschalten {1} sie den Anstieg.
+  luecken:
+  - o:
+    - aufrechterhält
+    - zusätzlich verringert
+    r: 0
+  - o:
+    - bremst
+    - beschleunigt
+    r: 0
+  e: Beides folgt aus der Lenz'schen Regel.
+- t: fehler
+  f: Kausalkette zum fallenden Magneten im Kupferrohr. Welche Aussage ist falsch?
+  schritte:
+  - Der Fluss durch jeden Rohrabschnitt ändert sich.
+  - Im Rohr werden Wirbelströme induziert.
+  - Kupfer ist magnetisch und zieht den Magneten an.
+  - Das Magnetfeld der Wirbelströme bremst den Magneten.
+  r: 2
+  e: Kupfer ist nicht ferromagnetisch. Die Bremsung kommt nur von den induzierten Strömen.
+- t: mc
+  f: Welche Geräte nutzen Induktion?
+  o:
+  - Transformator
+  - kabelloses Ladegerät
+  - Fahrraddynamo
+  - Glühlampe
+  r: [0, 1, 2]
+  e: Die Glühlampe nutzt nur die Erwärmung durch den Strom.
+- t: eingabe
+  f: Eine Spule mit L = 0,50 H wird von 2,0 A durchflossen. Wie groß ist die gespeicherte Energie in Joule?
+  antwort:
+  - '1'
+  - 1,0
+  - 1 J
+  - 1,0 J
+  e: $\frac{1}{2} \cdot 0{,}50 \cdot 2{,}0^2$
+- t: sortieren
+  f: Ordne die Kausalkette beim Einschalten einer Spule.
+  schritte:
+  - Spannung wird angelegt, Strom beginnt zu steigen
+  - Magnetfeld und Fluss in der Spule nehmen zu
+  - Eine Spannung wird induziert, die der angelegten entgegenwirkt
+  - Der Strom steigt nur verzögert
+  - Der Strom ist konstant, es wird nichts mehr induziert
+  e: Ursache ist immer die Änderung des Flusses.
+- t: mc
+  f: Wie lässt sich die Induktivität einer Spule am stärksten vergrößern?
+  o:
+  - Windungszahl verdreifachen (bei gleicher Länge)
+  - Querschnitt verdreifachen
+  - Strom verdreifachen
+  - Länge verdreifachen
+  r: 0
+  e: $L \sim N^2$, also neunmal so groß.
+- t: mc
+  f: Ein Transformator hat 1000 Windungen auf der Primär- und 50 auf der Sekundärseite. Primär liegen 230 V Wechselspannung an. Welche Spannung misst man sekundär ungefähr?
+  o:
+  - 11,5 V
+  - 4600 V
+  - 46 V
+  - 0 V
+  r: 0
+  e: $230\ V \cdot \frac{50}{1000}$
+aufgaben:
+- n: leicht
+  titel: Spule im wachsenden Feld
+  lp: [12.2.K1, 12.2.I1]
+  text: |
+    Eine Spule mit 500 Windungen und $20\ cm^2$ Querschnitt steht senkrecht in einem Magnetfeld, das in $0{,}40\ s$ gleichmäßig von 0 auf $80\ mT$ wächst.
+
+    a) Berechne die Flussänderung und den Betrag der Induktionsspannung.
+
+    b) Die Spule wird so gedreht, dass die Feldlinien parallel zur Querschnittsfläche verlaufen. Was ändert sich?
+  tipps:
+  - $20\ cm^2 = 2{,}0 \cdot 10^{-3}\ m^2$
+  - $|U_{ind}| = N\frac{\Delta\Phi}{\Delta t}$
+  loesung: |
+    a) $\Delta\Phi = 0{,}080\ T \cdot 2{,}0 \cdot 10^{-3}\ m^2 = 1{,}6 \cdot 10^{-4}\ Vs$. $|U_{ind}| = 500 \cdot \frac{1{,}6 \cdot 10^{-4}\ Vs}{0{,}40\ s} = 0{,}20\ V$.
+
+    b) Der Fluss ist dann immer 0, es wird keine Spannung induziert.
+- n: leicht
+  titel: Induktivität und Energie
+  lp: [12.2.K2, 12.2.I2]
+  text: |
+    Eine $50\ cm$ lange Spule ohne Kern hat 1000 Windungen und den Querschnitt $1{,}0 \cdot 10^{-3}\ m^2$.
+
+    a) Berechne die Induktivität und die gespeicherte Energie bei $4{,}0\ A$.
+
+    b) Wie ändern sich beide Werte, wenn nur die Stromstärke halbiert wird?
+  tipps:
+  - $L = \mu_0\frac{N^2A}{l}$
+  - Hängt $L$ von $I$ ab?
+  loesung: |
+    a) $L = 4\pi \cdot 10^{-7} \cdot \frac{1000^2 \cdot 1{,}0 \cdot 10^{-3}}{0{,}50}\ H = 2{,}5\ mH$. $E = \frac{1}{2}LI^2 = 2{,}0 \cdot 10^{-2}\ J$.
+
+    b) $L$ bleibt gleich, die Energie sinkt auf ein Viertel.
+- n: mittel
+  titel: Vom B-Diagramm zum U-Diagramm
+  lp: [12.2.K1, 12.2.I1]
+  text: |
+    Eine Spule ($N = 200$, $A = 50\ cm^2$) wird senkrecht von einem Magnetfeld durchsetzt:
+
+    ```graph
+    x 0 7 1
+    y 0 0.4 0.1
+    achse t in s ; B in T
+    strecke 0 0 2 0.3
+    strecke 2 0.3 5 0.3
+    strecke 5 0.3 6 0
+    ```
+
+    a) Berechne die Induktionsspannung in den drei Abschnitten und zeichne das $t$-$U$-Diagramm.
+
+    b) Zeige am Diagramm, dass die Flächen unter und über der $t$-Achse gleich groß sind, und erkläre, warum das so sein muss.
+  tipps:
+  - $U_{ind} = -N \cdot A \cdot \dot{B}$
+  - Die Steigung im $B$-Diagramm zählt, nicht der Wert.
+  loesung: |
+    a) $N \cdot A = 200 \cdot 5{,}0 \cdot 10^{-3}\ m^2 = 1{,}0\ m^2$. 0 bis 2 s: $\dot{B} = 0{,}15\ \frac{T}{s}$, $U = -0{,}15\ V$. 2 bis 5 s: $0\ V$. 5 bis 6 s: $\dot{B} = -0{,}30\ \frac{T}{s}$, $U = +0{,}30\ V$.
+
+    ```graph
+    x 0 7 1
+    y -0.3 0.4 0.1
+    achse t in s ; U in V
+    strecke.2 0 -0.15 2 -0.15
+    strecke.2 2 0 5 0
+    strecke.2 5 0.3 6 0.3
+    ```
+
+    b) $0{,}15\ V \cdot 2\ s = 0{,}30\ Vs$ und $0{,}30\ V \cdot 1\ s = 0{,}30\ Vs$. Die Fläche entspricht der Änderung von $N\Phi$. Weil das Feld am Ende wieder 0 ist, heben sich beide Änderungen auf.
+- n: mittel
+  titel: Wechselspannung erzeugen
+  lp: [12.2.K1, 12.2.K3, 12.2.I1]
+  text: |
+    Eine Spule mit 100 Windungen und $A = 1{,}0 \cdot 10^{-2}\ m^2$ dreht sich mit $50\ Hz$ in einem homogenen Feld mit $B = 0{,}15\ T$.
+
+    a) Leite aus $\Phi(t) = BA\cos(\omega t)$ den Term für $U_{ind}(t)$ her.
+
+    b) Berechne die Scheitelspannung.
+
+    c) In welcher Stellung der Spule ist die Spannung maximal? Erkläre anschaulich.
+  tipps:
+  - Kettenregel beim Ableiten
+  - $\omega = 2\pi f$
+  loesung: |
+    a) $U_{ind} = -N\dot{\Phi} = NBA\omega\sin(\omega t)$, also $\hat{U} = NBA\omega$.
+
+    b) $\hat{U} = 100 \cdot 0{,}15 \cdot 1{,}0 \cdot 10^{-2} \cdot 2\pi \cdot 50\ V = 47\ V$.
+
+    c) Wenn die Spulenfläche parallel zu den Feldlinien steht. Der Fluss ist dann 0, ändert sich aber am schnellsten.
+- n: abitur
+  titel: Abschalten einer großen Spule
+  lp: [12.2.K2, 12.2.I2]
+  text: |
+    Eine Spule mit Eisenkern ($L = 0{,}80\ H$, Widerstand $20\ \Omega$) liegt an $12\ V$ Gleichspannung.
+
+    a) Beschreibe den Verlauf der Stromstärke nach dem Einschalten und begründe ihn kausal richtig. **(4 BE)**
+
+    b) Berechne die Endstromstärke und die dann gespeicherte Energie. **(3 BE)**
+
+    c) Der Strom wird innerhalb von $1{,}0\ ms$ unterbrochen. Schätze die Induktionsspannung ab. **(2 BE)**
+
+    d) Beurteile Nutzen und Risiken solcher Spannungen an je einem Beispiel und nenne eine Schutzmaßnahme. **(4 BE)**
+  tipps:
+  - 'Beginne mit: „Beim Schließen des Schalters …“'
+  - $I = \frac{U}{R}$ im Endzustand
+  - $|U_{ind}| = L\frac{\Delta I}{\Delta t}$
+  loesung: |
+    a) Beim Schließen beginnt der Strom zu steigen. Dadurch wächst das Magnetfeld und der Fluss durch die Spule. Die Flussänderung induziert eine Spannung, die nach Lenz dem Anstieg entgegenwirkt. Der Strom steigt deshalb nur allmählich, zuerst schnell, dann immer langsamer. Je langsamer er steigt, desto kleiner wird die Gegenspannung. Am Ende ist der Strom konstant.
+
+    b) $I = \frac{12\ V}{20\ \Omega} = 0{,}60\ A$, $E = \frac{1}{2} \cdot 0{,}80 \cdot 0{,}60^2\ J = 0{,}14\ J$.
+
+    c) $|U_{ind}| \approx 0{,}80\ H \cdot \frac{0{,}60\ A}{1{,}0 \cdot 10^{-3}\ s} = 4{,}8 \cdot 10^2\ V$.
+
+    d) Nutzen: Zündspule im Benzinmotor, die aus 12 V viele Kilovolt für den Funken erzeugt. Risiko: Funken am Schalter, zerstörte elektronische Bauteile, Stromschlag. Schutz: Eine Diode parallel zur Spule (Freilaufdiode) lässt den Strom nach dem Abschalten weiterfließen, sodass er langsam abklingt.
+- n: abitur
+  titel: Leiterschleife und Energieerhaltung
+  lp: [12.2.K1, 12.2.K3, 12.2.I3]
+  text: |
+    Eine quadratische Leiterschleife mit $8{,}0\ cm$ Seitenlänge und $0{,}10\ \Omega$ Widerstand wird mit $v = 5{,}0\ \frac{cm}{s}$ in ein scharf begrenztes homogenes Magnetfeld ($B = 0{,}50\ T$, senkrecht zur Schleife) gezogen.
+
+    a) Berechne Induktionsspannung und Stromstärke, während die Schleife eintaucht. **(4 BE)**
+
+    b) Zeige, dass eine Kraft nötig ist, um die Geschwindigkeit zu halten, und berechne sie. **(4 BE)**
+
+    c) Weise durch Rechnung nach, dass die mechanische Leistung gleich der elektrischen ist, und deute das Ergebnis mit der Lenz'schen Regel. **(3 BE)**
+
+    d) Erkläre damit das Prinzip der Wirbelstrombremse und nenne einen Vorteil und einen Nachteil gegenüber der Reibungsbremse. **(3 BE)**
+  tipps:
+  - Die Fläche im Feld wächst mit $\frac{\Delta A}{\Delta t} = b \cdot v$.
+  - $F = B \cdot I \cdot l$ auf die vordere Kante
+  - $P_{mech} = F \cdot v$, $P_{el} = U \cdot I$
+  loesung: |
+    a) $|U| = B \cdot b \cdot v = 0{,}50 \cdot 0{,}080 \cdot 0{,}050\ V = 2{,}0\ mV$. $I = \frac{U}{R} = 20\ mA$.
+
+    b) Auf die stromdurchflossene Vorderkante wirkt im Feld eine Kraft, die nach Lenz gegen die Bewegung zeigt. $F = BIb = 0{,}50 \cdot 0{,}020 \cdot 0{,}080\ N = 8{,}0 \cdot 10^{-4}\ N$. Ebenso groß muss die Zugkraft sein.
+
+    c) $P_{mech} = Fv = 4{,}0 \cdot 10^{-5}\ W$, $P_{el} = UI = 4{,}0 \cdot 10^{-5}\ W$. Die mechanische Arbeit wird vollständig in elektrische Energie und dann in innere Energie umgewandelt. Würde der Strom die Bewegung unterstützen, entstünde Energie aus dem Nichts.
+
+    d) Bewegt sich Metall durch ein Magnetfeld, entstehen Wirbelströme, die nach Lenz die Bewegung bremsen. Vorteil: kein Verschleiß, weil sich nichts berührt. Nachteil: Bei kleiner Geschwindigkeit ist die Bremskraft klein, zum Festhalten taugt sie nicht.

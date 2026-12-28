@@ -1,0 +1,9 @@
+public class Bubblesort {
+  /** Sortiert das Feld aufsteigend und gibt die Anzahl der Vergleiche zurück. */
+  public static int sortieren(int[] feld) {
+    int vergleiche = 0;
+    // 1. Benachbarte Zahlen vergleichen und bei Bedarf tauschen
+    // 2. Aufhören, sobald in einem ganzen Durchgang nichts getauscht wurde
+    return vergleiche;
+  }
+}

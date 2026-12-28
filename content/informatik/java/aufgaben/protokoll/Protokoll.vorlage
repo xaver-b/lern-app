@@ -1,0 +1,12 @@
+public class Protokoll {
+  /** Baut eine Nachricht der Form "raum=101;temp=21.5". */
+  public static String schreiben(Messwert m) {
+    return "";
+  }
+
+  /** Liest eine Nachricht. Liefert null, wenn sie nicht zum Protokoll passt. */
+  public static Messwert lesen(String nachricht) {
+    String[] teile = nachricht.split(";");
+    return new Messwert("?", 0);
+  }
+}

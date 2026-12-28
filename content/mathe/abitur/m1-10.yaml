@@ -1,0 +1,20 @@
+id: m1-10
+satz: 1
+bereich: Geometrie
+gruppe: A2
+titel: Kugel und Tangente
+einleitung: |
+  Gegeben ist die Kugel $K: x_1^2 + x_2^2 + x_3^2 - 4x_1 + 2x_3 = 4$.
+teile:
+- nr: a
+  text: |
+    Bestimme Mittelpunkt und Radius.
+  be: 2
+  loesung: |
+    $(x_1 - 2)^2 + x_2^2 + (x_3 + 1)^2 = 9$ (1 BE), $M(2 \mid 0 \mid -1)$, $r = 3$ (1 BE).
+- nr: b
+  text: |
+    Eine Gerade durch $P(5 \mid 4 \mid -1)$ berührt $K$ im Punkt $B$. Bestimme die Länge der Strecke $[PB]$ und beschreibe die Lage aller Punkte, für die diese Länge genauso groß ist.
+  be: 3
+  loesung: |
+    $\overline{MP} = \sqrt{3^2 + 4^2} = 5$ (1 BE). Das Dreieck $MBP$ ist bei $B$ rechtwinklig: $\overline{PB} = \sqrt{25 - 9} = 4$ (1 BE). Alle diese Punkte haben von $M$ den Abstand 5, sie bilden die Kugel um $M$ mit Radius 5 (1 BE).

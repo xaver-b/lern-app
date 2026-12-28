@@ -1,0 +1,255 @@
+titel: Betriebssysteme, Prozesse und Nebenläufigkeit
+kurz: Aufgaben des Betriebssystems, Scheduling, Semaphor, Monitor und Verklemmungen.
+lernbereich: '12.5'
+vis:
+  - { id: scheduling, titel: Scheduling, lp: [12.5.K4, 12.5.I4] }
+  - { id: puffer, titel: Monitor und Semaphor, lp: [12.5.K8, 12.5.K9, 12.5.I7, 12.5.I8] }
+  - { id: deadlock, titel: Verklemmung, lp: [12.5.K6, 12.5.I6] }
+  - { id: philosophen, titel: Philosophen, lp: [12.5.K6, 12.5.I8] }
+visCode: [heft/puffer/Puffer.java#monitor]
+glossar:
+  - [Nebenläufigkeit, 'Mehrere Abläufe überschneiden sich zeitlich, ohne dass ihre Reihenfolge feststeht.']
+  - [Synchronisation, 'Zeitliche Abstimmung nebenläufiger Abläufe.']
+  - [Betriebsmittel, 'Alles, was ein Prozess zum Arbeiten braucht, zum Beispiel Drucker, Datei oder Speicher.']
+  - [Zugriffsrechte, 'Gespeicherte Regeln, wer eine Datei lesen, schreiben oder ausführen darf.']
+  - [Betriebssystem, 'Software, die Hardware und Betriebsmittel verwaltet und Anwendungen eine Schnittstelle bietet.']
+  - [Kernel, 'Innerster Teil des Betriebssystems, der im Kernelmodus mit allen Rechten läuft.']
+  - [Benutzermodus, 'Betriebsart des Prozessors für Anwendungen, in der direkte Hardwarezugriffe gesperrt sind.']
+  - [Systemaufruf, 'Anfrage einer Anwendung an den Kernel, etwas zu tun, das sie selbst nicht darf.']
+  - [Dienst, 'Programm, das im Hintergrund Aufgaben für andere Programme erledigt.']
+  - [Authentifizierung, 'Überprüfung, ob jemand wirklich die Person ist, für die er sich ausgibt.']
+  - [Prozess, 'Programm in Ausführung mit eigenem Speicherbereich und Zustand.']
+  - [Thread, 'Leichtgewichtiger Prozess: Ablauf innerhalb eines Prozesses, der sich den Speicher mit anderen Threads teilt.']
+  - [Scheduler, 'Teil des Betriebssystems, der entscheidet, welcher bereite Prozess rechnen darf.']
+  - [Zeitscheibe, 'Zeit, die ein Prozess bei Round-Robin höchstens am Stück rechnen darf.']
+  - [Verweilzeit, 'Zeit von der Ankunft bis zum Ende eines Prozesses.']
+  - [Wartezeit, 'Verweilzeit minus Rechenzeit.']
+  - [Kritischer Abschnitt, 'Programmteil mit Zugriff auf gemeinsame Daten, den nur ein Prozess gleichzeitig ausführen darf.']
+  - [Wechselseitiger Ausschluss, 'Höchstens ein Prozess befindet sich gleichzeitig im kritischen Abschnitt.']
+  - [Semaphor, 'Zähler mit Warteschlange und den unteilbaren Operationen P und V zur Synchronisation.']
+  - [Monitor, 'Baustein, der gemeinsame Daten und ihre Zugriffsmethoden kapselt und immer nur einen Thread hineinlässt.']
+  - [Verklemmung, 'Mehrere Prozesse warten gegenseitig auf Betriebsmittel, die ein anderer aus der Gruppe hält. Englisch: Deadlock.']
+  - [Coffman-Bedingungen, 'Vier Bedingungen, die alle erfüllt sein müssen, damit eine Verklemmung entstehen kann.']
+  - [Betriebsmittelzuteilungsgraph, 'Graph, der zeigt, welche Prozesse welche Betriebsmittel halten und anfordern.']
+  - [Aktives Warten, 'Ein Prozess prüft in einer Schleife ständig eine Bedingung und verbraucht dabei Rechenzeit.']
+karten:
+  - [Nenne die vier zentralen Aufgaben eines Betriebssystems., 'Prozess-, Speicher-, Geräte- und Datei- sowie Benutzerverwaltung.']
+  - [Was ist ein Systemaufruf?, 'Eine Anwendung bittet den Kernel, etwas auszuführen, das im Benutzermodus nicht erlaubt ist.']
+  - [Unterschied zwischen Prozess und Thread?, 'Ein Prozess hat eigenen Speicher. Threads laufen innerhalb eines Prozesses und teilen sich dessen Speicher.']
+  - [Nenne die vier Prozesszustände., 'bereit, aktiv, blockiert, beendet']
+  - [Unterschied zwischen aktivem und passivem Warten?, 'Aktiv: ständig nachfragen, kostet Rechenzeit. Passiv: blockiert sein und geweckt werden.']
+  - [Wie berechnest du Verweilzeit und Wartezeit?, 'Verweilzeit = Ende − Ankunft. Wartezeit = Verweilzeit − Rechenzeit.']
+  - [Welche Nachteile haben FCFS und Shortest-Job-First?, 'FCFS: Kurze Prozesse warten hinter langen. SJF: Lange Prozesse können verhungern.']
+  - [Was ist ein kritischer Abschnitt?, 'Programmteil mit Zugriff auf gemeinsame Daten, den immer nur ein Prozess ausführen darf.']
+  - [Was machen P und V beim Semaphor?, 'P: Zähler verringern oder warten, wenn er 0 ist. V: Wartenden wecken oder Zähler erhöhen.']
+  - [Was macht `wait()` in einem Monitor?, 'Der Thread gibt den Monitor frei und wartet passiv, bis er geweckt wird.']
+  - ['Warum steht um `wait()` eine while-Schleife?', 'Nach dem Aufwachen kann die Bedingung schon wieder verletzt sein, weil ein anderer Thread schneller war.']
+  - [Nenne die vier Coffman-Bedingungen., 'Wechselseitiger Ausschluss, Halten und Warten, Ununterbrechbarkeit, zyklisches Warten.']
+  - [Pfeilrichtungen im Betriebsmittelzuteilungsgraph?, 'Betriebsmittel → Prozess: hält. Prozess → Betriebsmittel: fordert an.']
+  - [Worum geht es beim Leser-Schreiber-Problem?, 'Viele dürfen gleichzeitig lesen, ein Schreiber braucht die Daten für sich allein.']
+  - [Was bedeutet das Prinzip der geringsten Rechte?, 'Jeder Benutzer und jedes Programm bekommt nur die Rechte, die wirklich nötig sind.']
+quiz:
+  - { t: mc, f: 'Welcher Übergang zwischen Prozesszuständen ist nicht möglich?', o: ['bereit → aktiv', 'aktiv → blockiert', 'blockiert → aktiv', 'aktiv → bereit'], r: 2, e: 'Nach dem Ereignis wird der Prozess erst bereit und muss vom Scheduler ausgewählt werden.' }
+  - { t: eingabe, f: 'Ein Prozess kommt zum Zeitpunkt 3 an, rechnet 4 Zeiteinheiten und ist zum Zeitpunkt 12 fertig. Wie groß ist die Wartezeit?', antwort: ['5'], e: 'Verweilzeit 12 − 3 = 9, minus Rechenzeit 4 ergibt 5.' }
+  - { t: mc, f: 'Prozesse mit Rechenzeit 8, 1, 1 sind gleichzeitig bereit und kommen in dieser Reihenfolge dran (FCFS). Wie groß ist die mittlere Wartezeit?', o: ['1', '5 2/3', '10', '3 1/3'], r: 1, e: 'Wartezeiten 0, 8, 9. Summe 17, geteilt durch 3 ergibt 5 2/3. Mit SJF wären es 0, 1, 2, also im Mittel 1.' }
+  - t: sortieren
+    f: So liest ein Programm eine Datei. Bringe die Schritte in die richtige Reihenfolge.
+    schritte: [Die Anwendung löst einen Systemaufruf aus, Der Prozessor wechselt in den Kernelmodus, Der Kernel prüft die Zugriffsrechte, Der Kernel liest die Daten vom Speichergerät, Der Prozessor wechselt zurück in den Benutzermodus]
+    e: 'Die Rechte werden im Kernelmodus geprüft. Sonst könnte die Anwendung die Prüfung umgehen.'
+  - t: fehler
+    f: Der Erzeuger arbeitet mit drei Semaphoren. Eine Zeile steht an der falschen Stelle und kann zur Verklemmung führen. Welche muss nach hinten rücken?
+    schritte: ['`P(mutex)`', '`P(frei)`', '`Ware ablegen`', '`V(mutex)`', '`V(belegt)`']
+    r: 0
+    e: 'Ist der Puffer voll, wartet der Erzeuger bei `P(frei)` und hält dabei den `mutex`. Der Verbraucher kommt nicht mehr hinein. Richtig: erst `P(frei)`, dann `P(mutex)`.'
+  - { t: mc, f: 'In einem Zuteilungsgraphen mit je einem Exemplar gilt: P1 hält A und fordert B, P2 hält B und fordert C, P3 hält C. Liegt eine Verklemmung vor?', o: ['Ja, weil P1 und P2 warten.', 'Nein, P3 kann fertig werden und C freigeben.', 'Ja, weil alle Betriebsmittel belegt sind.', 'Das kann man nicht entscheiden.'], r: 1, e: 'Es gibt keinen Kreis. P3 wartet auf nichts, danach kommen P2 und P1 dran.' }
+  - t: luecke
+    f: Ergänze den Text zum Monitor in Java.
+    text: 'Das Schlüsselwort {0} sorgt dafür, dass nur ein Thread im Monitor aktiv ist. Mit {1} gibt ein Thread den Monitor frei und wartet. {2} weckt alle Wartenden.'
+    luecken: [{ o: ['`synchronized`', '`static`', '`abstract`'], r: 0 }, { o: ['`wait()`', '`sleep(1000)`', '`run()`'], r: 0 }, { o: ['`notifyAll()`', '`start()`', '`join()`'], r: 0 }]
+    e: '`sleep` gibt den Monitor nicht frei, das ist der wichtige Unterschied zu `wait`.'
+  - { t: mc, f: 'Welche Coffman-Bedingung schaltet man aus, wenn alle Prozesse ihre Betriebsmittel in derselben festen Reihenfolge anfordern?', o: ['Wechselseitiger Ausschluss', 'Halten und Warten', 'Ununterbrechbarkeit', 'Zyklisches Warten'], r: 3, e: 'Jeder wartet nur auf ein Betriebsmittel mit höherer Nummer, dadurch kann sich kein Kreis schließen.' }
+  - { t: mc, f: 'Was bedeuten die Rechte `rwxr-x---`?', o: ['Alle dürfen die Datei lesen.', 'Die Gruppe darf lesen und ausführen, aber nicht schreiben.', 'Nur der Besitzer hat Zugriff.', 'Die Gruppe darf schreiben.'], r: 1, e: 'Besitzer `rwx`, Gruppe `r-x`, alle anderen `---`.' }
+  - { t: mc, f: 'Welche Aussagen zu Round-Robin stimmen?', o: ['Eine sehr große Zeitscheibe wirkt wie FCFS.', 'Eine sehr kleine Zeitscheibe erhöht den Aufwand für Prozesswechsel.', 'Prozesse können verhungern.', 'Man muss die Rechenzeit vorher kennen.'], r: [0, 1], e: 'Jeder kommt reihum dran, niemand verhungert. Die Rechenzeit muss nur bei Shortest-Job-First bekannt sein.' }
+  - { t: eingabe, f: 'Ein Semaphor hat den Startwert 3. Fünf Prozesse rufen P auf, danach ruft einer V auf. Wie viele Prozesse sind jetzt im geschützten Bereich?', antwort: ['3'], e: 'Drei kommen hinein, zwei warten. Einer geht, dafür wird ein Wartender geweckt. Es sind wieder drei.' }
+  - { t: mc, f: 'Was passiert, wenn man in Java `erzeuger.run()` statt `erzeuger.start()` schreibt?', o: ['Der Code läuft im selben Thread wie ein normaler Methodenaufruf.', 'Es gibt einen Fehler beim Übersetzen.', 'Der Thread startet zweimal.', 'Nichts, beides ist gleich.'], r: 0, e: 'Erst `start()` legt einen neuen Thread an, der dann `run()` ausführt.' }
+aufgaben:
+  - n: leicht
+    titel: Rechte und Betriebsarten
+    lp: [12.5.K1, 12.5.K3, 12.5.I2, 12.5.I3]
+    text: |
+      a) Eine Datei hat die Rechte `rw-rw-r--`. Gib an, was Besitzer, Gruppe und andere dürfen. b) Die Datei soll nur noch vom Besitzer gelesen werden können, niemand soll schreiben. Gib die neuen Rechte an. c) Erkläre, warum ein Textprogramm nicht direkt auf die Festplatte zugreifen darf. d) Ein Büro benutzt ein Betriebssystem, für das es keine Updates mehr gibt. Beschreibe zwei Sicherheitsrisiken und je eine Gegenmaßnahme.
+    tipps: ['Je drei Zeichen gehören zu Besitzer, Gruppe und anderen.', 'Denk bei c) an fremde Dateien und an den Kernelmodus.']
+    loesung: |
+      a) Besitzer und Gruppe: lesen und schreiben. Andere: nur lesen.
+
+      b) `r--------`
+
+      c) Es könnte sonst die Rechteverwaltung umgehen und Dateien anderer Benutzer lesen oder das Dateisystem beschädigen. Deshalb laufen Anwendungen im Benutzermodus. Der Zugriff geht über einen Systemaufruf, bei dem der Kernel die Rechte prüft.
+
+      d) Bekannte Lücken bleiben offen, Angreifer können sie mit fertigen Programmen ausnutzen. Abhilfe: auf ein unterstütztes System umsteigen, bis dahin den Rechner vom Internet trennen. Neue Schadprogramme bekommen über eine Lücke im Kernel alle Rechte und verbreiten sich im Büronetz. Abhilfe: Arbeit nur mit eingeschränkten Konten, eigenes Netz für alte Rechner und getrennte Backups.
+  - n: leicht
+    titel: Scheduling von Hand
+    lp: [12.5.K4, 12.5.I4]
+    text: |
+      | Prozess | Ankunft | Rechenzeit |
+      |---|---|---|
+      | P1 | 0 | 6 |
+      | P2 | 1 | 2 |
+      | P3 | 2 | 4 |
+      | P4 | 4 | 1 |
+
+      Bestimme die Belegung des Prozessors und die mittlere Verweilzeit für FCFS, Shortest-Job-First (ohne Verdrängung) und Round-Robin mit Zeitscheibe 2. Neu ankommende Prozesse stellen sich vor einem gerade verdrängten Prozess an.
+
+      Beurteile, welches Verfahren sich für einen PC mit vielen offenen Programmen eignet.
+    tipps: ['Bei FCFS und SJF rechnet P1 zuerst durch, weil am Anfang nur P1 da ist.', 'Round-Robin: Schreib nach jeder Zeitscheibe die Warteschlange auf.', 'Zum Zeitpunkt 4 kommt P4 an, gleichzeitig ist P2 fertig.']
+    loesung: |
+      ```text
+      Zeit         0 1 2 3 4 5 6 7 8 9 10 11 12
+      FCFS         1 1 1 1 1 1 2 2 3 3 3  3  4
+      SJF          1 1 1 1 1 1 4 2 2 3 3  3  3
+      Round-Robin  1 1 2 2 3 3 1 1 4 3 3  1  1
+      ```
+
+      | Verweilzeit | P1 | P2 | P3 | P4 | Mittel |
+      |---|---|---|---|---|---|
+      | FCFS | 6 | 7 | 10 | 9 | 8 |
+      | SJF | 6 | 8 | 11 | 3 | 7 |
+      | Round-Robin | 13 | 3 | 9 | 5 | 7,5 |
+
+      Für den PC eignet sich Round-Robin. Jedes Programm kommt nach kurzer Zeit dran und reagiert auf Eingaben. Bei FCFS und SJF blockiert ein langer Prozess alle anderen, und SJF müsste die Rechenzeiten vorher kennen. Der etwas schlechtere Mittelwert gegenüber SJF ist dafür vertretbar.
+  - n: mittel
+    titel: Waschkeller
+    lp: [12.5.K5, 12.5.K8, 12.5.I5]
+    text: |
+      In einem Wohnheim gibt es 4 Waschmaschinen und 2 Trockner. Wer wäscht, belegt eine Maschine, trägt die Wäsche danach zum Trockner und gibt die Maschine erst frei, wenn ein Trockner gefunden ist.
+
+      a) Synchronisiere den Ablauf mit Semaphoren. Gib Startwerte an. b) Erläutere, ob eine Verklemmung möglich ist. c) Nenne einen Nachteil der Regel und eine Verbesserung.
+    tipps: ['Ein Semaphor je Art von Gerät.', 'Wer einen Trockner hat, wartet auf nichts mehr.']
+    loesung: |
+      a) Semaphore `maschinen` mit Startwert 4, `trockner` mit Startwert 2.
+
+      ```pseudo
+      P(maschinen)
+      waschen
+      P(trockner)
+      Wäsche umräumen
+      V(maschinen)
+      trocknen
+      V(trockner)
+      ```
+
+      b) Nein. Wer einen Trockner belegt, hat die Maschine schon freigegeben und wartet auf nichts. Der Trockner wird also sicher wieder frei. Es kann keinen Kreis geben, weil alle in derselben Reihenfolge anfordern.
+
+      c) Sind beide Trockner belegt, stehen fertige Maschinen herum. Besser wäre ein Wäschekorb als Zwischenlager: Die Maschine wird direkt nach dem Waschen frei.
+  - n: mittel
+    titel: Monitor für einen Aufzug
+    lp: [12.5.K9, 12.5.K7, 12.5.I7]
+    text: |
+      Ein Aufzug fasst höchstens 6 Personen. Personen sind Threads und rufen `einsteigen()` und `aussteigen()` auf.
+
+      a) Beschreibe eine Java-Klasse `Aufzug` als Monitor in Worten oder als Code. b) Stelle im Sequenzdiagramm dar, wie bei vollem Aufzug eine Person wartet und eine andere aussteigt.
+    tipps: ['Ein Attribut `personen` zählt mit.', '`einsteigen` wartet, solange 6 Personen drin sind.', '`aussteigen` verringert und weckt.']
+    loesung: |
+      a)
+
+      ```java
+      heft/aufzug/Aufzug.java#aufzug
+      ```
+
+      b)
+
+      ```sequenz
+      anna: Person, a: Aufzug, ben: Person
+      1 -> 2 einsteigen()
+      2 -> 2 wait()
+      3 -> 2 aussteigen()
+      2 -> 2 notifyAll()
+      2 --> 3
+      2 --> 1
+      ```
+  - n: abitur
+    titel: Baustelle mit Verklemmung
+    lp: [12.5.K6, 12.5.I6]
+    text: |
+      Auf einer Baustelle gibt es einen Kran, einen Betonmischer und eine Rüttelplatte. Jedes Gerät kann nur ein Team gleichzeitig benutzen. Kein Team gibt ein Gerät her, bevor es fertig ist. Vier Teams arbeiten gleichzeitig:
+
+      - Team 1 hält den Kran und braucht den Mischer.
+      - Team 2 hält den Mischer und braucht die Rüttelplatte.
+      - Team 3 hält die Rüttelplatte und braucht den Kran.
+      - Team 4 braucht nur den Kran.
+
+      a) Zeichne den Betriebsmittelzuteilungsgraphen und entscheide, ob eine Verklemmung vorliegt. **(5 BE)**
+
+      b) Zeige, dass alle vier Coffman-Bedingungen erfüllt sind. **(4 BE)**
+
+      c) Entwickle zwei unterschiedliche Maßnahmen, mit denen sich eine solche Verklemmung auf der Baustelle künftig verhindern lässt, und ordne sie den Bedingungen zu. **(4 BE)**
+    tipps: ['Pfeil vom Gerät zum Team: hält. Pfeil vom Team zum Gerät: braucht.', 'Suche einen geschlossenen Kreis. Gehört Team 4 dazu?', 'Prüfe bei c), ob deine Maßnahme auf einer Baustelle sinnvoll ist.']
+    loesung: |
+      a)
+
+      ```bild
+      titel Betriebsmittelzuteilungsgraph der Baustelle
+      kreis t1 0 0 Team 1
+      kasten m 2.4 0 Mischer
+      kreis t2 4.6 0 Team 2
+      kasten r 4.6 1.9 Rüttelplatte
+      kreis t3 2.4 1.9 Team 3
+      kasten k 0 1.9 Kran
+      kreis t4 0 3.6 Team 4
+      pfeil k t1
+      pfeil t1 m
+      pfeil m t2
+      pfeil t2 r
+      pfeil r t3
+      pfeil t3 k
+      pfeil t4 k
+      ```
+
+      Der Kreis Kran → Team 1 → Mischer → Team 2 → Rüttelplatte → Team 3 → Kran ist geschlossen. Da es jedes Gerät nur einmal gibt, sind Team 1, 2 und 3 verklemmt. Team 4 gehört nicht zum Kreis, wartet aber trotzdem für immer auf den Kran.
+
+      b) **Wechselseitiger Ausschluss:** Jedes Gerät kann nur ein Team nutzen. **Halten und Warten:** Team 1, 2 und 3 halten je ein Gerät und warten auf ein weiteres. **Ununterbrechbarkeit:** Kein Team gibt sein Gerät vorzeitig her. **Zyklisches Warten:** siehe Kreis in a).
+
+      c) (1) Feste Reihenfolge Kran, Mischer, Rüttelplatte: Wer mehrere Geräte braucht, holt sie nur in dieser Reihenfolge. Team 3 müsste dann den Kran vor der Rüttelplatte holen. Das verhindert zyklisches Warten. (2) Die Bauleitung gibt alle benötigten Geräte nur gemeinsam aus. Das verhindert Halten und Warten. Nachteil: Geräte stehen länger ungenutzt herum.
+  - n: abitur
+    titel: Bibliothekskatalog
+    lp: [12.5.K2, 12.5.K8, 12.5.I8]
+    text: |
+      Viele Besucher lesen gleichzeitig im Online-Katalog einer Bibliothek. Eine Angestellte ändert gelegentlich Einträge.
+
+      a) Begründe, warum nicht einfach jeder Zugriff exklusiv sein sollte. **(2 BE)**
+
+      b) Gib den Ablauf für Leser und Schreiber in Pseudocode an. Verwende die Variable `leser` (Startwert 0) und die Semaphore `mutex` und `schreiben` (beide Startwert 1). Der erste Leser sperrt die Schreiber aus, der letzte lässt sie wieder zu. **(5 BE)**
+
+      c) Erläutere das Problem, das für die Angestellte entstehen kann, und schlage eine Lösung vor. **(3 BE)**
+
+      d) Vergleiche die Anforderungen an das Betriebssystem des Katalogservers mit denen eines privaten Laptops. **(3 BE)**
+    tipps: ['Die Variable `leser` ist selbst gemeinsam genutzt, sie muss mit `mutex` geschützt werden.', '`wenn leser = 1 dann P(schreiben)`', 'Was passiert, wenn immer mindestens ein Leser da ist?']
+    loesung: |
+      a) Lesen verändert nichts, mehrere Leser stören sich nicht. Bei exklusivem Zugriff müssten alle Besucher grundlos aufeinander warten.
+
+      b)
+
+      ```pseudo
+      Leser                          Schreiber
+        P(mutex)                       P(schreiben)
+        leser = leser + 1              Eintrag ändern
+        wenn leser = 1 dann            V(schreiben)
+          P(schreiben)
+        endeWenn
+        V(mutex)
+        lesen
+        P(mutex)
+        leser = leser - 1
+        wenn leser = 0 dann
+          V(schreiben)
+        endeWenn
+        V(mutex)
+      ```
+
+      c) Kommen ständig neue Leser, wird `leser` nie 0. Die Angestellte verhungert. Lösung: Ein zusätzlicher Semaphor `einlass` mit Startwert 1. Jeder Leser ruft am Anfang `P(einlass)` und gleich nach dem Eintreten `V(einlass)` auf. Die Schreiberin hält `einlass`, während sie wartet und schreibt. Neue Leser müssen sich dann hinter ihr anstellen.
+
+      d) Server: viele Benutzer gleichzeitig, strenge Trennung und Rechteverwaltung, hohe Verfügbarkeit, gerechte Verteilung der Rechenzeit, oft ohne grafische Oberfläche. Laptop: ein Benutzer, schnelle Reaktion der Oberfläche, einfache Bedienung, Strom sparen, viele verschiedene Geräte.
+programme:
+  - { id: konto, n: leicht, lp: [12.5.K9, 12.5.I5], datei: Konto, titel: Verlorene Einzahlungen, text: 'Mehrere Threads greifen auf dasselbe Konto zu, und dabei geht Geld verloren. Starte zuerst die Tests und sieh dir den Fehler an. Sorge dann für wechselseitigen Ausschluss.', tipps: ['Welche Methoden lesen oder verändern `stand`?', 'Schreibe `synchronized` vor den Rückgabetyp dieser Methoden.'] }
+  - { id: roundrobin, n: mittel, lp: [12.5.K4], datei: Scheduler, titel: Round-Robin, text: 'Simuliere Round-Robin mit einer Warteschlange und berechne die mittlere Wartezeit bei First Come First Served.', tipps: ['`int p = bereit.removeFirst();` holt den nächsten Prozess.', 'Rechne in einer Schleife höchstens `scheibe` Schritte und nur, solange `rest[p] > 0` ist.', 'Die Wartezeit eines Prozesses ist die Summe der Rechenzeiten aller Prozesse vor ihm. Teile als `double`.'] }
+  - { id: puffer, n: mittel, lp: [12.5.K9, 12.5.K8, 12.5.I8], datei: Puffer, titel: Erzeuger und Verbraucher, text: 'Mache aus der Klasse `Puffer` einen Monitor. Bei vollem Puffer wartet der Erzeuger, bei leerem der Verbraucher. Die Waren sollen in der Reihenfolge herauskommen, in der sie abgelegt wurden.', tipps: ['Beide Methoden brauchen `synchronized`.', '`while (anzahl == plaetze.length) { wait(); }`', 'Am Ende beider Methoden müssen Wartende mit `notifyAll()` geweckt werden.'] }

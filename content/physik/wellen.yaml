@@ -1,0 +1,302 @@
+titel: Elektromagnetische Wellen
+kurz: Dipolstrahlung, Interferenz, Gitter, Röntgenstrahlung, Spektrum, Risiken bewerten
+lernbereich: '12.3'
+vis:
+- id: doppelspalt
+  titel: Interferenz am Doppelspalt
+  lp: [12.3.K2, 12.3.I3]
+- id: gitter
+  titel: Licht am Gitter
+  lp: [12.3.K3, 12.3.I4]
+- id: roentgen
+  titel: Röntgenbremsspektrum
+  lp: [12.3.K4, 12.3.I6]
+glossar:
+- [Elektromagnetische Welle, 'Sich ausbreitende Schwingung von elektrischem und magnetischem Feld. Im Vakuum mit $c = 3{,}00 \cdot 10^8\ \frac{m}{s}$.']
+- [Hertz'scher Dipol, 'Gerader Leiterstab, in dem Ladungen schwingen und der elektromagnetische Wellen abstrahlt. Beste Abstrahlung bei Länge $\frac{\lambda}{2}$.']
+- [Transversalwelle, 'Welle, die senkrecht zur Ausbreitungsrichtung schwingt.']
+- [Polarisation, Festlegung einer einzigen Schwingungsebene. Nur bei Transversalwellen möglich.]
+- [Interferenz, 'Überlagerung von Wellen, die zu Verstärkung oder Auslöschung führt.']
+- [Gangunterschied, '$\Delta s$, Unterschied der Weglängen zweier Wellen bis zu einem Punkt.']
+- [Kohärenz, Feste Phasenbeziehung zwischen Wellen. Voraussetzung für ein beständiges Interferenzmuster.]
+- [Beugung, Ausbreitung einer Welle in den Raum hinter einem Hindernis oder Spalt.]
+- [Gitterkonstante, Abstand benachbarter Spalte eines optischen Gitters.]
+- [Bremsstrahlung, 'Röntgenstrahlung, die entsteht, wenn schnelle Elektronen im Anodenmaterial abgebremst werden.']
+karten:
+- - Zusammenhang von Wellenlänge und Frequenz?
+  - $c = \lambda \cdot f$
+- - Wie stehen E-Feld, B-Feld und Ausbreitungsrichtung im Fernfeld?
+  - Alle drei paarweise senkrecht. E- und B-Feld schwingen in Phase.
+- - Was beweist die Polarisierbarkeit?
+  - Dass die Welle transversal ist.
+- - Bedingung für konstruktive Interferenz?
+  - $\Delta s = k \cdot \lambda$ mit $k = 0, 1, 2, …$
+- - Bedingung für destruktive Interferenz (zwei Quellen)?
+  - $\Delta s = (2k - 1) \cdot \frac{\lambda}{2}$ mit $k = 1, 2, …$
+- - Maxima am Doppelspalt und Gitter?
+  - $b \cdot \sin\alpha_k = k \cdot \lambda$ mit dem Spaltabstand $b$
+- - Abstand benachbarter Maxima am Doppelspalt (kleine Winkel)?
+  - '$\Delta d = \frac{\lambda \cdot a}{b}$, $a$: Abstand zum Schirm, $b$: Spaltabstand'
+- - Abstand benachbarter Knoten einer stehenden Welle?
+  - $\frac{\lambda}{2}$
+- - Vorteil des Gitters gegenüber dem Doppelspalt?
+  - Die Maxima sind viel schärfer und heller, die Wellenlänge lässt sich genauer messen.
+- - Kurzwelligste Röntgenstrahlung bei Spannung $U$?
+  - '$\lambda_{min} = \frac{hc}{eU}$: Ein Elektron gibt seine ganze Energie an ein Photon ab.'
+- - Wellenlängen des sichtbaren Lichts?
+  - Etwa 400 nm (violett) bis 750 nm (rot)
+- - Welche Strahlung im Spektrum ist ionisierend?
+  - Kurzwelliges UV, Röntgen- und Gammastrahlung
+quiz:
+- t: mc
+  f: Eine Mikrowelle hat 10 GHz. Wie groß ist ihre Wellenlänge?
+  o:
+  - 3,0 cm
+  - 3,0 m
+  - 30 cm
+  - 0,30 mm
+  r: 0
+  e: $\lambda = \frac{3{,}00 \cdot 10^8}{1{,}0 \cdot 10^{10}}\ m$
+- t: mc
+  f: Ein Metallgitter aus parallelen Stäben steht vor einem Mikrowellensender. Wann kommt am wenigsten durch?
+  o:
+  - Stäbe parallel zum E-Feld
+  - Stäbe senkrecht zum E-Feld
+  - Stäbe parallel zur Ausbreitungsrichtung
+  - Die Richtung ist egal.
+  r: 0
+  e: Das E-Feld bewegt Elektronen entlang der Stäbe. Sie strahlen gegenphasig, die Welle wird nach vorne ausgelöscht und reflektiert.
+- t: eingabe
+  f: Ein Gitter hat 500 Striche pro Millimeter. Wie groß ist die Gitterkonstante in µm?
+  antwort:
+  - '2'
+  - 2,0
+  - 2 µm
+  - 2,0 µm
+  e: $\frac{1\ mm}{500} = 0{,}002\ mm$
+- t: luecke
+  f: Ergänze.
+  text: Wird rotes durch blaues Licht ersetzt, rücken die Maxima {0}. Wird der Spaltabstand verkleinert, rücken sie {1}.
+  luecken:
+  - o:
+    - näher zusammen
+    - weiter auseinander
+    r: 0
+  - o:
+    - weiter auseinander
+    - näher zusammen
+    r: 0
+  e: $\Delta d = \frac{\lambda a}{b}$
+- t: sortieren
+  f: Ordne nach zunehmender Frequenz.
+  schritte:
+  - Radiowellen
+  - Mikrowellen
+  - Infrarot
+  - sichtbares Licht
+  - Röntgenstrahlung
+  e: Mit der Frequenz steigt die Photonenenergie.
+- t: mc
+  f: Was ändert sich, wenn man die Spannung an einer Röntgenröhre erhöht?
+  o:
+  - Die Grenzwellenlänge wird kleiner.
+  - Die Strahlung wird durchdringender.
+  - Die Lichtgeschwindigkeit wächst.
+  - Das Spektrum wird zu einer einzelnen Linie.
+  r: [0, 1]
+  e: $\lambda_{min} \sim \frac{1}{U}$, das Bremsspektrum bleibt kontinuierlich.
+- t: fehler
+  f: Weißes Licht fällt auf ein Gitter. Welche Aussage ist falsch?
+  schritte:
+  - Das Maximum nullter Ordnung ist weiß.
+  - Die erste Ordnung ist ein Farbspektrum.
+  - Violett liegt weiter außen als Rot.
+  - Höhere Ordnungen können sich überlappen.
+  r: 2
+  e: 'Größere Wellenlänge, größerer Winkel: Rot liegt außen.'
+- t: eingabe
+  f: Zwischen benachbarten Knoten einer stehenden Welle misst man 1,6 cm. Wie groß ist die Wellenlänge in cm?
+  antwort:
+  - 3,2
+  - 3,2 cm
+  e: Der Knotenabstand ist $\frac{\lambda}{2}$.
+- t: mc
+  f: Warum kann ein Handysignal keine Atome ionisieren?
+  o:
+  - Die Energie eines einzelnen Photons ist viel zu klein.
+  - Weil das Signal zu schwach ist.
+  - Weil es nur nach oben strahlt.
+  - Weil es polarisiert ist.
+  r: 0
+  e: Mehr Leistung bedeutet mehr Photonen, aber keine größere Energie pro Photon.
+- t: mc
+  f: Was ist Kohärenz?
+  o:
+  - eine feste Phasenbeziehung zwischen den Wellen
+  - gleiche Helligkeit
+  - gleiche Ausbreitungsrichtung
+  - gleiche Polarisation
+  r: 0
+  e: Ohne sie wandern Maxima und Minima ständig, man sieht kein Muster.
+aufgaben:
+- n: leicht
+  titel: Wellenlänge und Frequenz
+  lp: [12.3.K5, 12.3.I7]
+  text: |
+    a) Berechne die Wellenlängen von WLAN ($2{,}4\ GHz$) und UKW-Radio ($100\ MHz$) und die Frequenz von grünem Licht ($550\ nm$).
+
+    b) Wie lang ist eine passende Stabantenne ($\frac{\lambda}{2}$) für das UKW-Signal?
+
+    c) Nenne Gemeinsamkeiten und Unterschiede dieser drei Strahlungsarten.
+  tipps:
+  - $c = \lambda f$
+  loesung: |
+    a) WLAN: $\lambda = \frac{3{,}00 \cdot 10^8}{2{,}4 \cdot 10^9}\ m = 0{,}13\ m$. UKW: $3{,}0\ m$. Grün: $f = \frac{3{,}00 \cdot 10^8}{5{,}50 \cdot 10^{-7}}\ Hz = 5{,}45 \cdot 10^{14}\ Hz$.
+
+    b) $1{,}5\ m$
+
+    c) Alle sind elektromagnetische Wellen, breiten sich im Vakuum mit $c$ aus, sind polarisierbar, zeigen Reflexion, Brechung, Beugung und Interferenz. Sie unterscheiden sich in Wellenlänge, Frequenz, Photonenenergie und Erzeugung.
+- n: leicht
+  titel: Gitter
+  lp: [12.3.K3, 12.3.I4]
+  text: |
+    Licht fällt senkrecht auf ein Gitter mit 500 Strichen pro Millimeter. Das Maximum erster Ordnung erscheint unter $15{,}4°$.
+
+    a) Berechne die Wellenlänge.
+
+    b) Unter welchem Winkel liegt die zweite Ordnung, und wie viele Ordnungen gibt es insgesamt auf einer Seite?
+  tipps:
+  - $b\sin\alpha_k = k\lambda$
+  - $\sin\alpha$ kann nicht größer als 1 sein.
+  loesung: |
+    a) $b = 2{,}00\ \mu m$, $\lambda = b\sin 15{,}4° = 531\ nm$ (grün).
+
+    b) $\sin\alpha_2 = \frac{2 \cdot 531\ nm}{2000\ nm} = 0{,}531$, $\alpha_2 = 32{,}1°$. $k \le \frac{b}{\lambda} = 3{,}8$, also drei Ordnungen.
+- n: mittel
+  titel: Laser am Doppelspalt
+  lp: [12.3.K2, 12.3.I3]
+  text: |
+    Laserlicht trifft auf einen Doppelspalt mit Spaltabstand $b = 0{,}25\ mm$. Auf einem $2{,}50\ m$ entfernten Schirm haben benachbarte helle Streifen den Abstand $6{,}3\ mm$.
+
+    a) Leite mit einer Skizze $\lambda = \frac{b \cdot \Delta d}{a}$ für kleine Winkel her.
+
+    b) Berechne die Wellenlänge und gib die Farbe an.
+
+    c) Begründe, was man sieht, wenn ein Spalt abgedeckt wird.
+  tipps:
+  - $\sin\alpha = \frac{\Delta s}{b}$ und $\tan\alpha = \frac{d}{a}$
+  - Für kleine Winkel ist $\sin\alpha \approx \tan\alpha$.
+  loesung: |
+    a) Vom Doppelspalt zum Punkt P im Abstand $d$ von der Mitte: $\Delta s = b\sin\alpha$, $\tan\alpha = \frac{d}{a}$. Maximum: $\Delta s = k\lambda$. Mit $\sin\alpha \approx \tan\alpha$: $\frac{k\lambda}{b} = \frac{d_k}{a}$, $d_k = \frac{k\lambda a}{b}$. Benachbarte Maxima: $\Delta d = \frac{\lambda a}{b}$, also $\lambda = \frac{b\Delta d}{a}$.
+
+    b) $\lambda = \frac{0{,}25 \cdot 10^{-3} \cdot 6{,}3 \cdot 10^{-3}}{2{,}50}\ m = 6{,}3 \cdot 10^{-7}\ m = 630\ nm$, rot.
+
+    c) Die feinen Streifen verschwinden, weil keine zweite Welle zur Überlagerung da ist. Es bleibt die breitere Beugungsfigur des Einzelspalts.
+- n: mittel
+  titel: Stehende Mikrowelle
+  lp: [12.3.K2, 12.3.K1, 12.3.I2, 12.3.I3]
+  text: |
+    Ein Mikrowellensender strahlt senkrecht auf eine Metallplatte. Ein Empfänger wird dazwischen verschoben. Fünf aufeinanderfolgende Minima liegen auf einer Strecke von $6{,}2\ cm$ (vom ersten zum fünften).
+
+    a) Erkläre, wie die Minima entstehen.
+
+    b) Berechne Wellenlänge und Frequenz.
+
+    c) Der Empfänger wird um $90°$ um die Ausbreitungsrichtung gedreht und zeigt nichts mehr an. Was folgt daraus?
+  tipps:
+  - Fünf Minima haben vier Zwischenräume.
+  - 'Abstand benachbarter Minima: $\frac{\lambda}{2}$'
+  loesung: |
+    a) Die Platte reflektiert die Welle. Hin- und rücklaufende Welle haben gleiche Wellenlänge und überlagern sich zu einer stehenden Welle. An den Knoten schwingen beide immer gegenphasig und löschen sich aus.
+
+    b) $\frac{\lambda}{2} = \frac{6{,}2\ cm}{4} = 1{,}55\ cm$, $\lambda = 3{,}1\ cm$. $f = \frac{c}{\lambda} = 9{,}7 \cdot 10^9\ Hz = 9{,}7\ GHz$.
+
+    c) Die Strahlung ist linear polarisiert: Das E-Feld schwingt nur in einer Richtung. Das geht nur bei Transversalwellen.
+- n: mittel
+  titel: LED-Messung mit Unsicherheit
+  lp: [12.3.K3, 12.3.I5]
+  text: |
+    Eine grüne LED wird durch ein Gitter mit 300 Strichen pro Millimeter betrachtet. Der Maßstab steht $a = 50{,}0\ cm$ hinter dem Gitter, das Maximum erster Ordnung erscheint $d = (8{,}0 \pm 0{,}1)\ cm$ neben der Mitte.
+
+    a) Beschreibe die Aufgabe von Spaltblende, Gitter und Maßstab.
+
+    b) Berechne die Wellenlänge.
+
+    c) Bestimme, wie stark sich die Unsicherheit von $d$ auf das Ergebnis auswirkt.
+
+    d) Nenne zwei Möglichkeiten, die Unsicherheit zu verkleinern.
+  tipps:
+  - $\tan\alpha = \frac{d}{a}$, dann $\lambda = b\sin\alpha$
+  - Rechne mit $d = 8{,}1\ cm$ noch einmal.
+  loesung: |
+    a) Die Spaltblende macht aus der LED eine schmale Lichtquelle, damit die Maxima scharf sind. Das Gitter erzeugt durch Interferenz für jede Wellenlänge eigene Maxima. Am Maßstab liest man ihren Abstand ab.
+
+    b) $b = \frac{1}{300}\ mm = 3{,}33\ \mu m$, $\tan\alpha = 0{,}160$, $\alpha = 9{,}09°$, $\lambda = 3{,}33\ \mu m \cdot \sin 9{,}09° = 527\ nm$.
+
+    c) Mit $d = 8{,}1\ cm$ ergibt sich $533\ nm$. Die Unsicherheit beträgt also rund $\pm 6\ nm$: $\lambda = (527 \pm 6)\ nm$. Das ist etwa 1,2 %, genauso viel wie die relative Unsicherheit von $d$.
+
+    d) Größeren Abstand $a$ wählen, ein Gitter mit mehr Strichen verwenden, den Abstand der beiden Maxima erster Ordnung messen und halbieren, mehrfach messen und mitteln.
+- n: abitur
+  titel: Röntgenröhre
+  lp: [12.3.K4, 12.3.I6]
+  text: |
+    Eine Röntgenröhre wird mit $50\ kV$ betrieben.
+
+    a) Beschreibe den Aufbau und erkläre die Entstehung der Bremsstrahlung. **(5 BE)**
+
+    b) Berechne die Grenzwellenlänge und erkläre mit dem Photonenmodell, warum es keine kürzeren Wellenlängen gibt. **(4 BE)**
+
+    c) Skizziere das Bremsspektrum für $50\ kV$ und für eine höhere Spannung. **(3 BE)**
+
+    d) Eine Ärztin muss entscheiden, ob ein Kind nach einem Sturz geröntgt wird. Nenne je zwei Gründe dafür und dagegen und formuliere eine Empfehlung. **(4 BE)**
+  tipps:
+  - $eU = hf_{max}$
+  - $h = 6{,}63 \cdot 10^{-34}\ Js$
+  loesung: |
+    a) Evakuierte Röhre mit Glühkathode und Metallanode. Die Kathode gibt Elektronen ab, die Hochspannung beschleunigt sie zur Anode. Dort werden sie im Feld der Atomkerne stark abgebremst. Beschleunigte (auch gebremste) Ladungen strahlen elektromagnetische Wellen ab.
+
+    b) $\lambda_{min} = \frac{hc}{eU} = \frac{6{,}63 \cdot 10^{-34} \cdot 3{,}00 \cdot 10^8}{1{,}60 \cdot 10^{-19} \cdot 5{,}0 \cdot 10^4}\ m = 2{,}5 \cdot 10^{-11}\ m = 25\ pm$. Ein Photon kann höchstens die ganze kinetische Energie eines Elektrons übernehmen. Mehr Energie, also eine kürzere Wellenlänge, ist nicht möglich.
+
+    c)
+
+    ```graph
+    titel Bremsspektren
+    x 0 100 20
+    y 0 1.2 0.5
+    achse λ in pm ; Intensität
+    f 90000/x^3*(x/24.8-1)*0.35 ; 24.8 100 | 50 kV
+    f.2 90000/x^3*(x/17.7-1)*0.35 ; 17.7 100 | 70 kV
+    ```
+
+    Bei höherer Spannung liegt die Grenze bei kleinerer Wellenlänge, das Maximum verschiebt sich dorthin, und die Intensität ist bei gleichem Röhrenstrom überall größer.
+
+    d) Dafür: Ein Bruch wird sicher erkannt und richtig behandelt, die Dosis einer einzelnen Aufnahme ist klein. Dagegen: Röntgenstrahlung ist ionisierend und kann Zellen schädigen, das Gewebe von Kindern ist empfindlicher. Empfehlung zum Beispiel: Erst untersuchen, bei begründetem Verdacht auf einen Bruch röntgen, dabei das Strahlenfeld auf die verletzte Stelle begrenzen und die Dosis gering halten. Gibt es eine gleichwertige Alternative wie Ultraschall, hat sie Vorrang.
+- n: abitur
+  titel: 'Handy am Ohr: Argumente prüfen'
+  lp: [12.3.K6, 12.3.K5, 12.3.I7]
+  text: |
+    In einem Werbetext für einen Aufkleber heißt es: „Studien beweisen: Handystrahlung zerstört Zellen. Unser Chip neutralisiert 99 % der Strahlung, der Empfang bleibt perfekt.“
+
+    a) Prüfe mit einer Rechnung, ob ein Photon bei $2{,}0\ GHz$ ein Molekül ionisieren kann (nötig sind etwa $10\ eV$). **(4 BE)**
+
+    b) Beurteile die Vertrauenswürdigkeit des Texts. Gehe auf Interessen, Belege und innere Widersprüche ein. **(5 BE)**
+
+    c) Jemand möchte die Belastung vorsorglich verringern und vergleicht drei Möglichkeiten mit einer Nutzwertanalyse (Punkte 0 bis 10):
+
+    | Kriterium | Gewicht | Kopfhörer | Aufkleber | weniger telefonieren |
+    |---|---|---|---|---|
+    | Wirkung | 50 % | 8 | 0 | 6 |
+    | Kosten | 20 % | 6 | 4 | 10 |
+    | Alltagstauglichkeit | 30 % | 7 | 9 | 3 |
+
+    Berechne die Nutzwerte und beurteile, wie sehr das Ergebnis von der Gewichtung abhängt. **(5 BE)**
+  tipps:
+  - $E = hf$, $1\ eV = 1{,}60 \cdot 10^{-19}\ J$
+  - Kann der Empfang perfekt bleiben, wenn 99 % der Strahlung fehlen?
+  - Punkte mal Gewicht, dann addieren.
+  loesung: |
+    a) $E = 6{,}63 \cdot 10^{-34} \cdot 2{,}0 \cdot 10^9\ J = 1{,}3 \cdot 10^{-24}\ J = 8{,}3 \cdot 10^{-6}\ eV$. Das ist rund eine Million Mal zu wenig. Ein Photon dieser Strahlung kann nicht ionisieren. Nachgewiesen ist dagegen eine geringe Erwärmung des Gewebes, dafür gibt es Grenzwerte.
+
+    b) Der Text will etwas verkaufen und hat ein Interesse an Angst. „Studien beweisen“ ist kein Beleg, es fehlen Angaben, welche Studien gemeint sind. Der Text widerspricht sich: Wird die Strahlung fast ganz abgeschirmt, kann das Handy nicht mehr funken. „Neutralisieren“ ist kein physikalischer Begriff in diesem Zusammenhang. Vertrauenswürdiger sind zum Beispiel Übersichten des Bundesamts für Strahlenschutz.
+
+    c) Kopfhörer: $0{,}5 \cdot 8 + 0{,}2 \cdot 6 + 0{,}3 \cdot 7 = 7{,}3$. Aufkleber: $0 + 0{,}8 + 2{,}7 = 3{,}5$. Weniger telefonieren: $3{,}0 + 2{,}0 + 0{,}9 = 5{,}9$. Der Kopfhörer liegt vorn. Der Aufkleber hat keine Wirkung und scheidet unabhängig von der Gewichtung aus. Wem Kosten sehr wichtig sind, für den kann „weniger telefonieren“ gewinnen. Punkte und Gewichte sind Einschätzungen, deshalb muss man sie offenlegen und mit anderen Werten durchspielen.

@@ -1,0 +1,121 @@
+id: w1-02
+satz: 1
+bereich: Recht
+gruppe: alle
+titel: Kaffee, Zölle und ein verschwundenes Paket
+einleitung: |
+  Die „Bohnengut AG“ in Modellland röstet Kaffee und verkauft ihn an Cafés und über einen Onlineshop. Modellland gehört zum Euroraum. Alle Unternehmen, Personen und Zahlen sind erfunden.
+
+  **M1: Finanzierung einer neuen Rösterei**
+
+  | | |
+  |---|---|
+  | Investition | 2 000 000 € |
+  | erwarteter Gewinn vor Zinsen pro Jahr aus der neuen Rösterei | 180 000 € |
+  | Kreditzins | 6 % |
+  | bisheriges Eigenkapital | 3 000 000 € |
+  | bisheriger Gewinn (nach Zinsen) | 270 000 € |
+
+  **M2: Leistungsbilanz von Modellland in Mrd. €**
+
+  | | Einnahmen | Ausgaben |
+  |---|---|---|
+  | Waren | 420 | 350 |
+  | Dienstleistungen | 90 | 110 |
+  | Primäreinkommen | 60 | 35 |
+  | Sekundäreinkommen | 10 | 25 |
+
+  BIP: 1000 Mrd. €
+
+  **M3: Aus einem Interview mit dem Vorstand der Bohnengut AG**
+
+  „Rohkaffee wird in Dollar bezahlt. Vor einem Jahr bekamen wir für einen Euro 1,20 Dollar, heute 1,00 Dollar. Dazu kommt der Tarifabschluss mit 5 Prozent mehr Lohn, obwohl unsere Produktivität nur um 1 Prozent wächst. Und nun droht ein wichtiger Handelspartner mit Zöllen auf geröstete Bohnen.“
+teile:
+- nr: '1'
+  text: |
+    Vergleiche für die Bohnengut AG die Finanzierung der Investition (M1) vollständig durch Kredit mit der Finanzierung vollständig durch neue Aktien. Berechne jeweils Gewinn und Eigenkapitalrentabilität (ohne Steuern) und gib eine begründete Empfehlung.
+  be: 16
+  loesung: |
+    Bisher: $\frac{270\,000}{3\,000\,000} = 9\ \%$ (1 BE).
+
+    Kredit: Zinsen 120 000 € (1 BE), Gewinn $270\,000 + 180\,000 - 120\,000 = 330\,000\ €$ (1 BE), Eigenkapital 3 000 000 €, Rentabilität 11 % (1 BE).
+
+    Aktien: Gewinn 450 000 € (1 BE), Eigenkapital 5 000 000 €, Rentabilität 9 % (2 BE).
+
+    Erklärung: Die Investition bringt vor Zinsen 9 %, der Kredit kostet 6 %. Die Differenz kommt den Eigentümern zugute (Hebelwirkung) (2 BE).
+
+    Abwägung (5 BE): Kredit: höhere Rentabilität, keine neuen Mitspracherechte. Aber fester Zins und Tilgung auch in schlechten Jahren, Abhängigkeit von der Bank, bringt die Rösterei weniger als 120 000 € vor Zinsen, sinkt die Rentabilität unter die bisherigen 9 %. Unter 30 000 € wäre sie sogar niedriger als bei der Aktienfinanzierung. Aktien: kein Rückzahlungszwang, höhere Krisenfestigkeit und Bonität, dafür neue Aktionäre mit Stimmrecht und Dividendenerwartung.
+
+    Empfehlung (2 BE), zum Beispiel: Mischung, weil Dollar, Löhne und Zölle (M3) das Geschäft unsicher machen.
+- nr: '2'
+  text: |
+    Die Bohnengut AG überlegt, künftig nur noch fair gehandelten Bio-Kaffee zu kaufen. Erläutere je eine mögliche Zielharmonie und einen Zielkonflikt und beurteile die Entscheidung in kurzer und in langer Frist.
+  be: 12
+  loesung: |
+    Zielkonflikt (3 BE): Höhere Einkaufspreise senken bei gleichen Verkaufspreisen den Gewinn (ökonomisch gegen sozial und ökologisch). Zielharmonie (3 BE): Gute Bezahlung sichert verlässliche Lieferanten und Qualität und spricht zahlungsbereite Kunden an.
+
+    Kurzfristig (3 BE): höhere Kosten, Umstellung der Lieferbeziehungen, Gefahr, preisbewusste Cafés zu verlieren, zusätzliche Belastung bei ohnehin teurem Dollar. Langfristig (3 BE): Abhebung vom Wettbewerb, besseres Ansehen, geringeres Risiko durch Lieferkettengesetze, gesündere Böden. Ein begründetes Urteil ist nötig.
+- nr: '3'
+  text: |
+    Berechne aus M2 den Leistungsbilanzsaldo absolut und in Prozent des BIP **(4 BE)**. Beurteile ihn vor dem Hintergrund des Ziels eines außenwirtschaftlichen Gleichgewichts und leite drei mögliche Probleme ab **(11 BE)**.
+  be: 15
+  loesung: |
+    Waren +70, Dienstleistungen −20, Primäreinkommen +25, Sekundäreinkommen −15 (2 BE). Saldo +60 Mrd. € (1 BE), 6 % des BIP (1 BE).
+
+    Beurteilung (2 BE): Der Überschuss ist hoch und liegt genau an der Schwelle, ab der die EU im Dreijahresdurchschnitt genauer hinschaut. Das Ziel ist nicht erreicht.
+
+    Probleme, je 3 BE: Abhängigkeit: Bricht die Nachfrage im Ausland ein oder kommen Zölle (M3), drohen Produktionsrückgang und Unterbeschäftigung. Forderungen: Defizitländer verschulden sich bei Modellland, bei Zahlungsproblemen gehen die Forderungen verloren. Handelskonflikte: Partner empfinden den Überschuss als unfair und greifen zu Zöllen. Möglich auch: importierte Inflation durch hohe Auslandsnachfrage, zu geringe Investitionen im Inland.
+- nr: '4'
+  text: |
+    a) Berechne mithilfe von M3, um wie viel Prozent sich Rohkaffee für die Bohnengut AG in Euro verteuert hat, wenn der Dollarpreis gleich geblieben ist. **(3 BE)**
+
+    b) Erkläre im Marktmodell eine mögliche Ursache für diese Entwicklung des Wechselkurses. Eine Skizze ist erforderlich. **(7 BE)**
+
+    c) Erläutere die Wirkung des Tarifabschlusses aus M3 auf die Bohnengut AG und auf die gesamte Wirtschaft. **(8 BE)**
+  be: 18
+  loesung: |
+    a) Für 1 \$ waren $\frac{1}{1{,}20} = 0{,}833\ €$ nötig, jetzt 1,00 € (2 BE). Anstieg um 20 % (1 BE).
+
+    b) Mögliche Ursache: Zinsen in den USA steigen → Anleger tauschen Euro in Dollar → Euro-Angebot verschiebt sich nach rechts → Kurs sinkt, der Euro wertet ab (4 BE). Skizze mit Achsen, beiden Kurven, Verschiebung und beiden Gleichgewichten (3 BE).
+
+    ```graph
+    x 0 10 2
+    y 0.4 2 0.2
+    ohne
+    achse Menge Euro ; $ pro €
+    f 1.7-0.1x ; 0 10 | Nachfrage
+    f.2 0.7+0.1x ; 0 10 | Angebot alt
+    f.3 0.3+0.1x ; 1 10 | Angebot neu
+    punkt 5 1.2
+    punkt.3 7 1
+    ```
+
+    c) Unternehmen (4 BE): Lohn +5 %, Produktivität +1 %, die Lohnstückkosten steigen um rund 4 %. Zusammen mit dem teuren Rohkaffee sinkt der Gewinn, oder die Preise steigen mit der Gefahr, Kunden zu verlieren. Automatisierung wird attraktiver, dafür wird der Betrieb für Fachkräfte interessanter. Gesamtwirtschaft (4 BE): Kaufkraftargument: höhere Einkommen → Konsum → Produktion → Beschäftigung. Kostenargument: höhere Stückkosten → Preise steigen, Exporte und Investitionen sinken → Beschäftigung sinkt. Bei einem exportstarken Land wie Modellland wiegt das Kostenargument schwerer, allerdings wirkt die Abwertung dem entgegen.
+- nr: '5'
+  text: |
+    Der Handelspartner aus M3 führt tatsächlich einen Zoll von 20 % auf geröstete Bohnen ein. Diskutiere, ob die EU darauf mit eigenen Zöllen antworten soll.
+  be: 10
+  loesung: |
+    Dafür (4 BE): Verhandlungsmacht, Abschreckung weiterer Zölle, Schutz und Unterstützung heimischer Betriebe, Zolleinnahmen. Dagegen (4 BE): höhere Preise und weniger Auswahl für Verbraucher, teurere Vorprodukte, Eskalation, bei großem Überschuss hat Modellland selbst mehr zu verlieren, Verlust der Vorteile der Arbeitsteilung. Urteil mit Kriterien (2 BE), zum Beispiel: gezielte Gegenmaßnahmen vorbereiten, zuerst verhandeln und bei der Welthandelsorganisation vorgehen.
+- nr: '6'
+  text: |
+    Der Kunde Herr Yilmaz bestellt am 2. Juni im Onlineshop der Bohnengut AG für private Zwecke eine Espressomaschine für 800 € und bezahlt sofort. Er wird ordnungsgemäß über das Widerrufsrecht belehrt.
+
+    a) Das Paket wird beim Transport gestohlen. Die Bohnengut AG weigert sich, noch einmal zu liefern: Sie habe das Paket ordentlich verschickt. Beurteile die Rechtslage. **(6 BE)**
+
+    b) Nach einigem Streit liefert die Bohnengut AG am 1. Juli eine neue Maschine. Am 14. Juli widerruft Herr Yilmaz per E-Mail, weil er sich doch für Tee entschieden hat. Prüfe im Gutachtenstil, ob er die Rückzahlung des Kaufpreises verlangen kann. **(10 BE)**
+
+    c) Der Paketdieb Dennis (22) hatte das Paket aus dem offenen Lieferwagen genommen, um die Maschine zu behalten. Prüfe seine Strafbarkeit nach § 242 I StGB. **(8 BE)**
+
+    d) Dennis verkauft die Maschine auf einem Flohmarkt für 300 € an die ahnungslose Frau Roth. Erläutere, wer Eigentümer der Maschine ist. **(5 BE)**
+
+    *§ 242 I StGB: Wer eine fremde bewegliche Sache einem anderen in der Absicht wegnimmt, die Sache sich oder einem Dritten rechtswidrig zuzueignen, wird mit Freiheitsstrafe bis zu fünf Jahren oder mit Geldstrafe bestraft.*
+  be: 29
+  loesung: |
+    a) Verbrauchsgüterkauf nach § 474 I (1 BE). Die Bohnengut AG schuldet Übergabe und Übereignung (§ 433 I 1), die nicht erfolgt sind (1 BE). Nach § 447 I ginge die Gefahr mit Übergabe an den Transporteur über (1 BE). Beim Verbrauchsgüterkauf gilt das nur, wenn der Verbraucher den Transporteur selbst beauftragt hat (§ 475 II). Das ist nicht der Fall (2 BE). Die Bohnengut AG trägt das Risiko und muss erneut liefern, wenn das wie bei Serienware möglich ist (1 BE).
+
+    b) Obersatz: Anspruch auf Rückzahlung von 800 € aus §§ 355 III 1, 357 I BGB (1 BE). Fernabsatzvertrag: Unternehmer und Verbraucher, Vertragsschluss nur über das Internet, § 312c (2 BE). Widerrufsrecht nach § 312g I, keine Ausnahme nach Abs. 2 (1 BE). Widerrufserklärung: eindeutig per E-Mail gegenüber dem Unternehmer, Begründung nicht nötig, § 355 I (2 BE). Frist: 14 Tage, Beginn mit Erhalt der Ware, §§ 355 II, 356 II. Die Ware kam am 1. Juli an, der Tag zählt nicht mit (§ 187 I), Fristende ist frühestens der 15. Juli. Der Widerruf am 14. Juli ist rechtzeitig (3 BE). Ergebnis: Er kann 800 € verlangen und muss die Maschine zurückgeben (1 BE).
+
+    c) Obersatz (1 BE). Objektiver Tatbestand: Die Maschine ist eine bewegliche Sache und gehört nicht Dennis, sie ist fremd (1 BE). Wegnahme: Der Fahrer hatte Gewahrsam, auch wenn der Wagen kurz offen stand. Dennis hat ihn gegen dessen Willen gebrochen und eigenen begründet (2 BE). Subjektiver Tatbestand: Vorsatz und Absicht, die Maschine rechtswidrig zu behalten (2 BE). Rechtswidrigkeit und Schuld: keine Rechtfertigungsgründe, mit 22 Jahren schuldfähig (1 BE). Ergebnis: strafbar wegen Diebstahls (1 BE).
+
+    d) Eigentümerin war die Bohnengut AG, weil Herr Yilmaz die Maschine nie übergeben bekam, § 929 S. 1 (1 BE). Frau Roth könnte nach §§ 929 S. 1, 932 gutgläubig erworben haben, Einigung, Übergabe und guter Glaube liegen vor (1 BE). Die Maschine wurde aber gestohlen und ist dem Transporteur unfreiwillig abhandengekommen (§ 935 I; bei mittelbarem Besitz kommt es nach Satz 2 auf den unmittelbaren Besitzer an) (2 BE). Eigentümerin bleibt die Bohnengut AG, sie kann nach § 985 Herausgabe verlangen (1 BE).
